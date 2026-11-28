@@ -2291,6 +2291,41 @@
         "The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "bathos",
+      "rendering": "depth",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "βάθος",
+          "strongs": null,
+          "translit": "bathos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.13.5",
+              "token": "βάθος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "One of four dimension nouns in Eph.3.18 (breadth, length, depth, height), recorded together in the earlier dictionary without a rationale. Source distribution by the repository parsers (MorphGNT; βάθος: 8 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `bathos`) as a candidate.",
+        "Abyss is proposed for tehom and ἄβυσσος; depth must stay distinct from it.",
+        "The earlier dictionary recorded Strong's G899; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }

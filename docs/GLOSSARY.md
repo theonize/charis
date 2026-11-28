@@ -207,6 +207,32 @@ Research notes:
 - The earlier entry also listed creator, creators, creation and createth; they are derived or archaic words, not grammatical forms, and are not carried.
 - The earlier research named κτίζω as the Greek counterpart to research.
 
+## bathos
+
+- Rendering: **depth** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: One of four dimension nouns in Eph.3.18 \(breadth, length, depth, height\), recorded together in the earlier dictionary without a rationale. Source distribution by the repository parsers \(MorphGNT; βάθος: 8 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### grk: βάθος
+
+Transliteration: bathos; Strong’s: not supplied by source.
+
+Source lemma spelling: βάθος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.13.5 — lemma token: βάθος
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`bathos\`\) as a candidate.
+- Abyss is proposed for tehom and ἄβυσσος; depth must stay distinct from it.
+- The earlier dictionary recorded Strong's G899; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## bein
 
 - Rendering: **between** (translation; candidate)
