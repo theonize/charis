@@ -1050,6 +1050,33 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`mekos\`\) as a candidate.
 - The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## ner
+
+- Rendering: **lamp** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H5216: 48 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. λύχνος is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: נר
+
+Transliteration: ner; Strong’s: H5216.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5216 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.25.37 — lemma token: 5216 a
+
+Grammatical forms:
+
+- plural: lamps
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`ner\`\) as a candidate.
+- OSHB tags the first occurrence as 5216 a; the numeric identity aggregates the variants.
+- The plural lamps is English inflection supplied at import.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## oneidizo
 
 - Rendering: **upbraid** (translation; candidate)

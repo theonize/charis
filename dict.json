@@ -2573,6 +2573,44 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "ner",
+      "rendering": "lamp",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "lamps"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "נר",
+          "strongs": "H5216",
+          "translit": "ner",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.25.37",
+              "token": "5216 a"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. λύχνος is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers (OSHB; H5216: 48 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `ner`) as a candidate.",
+        "OSHB tags the first occurrence as 5216 a; the numeric identity aggregates the variants.",
+        "The plural lamps is English inflection supplied at import.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }
