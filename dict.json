@@ -3502,6 +3502,61 @@
         "Hebrew headword and transliteration labels are manual research aids, not authenticated source headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "yasha",
+      "rendering": "save",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "thirdPerson": "saves",
+        "past": "saved",
+        "pastParticiple": "saved",
+        "presentParticiple": "saving"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ישע",
+          "strongs": "H3467",
+          "translit": "yasha",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.14.30",
+              "token": "c/3467"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "σῴζω",
+          "strongs": null,
+          "translit": "sozo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.21",
+              "token": "σῴζω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of H3467 with σῴζω. The independent OSHB and MorphGNT attestations do not establish equivalence; no LXX corpus is vendored, so LXX support for this correspondence is unverified.",
+        "decision": null
+      },
+      "rationale": "\"save\" is the plain English verb covering both rescue from danger and deliverance in the Hebrew (OSHB H3467: 206 tokens, including prefixed variants c/, l/, d/, m/, c/l/; stem distribution not verified here) and the Greek (MorphGNT σῴζω: 106 tokens). No existing entry owns \"deliver\"; if one is later proposed for a neighboring family, the two should stay separable. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: whether nominal derivatives (e.g. yeshuah, soteria) need separate entries, and whether \"save\" fits healing contexts of σῴζω (e.g. Mark 5:34).",
+        "English forms are supplied English inflections pending human review.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }

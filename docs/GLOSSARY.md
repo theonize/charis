@@ -2214,6 +2214,44 @@ Research notes:
 - Afraid was listed beside fear in the original; it is not carried as a form or an alternate.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## yasha
+
+- Rendering: **save** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: "save" is the plain English verb covering both rescue from danger and deliverance in the Hebrew \(OSHB H3467: 206 tokens, including prefixed variants c/, l/, d/, m/, c/l/; stem distribution not verified here\) and the Greek \(MorphGNT σῴζω: 106 tokens\). No existing entry owns "deliver"; if one is later proposed for a neighboring family, the two should stay separable. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed research pairing of H3467 with σῴζω. The independent OSHB and MorphGNT attestations do not establish equivalence; no LXX corpus is vendored, so LXX support for this correspondence is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: σῴζω
+
+Transliteration: sozo; Strong’s: not supplied by source.
+
+Source lemma spelling: σῴζω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.21 — lemma token: σῴζω
+
+### heb: ישע
+
+Transliteration: yasha; Strong’s: H3467.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3467 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.14.30 — lemma token: c/3467
+
+Grammatical forms:
+
+- past: saved
+- pastParticiple: saved
+- presentParticiple: saving
+- thirdPerson: saves
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: whether nominal derivatives \(e.g. yeshuah, soteria\) need separate entries, and whether "save" fits healing contexts of σῴζω \(e.g. Mark 5:34\).
+- English forms are supplied English inflections pending human review.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## yom
 
 - Rendering: **day** (translation; decided)
