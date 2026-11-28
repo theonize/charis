@@ -170,6 +170,8 @@ Propose tohu to preserve the Genesis/Jeremiah echo without restricting it to sha
 - Keep H922 distinct, as well as H1892 hevel and H7385 riq (both alongside tohu in Isa.49.4), and H657 in Isa.40.17. One emptiness/vanity bucket erases co-occurrence.
 - No root-derived argument or contextual forms. A loanword still needs explanation and human adjudication.
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
+- Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `tohu`), which proposed the same loanword: no single English word covers formlessness, emptiness, vanity and waste without collision (vanity is the claim of hevel, H1892).
+- The earlier research rejected ἀόρατος as a counterpart: in the NT it means invisible (Col.1.15). An LXX rendering is not lexical equivalence, and the LXX reading itself is unverified.
 
 Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 
