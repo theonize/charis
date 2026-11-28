@@ -975,6 +975,33 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`ruach\`\): the πνεῦμα pairing and the spirit and wind terms, as candidates. If the loanword is kept as the only term, both alternates fall away; if English terms are preferred, the loanword does.
 - The earlier dictionary recorded Strong's G4151; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## shaken
+
+- Rendering: **neighbor** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H7934: 21 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: שכן
+
+Transliteration: shaken; Strong’s: H7934.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7934 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.3.22 — lemma token: m/7934
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`shaken\`\) as a candidate.
+- Appeared twice in the original DICT.txt list; deduplicated in the earlier migration.
+- rea \(H7453\) is the commoner word rendered neighbor in reference English and would need a different term.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## shamayim
 
 - Rendering: **heavens** (translation; candidate)
