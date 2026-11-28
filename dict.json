@@ -2448,7 +2448,7 @@
       "id": "mekos",
       "rendering": "length",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2476,7 +2476,11 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `mekos`) as a candidate.",
         "The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"length\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "bathos",
