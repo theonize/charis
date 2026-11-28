@@ -1470,6 +1470,41 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`mekos\`\) as a candidate.
 - The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## navi
+
+- Rendering: **prophet** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Provisional prophet / prophets proposal for human review. OSHB records H5030 in 317 tokens \(bare 5030 at Deut.18.18 among prefixed variants such as d/5030\); MorphGNT records the noun lemma προφήτης in 144 tokens, first at MATT.1.22. The English loan 'prophet' derives from προφήτης and is the established term for the office; it is distinct from the cognate verb and abstract noun \(H5012, προφητεύω, προφητεία\) and from the separately lemmatized ψευδοπροφήτης, which need their own entries. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed navi–prophētēs research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence decision: None (human review required)
+
+### grk: προφήτης
+
+Transliteration: prophētēs; Strong’s: not supplied by source.
+
+Source lemma spelling: προφήτης (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.22 — lemma token: προφήτης
+
+### heb: נביא
+
+Transliteration: navi; Strong’s: H5030.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5030 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Deut.18.18 — lemma token: 5030
+
+Grammatical forms:
+
+- plural: prophets
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- The plural prophets is English inflection, not a separate sense.
+- Open: whether H5030 feminine counterpart H5031 \(prophetess\) and the verb/noun cognates should get separate entries; whether seer terms \(H7203, H2374\) must be kept distinct.
+- Transliteration labels are manual research aids, not ratified project-table spellings. The Hebrew headword is a manual research label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers.
+
 ## nephesh
 
 - Rendering: **soul** (translation; decided)

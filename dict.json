@@ -3889,6 +3889,58 @@
         "MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma."
       ],
       "decision": null
+    },
+    {
+      "id": "navi",
+      "rendering": "prophet",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "prophets"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "נביא",
+          "strongs": "H5030",
+          "translit": "navi",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Deut.18.18",
+              "token": "5030"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "προφήτης",
+          "strongs": null,
+          "translit": "prophētēs",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.22",
+              "token": "προφήτης"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed navi–prophētēs research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.",
+        "decision": null
+      },
+      "rationale": "Provisional prophet / prophets proposal for human review. OSHB records H5030 in 317 tokens (bare 5030 at Deut.18.18 among prefixed variants such as d/5030); MorphGNT records the noun lemma προφήτης in 144 tokens, first at MATT.1.22. The English loan 'prophet' derives from προφήτης and is the established term for the office; it is distinct from the cognate verb and abstract noun (H5012, προφητεύω, προφητεία) and from the separately lemmatized ψευδοπροφήτης, which need their own entries. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "The plural prophets is English inflection, not a separate sense.",
+        "Open: whether H5030 feminine counterpart H5031 (prophetess) and the verb/noun cognates should get separate entries; whether seer terms (H7203, H2374) must be kept distinct.",
+        "Transliteration labels are manual research aids, not ratified project-table spellings. The Hebrew headword is a manual research label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers."
+      ],
+      "decision": null
     }
   ]
 }
