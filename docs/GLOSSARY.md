@@ -448,8 +448,8 @@ Research notes:
 
 ## chashab
 
-- Rendering: **reckon** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **reckon** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "reckon" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Gen.15.6 \(reckoned to him as righteousness\) is the first occurrence. Source distribution by the repository parsers \(OSHB; H2803: 124 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. λογίζομαι is the obvious candidate to research \(Rom.4.3 quotes Gen.15.6\). The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)

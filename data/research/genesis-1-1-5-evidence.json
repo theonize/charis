@@ -43,7 +43,7 @@
       "data/sources/oshb/wlc/Mal.xml": "1583e6a701406dce7b8c2bf85e3522ec31383756de130685fc7c2eb6df8964b2",
       "data/sources/oshb/wlc/VerseMap.xml": "6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163",
       "asset/json/ylt.raw.json": "fcef9d887b6498ae0cccfc6c89d82eef165818ba53c405ee4b9ab3a79ff71d02",
-      "dict.json": "40f156569bfe7e4d4260d454c9b893b435a10bd9d8ba9a91dd4bea4610e7587f"
+      "dict.json": "2d1b3daec6c93cf587904f4a6c006032b61802f9b0570c4de843a6ac48270b53"
     },
     "policy": "Native WLC refs; direct verse w elements only, excluding note readings. Numeric Strong IDs grouped, raw homograph suffixes retained. Counts are tokens, not semantic proofs; markers are not lexical IDs."
   },
