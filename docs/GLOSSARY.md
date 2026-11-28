@@ -294,6 +294,40 @@ Research notes:
 - Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.
 - Review the complete distribution and contrast with the distinct H6944 noun before deciding.
 
+## mayim
+
+- Rendering: **water** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Plural-only Hebrew noun; the plural form waters is proposed grammar for the Hebrew number, not a second term. Source distribution by the repository parsers \(OSHB and MorphGNT; H4325: 582 tokens; ὕδωρ: 76 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed mayim–ὕδωρ pairing carried from the earlier research as a candidate. Both are the ordinary noun for water. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: ὕδωρ
+
+Transliteration: hydor; Strong’s: not supplied by source.
+
+Source lemma spelling: ὕδωρ (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.3.11 — lemma token: ὕδωρ
+
+### heb: מים
+
+Transliteration: mayim; Strong’s: H4325.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4325 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.2 — lemma token: d/4325
+
+Grammatical forms:
+
+- plural: waters
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`mayim\`\) as a candidate.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G5204; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## panim
 
 - Rendering: **face** (translation; candidate)
