@@ -19,31 +19,13 @@ Reconsider the single rendering against all occurrences. Consider a more precise
 
 Use the retained tables to inspect source spellings consistently. Record any proposed reader-facing spelling and its forms in the glossary. An approved convention must be documented; do not silently normalize the author's example spellings or treat them as source lemma identities.
 
-<<<<<<< HEAD
-## PR3 — Alternate-term adjudication
-
-When one source term resists a single English term (P1 permits several, each owned by it alone):
-1. Cluster occurrences by usage context (AI-assisted).
-2. Draft alternates as `senses[]`: definition, defining verses, proposed English term. Every proposed term must be unowned in DICT (I2) — check against the terms other lemmas naturally claim, not just current entries.
-3. Adversarial pass: attempt to collapse back to the primary rendering. An alternate survives only if collapse demonstrably loses meaning. Note where the choice between terms is itself interpretive (e.g. *earth*/*land* in the flood narrative) — the alternate then imports interpretation at those verses.
-4. Before `decided`: the selection must be exhaustive and mechanical — recorded in `assign.json` (entry → verse → one term per occurrence, in source order); every unlisted occurrence takes its default. Impute each term separately (`impute --term`); verses mixing terms go to the ambiguous queue.
-5. Record in DICT with the adjudication note.
-=======
 ## PR4 — Collision and correspondence review
 
 When two distinct terms would share a rendering, revisit the lexical proposals. A genuine approved cross-language correspondence belongs in one entry; same-language neighbors remain distinct. Uncertainty is a reason to defer approval, not to fabricate equivalence.
->>>>>>> 6d4949b (planning)
 
 ## PR5 — Reference research
 
-<<<<<<< HEAD
-When I2 flags an English term with two owners:
-1. Determine which source term has the stronger claim (frequency, precision of fit).
-2. Re-run PR1 for the losing term.
-3. If the two lemmas share a definition across languages (Hebrew + Greek, P2), merge them into one entry. There are no intentional collisions.
-=======
 Rebuild the lemma index from retained sources. Use gleaning and concordance against the reference text, remembering that its English vocabulary is not Charis's approved glossary. Verse mappings and source omissions must remain visible. Source updates use the pinned-source acquisition process, not manual edits to vendored texts.
->>>>>>> 6d4949b (planning)
 
 ## PR6 — Review and version control
 

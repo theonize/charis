@@ -25,29 +25,6 @@ Charis is in its glossary/research phase. There is no active translated corpus, 
 | Run source research regression tests (Python 3, standard library) | `npm run research:test` |
 | Refresh pinned source copies (explicit source-update task only) | `npm run fetch-sources` |
 
-<<<<<<< HEAD
-| Script | Purpose | Serves |
-|---|---|---|
-| `glean <lemma\|strongs>` | List every occurrence: coordinates, current rendering, form, context line | PR1.2 |
-| `impute <entry> --replace … [--term t]` | Apply one headword across the occurrences that expect it (assign.json / defaults); mixed verses → ambiguous queue; never touches `[supplied]` text; emits diff, never auto-commits | PR1.6 |
-| `check-mapping` | Verify DICT lemma→English is applied 1:1 corpus-wide | I1 |
-| `check-assign` | Validate `assign.json` (entry → verse → term per occurrence) against dict bindings and lemma occurrence counts | I1 |
-| `check-collisions` | Invert DICT owned terms (rendering + forms + sense renderings); any term with >1 owning entry is an error | I2 |
-| `check-translit` | Regenerate transliterals from source spellings; diff against corpus | I3 |
-| `check-structure` | Versification + schema validation | I4 |
-| `check-xref` | Quotation-pair rendering consistency via xref.csv | I5 |
-| `check-all` | Run every check; CI entry point | all |
-| `dict-lint` | DICT format validation + commit-message provenance check | I6 |
-| `translit <heb\|grk> <word>` | One-off transliteration via mapping tables | PR2 |
-| `concord <english-word>` | Reverse concordance: where does this English word appear, from which lemmas | PR4 |
-| `build` | Regenerate CSV/JSON/graph outputs from canonical data | PR7 |
-| `stats` | Progress dashboard: lemmas decided/applied, books passed, invariant status | — |
-| `embed-db` | Build/refresh libsql verse-embedding DB (see below) | PR1.2–3, PR5 |
-
-Selection data: `assign.json` (root, canonical, hand-maintained, human-gated like dict.json) holds the per-occurrence choice among an entry's terms; unlisted occurrences take their default. Shape: `{ version, assignments: { <entry-id>: { <verse-id>: [term, …] } } }`, validated by `check-assign`.
-
-Prerequisite data work: **done** — DICT.txt migrated by hand to `dict.json` (2026-07-24; 30 entries: lemma, Strong's, transliteral, rendering, senses[], status, rationale). `scripts/dict-lint.js` guards it. DICT.txt retained as historical source; new decisions go in dict.json only. Source quirks preserved as entry notes rather than silently fixed (H210→H120, H3405→H3045 per their own URLs; bare G5281; duplicate Neighbor; theos double-claim).
-=======
 ## Authority and derived artifacts
 
 - `dict.json`: hand-reviewed canonical glossary. Every starter entry is a candidate; no old approvals are inherited.
@@ -56,7 +33,6 @@ Prerequisite data work: **done** — DICT.txt migrated by hand to `dict.json` (2
 - `data/sources/`: retained vendored source evidence. Source documentation records upstream provenance and licenses; never edit source texts in place.
 - `data/lemmas.json`: derived occurrence index, regenerated from source texts. Not a replacement for inspecting source morphology or a proof of translation equivalence.
 - `data/translit-heb.json` and `data/translit-grk.json`: retained mechanical mappings. Their output is a research spelling, not an automatic approval of a reader-facing loanword.
->>>>>>> 6d4949b (planning)
 
 Reference English helps locate and inspect passages. It must not be reported as the new Charis translation. `glean` and `concord` search English text, not Strong's identifiers; inspect the rebuilt lemma index and vendored source texts for source-lemma occurrences. MorphGNT uses Greek lemma strings rather than Strong's numbers; retain that identity instead of inventing identifiers. NT epistle coordinates can include an ordinal segment, such as `THES/1/1:1`.
 

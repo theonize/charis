@@ -17,15 +17,7 @@
     "dict-lint": "tsx scripts/dict-lint.ts",
     "glean": "tsx scripts/glean.ts",
     "concord": "tsx scripts/concord.ts",
-<<<<<<< HEAD
-    "check-structure": "tsx scripts/check-structure.ts",
-    "check-collisions": "tsx scripts/check-collisions.ts",
-    "check-mapping": "tsx scripts/check-mapping.ts",
-    "check-alignment": "tsx scripts/check-alignment.ts",
-    "check-assign": "tsx scripts/check-assign.ts",
-=======
 
->>>>>>> 6d4949b (planning)
     "translit": "tsx scripts/translit.ts",
     "research:genesis": "python3 scripts/passage_research.py",
     "research:check": "python3 scripts/passage_research.py --check",
