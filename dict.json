@@ -628,7 +628,7 @@
       "id": "bohu",
       "rendering": "bohu",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -670,7 +670,11 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `bohu`), which proposed the same loanword beside tohu; Jer.4.23 echoes Gen.1.2 and the loanword keeps the echo.",
         "The earlier research found no NT lemma to pair: the LXX rendering it names (ἀκατασκεύαστος, unverified) is absent from the NT."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"bohu\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "hayah",

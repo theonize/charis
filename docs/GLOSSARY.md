@@ -332,8 +332,8 @@ Research notes:
 
 ## bohu
 
-- Rendering: **bohu** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **bohu** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "bohu" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose bohu, distinct from tohu. All three indexed occurrences are inspected: Gen.1.2 and Jer.4.23 give the adjacent pair; Isa.34.11 has line of tohu and stones of bohu. Void/emptiness suggests absence or desolation, but this tiny always-associated distribution does not establish a sharp independent semantic boundary. The loanword retains a distinction without asserting formless/empty as two technical stages.
 - Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 - Correspondence decision: None (human review required)
