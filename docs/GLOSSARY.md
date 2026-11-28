@@ -1459,6 +1459,33 @@ Research notes:
 - Firmament or expanse belongs to raqia \(H7549\), not here; sky is left unowned.
 - The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## sheol
+
+- Rendering: **sheol** (transliteration; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Loanword: no English word names the place without importing later ideas. Source distribution by the repository parsers \(OSHB; H7585: 66 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. ᾅδης is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: שאול
+
+Transliteration: sheol; Strong’s: H7585.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7585 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.37.35 — lemma token: 7585
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`sheol\`\) as a candidate.
+- The earlier dictionary had no Strong's number; H7585 is assigned at import and attested in OSHB.
+- The Hebrew spelling is shared with the name Saul \(H7586\), a separate identity.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## tapeinos
 
 - Rendering: **humility** (translation; candidate)

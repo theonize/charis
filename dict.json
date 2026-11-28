@@ -2500,6 +2500,42 @@
         "The plural deacons is English inflection supplied at import."
       ],
       "decision": null
+    },
+    {
+      "id": "sheol",
+      "rendering": "sheol",
+      "mode": "transliteration",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שאול",
+          "strongs": "H7585",
+          "translit": "sheol",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.37.35",
+              "token": "7585"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. ᾅδης is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "Loanword: no English word names the place without importing later ideas. Source distribution by the repository parsers (OSHB; H7585: 66 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `sheol`) as a candidate.",
+        "The earlier dictionary had no Strong's number; H7585 is assigned at import and attested in OSHB.",
+        "The Hebrew spelling is shared with the name Saul (H7586), a separate identity.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }
