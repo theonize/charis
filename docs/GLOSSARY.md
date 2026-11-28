@@ -363,8 +363,8 @@ Research notes:
 
 ## boqer
 
-- Rendering: **morning** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **morning** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "morning" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Morning, as in the Gen.1.5 refrain. Source distribution by the repository parsers \(OSHB and MorphGNT; H1242: 214 tokens; πρωΐα: 2 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed boqer–πρωΐα pairing carried from the earlier research as a candidate. Paired noun to noun \(Matt.27.1, John 21.4\); πρωΐα has two NT tokens. The earlier research names the adverb πρωΐ as the LXX rendering at Gen.1.5. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
