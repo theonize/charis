@@ -866,3 +866,37 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`tov\`\) as a candidate.
 - OSHB tags Gen.1.4 as 2896 a; the numeric identity aggregates the variants.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
+## yom
+
+- Rendering: **day** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The ordinary noun for day, named in Gen.1.5. Source distribution by the repository parsers \(OSHB and MorphGNT; H3117: 2304 tokens; ἡμέρα: 389 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed yom–ἡμέρα pairing carried from the earlier research as a candidate. Both are the ordinary noun for day. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: ἡμέρα
+
+Transliteration: hemera; Strong’s: not supplied by source.
+
+Source lemma spelling: ἡμέρα (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.2.1 — lemma token: ἡμέρα
+
+### heb: יום
+
+Transliteration: yom; Strong’s: H3117.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3117 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.5 — lemma token: 3117
+
+Grammatical forms:
+
+- plural: days
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`yom\`\) as a candidate.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G2250; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.

@@ -1315,6 +1315,57 @@
         "The earlier dictionary recorded Strong's G2564; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "yom",
+      "rendering": "day",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "days"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "יום",
+          "strongs": "H3117",
+          "translit": "yom",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.5",
+              "token": "3117"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἡμέρα",
+          "strongs": null,
+          "translit": "hemera",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.2.1",
+              "token": "ἡμέρα"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed yom–ἡμέρα pairing carried from the earlier research as a candidate. Both are the ordinary noun for day. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.",
+        "decision": null
+      },
+      "rationale": "The ordinary noun for day, named in Gen.1.5. Source distribution by the repository parsers (OSHB and MorphGNT; H3117: 2304 tokens; ἡμέρα: 389 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `yom`) as a candidate.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
+        "The earlier dictionary recorded Strong's G2250; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }
