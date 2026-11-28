@@ -337,6 +337,41 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`erets\`\): the γῆ pairing and the earth alternate, as candidates. adamah \(H127\) is proposed as ground so that land and earth both stay with erets.
 - The earlier dictionary recorded Strong's G1093; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## erev
+
+- Rendering: **evening** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Evening, as in the Gen.1.5 refrain. Between the evenings \(Exod.12.6\) renders compositionally. Source distribution by the repository parsers \(OSHB and MorphGNT; H6153: 134 tokens; ἑσπέρα: 3 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed erev–ἑσπέρα pairing carried from the earlier research as a candidate. ἑσπέρα has three NT tokens \(first at Luke 24.29\). No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: ἑσπέρα
+
+Transliteration: hespera; Strong’s: not supplied by source.
+
+Source lemma spelling: ἑσπέρα (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: LUKE.24.29 — lemma token: ἑσπέρα
+
+### heb: ערב
+
+Transliteration: erev; Strong’s: H6153.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6153 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.5 — lemma token: 6153
+
+Grammatical forms:
+
+- plural: evenings
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`erev\`\) as a candidate.
+- The homonym erev \(H6154, mixed multitude or woof\) is a separate identity and is not covered.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G2073; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## hayah
 
 - Rendering: **be** (translation; candidate)

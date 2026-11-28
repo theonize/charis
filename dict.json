@@ -1418,6 +1418,58 @@
         "The earlier dictionary recorded Strong's G3571; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "erev",
+      "rendering": "evening",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "evenings"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ערב",
+          "strongs": "H6153",
+          "translit": "erev",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.5",
+              "token": "6153"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἑσπέρα",
+          "strongs": null,
+          "translit": "hespera",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "LUKE.24.29",
+              "token": "ἑσπέρα"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed erev–ἑσπέρα pairing carried from the earlier research as a candidate. ἑσπέρα has three NT tokens (first at Luke 24.29). No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.",
+        "decision": null
+      },
+      "rationale": "Evening, as in the Gen.1.5 refrain. Between the evenings (Exod.12.6) renders compositionally. Source distribution by the repository parsers (OSHB and MorphGNT; H6153: 134 tokens; ἑσπέρα: 3 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `erev`) as a candidate.",
+        "The homonym erev (H6154, mixed multitude or woof) is a separate identity and is not covered.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
+        "The earlier dictionary recorded Strong's G2073; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }
