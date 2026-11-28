@@ -8,8 +8,8 @@ One lemma per language per entry. Every English term has exactly one owning entr
 
 ## adam
 
-- Rendering: **man** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **man** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "man" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. adam is the namesake of adamah \(H127, proposed as ground\): Gen.2.7. Source distribution by the repository parsers \(OSHB; H120: 552 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. ἄνθρωπος is the obvious candidate to research and would then share man. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
