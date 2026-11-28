@@ -71,6 +71,44 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3004; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## badal
+
+- Rendering: **separate** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Hiphil make a division \(Gen.1.4, 6, 14, 18; Lev.20.24, 26 of Israel separated from the peoples\). Keeps divide free for chalaq \(H2505\). Source distribution by the repository parsers \(OSHB and MorphGNT; H914: 42 tokens; ἀφορίζω: 10 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed badal–ἀφορίζω pairing carried from the earlier research as a candidate. Pairing is by shared definition \(Matt.25.32, Acts 13.2, Rom.1.1\), not by LXX equivalence: the earlier research names διαχωρίζω as the LXX rendering at Gen.1.4, a lemma absent from the NT text. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: ἀφορίζω
+
+Transliteration: aphorizo; Strong’s: not supplied by source.
+
+Source lemma spelling: ἀφορίζω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.13.49 — lemma token: ἀφορίζω
+
+### heb: בדל
+
+Transliteration: badal; Strong’s: H914.
+
+Manual Hebrew headword label; not source-verified. Source identity: H914 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.4 — lemma token: c/914
+
+Grammatical forms:
+
+- past: separated
+- pastParticiple: separated
+- presentParticiple: separating
+- thirdPerson: separates
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`badal\`\) as a candidate.
+- Listed forms are regular English inflection supplied at import; the earlier dictionary listed none.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G873; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## bara
 
 - Rendering: **bara** (transliteration; decided)
