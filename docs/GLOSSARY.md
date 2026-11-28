@@ -1733,8 +1733,8 @@ Research notes:
 
 ## shalom
 
-- Rendering: **peace** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **peace** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "peace" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional peace proposal for human review. OSHB H7965 occurs in 237 tokens \(137 bare 7965 plus prefixed forms such as b/7965, l/7965, i/7965\), e.g. the Aaronic blessing at Num.6.26; MorphGNT lemma εἰρήνη occurs in 91 tokens, e.g. MATT.10.13. No existing entry owns peace or any related English term. Neither occurrence approves this rendering.
 - Correspondence: **candidate** — Proposed shalom–eirene research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)

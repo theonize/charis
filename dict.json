@@ -3228,7 +3228,7 @@
       "id": "shalom",
       "rendering": "peace",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -3273,7 +3273,11 @@
         "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified spellings. MorphGNT does not supply Strong's numbers.",
         "Review neighbouring roots (H7999 shalem verb, H8002 shelem peace offering) so they are not silently rendered peace."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"peace\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "nephesh",
