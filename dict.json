@@ -1142,7 +1142,7 @@
       "id": "raah",
       "rendering": "see",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "saw",
         "pastParticiple": "seen",
@@ -1192,7 +1192,11 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G3708; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"see\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "tov",

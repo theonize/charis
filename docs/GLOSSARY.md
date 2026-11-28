@@ -1551,8 +1551,8 @@ Research notes:
 
 ## raah
 
-- Rendering: **see** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **see** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "see" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The verb of perception. MorphGNT lemmatizes εἶδον and ὤφθη under ὁράω. The Niphal \(appear\) is the passive and is proposed as be seen, leaving appear for φαίνω. Source distribution by the repository parsers \(OSHB and MorphGNT; H7200: 1314 tokens; ὁράω: 476 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed raah–ὁράω pairing carried from the earlier research as a candidate. Both are the default verb of seeing. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
