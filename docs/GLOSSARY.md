@@ -909,8 +909,8 @@ Research notes:
 
 ## hayah
 
-- Rendering: **be** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **be** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "be" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The commonest verb in Genesis 1:1–5. The earlier research proposed be as the primary term with become as an enumerated alternate. Source distribution by the repository parsers \(OSHB; H1961: 3575 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier research bound two Greek lemmas to this entry by term: εἰμί carrying be and γίνομαι carrying become. The glossary allows one lemma per language per entry, so neither is recorded as a lemma here; whether one Hebrew lemma may pair with two Greek lemmas is an open human decision. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
 - Correspondence decision: None (human review required)

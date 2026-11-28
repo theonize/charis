@@ -680,7 +680,7 @@
       "id": "hayah",
       "rendering": "be",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "alternates": [
         {
@@ -721,7 +721,11 @@
         "Hebrew verbless clauses have no verb; an English copula supplied there is a supplied word (P1) and is not a rendering of hayah.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"be\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "adamah",
