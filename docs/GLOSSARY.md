@@ -1996,8 +1996,8 @@ Research notes:
 
 ## tov
 
-- Rendering: **good** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **good** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "good" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The Gen.1.4 refrain: that it is good. Source distribution by the repository parsers \(OSHB; H2896: 565 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. Open human decision recorded in the earlier research: καλός and ἀγαθός are both major equivalents and the NT uses both; only one can share good, and the other needs a distinct term. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
 - Correspondence decision: None (human review required)
