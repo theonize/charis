@@ -126,8 +126,8 @@ Research notes:
 
 ## avon
 
-- Rendering: **crooked** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **crooked** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "crooked" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded "Avon \~ Crooked" with no rationale. The proposal points at the root idea of bending or twisting rather than the conventional iniquity. Source distribution by the repository parsers \(OSHB; H5771: 232 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
