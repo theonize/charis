@@ -294,6 +294,41 @@ Research notes:
 - Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.
 - Review the complete distribution and contrast with the distinct H6944 noun before deciding.
 
+## panim
+
+- Rendering: **face** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Plural-form noun: Gen.1.2 upon the face of the abyss. Most occurrences sit inside compound prepositions \(lifnei, mipnei, al-pnei\); rendering those compositionally keeps the noun visible. Source distribution by the repository parsers \(OSHB and MorphGNT; H6440: 2127 tokens; πρόσωπον: 76 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed panim–πρόσωπον pairing carried from the earlier research as a candidate. Both name the face and are used for presence. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: πρόσωπον
+
+Transliteration: prosopon; Strong’s: not supplied by source.
+
+Source lemma spelling: πρόσωπον (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.6.16 — lemma token: πρόσωπον
+
+### heb: פנים
+
+Transliteration: panim; Strong’s: H6440.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6440 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.2 — lemma token: 6440
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`panim\`\) as a candidate.
+- Before and presence are left unowned: before is the natural claim of ἔμπροσθεν, ἐνώπιον and πρό.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G4383; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## qodesh
 
 - Rendering: **qodesh** (transliteration; candidate)

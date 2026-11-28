@@ -769,6 +769,56 @@
         "The earlier dictionary recorded Strong's G4655; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "panim",
+      "rendering": "face",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "פנים",
+          "strongs": "H6440",
+          "translit": "panim",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.2",
+              "token": "6440"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "πρόσωπον",
+          "strongs": null,
+          "translit": "prosopon",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.6.16",
+              "token": "πρόσωπον"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed panim–πρόσωπον pairing carried from the earlier research as a candidate. Both name the face and are used for presence. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.",
+        "decision": null
+      },
+      "rationale": "Plural-form noun: Gen.1.2 upon the face of the abyss. Most occurrences sit inside compound prepositions (lifnei, mipnei, al-pnei); rendering those compositionally keeps the noun visible. Source distribution by the repository parsers (OSHB and MorphGNT; H6440: 2127 tokens; πρόσωπον: 76 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `panim`) as a candidate.",
+        "Before and presence are left unowned: before is the natural claim of ἔμπροσθεν, ἐνώπιον and πρό.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
+        "The earlier dictionary recorded Strong's G4383; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }
