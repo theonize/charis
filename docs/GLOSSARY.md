@@ -6,6 +6,34 @@ Candidate renderings and correspondences are proposals, not approvals. Source at
 
 One lemma per language per entry. Every English term has exactly one owning entry; an entry normally has one rendering or transliteration with grammatical forms and may list enumerated alternates, each owned by it alone.
 
+## adam
+
+- Rendering: **man** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. adam is the namesake of adamah \(H127, proposed as ground\): Gen.2.7. Source distribution by the repository parsers \(OSHB; H120: 552 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. ἄνθρωπος is the obvious candidate to research and would then share man. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: אדם
+
+Transliteration: adam; Strong’s: H120.
+
+Manual Hebrew headword label; not source-verified. Source identity: H120 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.26 — lemma token: 120
+
+Grammatical forms:
+
+- plural: men
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`adam\`\) as a candidate.
+- The original DICT.txt said H210, but its own link cited H120; H120 was taken as intended in the earlier migration.
+- Man is also the natural claim of ish \(H376\), enosh \(H582\) and ἀνήρ; only one lemma may own it.
+- The plural men is English inflection supplied at import.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## adamah
 
 - Rendering: **ground** (translation; candidate)
