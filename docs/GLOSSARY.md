@@ -590,6 +590,32 @@ Research notes:
 - Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.
 - Review the complete distribution and contrast with the distinct H6944 noun before deciding.
 
+## hypostasis
+
+- Rendering: **nature** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded nature with a question mark: the rendering was itself doubted, and no rationale was given. Source distribution by the repository parsers \(MorphGNT; ὑπόστασις: 5 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### grk: ὑπόστασις
+
+Transliteration: hypostasis; Strong’s: not supplied by source.
+
+Source lemma spelling: ὑπόστασις (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: 2COR.9.4 — lemma token: ὑπόστασις
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`hypostasis\`\) as a candidate.
+- Hypostasis is itself a candidate loanword \(P4\) and may fit better than nature.
+- The earlier dictionary recorded Strong's G5287; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## layil
 
 - Rendering: **night** (translation; candidate)

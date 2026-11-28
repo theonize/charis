@@ -1890,6 +1890,41 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "hypostasis",
+      "rendering": "nature",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ὑπόστασις",
+          "strongs": null,
+          "translit": "hypostasis",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "2COR.9.4",
+              "token": "ὑπόστασις"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded nature with a question mark: the rendering was itself doubted, and no rationale was given. Source distribution by the repository parsers (MorphGNT; ὑπόστασις: 5 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `hypostasis`) as a candidate.",
+        "Hypostasis is itself a candidate loanword (P4) and may fit better than nature.",
+        "The earlier dictionary recorded Strong's G5287; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }
