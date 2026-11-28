@@ -1607,6 +1607,41 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "eloah",
+      "rendering": "Eloah",
+      "mode": "transliteration",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אלוה",
+          "strongs": "H433",
+          "translit": "eloah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Deut.32.15",
+              "token": "433"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. θεός is proposed as the counterpart of elohim and cannot also be paired here.",
+        "decision": null
+      },
+      "rationale": "Loanword, with El: the long singular of the El root family, concentrated in Job. Keeps the derivation visible beside El and Elohim. Source distribution by the repository parsers (OSHB; H433: 60 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `eloah`) as a candidate. Its earlier status (decided) and approval are not carried forward.",
+        "The earlier dictionary recorded this as ratified on 2026-07-24. The reset carries no earlier approval forward, so it is a candidate again.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }

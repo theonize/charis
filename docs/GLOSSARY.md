@@ -349,6 +349,32 @@ Research notes:
 - The NT flattens El, Eloah and Elohim to θεός: record quotation divergence rather than hiding it.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## eloah
+
+- Rendering: **Eloah** (transliteration; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Loanword, with El: the long singular of the El root family, concentrated in Job. Keeps the derivation visible beside El and Elohim. Source distribution by the repository parsers \(OSHB; H433: 60 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. θεός is proposed as the counterpart of elohim and cannot also be paired here.
+- Correspondence decision: None (human review required)
+
+### heb: אלוה
+
+Transliteration: eloah; Strong’s: H433.
+
+Manual Hebrew headword label; not source-verified. Source identity: H433 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Deut.32.15 — lemma token: 433
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`eloah\`\) as a candidate. Its earlier status \(decided\) and approval are not carried forward.
+- The earlier dictionary recorded this as ratified on 2026-07-24. The reset carries no earlier approval forward, so it is a candidate again.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## elohim
 
 - Rendering: **elohim** (transliteration; candidate)
