@@ -1486,8 +1486,8 @@ Research notes:
 
 ## qara
 
-- Rendering: **call** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **call** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "call" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Call, name, summon, cry out; Gen.1.5 is naming. Source distribution by the repository parsers \(OSHB and MorphGNT; H7121: 739 tokens; καλέω: 148 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed qara–καλέω pairing carried from the earlier research as a candidate. Both are the default verb of calling and naming. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
