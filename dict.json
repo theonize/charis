@@ -3393,6 +3393,59 @@
         "date": "2026-11-28",
         "rationale": "Primary rendering \"law\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "qahal",
+      "rendering": "assembly",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "assemblies"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "קהל",
+          "strongs": "H6951",
+          "translit": "qahal",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Deut.5.22",
+              "token": "6951"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἐκκλησία",
+          "strongs": null,
+          "translit": "ekklesia",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.16.18",
+              "token": "ἐκκλησία"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed qahal–ekklesia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.",
+        "decision": null
+      },
+      "rationale": "\"Assembly\" names a gathered body of people without importing the institutional and architectural senses of \"church\" or the transliterated loanword, and it fits both civic and covenantal gatherings. Source distribution by direct OSHB/MorphGNT counts: H6951 123 tokens (lemma attributes 6951, b/6951, d/6951, l/6951, m/6951, c/6951, c/b/6951, c/d/6951); ἐκκλησία 114 tokens. No existing entry owns assembly/assemblies. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: H5712 עֵדָה (edah, often 'congregation') is a near neighbor; it needs its own entry and a distinct rendering so that 'assembly' stays uniquely owned by qahal.",
+        "Open question: whether 'church' or a loanword (ekklesia) is preferable in NT contexts is a human decision; this candidate proposes 'assembly' uniformly.",
+        "Open question: συναγωγή also translates qahal/edah in Greek tradition and needs separate research; no LXX facts were checked.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }

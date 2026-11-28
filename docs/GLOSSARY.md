@@ -1484,6 +1484,42 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`platos\`\) as a candidate.
 - The earlier dictionary recorded Strong's G4114; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## qahal
+
+- Rendering: **assembly** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: "Assembly" names a gathered body of people without importing the institutional and architectural senses of "church" or the transliterated loanword, and it fits both civic and covenantal gatherings. Source distribution by direct OSHB/MorphGNT counts: H6951 123 tokens \(lemma attributes 6951, b/6951, d/6951, l/6951, m/6951, c/6951, c/b/6951, c/d/6951\); ἐκκλησία 114 tokens. No existing entry owns assembly/assemblies. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed qahal–ekklesia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence decision: None (human review required)
+
+### grk: ἐκκλησία
+
+Transliteration: ekklesia; Strong’s: not supplied by source.
+
+Source lemma spelling: ἐκκλησία (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.16.18 — lemma token: ἐκκλησία
+
+### heb: קהל
+
+Transliteration: qahal; Strong’s: H6951.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6951 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Deut.5.22 — lemma token: 6951
+
+Grammatical forms:
+
+- plural: assemblies
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: H5712 עֵדָה \(edah, often 'congregation'\) is a near neighbor; it needs its own entry and a distinct rendering so that 'assembly' stays uniquely owned by qahal.
+- Open question: whether 'church' or a loanword \(ekklesia\) is preferable in NT contexts is a human decision; this candidate proposes 'assembly' uniformly.
+- Open question: συναγωγή also translates qahal/edah in Greek tradition and needs separate research; no LXX facts were checked.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## qara
 
 - Rendering: **call** (translation; decided)
