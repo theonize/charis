@@ -355,6 +355,33 @@ Research notes:
 - Conventional qodesh is a research label; the final transliteration and grammatical forms require human review.
 - No inherited approval, corpus application, or claim of Greek equivalence.
 
+## rachaph
+
+- Rendering: **flutter** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Three occurrences: Gen.1.2 \(over the waters\), Deut.32.11 \(an eagle over her young, the echo that glosses Gen.1.2\) and Jer.23.9 \(all my bones flutter\). Flutter fits all three; hover fails Jer.23.9. Source distribution by the repository parsers \(OSHB; H7363: 3 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research rejected ἐπιφέρω: NT ἐπιφέρω means bring upon or inflict \(Rom.3.5, Jude 9\). No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
+- Correspondence decision: None (human review required)
+
+### heb: רחף
+
+Transliteration: rachaph; Strong’s: H7363.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7363 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.2 — lemma token: 7363 b
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`rachaph\`\) as a candidate.
+- OSHB tags the occurrences as 7363 a and 7363 b; the numeric identity aggregates them.
+- Three tokens: rare, but not a hapax legomenon, so the P2 exception does not apply.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## reshith
 
 - Rendering: **reshith** (transliteration; candidate)
