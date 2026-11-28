@@ -578,8 +578,8 @@ Research notes:
 
 ## choshek
 
-- Rendering: **darkness** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **darkness** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "darkness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Absence of light; the antonym of or \(H216\) in Gen.1.2–5. Source distribution by the repository parsers \(OSHB and MorphGNT; H2822: 80 tokens; σκότος: 30 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed choshek–σκότος pairing carried from the earlier research as a candidate. 2Cor.4.6 \(light shining out of darkness\) echoes Gen.1.3. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
