@@ -260,8 +260,8 @@ Research notes:
 
 ## bein
 
-- Rendering: **between** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **between** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "between" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Preposition, usually doubled: Gen.1.4 between the light and between the darkness. The doubling is kept. Source distribution by the repository parsers \(OSHB and MorphGNT; H996: 410 tokens; μεταξύ: 9 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed bein–μεταξύ pairing carried from the earlier research as a candidate. Pairing is by shared definition; the earlier research names ἀνὰ μέσον as the LXX rendering, a phrase rather than a lemma. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
