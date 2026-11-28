@@ -12,12 +12,15 @@ A source term normally owns one stable English rendering or transliterated loanw
 - **One term is the default.** Study a word's full range of usage to choose its rendering before proposing a second. If English cannot carry the range, consider transliteration first. An alternate must survive an attempt to collapse it back into the primary rendering.
 - **No hidden vocabulary.** Contextual synonyms, paraphrastic substitutions, and renderings not recorded in the glossary are not permitted. Multiplicity is explicit and bounded, or it does not exist.
 - **Selection is data.** When translation resumes, which of a source term's renderings stands at each occurrence must be recorded per occurrence, never decided silently verse by verse.
+- **Supplied words are marked.** When translation resumes, English with no source lexeme (supplied copulas, articles, case prepositions) is outside P1 and must be marked `[like this]`, so that every unmarked word is reversible.
 
 (Decided 2026-11-06 and carried into the glossary-first reset 2026-11-28. The reset was drafted from the earlier "one lemma, one rendering; no sense splits" rule, which this replaces.)
 
 ## P2 — Singular cross-language correspondence
 
 An adopted Hebrew–Greek correspondence is singular: a lemma does not acquire different counterparts by context. Corresponding lemmas share their rendering. Distinct terms must remain distinguishable; a broad semantic category is not a license to merge them. Unresolved correspondences remain unresolved rather than being forced.
+
+Every lemma should have a counterpart: each Greek lemma a Hebrew pair, and each Hebrew lemma a Greek pair. A single-language entry is a gap to close, not a resting state. The one standing exception is a true hapax legomenon, which may remain unpaired; record that as the reason. This expectation directs research; it does not license a fabricated or convenient pair. Until a counterpart is found and approved, the entry stays visibly unresolved.
 
 The LXX can supply evidence, not automatic equivalence. Keep observed translation pairings separate from the project's proposed or approved correspondence. Do not claim LXX support without a checked source and passage.
 
