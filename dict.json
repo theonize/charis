@@ -3783,6 +3783,59 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "zevach",
+      "rendering": "sacrifice",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "sacrifices"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "זבח",
+          "strongs": "H2077",
+          "translit": "zevach",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.31.54",
+              "token": "2077"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "θυσία",
+          "strongs": null,
+          "translit": "thysia",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.9.13",
+              "token": "θυσία"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of H2077 זֶבַח with θυσία. The independent OSHB and MorphGNT attestations do not establish equivalence; no LXX corpus is vendored, so LXX support for this correspondence is unverified.",
+        "decision": null
+      },
+      "rationale": "\"sacrifice\" is the plain English noun for the slaughtered offering denoted by zevach and the cultic offering denoted by θυσία. Source distribution by the repository parsers: OSHB H2077 occurs in 162 tokens (103 bare 2077, the rest with prefixes such as c/, l/, m/, d/, b/); MorphGNT θυσία occurs in 28 tokens. The term is not used by any existing entry. It must stay distinct from future entries for the general offering vocabulary (e.g. qorban, minchah, olah, δῶρον, προσφορά), so \"offering\" is deliberately not claimed here. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: the verb זָבַח (H2076) and θύω would need their own entries; whether \"sacrifice\" as a verb (sacrificed, sacrificing) belongs here or to a verb entry is unresolved, so verb forms are left out.",
+        "Open question: θυσία sometimes translates minchah in the LXX (unverified here); the boundary with an offering/minchah entry needs human review.",
+        "OSHB tags the Gen.31.54 occurrence as 2077; the numeric identity aggregates the prefixed tokens.",
+        "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }
