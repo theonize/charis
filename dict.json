@@ -3993,6 +3993,59 @@
         "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers."
       ],
       "decision": null
+    },
+    {
+      "id": "malkut",
+      "rendering": "kingdom",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "kingdoms"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מלכות",
+          "strongs": "H4438",
+          "translit": "malkut",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Num.24.7",
+              "token": "4438"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "βασιλεία",
+          "strongs": null,
+          "translit": "basileia",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.3.2",
+              "token": "βασιλεία"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed malkut–βασιλεία pairing as a fresh research candidate: both denote royal rule and the domain ruled. Independent Hebrew and NT Greek attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support is unverified.",
+        "decision": null
+      },
+      "rationale": "Royal dominion: both the reign (exercise of kingship) and the realm ruled. Kingdom covers both senses in English and is the established rendering of the NT phrase kingdom of heaven/God (Matt.3.2). Source distribution by the repository parsers (OSHB and MorphGNT; H4438: 91 tokens, concentrated in late books such as Esther, Daniel, Chronicles; βασιλεία: 162 tokens). Kingdom is not owned by any existing entry; realm already appears only in prose, not as an owned term. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: whether reign (duration/act of ruling, e.g. 'in the Nth year of his malkut') needs a PR2 alternate or a separate entry; not proposed here.",
+        "Open question: neighbor lemmas mamlakah (H4467) and melukah (H4410) also mean kingdom and need distinct renderings under P1; Aramaic malku (H4437) in Daniel is likewise unresolved.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
+        "OSHB lemma attribute variants observed: 4438 (58), l/4438 (15), b/4438 (8), d/4438 (5), c/4438 (3), c/b/4438 (2)."
+      ],
+      "decision": null
     }
   ]
 }

@@ -1382,6 +1382,42 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3571; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## malkut
+
+- Rendering: **kingdom** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Royal dominion: both the reign \(exercise of kingship\) and the realm ruled. Kingdom covers both senses in English and is the established rendering of the NT phrase kingdom of heaven/God \(Matt.3.2\). Source distribution by the repository parsers \(OSHB and MorphGNT; H4438: 91 tokens, concentrated in late books such as Esther, Daniel, Chronicles; βασιλεία: 162 tokens\). Kingdom is not owned by any existing entry; realm already appears only in prose, not as an owned term. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed malkut–βασιλεία pairing as a fresh research candidate: both denote royal rule and the domain ruled. Independent Hebrew and NT Greek attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: βασιλεία
+
+Transliteration: basileia; Strong’s: not supplied by source.
+
+Source lemma spelling: βασιλεία (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.3.2 — lemma token: βασιλεία
+
+### heb: מלכות
+
+Transliteration: malkut; Strong’s: H4438.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4438 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Num.24.7 — lemma token: 4438
+
+Grammatical forms:
+
+- plural: kingdoms
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: whether reign \(duration/act of ruling, e.g. 'in the Nth year of his malkut'\) needs a PR2 alternate or a separate entry; not proposed here.
+- Open question: neighbor lemmas mamlakah \(H4467\) and melukah \(H4410\) also mean kingdom and need distinct renderings under P1; Aramaic malku \(H4437\) in Daniel is likewise unresolved.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- OSHB lemma attribute variants observed: 4438 \(58\), l/4438 \(15\), b/4438 \(8\), d/4438 \(5\), c/4438 \(3\), c/b/4438 \(2\).
+
 ## maor
 
 - Rendering: **luminary** (translation; decided)
