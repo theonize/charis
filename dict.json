@@ -3087,6 +3087,60 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT does not supply Strong's numbers."
       ],
       "decision": null
+    },
+    {
+      "id": "torah",
+      "rendering": "law",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "laws"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "תורה",
+          "strongs": "H8451",
+          "translit": "torah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.12.49",
+              "token": "8451"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "νόμος",
+          "strongs": null,
+          "translit": "nomos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.5.17",
+              "token": "νόμος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed torah–νόμος pairing as a research candidate. The independent Hebrew (OSHB) and NT Greek (MorphGNT) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.",
+        "decision": null
+      },
+      "rationale": "The divine instruction given to Israel, the Torah as corpus, and in Paul the principle of law contrasted with grace. Law is the established English term for νόμος throughout the NT argument (Rom, Gal) and keeps the Paul-and-Moses vocabulary on one word; instruction captures Hebrew nuance but would split NT usage, and a torah loanword would be opaque in Pauline contexts about law in general (Rom.7.23). No existing entry owns law, laws, torah, or instruction. Source distribution by direct scan of the vendored sources (OSHB H8451: 222 tokens including prefixed forms such as d/8451, b/8451, c/8451; MorphGNT νόμος: 193 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question for human review: translation law versus loanword torah versus instruction; this proposal picks law for NT consistency, but the choice is human-gated.",
+        "Related lemmas (ἀνομία, ἄνομος, νομικός, νομοδιδάσκαλος, חֹק H2706, מִשְׁפָּט H4941, מִצְוָה H4687) need distinct entries and must not reuse law-derived English terms without separate ownership checks (e.g. lawless, lawyer).",
+        "MATT.5.17 attests the token νόμον; MorphGNT gives the lemma νόμος.",
+        "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords.",
+        "MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma."
+      ],
+      "decision": null
     }
   ]
 }
