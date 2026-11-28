@@ -2006,7 +2006,7 @@
       "id": "palas",
       "rendering": "ponder",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2035,7 +2035,11 @@
         "The first OSHB occurrence is Ps.58.3 in native WLC versification.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"ponder\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "hypostasis",
