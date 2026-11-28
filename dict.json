@@ -1259,6 +1259,62 @@
         "The earlier dictionary recorded Strong's G3342; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "qara",
+      "rendering": "call",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "called",
+        "pastParticiple": "called",
+        "presentParticiple": "calling",
+        "thirdPerson": "calls"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "קרא",
+          "strongs": "H7121",
+          "translit": "qara",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.5",
+              "token": "c/7121"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "καλέω",
+          "strongs": null,
+          "translit": "kaleo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.21",
+              "token": "καλέω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed qara–καλέω pairing carried from the earlier research as a candidate. Both are the default verb of calling and naming. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.",
+        "decision": null
+      },
+      "rationale": "Call, name, summon, cry out; Gen.1.5 is naming. Source distribution by the repository parsers (OSHB and MorphGNT; H7121: 739 tokens; καλέω: 148 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `qara`) as a candidate.",
+        "The lemma also covers read aloud (Deut.17.19, Neh.8.8) and proclaim. Read is the natural claim of ἀναγινώσκω and cannot be shared: either call throughout, or own read here as an alternate and give ἀναγινώσκω another term.",
+        "Listed forms are regular English inflection supplied at import; the earlier dictionary listed none.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
+        "The earlier dictionary recorded Strong's G2564; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }

@@ -511,6 +511,45 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4383; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## qara
+
+- Rendering: **call** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Call, name, summon, cry out; Gen.1.5 is naming. Source distribution by the repository parsers \(OSHB and MorphGNT; H7121: 739 tokens; καλέω: 148 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed qara–καλέω pairing carried from the earlier research as a candidate. Both are the default verb of calling and naming. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: καλέω
+
+Transliteration: kaleo; Strong’s: not supplied by source.
+
+Source lemma spelling: καλέω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.21 — lemma token: καλέω
+
+### heb: קרא
+
+Transliteration: qara; Strong’s: H7121.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7121 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.5 — lemma token: c/7121
+
+Grammatical forms:
+
+- past: called
+- pastParticiple: called
+- presentParticiple: calling
+- thirdPerson: calls
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`qara\`\) as a candidate.
+- The lemma also covers read aloud \(Deut.17.19, Neh.8.8\) and proclaim. Read is the natural claim of ἀναγινώσκω and cannot be shared: either call throughout, or own read here as an alternate and give ἀναγινώσκω another term.
+- Listed forms are regular English inflection supplied at import; the earlier dictionary listed none.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G2564; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## qodesh
 
 - Rendering: **qodesh** (transliteration; candidate)
