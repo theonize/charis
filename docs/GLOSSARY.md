@@ -1156,8 +1156,8 @@ Research notes:
 
 ## layil
 
-- Rendering: **night** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **night** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "night" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The ordinary noun for night, named in Gen.1.5. Source distribution by the repository parsers \(OSHB and MorphGNT; H3915: 235 tokens; νύξ: 61 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed layil–νύξ pairing carried from the earlier research as a candidate. Both are the ordinary noun for night. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
