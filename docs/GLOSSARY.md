@@ -1312,6 +1312,41 @@ Research notes:
 - Open question: H3519 also covers honor, wealth and abundance senses \(e.g. Gen.31.1\); reviewers should decide whether one rendering suits the full distribution.
 - Transliteration labels are manual research aids, not ratified project spellings. The Hebrew headword is a manual label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers.
 
+## kohen
+
+- Rendering: **priest** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Provisional priest / priests proposal for human review. OSHB records the noun H3548 in 750 tokens \(96 bare 3548, the rest with prefixes such as d/3548, l/3548, c/d/3548\), first at Gen.14.18 \(Melchizedek\). MorphGNT records the noun lemma ἱερεύς in 31 tokens, e.g. MATT.8.4. Priest is the conventional single-word English noun for the cultic office in both lemmas and is not owned by any existing entry; it is kept distinct from holy \(H6918/ἅγιος\), which names a quality rather than an office. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed kohen–hiereus research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence decision: None (human review required)
+
+### grk: ἱερεύς
+
+Transliteration: hiereus; Strong’s: not supplied by source.
+
+Source lemma spelling: ἱερεύς (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.8.4 — lemma token: ἱερεύς
+
+### heb: כהן
+
+Transliteration: kohen; Strong’s: H3548.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3548 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.14.18 — lemma token: 3548
+
+Grammatical forms:
+
+- plural: priests
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- The plural priests is English inflection, not a separate sense.
+- Open questions: whether non-Israelite priests \(e.g. Gen.41.45 of On\) and the H3547 verb or ἱερατεύω/ἱεράτευμα/ἀρχιερεύς \(high priest\) need separate entries, and how priesthood/priestly would be owned; none are proposed here.
+- Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers.
+
 ## layil
 
 - Rendering: **night** (translation; decided)
