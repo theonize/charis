@@ -105,6 +105,8 @@ Propose elohim across Gen.1.1, other elohim in Exod.20.3, and plural predication
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
 - Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `elohim`): the θεός pairing, as a candidate. That entry was marked decided (2026-07-24) with the capitalized spelling Elohim; no earlier approval is carried forward and capitalization remains open.
 - The earlier dictionary recorded Strong's G2316; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+- The earlier dictionary also held a competing proposal, God for θεός (a scratch line in the original DICT.txt), which it treated as superseded by this entry or needing re-adjudication. It is a research comparator, not a rendering.
+- The earlier dictionary recorded that its corpus-wide application of this rendering was incomplete where El (H410) or Eloah (H433) share a verse with elohim. That translated corpus is retired; the point stands that the three lemmas co-occur and must be told apart by source identity, not by English string.
 
 Greek correspondence: candidate. Proposed elohim–θεός pairing carried from the earlier research as a candidate. The earlier dictionary keyed its elohim work on H430 and θεός together. θεός has 1307 MorphGNT tokens. The NT uses θεός for El and Eloah as well, so the pairing flattens a Hebrew distinction that must be recorded, not hidden. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 
