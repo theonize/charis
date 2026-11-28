@@ -777,6 +777,31 @@ Research notes:
 - Hypostasis is itself a candidate loanword \(P4\) and may fit better than nature.
 - The earlier dictionary recorded Strong's G5287; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## hypsos
+
+- Rendering: **height** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: One of four dimension nouns in Eph.3.18 \(breadth, length, depth, height\), recorded together in the earlier dictionary without a rationale. Source distribution by the repository parsers \(MorphGNT; ὕψος: 6 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### grk: ὕψος
+
+Transliteration: hypsos; Strong’s: not supplied by source.
+
+Source lemma spelling: ὕψος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: LUKE.1.78 — lemma token: ὕψος
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`hypsos\`\) as a candidate.
+- The earlier dictionary recorded Strong's G5311; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## kabah
 
 - Rendering: **quench** (translation; candidate)
