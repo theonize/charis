@@ -288,6 +288,40 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4655; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## echad
+
+- Rendering: **one** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Cardinal one: Gen.1.5 day one is cardinal, not ordinal; Deut.6.4. First is the claim of rishon \(H7223\) and πρῶτος, so echad never takes first; the NT first day of the week \(John 20.1\) then reads one of the sabbaths, preserving the Gen.1.5 echo. Source distribution by the repository parsers \(OSHB and MorphGNT; H259: 976 tokens; εἷς: 342 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed echad–εἷς pairing carried from the earlier research as a candidate. Both are the cardinal one. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: εἷς
+
+Transliteration: heis; Strong’s: not supplied by source.
+
+Source lemma spelling: εἷς (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.5.18 — lemma token: εἷς
+
+### heb: אחד
+
+Transliteration: echad; Strong’s: H259.
+
+Manual Hebrew headword label; not source-verified. Source identity: H259 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.5 — lemma token: 259
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`echad\`\) as a candidate.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G1520; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## elohim
 
 - Rendering: **elohim** (transliteration; candidate)
