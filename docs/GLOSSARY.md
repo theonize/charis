@@ -398,8 +398,8 @@ Research notes:
 
 ## character
 
-- Rendering: **character** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **character** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "character" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded character with no rationale. English character derives from this Greek lemma. Source distribution by the repository parsers \(MorphGNT; χαρακτήρ: 1 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. χαρακτήρ has a single token in MorphGNT \(Heb.1.3\), so it is a hapax legomenon in the NT corpus and may remain unpaired under P2; whether to treat it so is a human call.
 - Correspondence decision: None (human review required)
