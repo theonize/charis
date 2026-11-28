@@ -3836,6 +3836,59 @@
         "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "mashiach",
+      "rendering": "anointed",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "משיח",
+          "strongs": "H4899",
+          "translit": "mashiach",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "1Sam.2.10",
+              "token": "4899"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "Χριστός",
+          "strongs": null,
+          "translit": "christos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.1",
+              "token": "Χριστός"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of mashiach (H4899) with Χριστός: both are verbal-adjective/substantive forms meaning 'anointed'. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.",
+        "decision": null
+      },
+      "rationale": "Both lemmas denote one who has been anointed (king, priest, or the expected deliverer). The translation 'anointed' exposes the shared meaning in both testaments and avoids splitting one concept between a Hebraism (Messiah) and a Hellenism (Christ); it also avoids the NT reader taking Christ as a surname. Transliteration (mashiach/messiah or christos/christ) was weighed: it preserves the titular use but hides the metaphor and would force a choice of which source language to privilege. Source distribution by direct count of the vendored files (OSHB H4899: 39 tokens, incl. prefixed b/, d/, l/ forms; MorphGNT Χριστός: 528 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: whether titular NT uses (e.g. 'Jesus Christ' formulas) read acceptably as 'Jesus the Anointed', or whether a transliterated loanword with mode transliteration is preferable; human adjudication needed.",
+        "Open question: noun-like plural ('anointed ones', e.g. Ps.105.15) is phrasal, so no inflected forms are recorded; humans should decide grammatical forms.",
+        "The verb mashach (H4886) and χρίω are neighbor lemmas that would want a coordinated rendering (e.g. 'anoint'); not yet entered, and 'anoint' is not owned by any entry.",
+        "OSHB records the 1Sam.2.10 token as lemma 4899 on מְשִׁיחֽוֹ (with suffix); the numeric identity aggregates prefixed tokens.",
+        "Transliteration labels are manual research aids; the Hebrew headword is a manual label, not an authenticated OSHB headword.",
+        "MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma."
+      ],
+      "decision": null
     }
   ]
 }

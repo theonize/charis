@@ -1373,6 +1373,44 @@ Research notes:
 - The original list also gave illumined and illumination; they are derived words, not grammatical forms, and are not carried.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## mashiach
+
+- Rendering: **anointed** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Both lemmas denote one who has been anointed \(king, priest, or the expected deliverer\). The translation 'anointed' exposes the shared meaning in both testaments and avoids splitting one concept between a Hebraism \(Messiah\) and a Hellenism \(Christ\); it also avoids the NT reader taking Christ as a surname. Transliteration \(mashiach/messiah or christos/christ\) was weighed: it preserves the titular use but hides the metaphor and would force a choice of which source language to privilege. Source distribution by direct count of the vendored files \(OSHB H4899: 39 tokens, incl. prefixed b/, d/, l/ forms; MorphGNT Χριστός: 528 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed research pairing of mashiach \(H4899\) with Χριστός: both are verbal-adjective/substantive forms meaning 'anointed'. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: Χριστός
+
+Transliteration: christos; Strong’s: not supplied by source.
+
+Source lemma spelling: Χριστός (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.1 — lemma token: Χριστός
+
+### heb: משיח
+
+Transliteration: mashiach; Strong’s: H4899.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4899 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: 1Sam.2.10 — lemma token: 4899
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: whether titular NT uses \(e.g. 'Jesus Christ' formulas\) read acceptably as 'Jesus the Anointed', or whether a transliterated loanword with mode transliteration is preferable; human adjudication needed.
+- Open question: noun-like plural \('anointed ones', e.g. Ps.105.15\) is phrasal, so no inflected forms are recorded; humans should decide grammatical forms.
+- The verb mashach \(H4886\) and χρίω are neighbor lemmas that would want a coordinated rendering \(e.g. 'anoint'\); not yet entered, and 'anoint' is not owned by any entry.
+- OSHB records the 1Sam.2.10 token as lemma 4899 on מְשִׁיחֽוֹ \(with suffix\); the numeric identity aggregates prefixed tokens.
+- Transliteration labels are manual research aids; the Hebrew headword is a manual label, not an authenticated OSHB headword.
+- MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma.
+
 ## mayim
 
 - Rendering: **water** (translation; decided)
