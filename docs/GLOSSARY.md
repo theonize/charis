@@ -1195,7 +1195,7 @@ Grammatical forms:
 Research notes:
 
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`panim\`\) as a candidate.
-- Before and presence are left unowned: before is the natural claim of ἔμπροσθεν, ἐνώπιον and πρό.
+- The earlier research weighed owning before as an alternate here \(the lifnei compounds\) and left it open: before is also the natural claim of ἔμπροσθεν, ἐνώπιον and πρό, which would then need other terms. Presence was left unowned. No alternate is proposed at import.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4383; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 

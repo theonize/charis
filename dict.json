@@ -814,7 +814,7 @@
       "rationale": "Plural-form noun: Gen.1.2 upon the face of the abyss. Most occurrences sit inside compound prepositions (lifnei, mipnei, al-pnei); rendering those compositionally keeps the noun visible. Source distribution by the repository parsers (OSHB and MorphGNT; H6440: 2127 tokens; πρόσωπον: 76 tokens). Counts establish distribution, not semantic fit.",
       "notes": [
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `panim`) as a candidate.",
-        "Before and presence are left unowned: before is the natural claim of ἔμπροσθεν, ἐνώπιον and πρό.",
+        "The earlier research weighed owning before as an alternate here (the lifnei compounds) and left it open: before is also the natural claim of ἔμπροσθεν, ἐνώπιον and πρό, which would then need other terms. Presence was left unowned. No alternate is proposed at import.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G4383; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
