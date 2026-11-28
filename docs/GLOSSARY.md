@@ -874,8 +874,8 @@ Research notes:
 
 ## erev
 
-- Rendering: **evening** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **evening** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "evening" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Evening, as in the Gen.1.5 refrain. Between the evenings \(Exod.12.6\) renders compositionally. Source distribution by the repository parsers \(OSHB and MorphGNT; H6153: 134 tokens; ἑσπέρα: 3 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed erev–ἑσπέρα pairing carried from the earlier research as a candidate. ἑσπέρα has three NT tokens \(first at Luke 24.29\). No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
