@@ -2463,6 +2463,43 @@
         "Charity, grace and a charis loanword are research comparators, not renderings."
       ],
       "decision": null
+    },
+    {
+      "id": "diakonos",
+      "rendering": "deacon",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "deacons"
+      },
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "διάκονος",
+          "strongs": null,
+          "translit": "diakonos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.20.26",
+              "token": "διάκονος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded deacon (and diaconate) with no rationale. English deacon derives from this Greek lemma. Source distribution by the repository parsers (MorphGNT; διάκονος: 29 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `diakonos`) as a candidate.",
+        "Diaconate was listed beside deacon; it is a derived noun, not a grammatical form, and is not carried.",
+        "The plural deacons is English inflection supplied at import."
+      ],
+      "decision": null
     }
   ]
 }

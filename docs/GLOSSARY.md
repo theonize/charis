@@ -500,6 +500,32 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4655; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## diakonos
+
+- Rendering: **deacon** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded deacon \(and diaconate\) with no rationale. English deacon derives from this Greek lemma. Source distribution by the repository parsers \(MorphGNT; διάκονος: 29 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### grk: διάκονος
+
+Transliteration: diakonos; Strong’s: not supplied by source.
+
+Source lemma spelling: διάκονος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.20.26 — lemma token: διάκονος
+
+Grammatical forms:
+
+- plural: deacons
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`diakonos\`\) as a candidate.
+- Diaconate was listed beside deacon; it is a derived noun, not a grammatical form, and is not carried.
+- The plural deacons is English inflection supplied at import.
+
 ## dikaios
 
 - Rendering: **\(unresolved\)** (translation; candidate)
