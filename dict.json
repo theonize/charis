@@ -3557,6 +3557,62 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "bachar",
+      "rendering": "choose",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "thirdPerson": "chooses",
+        "past": "chose",
+        "pastParticiple": "chosen",
+        "presentParticiple": "choosing"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "בחר",
+          "strongs": "H977",
+          "translit": "bachar",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.6.2",
+              "token": "977"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἐκλέγομαι",
+          "strongs": null,
+          "translit": "eklegomai",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MARK.13.20",
+              "token": "ἐκλέγομαι"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of H977 with ἐκλέγομαι. The independent OSHB and MorphGNT attestations do not establish equivalence, and no LXX corpus is vendored, so LXX support for the pairing is unverified.",
+        "decision": null
+      },
+      "rationale": "Both lemmas denote selecting or choosing (OSHB H977: 170 tokens, 138 bare 977 plus 31 c/977 and 1 d/977; MorphGNT ἐκλέγομαι: 22 tokens). The plain English verb \"choose\" covers human and divine choice without the theological narrowing of \"elect\"; no existing entry owns choose, chose, chosen, elect, or select. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open: whether the related adjective בָּחִיר / ἐκλεκτός (chosen one, elect) should be a separate entry, and whether \"chosen\" as a participial form here would conflict with such an entry.",
+        "Open: niphal/passive senses (be chosen, be preferable) may need review of the forms.",
+        "OSHB records prefixed tokens such as c/977 and d/977; the numeric identity aggregates them.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }

@@ -151,6 +151,45 @@ Research notes:
 - Crooked is an adjective proposed for a noun; the part of speech needs review.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## bachar
+
+- Rendering: **choose** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Both lemmas denote selecting or choosing \(OSHB H977: 170 tokens, 138 bare 977 plus 31 c/977 and 1 d/977; MorphGNT ἐκλέγομαι: 22 tokens\). The plain English verb "choose" covers human and divine choice without the theological narrowing of "elect"; no existing entry owns choose, chose, chosen, elect, or select. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed research pairing of H977 with ἐκλέγομαι. The independent OSHB and MorphGNT attestations do not establish equivalence, and no LXX corpus is vendored, so LXX support for the pairing is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: ἐκλέγομαι
+
+Transliteration: eklegomai; Strong’s: not supplied by source.
+
+Source lemma spelling: ἐκλέγομαι (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.13.20 — lemma token: ἐκλέγομαι
+
+### heb: בחר
+
+Transliteration: bachar; Strong’s: H977.
+
+Manual Hebrew headword label; not source-verified. Source identity: H977 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.6.2 — lemma token: 977
+
+Grammatical forms:
+
+- past: chose
+- pastParticiple: chosen
+- presentParticiple: choosing
+- thirdPerson: chooses
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open: whether the related adjective בָּחִיר / ἐκλεκτός \(chosen one, elect\) should be a separate entry, and whether "chosen" as a participial form here would conflict with such an entry.
+- Open: niphal/passive senses \(be chosen, be preferable\) may need review of the forms.
+- OSHB records prefixed tokens such as c/977 and d/977; the numeric identity aggregates them.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## badal
 
 - Rendering: **separate** (translation; decided)
