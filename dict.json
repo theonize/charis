@@ -2536,6 +2536,43 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "maor",
+      "rendering": "luminary",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "luminaries"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מאור",
+          "strongs": "H3974",
+          "translit": "maor",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.14",
+              "token": "3974"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. φωστήρ is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "A light-bearer (Gen.1.14), distinct from or (H216, proposed as light). Source distribution by the repository parsers (OSHB; H3974: 19 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `maor`) as a candidate.",
+        "The original list also gave illumined and illumination; they are derived words, not grammatical forms, and are not carried.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }

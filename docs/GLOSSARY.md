@@ -965,6 +965,32 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3571; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## maor
+
+- Rendering: **luminary** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: A light-bearer \(Gen.1.14\), distinct from or \(H216, proposed as light\). Source distribution by the repository parsers \(OSHB; H3974: 19 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. φωστήρ is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: מאור
+
+Transliteration: maor; Strong’s: H3974.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3974 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.14 — lemma token: 3974
+
+Grammatical forms:
+
+- plural: luminaries
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`maor\`\) as a candidate.
+- The original list also gave illumined and illumination; they are derived words, not grammatical forms, and are not carried.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## mayim
 
 - Rendering: **water** (translation; candidate)
