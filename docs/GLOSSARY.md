@@ -1121,8 +1121,8 @@ Research notes:
 
 ## kavod
 
-- Rendering: **glory** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **glory** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "glory" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional glory proposal for human review. OSHB records numeric identity 3519 on 200 tokens \(136 bare, the rest with prefixes such as c/, b/, d/, l/, m/, k/\); Exod.33.18 \(Moses: show me your glory\) is a bare 3519 token. MorphGNT records the lemma δόξα on 165 tokens, including JOHN.1.14. glory is the one English term proposed and is not owned by any existing entry; it is kept distinct from holy \(qadosh/hagios\) and from any future honor or weight renderings. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed kavod–doxa research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
