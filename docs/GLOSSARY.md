@@ -95,7 +95,7 @@ Research notes:
 
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`amar\`\) as a candidate.
 - Speak is reserved for dabar \(H1696\) and λαλέω, which are not yet entered.
-- Listed forms are regular English inflection supplied at import; the earlier dictionary listed none.
+- Listed forms are English inflection supplied at import \(said is irregular\); the earlier dictionary listed none.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3004; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
