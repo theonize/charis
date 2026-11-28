@@ -637,6 +637,53 @@
         "The earlier research found no NT lemma to pair: the LXX rendering it names (ἀκατασκεύαστος, unverified) is absent from the NT."
       ],
       "decision": null
+    },
+    {
+      "id": "hayah",
+      "rendering": "be",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "alternates": [
+        {
+          "rendering": "become",
+          "status": "candidate",
+          "forms": {},
+          "rationale": "Change of state or event: come to be, come to pass. The earlier dictionary records a user decision of 2026-11-06 that hayah owns both be and become, selected by context; it is carried here as a candidate, not as an approval. Collapse test recorded then: be alone loses Gen.2.7 (man became a living soul); become alone forces stative clauses such as Exod.3.14.",
+          "decision": null
+        }
+      ],
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "היה",
+          "strongs": "H1961",
+          "translit": "hayah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.2",
+              "token": "1961"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. The earlier research bound two Greek lemmas to this entry by term: εἰμί carrying be and γίνομαι carrying become. The glossary allows one lemma per language per entry, so neither is recorded as a lemma here; whether one Hebrew lemma may pair with two Greek lemmas is an open human decision. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.",
+        "decision": null
+      },
+      "rationale": "The commonest verb in Genesis 1:1–5. The earlier research proposed be as the primary term with become as an enumerated alternate. Source distribution by the repository parsers (OSHB; H1961: 3575 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `hayah`) as a candidate.",
+        "Gen.1.2 is the crux: be gives \"the land was tohu and bohu\"; become gives the ruin–restoration reading. Neither is decided; review it explicitly.",
+        "The narrative formula vayehi (and it came to pass) needs a policy between be and become.",
+        "Grammatical forms of be and become (is, was, were, been; became) are not listed yet; irregular forms must be enumerated before any decision.",
+        "Hebrew verbless clauses have no verb; an English copula supplied there is a supplied word (P1) and is not a rendering of hayah.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }

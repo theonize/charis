@@ -164,6 +164,40 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`erets\`\): the γῆ pairing and the earth alternate, as candidates. adamah \(H127\) is proposed as ground so that land and earth both stay with erets.
 - The earlier dictionary recorded Strong's G1093; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## hayah
+
+- Rendering: **be** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The commonest verb in Genesis 1:1–5. The earlier research proposed be as the primary term with become as an enumerated alternate. Source distribution by the repository parsers \(OSHB; H1961: 3575 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research bound two Greek lemmas to this entry by term: εἰμί carrying be and γίνομαι carrying become. The glossary allows one lemma per language per entry, so neither is recorded as a lemma here; whether one Hebrew lemma may pair with two Greek lemmas is an open human decision. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
+- Correspondence decision: None (human review required)
+
+### heb: היה
+
+Transliteration: hayah; Strong’s: H1961.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1961 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.2 — lemma token: 1961
+
+Grammatical forms:
+
+- None recorded.
+
+Alternate rendering: **become** (candidate)
+
+- Decision: None (human review required)
+- Rationale: Change of state or event: come to be, come to pass. The earlier dictionary records a user decision of 2026-11-06 that hayah owns both be and become, selected by context; it is carried here as a candidate, not as an approval. Collapse test recorded then: be alone loses Gen.2.7 \(man became a living soul\); become alone forces stative clauses such as Exod.3.14.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`hayah\`\) as a candidate.
+- Gen.1.2 is the crux: be gives "the land was tohu and bohu"; become gives the ruin–restoration reading. Neither is decided; review it explicitly.
+- The narrative formula vayehi \(and it came to pass\) needs a policy between be and become.
+- Grammatical forms of be and become \(is, was, were, been; became\) are not listed yet; irregular forms must be enumerated before any decision.
+- Hebrew verbless clauses have no verb; an English copula supplied there is a supplied word \(P1\) and is not a rendering of hayah.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## holy
 
 - Rendering: **holy** (translation; candidate)
