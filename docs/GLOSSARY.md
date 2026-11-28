@@ -1925,8 +1925,8 @@ Research notes:
 
 ## tohu
 
-- Rendering: **tohu** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **tohu** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "tohu" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose tohu to preserve the Genesis/Jeremiah echo without restricting it to shapeless matter. Gen.1.2 and Jer.4.23 pair it with bohu; Isa.34.11 distributes the pair across line and stones. Isa.40.17 values nations, 1Sam.12.21 describes what neither profits nor delivers, and Isa.49.4 concerns expended strength. Formlessness is too geometrical; wasteness offers desolation/futility overlap but is awkward and may imply prior destruction in Genesis.
 - Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 - Correspondence decision: None (human review required)

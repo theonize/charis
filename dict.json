@@ -561,7 +561,7 @@
       "id": "tohu",
       "rendering": "tohu",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -618,7 +618,11 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `tohu`), which proposed the same loanword: no single English word covers formlessness, emptiness, vanity and waste without collision (vanity is the claim of hevel, H1892).",
         "The earlier research rejected ἀόρατος as a counterpart: in the NT it means invisible (Col.1.15). An LXX rendering is not lexical equivalence, and the LXX reading itself is unverified."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"tohu\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "bohu",
