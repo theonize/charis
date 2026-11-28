@@ -1957,6 +1957,43 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`tohu\`\), which proposed the same loanword: no single English word covers formlessness, emptiness, vanity and waste without collision \(vanity is the claim of hevel, H1892\).
 - The earlier research rejected ἀόρατος as a counterpart: in the NT it means invisible \(Col.1.15\). An LXX rendering is not lexical equivalence, and the LXX reading itself is unverified.
 
+## torah
+
+- Rendering: **law** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The divine instruction given to Israel, the Torah as corpus, and in Paul the principle of law contrasted with grace. Law is the established English term for νόμος throughout the NT argument \(Rom, Gal\) and keeps the Paul-and-Moses vocabulary on one word; instruction captures Hebrew nuance but would split NT usage, and a torah loanword would be opaque in Pauline contexts about law in general \(Rom.7.23\). No existing entry owns law, laws, torah, or instruction. Source distribution by direct scan of the vendored sources \(OSHB H8451: 222 tokens including prefixed forms such as d/8451, b/8451, c/8451; MorphGNT νόμος: 193 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed torah–νόμος pairing as a research candidate. The independent Hebrew \(OSHB\) and NT Greek \(MorphGNT\) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: νόμος
+
+Transliteration: nomos; Strong’s: not supplied by source.
+
+Source lemma spelling: νόμος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.5.17 — lemma token: νόμος
+
+### heb: תורה
+
+Transliteration: torah; Strong’s: H8451.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8451 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.12.49 — lemma token: 8451
+
+Grammatical forms:
+
+- plural: laws
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question for human review: translation law versus loanword torah versus instruction; this proposal picks law for NT consistency, but the choice is human-gated.
+- Related lemmas \(ἀνομία, ἄνομος, νομικός, νομοδιδάσκαλος, חֹק H2706, מִשְׁפָּט H4941, מִצְוָה H4687\) need distinct entries and must not reuse law-derived English terms without separate ownership checks \(e.g. lawless, lawyer\).
+- MATT.5.17 attests the token νόμον; MorphGNT gives the lemma νόμος.
+- Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords.
+- MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma.
+
 ## tov
 
 - Rendering: **good** (translation; candidate)
