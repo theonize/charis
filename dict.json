@@ -1925,6 +1925,40 @@
         "The earlier dictionary recorded Strong's G5287; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "character",
+      "rendering": "character",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "χαρακτήρ",
+          "strongs": null,
+          "translit": "charakter",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "HEB.1.3",
+              "token": "χαρακτήρ"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. χαρακτήρ has a single token in MorphGNT (Heb.1.3), so it is a hapax legomenon in the NT corpus and may remain unpaired under P2; whether to treat it so is a human call.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded character with no rationale. English character derives from this Greek lemma. Source distribution by the repository parsers (MorphGNT; χαρακτήρ: 1 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `character`) as a candidate.",
+        "The earlier dictionary recorded Strong's G5481; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }

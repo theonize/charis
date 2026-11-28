@@ -280,6 +280,31 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4405; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## character
+
+- Rendering: **character** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded character with no rationale. English character derives from this Greek lemma. Source distribution by the repository parsers \(MorphGNT; χαρακτήρ: 1 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. χαρακτήρ has a single token in MorphGNT \(Heb.1.3\), so it is a hapax legomenon in the NT corpus and may remain unpaired under P2; whether to treat it so is a human call.
+- Correspondence decision: None (human review required)
+
+### grk: χαρακτήρ
+
+Transliteration: charakter; Strong’s: not supplied by source.
+
+Source lemma spelling: χαρακτήρ (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: HEB.1.3 — lemma token: χαρακτήρ
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`character\`\) as a candidate.
+- The earlier dictionary recorded Strong's G5481; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## choshek
 
 - Rendering: **darkness** (translation; candidate)
