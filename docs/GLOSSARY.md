@@ -794,8 +794,8 @@ Research notes:
 
 ## emunah
 
-- Rendering: **faithfulness** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **faithfulness** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "faithfulness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Emunah denotes steadiness, firmness and reliability \(Exod.17.12, Moses' hands were steady\), most often of God's covenant reliability; faithfulness carries that sense and can also stand in the NT for pistis as trusting fidelity, keeping one English term across both languages as P1/I2 require. Faith is the conventional NT rendering but loses the Hebrew sense of steadfastness; the faith/faithfulness choice is the main open question for human review. Neither term is owned by any existing entry. Source distribution by the repository parsers \(OSHB H530: 49 tokens, including prefixed forms b/, c/, l/, d/, c/d/; MorphGNT πίστις: 242 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed emunah–πίστις research pairing. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing \(e.g. at Hab.2.4\) is unverified and not claimed as checked.
 - Correspondence decision: None (human review required)
