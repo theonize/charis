@@ -406,6 +406,41 @@ Research notes:
 - Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.
 - Review the complete distribution and contrast with the distinct H6944 noun before deciding.
 
+## layil
+
+- Rendering: **night** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The ordinary noun for night, named in Gen.1.5. Source distribution by the repository parsers \(OSHB and MorphGNT; H3915: 235 tokens; νύξ: 61 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed layil–νύξ pairing carried from the earlier research as a candidate. Both are the ordinary noun for night. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: νύξ
+
+Transliteration: nyx; Strong’s: not supplied by source.
+
+Source lemma spelling: νύξ (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.2.14 — lemma token: νύξ
+
+### heb: ליל
+
+Transliteration: layil; Strong’s: H3915.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3915 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.5 — lemma token: 3915
+
+Grammatical forms:
+
+- plural: nights
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`layil\`\) as a candidate.
+- Strong's H3915 covers both layil and laylah; the headword label uses the short form.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G3571; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## mayim
 
 - Rendering: **water** (translation; candidate)
