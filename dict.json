@@ -2525,7 +2525,7 @@
       "id": "hypsos",
       "rendering": "height",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2553,7 +2553,11 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `hypsos`) as a candidate.",
         "The earlier dictionary recorded Strong's G5311; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"height\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "hypomone",

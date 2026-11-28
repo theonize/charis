@@ -1030,8 +1030,8 @@ Research notes:
 
 ## hypsos
 
-- Rendering: **height** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **height** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "height" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: One of four dimension nouns in Eph.3.18 \(breadth, length, depth, height\), recorded together in the earlier dictionary without a rationale. Source distribution by the repository parsers \(MorphGNT; ὕψος: 6 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
