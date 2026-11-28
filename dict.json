@@ -2111,6 +2111,47 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "yada",
+      "rendering": "know",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "knew",
+        "pastParticiple": "known",
+        "presentParticiple": "knowing",
+        "thirdPerson": "knows"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ידע",
+          "strongs": "H3045",
+          "translit": "yada",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.5",
+              "token": "3045"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. γινώσκω and οἶδα are both candidates; only one can share know. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers (OSHB; H3045: 953 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `yada`) as a candidate.",
+        "The original DICT.txt said H3405, but its own link cited H3045; H3045 was taken as intended in the earlier migration.",
+        "Listed forms are English inflection supplied at import.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }

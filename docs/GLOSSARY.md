@@ -1377,6 +1377,36 @@ Research notes:
 - OSHB tags Gen.1.4 as 2896 a; the numeric identity aggregates the variants.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## yada
+
+- Rendering: **know** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H3045: 953 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. γινώσκω and οἶδα are both candidates; only one can share know. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: ידע
+
+Transliteration: yada; Strong’s: H3045.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3045 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.3.5 — lemma token: 3045
+
+Grammatical forms:
+
+- past: knew
+- pastParticiple: known
+- presentParticiple: knowing
+- thirdPerson: knows
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`yada\`\) as a candidate.
+- The original DICT.txt said H3405, but its own link cited H3045; H3045 was taken as intended in the earlier migration.
+- Listed forms are English inflection supplied at import.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## yahweh
 
 - Rendering: **Yahweh** (transliteration; candidate)
