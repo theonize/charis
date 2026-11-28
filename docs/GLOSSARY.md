@@ -752,8 +752,8 @@ Research notes:
 
 ## elohim
 
-- Rendering: **elohim** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **elohim** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "elohim" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose elohim across Gen.1.1, other elohim in Exod.20.3, and plural predication in Ps.82.6. Gen.1.1 has plural noun morphology with a singular verb. God/gods could express grammatical number but requires a policy distinguishing syntax from morphological number and must not collapse H410 or H433. Exod.21.6 is institutionally difficult: YLT chooses God, which does not prove the referent.
 - Correspondence: **candidate** — Proposed elohim–θεός pairing carried from the earlier research as a candidate. The earlier dictionary keyed its elohim work on H430 and θεός together. θεός has 1307 MorphGNT tokens. The NT uses θεός for El and Eloah as well, so the pairing flattens a Hebrew distinction that must be recorded, not hidden. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)

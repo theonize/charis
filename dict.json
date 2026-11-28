@@ -245,7 +245,7 @@
       "id": "elohim",
       "rendering": "elohim",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -308,7 +308,11 @@
         "The earlier dictionary also held a competing proposal, God for θεός (a scratch line in the original DICT.txt), which it treated as superseded by this entry or needing re-adjudication. It is a research comparator, not a rendering.",
         "The earlier dictionary recorded that its corpus-wide application of this rendering was incomplete where El (H410) or Eloah (H433) share a verse with elohim. That translated corpus is retired; the point stands that the three lemmas co-occur and must be told apart by source identity, not by English string."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"elohim\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "erets",
