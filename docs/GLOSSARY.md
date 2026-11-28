@@ -60,6 +60,46 @@ Research notes:
 - Reference English also renders this lemma land and earth; under P1 those spellings belong to erets, so they are not available here.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## ahav
+
+- Rendering: **love** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Ahav is the general Hebrew verb of love \(Gen.22.2, whom you love\); ἀγαπάω is the principal NT verb of love \(Matt.5.43, you shall love your neighbor\). Plain love is the natural English verb and is not owned by any entry; chesed deliberately owns only the compound steadfast love and its notes reserve love for ahav/agape research. Source distribution by the repository parsers: OSHB numeric identity 157 occurs in 211 tokens \(143 unprefixed, 68 with prefixes such as c/157, l/157, s/157, d/157\); MorphGNT ἀγαπάω occurs in 143 tokens. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed ahav \(H157\)–ἀγαπάω research pairing only. The independent OSHB and MorphGNT attestations do not establish translation equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: ἀγαπάω
+
+Transliteration: agapao; Strong’s: not supplied by source.
+
+Source lemma spelling: ἀγαπάω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.5.43 — lemma token: ἀγαπάω
+
+### heb: אהב
+
+Transliteration: ahav; Strong’s: H157.
+
+Manual Hebrew headword label; not source-verified. Source identity: H157 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.22.2 — lemma token: 157
+
+Grammatical forms:
+
+- past: loved
+- pastParticiple: loved
+- presentParticiple: loving
+- thirdPerson: loves
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: owning love as a verb spelling also claims the noun love by spelling \(P1/I2\); decide whether the nouns ahavah \(H160\) and ἀγάπη share this entry or need distinct terms before either is proposed.
+- Open question: φιλέω also means love in the NT and cannot reuse this term; its rendering must differ \(e.g. be fond of / befriend\) or be adjudicated.
+- Open question: substantive participle uses of 157 \(friend/lover senses\) may need a substantive form such as lover or friend; none is proposed here and no specific attestations have been verified.
+- OSHB records prefixed forms such as c/157 and l/157; the attestation token is the unprefixed lemma attribute at Gen.22.2.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers.
+
 ## amar
 
 - Rendering: **say** (translation; decided)
