@@ -185,6 +185,8 @@ Propose bohu, distinct from tohu. All three indexed occurrences are inspected: G
 - Void/emptiness are research comparators, not alternate renderings; investigate H7385 riq and other absence vocabulary before allocation.
 - All evidence is Hebrew with labeled YLT reference; no checked Greek correspondence.
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
+- Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `bohu`), which proposed the same loanword beside tohu; Jer.4.23 echoes Gen.1.2 and the loanword keeps the echo.
+- The earlier research found no NT lemma to pair: the LXX rendering it names (ἀκατασκεύαστος, unverified) is absent from the NT.
 
 Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 
