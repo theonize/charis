@@ -322,6 +322,33 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G1520; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## el
+
+- Rendering: **El** (transliteration; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Loanword. El, Eloah and Elohim are one root family; transliteration keeps the derivation visible where God would obscure it. Already familiar in English through Beth-El, Immanu-El and El Shaddai. Source distribution by the repository parsers \(OSHB; H410: 245 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. θεός is proposed as the counterpart of elohim and cannot also be paired here.
+- Correspondence decision: None (human review required)
+
+### heb: אל
+
+Transliteration: el; Strong’s: H410.
+
+Manual Hebrew headword label; not source-verified. Source identity: H410 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.14.18 — lemma token: l/410
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`el\`\) as a candidate. Its earlier status \(decided\) and approval are not carried forward.
+- The earlier dictionary recorded this as ratified on 2026-07-24. The reset carries no earlier approval forward, so it is a candidate again.
+- The NT flattens El, Eloah and Elohim to θεός: record quotation divergence rather than hiding it.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## elohim
 
 - Rendering: **elohim** (transliteration; candidate)
