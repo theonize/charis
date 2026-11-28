@@ -1677,6 +1677,43 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "tereo",
+      "rendering": "keep",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "kept",
+        "pastParticiple": "kept"
+      },
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "τηρέω",
+          "strongs": null,
+          "translit": "tereo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.19.17",
+              "token": "τηρέω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. shamar (H8104) is the obvious candidate to research and would then share keep. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded only the scratch line \"tyrew: kept\", with no rationale. Keep is inferred here as the headword of kept; that inference is part of the candidate and needs review. Source distribution by the repository parsers (MorphGNT; τηρέω: 71 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `tereo`) as a candidate.",
+        "The earlier dictionary had no Strong's number and a romanized lemma; the Greek spelling τηρέω is supplied at import and checked against MorphGNT."
+      ],
+      "decision": null
     }
   ]
 }
