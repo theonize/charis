@@ -726,8 +726,8 @@ Research notes:
 
 ## eloah
 
-- Rendering: **Eloah** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **Eloah** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "Eloah" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Loanword, with El: the long singular of the El root family, concentrated in Job. Keeps the derivation visible beside El and Elohim. Source distribution by the repository parsers \(OSHB; H433: 60 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. θεός is proposed as the counterpart of elohim and cannot also be paired here.
 - Correspondence decision: None (human review required)

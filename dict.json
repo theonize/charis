@@ -1730,7 +1730,7 @@
       "id": "eloah",
       "rendering": "Eloah",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1759,7 +1759,11 @@
         "The earlier dictionary recorded this as ratified on 2026-07-24. The reset carries no earlier approval forward, so it is a candidate again.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"Eloah\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "yahweh",
