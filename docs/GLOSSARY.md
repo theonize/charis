@@ -1539,6 +1539,7 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`sheol\`\) as a candidate.
 - The earlier dictionary had no Strong's number; H7585 is assigned at import and attested in OSHB.
 - The Hebrew spelling is shared with the name Saul \(H7586\), a separate identity.
+- The original DICT.txt carried a progress marker here \(last = Isa.7.11\) for applying this rendering to the translated corpus. That corpus is retired, so the marker has no current meaning.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
 ## tapeinos
