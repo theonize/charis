@@ -153,8 +153,8 @@ Research notes:
 
 ## badal
 
-- Rendering: **separate** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **separate** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "separate" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Hiphil make a division \(Gen.1.4, 6, 14, 18; Lev.20.24, 26 of Israel separated from the peoples\). Keeps divide free for chalaq \(H2505\). Source distribution by the repository parsers \(OSHB and MorphGNT; H914: 42 tokens; ἀφορίζω: 10 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed badal–ἀφορίζω pairing carried from the earlier research as a candidate. Pairing is by shared definition \(Matt.25.32, Acts 13.2, Rom.1.1\), not by LXX equivalence: the earlier research names διαχωρίζω as the LXX rendering at Gen.1.4 and called it absent from the NT. That is not so: MorphGNT has it once, at Luke 9.33, lemmatized διαχωρίζομαι. It is therefore a rival candidate counterpart that the earlier research did not weigh. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
