@@ -991,6 +991,32 @@ Research notes:
 - Firmament or expanse belongs to raqia \(H7549\), not here; sky is left unowned.
 - The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## tapeinos
+
+- Rendering: **humility** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(MorphGNT; ταπεινός: 8 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### grk: ταπεινός
+
+Transliteration: tapeinos; Strong’s: not supplied by source.
+
+Source lemma spelling: ταπεινός (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.11.29 — lemma token: ταπεινός
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`tapeinos\`\) as a candidate.
+- ταπεινός is an adjective and humility is a noun; the abstract noun in Greek is ταπεινοφροσύνη. Review the part of speech before deciding.
+- The earlier dictionary recorded Strong's G5011; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## tehom
 
 - Rendering: **abyss** (translation; candidate)

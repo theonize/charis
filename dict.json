@@ -1750,6 +1750,41 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "tapeinos",
+      "rendering": "humility",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ταπεινός",
+          "strongs": null,
+          "translit": "tapeinos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.11.29",
+              "token": "ταπεινός"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers (MorphGNT; ταπεινός: 8 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `tapeinos`) as a candidate.",
+        "ταπεινός is an adjective and humility is a noun; the abstract noun in Greek is ταπεινοφροσύνη. Review the part of speech before deciding.",
+        "The earlier dictionary recorded Strong's G5011; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }
