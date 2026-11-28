@@ -67,6 +67,11 @@ Propose reshith, not a beginning/firstfruits/chief switching scheme. Gen.1.1 sup
 - OSHB tags Gen.1.1 Ncfsa (absolute), and b/7225 contains no article marker. Neither annotation alone settles opening-clause syntax.
 - Can one English noun carry both priority and first portion without implying chronological origin everywhere? Reader-facing loanword spelling remains unapproved.
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
+- Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `beginning`): the term beginning, as a candidate. That entry was marked applied and decided (2026-07-24); no earlier approval is carried forward.
+- The earlier research named ἀρχή as the likely Greek counterpart, not ἀπαρχή (which the LXX is said to use only in the offering passages; unverified). ἀρχή also carries a rule or authority sense that would need its own treatment before pairing.
+- Genuine firstfruits in the offering passages is bikkurim (H1061), a separate lemma.
+
+Alternate (candidate): **beginning**; forms: `{}`. Decision: `null`. The earlier dictionary rendered this lemma beginning: a noun from rosh (head), first in rank or time. It replaced firstfruit, which encoded the cultic use rather than the sense, and it rejected first as the natural claim of rishon (H7223) and πρῶτος. Carried as a candidate alternate to the current loanword proposal for adjudication between the two.
 
 Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 
