@@ -2033,6 +2033,44 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "chasid",
+      "rendering": "devoted one",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "devoted ones"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "חסיד",
+          "strongs": "H2623",
+          "translit": "chasid",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Deut.33.8",
+              "token": "2623"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. ὅσιος is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "Derived from chesed (covenant loyalty); devoted one keeps the derivation visible and is provisional until chesed itself is researched. Source distribution by the repository parsers (OSHB; H2623: 34 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `chasid`) as a candidate.",
+        "Reference English often renders this saints, the same word it uses for qadosh and ἅγιος. chasid must not share a term with the holy entry.",
+        "Decide together with chesed so that the two renderings stay related.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }

@@ -333,6 +333,33 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`character\`\) as a candidate.
 - The earlier dictionary recorded Strong's G5481; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## chasid
+
+- Rendering: **devoted one** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Derived from chesed \(covenant loyalty\); devoted one keeps the derivation visible and is provisional until chesed itself is researched. Source distribution by the repository parsers \(OSHB; H2623: 34 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. ὅσιος is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: חסיד
+
+Transliteration: chasid; Strong’s: H2623.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2623 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Deut.33.8 — lemma token: 2623
+
+Grammatical forms:
+
+- plural: devoted ones
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`chasid\`\) as a candidate.
+- Reference English often renders this saints, the same word it uses for qadosh and ἅγιος. chasid must not share a term with the holy entry.
+- Decide together with chesed so that the two renderings stay related.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## choshek
 
 - Rendering: **darkness** (translation; candidate)
