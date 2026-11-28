@@ -1785,6 +1785,40 @@
         "The earlier dictionary recorded Strong's G5011; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "oneidizo",
+      "rendering": "upbraid",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ὀνειδίζω",
+          "strongs": null,
+          "translit": "oneidizo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.5.11",
+              "token": "ὀνειδίζω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers (MorphGNT; ὀνειδίζω: 10 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `oneidizo`) as a candidate.",
+        "The earlier dictionary recorded Strong's G3679; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }
