@@ -62,7 +62,7 @@
       "id": "qodesh",
       "rendering": "qodesh",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -91,7 +91,11 @@
         "Conventional qodesh is a research label; the final transliteration and grammatical forms require human review.",
         "No inherited approval, corpus application, or claim of Greek equivalence."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"qodesh\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "reshith",

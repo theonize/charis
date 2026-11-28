@@ -1525,8 +1525,8 @@ Research notes:
 
 ## qodesh
 
-- Rendering: **qodesh** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **qodesh** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "qodesh" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional transliteration keeps this distinct noun visible while researching a stable rendering. OSHB identifies H6944 at Exod.3.5 with noun morphology, distinct from H6918 in Exod.19.6.
 - Correspondence: **unresolved** — No Greek counterpart selected. Research a single correspondence without borrowing the holy entry’s Greek lemma or inventing LXX evidence.
 - Correspondence decision: None (human review required)
