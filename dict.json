@@ -2614,6 +2614,60 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "berit",
+      "rendering": "covenant",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "covenants"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ברית",
+          "strongs": "H1285",
+          "translit": "berit",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.6.18",
+              "token": "1285"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "διαθήκη",
+          "strongs": null,
+          "translit": "diathēkē",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.26.28",
+              "token": "διαθήκη"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed berit–διαθήκη pairing as a research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for the pairing is unverified.",
+        "decision": null
+      },
+      "rationale": "The binding arrangement God makes with Noah, Abraham, Israel and David, which the NT takes up as the old and new covenant. Covenant is the established English term and fits both lemmas. No current entry owns covenant: chesed is described as covenant loyalty but has not been researched and owns no rendering. Using testament for διαθήκη would split the Hebrew–Greek pair, so it is left out. Source distribution by the repository parsers (OSHB; H1285: 284 tokens including prefixed forms; διαθήκη: 33 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: Heb.9.16-17 and Gal.3.15 use διαθήκη in the sense of a will or testament. Record the strain rather than adding testament as a hidden synonym; any alternate would need a separate PR2 case and a human decision.",
+        "Open question: whether the idiom karat berit (cut a covenant) is handled in grammar or in a separate entry for karat.",
+        "The plural covenants is English inflection; Rom.9.4 has the plural διαθῆκαι.",
+        "OSHB records the lemma as 1285 at Gen.6.18; prefixed forms (b/, c/, d/, k/, l/, m/) carry the same numeric identity.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }
