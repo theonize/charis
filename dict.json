@@ -220,7 +220,7 @@
         "The base loanword bara is approved for now. Inflected forms remain unapproved; do not invent baraed or silently flatten source stems. BDB I groups creation/cutting, while BDB II separates fattening (https://biblehub.com/hebrew/1254.htm, Brown-Driver-Briggs section). The H1254 numeric research bucket and fattening attestation remain evidence, not authorization to apply this decision automatically to 1254 b. Resolve identity scope before corpus application.",
         "See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.",
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `create`): the term create, as a candidate alternate. That entry was marked applied and decided (2026-07-25); no earlier approval is carried forward. The decision recorded on this entry (the loanword bara, 2026-10-29) is unchanged.",
-        "The earlier entry also listed creator, creators, creation and createth; they are derived or archaic words, not grammatical forms, and are not carried.",
+        "The earlier entry also listed createth, creator, creators and creation. Createth is an archaic third-person inflection for which the glossary has no form slot beside creates; creator, creators and creation are derived nouns, not grammatical forms. None is carried.",
         "The earlier research named κτίζω as the Greek counterpart to research."
       ],
       "decision": {
