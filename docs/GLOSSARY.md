@@ -541,8 +541,8 @@ Research notes:
 
 ## chesed
 
-- Rendering: **steadfast love** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **steadfast love** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "steadfast love" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Chesed is the covenant word for loyal, committed love, the kindness owed and given within a bond, and it is the most frequent Hebrew term in its semantic field. Steadfast love keeps both parts of that meaning, the loyalty and the love, where mercy would cut it down to pity toward the undeserving and would collide with rachamim \(H7356\) or eleeo-family research. No existing entry owns steadfast love, love, mercy, kindness or loyalty. Source distribution by the repository parsers: OSHB numeric identity 2617 occurs in 251 tokens. Of these, 249 are tagged 2617 a \(chesed, kindness\) and 2 are tagged 2617 b, the homonym meaning shame \(e.g. Lev.20.17\), which falls outside this entry. MorphGNT ἔλεος occurs in 27 tokens. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed research pairing of chesed \(H2617\) with ἔλεος. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
 - Correspondence decision: None (human review required)
