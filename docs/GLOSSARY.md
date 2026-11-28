@@ -152,6 +152,41 @@ Research notes:
 - The earlier entry also listed creator, creators, creation and createth; they are derived or archaic words, not grammatical forms, and are not carried.
 - The earlier research named κτίζω as the Greek counterpart to research.
 
+## bein
+
+- Rendering: **between** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Preposition, usually doubled: Gen.1.4 between the light and between the darkness. The doubling is kept. Source distribution by the repository parsers \(OSHB and MorphGNT; H996: 410 tokens; μεταξύ: 9 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed bein–μεταξύ pairing carried from the earlier research as a candidate. Pairing is by shared definition; the earlier research names ἀνὰ μέσον as the LXX rendering, a phrase rather than a lemma. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: μεταξύ
+
+Transliteration: metaxy; Strong’s: not supplied by source.
+
+Source lemma spelling: μεταξύ (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.18.15 — lemma token: μεταξύ
+
+### heb: בין
+
+Transliteration: bein; Strong’s: H996.
+
+Manual Hebrew headword label; not source-verified. Source identity: H996 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.4 — lemma token: 996
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`bein\`\) as a candidate.
+- μεταξύ also means next or meanwhile \(Acts 13.42, John 4.31\): render between throughout or propose an alternate through PR2.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G3342; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## bohu
 
 - Rendering: **bohu** (transliteration; candidate)
