@@ -1435,7 +1435,7 @@ Alternate rendering: **spirit** (candidate)
 Alternate rendering: **wind** (candidate)
 
 - Decision: None (human review required)
-- Rationale: Moving air as a physical agent \(Gen.8.1, Exod.14.21, John 3.8\). Collapse test pending: spirit alone gives Exod.14.21 a strong east spirit. Gen.1.2 itself is contested between spirit of Elohim and wind from Elohim, so selection there is interpretive; John 3.8 plays on both senses.
+- Rationale: Moving air as a physical agent \(Gen.8.1, Exod.14.21, John 3.8\). Collapse test pending: spirit alone gives Exod.14.21 a strong east spirit. Gen.1.2 itself is contested between spirit of Elohim and wind from Elohim, so selection there is interpretive; John 3.8 plays on both senses: the earlier research proposed wind for the first occurrence of πνεῦμα there and spirit for the second, a per-occurrence selection that forces a choice the Greek leaves open.
 
 Research notes:
 
