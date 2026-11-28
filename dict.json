@@ -3116,7 +3116,7 @@
       "id": "chattat",
       "rendering": "sin",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "sins"
       },
@@ -3164,7 +3164,11 @@
         "The plural sins is English inflection, not a separate sense.",
         "Transliteration labels are manual research aids, not ratified project-table spellings. The Hebrew headword is a manual research label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"sin\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "kavod",

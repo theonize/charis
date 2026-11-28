@@ -504,8 +504,8 @@ Research notes:
 
 ## chattat
 
-- Rendering: **sin** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **sin** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "sin" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional sin / sins proposal for human review. OSHB records H2403 in 299 tokens \(variants 2403 a: 2, 2403 b: 297, with prefixes\), first at Gen.4.7 as 2403 b; MorphGNT records the noun lemma ἁμαρτία in 172 tokens, first at MATT.1.21. No existing entry owns sin or sins. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed chattat–hamartia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
