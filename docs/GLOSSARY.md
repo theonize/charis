@@ -1655,8 +1655,8 @@ Research notes:
 
 ## ruach
 
-- Rendering: **ruach** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **ruach** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "ruach" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose ruach, plural ruachot, without wind/breath/spirit switching. Gen.8.1 and Exod.14.21 concern moving air; native Ps.51.12 an inward renewed ruach. Ezek.37.9 repeats H7307 four times, including four ruachot and an addressed singular; YLT switches winds/Spirit within the verse. Spirit overpersonalizes the east wind; wind underdescribes the inward and life-giving settings.
 - Correspondence: **candidate** — Proposed ruach–πνεῦμα pairing carried from the earlier research as a candidate. Both cover moving air as breath or wind and as animating or divine spirit. The earlier dictionary records this pairing as a user decision of 2026-11-06; it is carried as a candidate, not as an approval. πνεῦμα has 379 MorphGNT tokens. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)

@@ -467,7 +467,7 @@
       "id": "ruach",
       "rendering": "ruach",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "ruachot"
       },
@@ -551,7 +551,11 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `ruach`): the πνεῦμα pairing and the spirit and wind terms, as candidates. If the loanword is kept as the only term, both alternates fall away; if English terms are preferred, the loanword does.",
         "The earlier dictionary recorded Strong's G4151; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"ruach\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "tohu",
