@@ -77,6 +77,10 @@ test('an entry may own several English terms, but no term has two owners (P1/I2)
     (g: Glossary) => { g.entries[0]!.alternates![0]!.rendering = 'Holy' },
     (g: Glossary) => { g.entries[0]!.alternates!.push(structuredClone(g.entries[0]!.alternates![0]!)) },
     (g: Glossary) => { g.entries[0]!.rendering = null },
+    // A spelling already listed as a form of the primary (or of another alternate) cannot be claimed again.
+    (g: Glossary) => { g.entries[0]!.forms = { plural: 'Sacred' } },
+    (g: Glossary) => { g.entries[0]!.forms = { plural: 'sacred ones' } },
+    (g: Glossary) => { g.entries[0]!.alternates!.push({ rendering: 'hallowed', status: 'candidate', forms: { plural: 'sacred ones' }, rationale: 'Second alternate.', decision: null }) },
     (g: Glossary) => { Object.assign(g.entries[0]!.alternates![0]!, { senses: [] }) },
     (g: Glossary) => { Object.assign(g.entries[0]!.alternates![0]!, { rendering: null }) },
   ]) {
@@ -91,9 +95,10 @@ test('each alternate is separately human-gated', () => {
   d.entries[0]!.alternates = [{ rendering: 'sacred', status: 'candidate', forms: {}, rationale: 'Collapse to holy loses meaning.', decision: null }]
   const mutated = (mutate: (g: Glossary) => void) => { const g = structuredClone(d); mutate(g); return glossary.validateGlossary(g).errors }
   expect(mutated(g => { g.entries[0]!.alternates![0]!.decision = decision }).length).toBeGreaterThan(0)
-  expect(mutated(g => { g.entries[0]!.alternates![0]!.status = 'decided' }).length).toBeGreaterThan(0)
+  // A decided alternate needs its own decision even when its entry is properly decided.
+  expect(mutated(g => { Object.assign(g.entries[0]!, { status: 'decided', decision }); g.entries[0]!.alternates![0]!.status = 'decided' }).join(' ')).toMatch(/decided alternate requires a human decision/)
   // A decided alternate cannot outrun its entry's primary rendering.
-  expect(mutated(g => { Object.assign(g.entries[0]!.alternates![0]!, { status: 'decided', decision }) }).length).toBeGreaterThan(0)
+  expect(mutated(g => { Object.assign(g.entries[0]!.alternates![0]!, { status: 'decided', decision }) }).join(' ')).toMatch(/cannot be decided before its entry/)
   expect(mutated(g => { Object.assign(g.entries[0]!, { status: 'decided', decision }); Object.assign(g.entries[0]!.alternates![0]!, { status: 'decided', decision }) })).toEqual([])
   // Approving the primary does not approve its alternates.
   expect(mutated(g => { Object.assign(g.entries[0]!, { status: 'decided', decision }) })).toEqual([])

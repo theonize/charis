@@ -25,6 +25,10 @@ test('renders enumerated alternates with their own gate, and only when present',
   const withAlternate = structuredClone(d)
   withAlternate.entries[0]!.alternates = [{ rendering: 'sacred', status: 'candidate', forms: { plural: 'sacred ones' }, rationale: 'Collapse loses <meaning>.', decision: null }]
   const output = renderGlossary(withAlternate)
-  for (const text of ['Alternate rendering: **sacred** (candidate)', 'None (human review required)', 'sacred ones', 'Collapse loses &lt;meaning&gt;.']) expect(output).toContain(text)
+  for (const text of ['Alternate rendering: **sacred** (candidate)', 'sacred ones', 'Collapse loses &lt;meaning&gt;.']) expect(output).toContain(text)
+  const block = (text: string) => text.slice(text.indexOf('Alternate rendering:'), text.indexOf('Research notes:'))
+  expect(block(output)).toContain('- Decision: None (human review required)')
+  Object.assign(withAlternate.entries[0]!.alternates![0]!, { status: 'decided', decision: { by: 'Alternate Approver', date: '2026-11-28', rationale: 'Distinct alternate approval' } })
+  expect(block(renderGlossary(withAlternate))).toContain('- Decision: Alternate Approver — 2026-11-28: Distinct alternate approval')
   expect(glossaryStats(withAlternate).alternates).toBe(1)
 })

@@ -57,12 +57,15 @@ export function validateGlossary(input: unknown): { errors: string[] } {
     }
     const alternates = e.alternates ?? []
     if (alternates.length && e.rendering === null) errors.push(`${e.id}: alternates require a primary rendering`)
-    const headwords = new Set(e.rendering === null ? [] : [termKey(e.rendering)])
+    // Within an entry each spelling belongs to one headword (the primary or one alternate), so it has one gate.
+    const claimed = new Set([e.rendering, ...Object.values(e.forms)].filter(w => w !== null).map(termKey))
     for (const a of alternates) {
       if (a.status === 'candidate' && a.decision !== null) errors.push(`${e.id}: candidate alternate cannot carry approval: ${a.rendering}`)
-      if (a.status === 'decided' && (!a.decision || e.status !== 'decided')) errors.push(`${e.id}: decided alternate requires a human decision and a decided entry: ${a.rendering}`)
-      if (headwords.has(termKey(a.rendering))) errors.push(`${e.id}: alternate repeats a term of its own entry: ${a.rendering}`)
-      headwords.add(termKey(a.rendering))
+      if (a.status === 'decided' && !a.decision) errors.push(`${e.id}: decided alternate requires a human decision: ${a.rendering}`)
+      if (a.status === 'decided' && e.status !== 'decided') errors.push(`${e.id}: alternate cannot be decided before its entry: ${a.rendering}`)
+      const own = new Set([a.rendering, ...Object.values(a.forms)].map(termKey))
+      for (const key of own) if (claimed.has(key)) errors.push(`${e.id}: alternate ${a.rendering} repeats a term of its own entry: ${key}`)
+      for (const key of own) claimed.add(key)
     }
     // English → source is a function: every term (rendering, alternate, or listed form) has one owning entry.
     for (const word of [e.rendering, ...Object.values(e.forms), ...alternates.flatMap(a => [a.rendering, ...Object.values(a.forms)])]) {
