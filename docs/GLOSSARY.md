@@ -2058,8 +2058,8 @@ Research notes:
 
 ## yada
 
-- Rendering: **know** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **know** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "know" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H3045: 953 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. γινώσκω and οἶδα are both candidates; only one can share know. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
