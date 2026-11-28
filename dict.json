@@ -2486,7 +2486,7 @@
       "id": "bathos",
       "rendering": "depth",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2515,7 +2515,11 @@
         "Abyss is proposed for tehom and ἄβυσσος; depth must stay distinct from it.",
         "The earlier dictionary recorded Strong's G899; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"depth\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "hypsos",
