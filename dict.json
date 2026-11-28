@@ -1,384 +1,503 @@
 {
-  "$schema": "./scripts/dict.schema.json",
-  "version": 1,
-  "note": "Structured successor to DICT.txt (migrated 2026-07-24). DICT.txt is retained as historical source; all new decisions go here. Validate with: node scripts/dict-lint.js",
-  "statuses": {
-    "candidate": "queued for the PR1 normalization loop; rendering (if any) is provisional",
-    "decided": "rendering chosen and recorded with rationale; not yet applied corpus-wide",
-    "applied": "rendering imputed across every occurrence; invariant checks green"
-  },
+  "$schema": "./tool/glossary.schema.json",
+  "version": 2,
   "entries": [
-    {
-      "id": "beginning",
-      "rendering": "beginning",
-      "status": "applied",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H7225", "translit": "R$'+", "lemma": "rashit" }
-      ],
-      "senses": [],
-      "rationale": "R$'+ is a noun from the root RA$ (rosh, 'head') — head-part, first-in-rank-or-time. Superseded the prior 'firstfruit' rendering 2026-07-24: 'firstfruit' encoded the cultic USE of the lemma, not its sense, and read wrong in the ~29 of 49 verses that have no offering in view (GEN/1:1 'In firstfruit created Elohim'; JERM/26:1 etc. regnal accession-year; PROV/1:7, 8:22, PSLM/111:10 priority; JOB/8:7, 42:12 temporal bracket against 'latter end'). 'first' was rejected on I2 grounds: it is the natural claim of H7223 rishon (174 verses) and Greek protos (146) over this lemma's 49, and it is an adjective where R$'+ is a noun ('In first created Elohim' is worse English than the original). 'beginning' keeps the noun, is uncontested by any other decided entry, and pairs natively with the Greek arche.",
-      "refs": [],
-      "notes": [
-        "Firstfruit sense DROPPED, not split (human decision 2026-07-24). Genuine 'firstfruits' in the offering passages is H1061 bikkurim, which already carries that English word in the corpus — EX/23:19, EX/34:26 and EZEK/44:30 have BOTH lemmas, so those three are imputed via --ambiguous H1061 and hand-resolved.",
-        "Greek lemma deliberately omitted for now. The correct pair is arche, NOT G536 aparche: the LXX uses aparche for R$'+ only in the offering passages and arche elsewhere, and that mismatch is what dragged this entry cultic. arche needs its own PR3 split off its rule/authority sense ('principalities and powers') before it can be paired here.",
-        "grk lemma fields hold Greek script to key against MorphGNT (see the elohim entry). The prior version of this entry had \"lemma\": \"aparche\" in romanized form, which matched zero verses in data/lemmas.json — the Greek side of this entry had never actually imputed."
-      ],
-      "decided": "2026-07-24"
-    },
-    {
-      "id": "create",
-      "rendering": "create",
-      "status": "applied",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H1254", "translit": "BRA", "lemma": "bara" }
-      ],
-      "senses": [],
-      "forms": ["create", "creates", "createth", "creating", "created", "creator", "creators", "creation"],
-      "rationale": "BRA is the divine-making verb: in Biblical Hebrew the qal subject is always Elohim, never a human agent, which is precisely the distinction worth preserving (P3). The corpus inherited YLT's scattered rendering — the 'prepare' family dominates (prepared, prepareth, preparing, Preparer) with 'produced'/'Producing' alongside, and only ~9 of 46 verses already read create/Creator. 'make' and 'made' were rejected: H6213 asah already carries the make-family in 758 verses, and 'made' is the most generic making-word in English, discarding exactly the distinction being normalized. 'fashion' was rejected as belonging to H3335 yatsar — fashion presupposes material (Latin factio, a making by shaping), which is the potter's verb, whereas BRA implies no material; ISAH/43:7 and ISAH/45:18 stack bara/yatsar/asah deliberately and collapse if two of the three are shaping words. Moving BRA off 'prepare' also frees that word for H3559 kun, which legitimately wants it.",
-      "refs": [],
-      "notes": [
-        "SINGLE SENSE BY DECISION (human, 2026-07-25): every H1254 occurrence takes this word, conjugated per forms. The user's governing principle is consistency of verbage, which dies if one word carries multiple senses. Accepted cost — Strong's H1254 also lumps a 'cut down / clear / carve' sense and a hiphil 'fatten', so these verses now read strangely: JOSH/17:15 and JOSH/17:18 ('created for thee there', BHS ובראת / ובראתו, contextually clearing forest), EZEK/21:19 ('a station create thou', carving a signpost), EZEK/23:47 ('created them with their swords'), 1SAM/2:29 ('to create yourselves fat', hiphil להבריאכם). This is a deliberate trade of English tolerability for lemma consistency, not an oversight.",
-        "Greek deliberately unpaired in this commit — one lemma per commit (I6). The counterpart is κτίζω (13 verses, Greek script keys per the elohim entry convention), a separate PR1.",
-        "NUM/16:30 renders the noun בריאה as 'creation' (was 'a strange thing'); PSLM/89:12 was 'appointed'. Both are within sense I.",
-        "Verb entry: forms[] is populated, so impute and check-mapping match these exact forms rather than prefix-stemming. Imputed via per-form replace targets (prepared=created, prepareth=createth, preparing=creating, preparer=Creator, produced=created, producing=creating)."
-      ],
-      "decided": "2026-07-25"
-    },
-    {
-      "id": "elohim",
-      "rendering": "Elohim",
-      "status": "decided",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H430", "translit": "ALH'M", "lemma": "elohim" },
-        { "lang": "grk", "strongs": "G2316", "translit": "theos", "lemma": "θεός" }
-      ],
-      "senses": [],
-      "rationale": "Listed DONE in DICT.txt under 'Elhoim'. Spelling ratified as 'Elohim' (over corpus's one-off 'Elohiym') 2026-07-24; imputed corpus-wide same day (3319 verses: God/gods/Elohiym → Elohim/elohim, verses keyed by H430/θεός).",
-      "refs": [],
-      "notes": [
-        "DICT.txt scratch header also had 'ELH'M: God' (translit variant, rendering 'God') — conflicts with this entry; resolved in favor of the DONE section.",
-        "Standalone TODO line '???, theos -> God' also claimed theos for 'God'; superseded by this entry or needs re-adjudication (PR4 collision process).",
-        "Still 'decided' not 'applied': 55 verses skipped (H410 El / H433 Eloah co-occur — string replace unsafe), 20 residue (H430 present, no God/gods token), ~35 verses lack lemma coverage. Manual/AI pass needed before flipping to applied (check-mapping enforces).",
-        "grk lemma field holds Greek script (θεός) to key against MorphGNT; romanization lives in translit. Convention for all future grk entries."
-      ],
-      "decided": "2026-07-24"
-    },
-    {
-      "id": "el",
-      "rendering": "El",
-      "status": "decided",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H410", "translit": "AL", "lemma": "el" }
-      ],
-      "senses": [],
-      "rationale": "Loan-word per P4, ratified 2026-07-24: El/Eloah/Elohim are one root family — transliteration keeps the derivation visible; 'God' would re-obscure what the elohim pass removed. Already familiar English via Beth-El, Immanu-El, El Shaddai.",
-      "refs": [],
-      "notes": [
-        "I5 caveat: LXX/NT flattens El/Eloah/Elohim to theos — annotate quotation divergence, don't hide it."
-      ],
-      "decided": "2026-07-24"
-    },
-    {
-      "id": "eloah",
-      "rendering": "Eloah",
-      "status": "decided",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H433", "translit": "ALWH", "lemma": "eloah" }
-      ],
-      "senses": [],
-      "rationale": "Loan-word per P4, ratified 2026-07-24 with [[el]]: long singular of the El root family (Job-concentrated, ~57 occurrences); keeps derivation visible alongside El and Elohim.",
-      "refs": [],
-      "notes": [],
-      "decided": "2026-07-24"
-    },
-    {
-      "id": "yahweh",
-      "rendering": "Yahweh",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H3068", "translit": "YHWH", "lemma": "yahweh" }
-      ],
-      "senses": [],
-      "rationale": "Transliterate per P4; README cites Yahweh as the canonical example.",
-      "refs": [],
-      "notes": [],
-      "decided": null
-    },
-    {
-      "id": "tereo",
-      "rendering": "kept",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "grk", "strongs": null, "translit": "tyrew", "lemma": "tereo" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": ["From DICT.txt scratch header 'tyrew: kept'. Strong's not recorded (likely G5083 — verify before deciding)."],
-      "decided": null
-    },
-    {
-      "id": "avon",
-      "rendering": "crooked",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "heb", "strongs": null, "translit": null, "lemma": "avon" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": ["DICT.txt: 'Avon ~ Crooked H????' — Strong's unknown in source (likely H5771 — verify)."],
-      "decided": null
-    },
-    {
-      "id": "tapeinos",
-      "rendering": "humility",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "grk", "strongs": "G5011", "translit": null, "lemma": "tapeinos" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": [],
-      "decided": null
-    },
-    {
-      "id": "oneidizo",
-      "rendering": "upbraid",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "grk", "strongs": "G3679", "translit": null, "lemma": "oneidizo" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": [],
-      "decided": null
-    },
-    {
-      "id": "shaken",
-      "rendering": "neighbor",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H7934", "translit": null, "lemma": "shakayn" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": ["Appeared twice in DICT.txt TODO; deduplicated."],
-      "decided": null
-    },
-    {
-      "id": "palas",
-      "rendering": "ponder",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H6424", "translit": null, "lemma": "palac" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": [],
-      "decided": null
-    },
-    {
-      "id": "hypostasis",
-      "rendering": "nature",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "grk", "strongs": "G5287", "translit": null, "lemma": "hypostasis" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": ["Marked '?Nature' in DICT.txt — rendering doubted. 'Hypostasis' itself is a P3 transliteration candidate."],
-      "decided": null
-    },
-    {
-      "id": "character",
-      "rendering": "character",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "grk", "strongs": "G5481", "translit": null, "lemma": "charakter" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": [],
-      "decided": null
-    },
-    {
-      "id": "kabah",
-      "rendering": "quench",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H3518", "translit": null, "lemma": "kabah" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": ["https://www.blueletterbible.org/lang/lexicon/lexicon.cfm?Strongs=H3518&t=KJV"],
-      "notes": [],
-      "decided": null
-    },
-    {
-      "id": "adam",
-      "rendering": "man",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H120", "translit": null, "lemma": "adam" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": ["https://www.blueletterbible.org/lang/lexicon/lexicon.cfm?Strongs=H120&t=KJV"],
-      "notes": ["DICT.txt said H210 but its own URL cites H120 (adam). H210 is Uphaz — took H120 as intended; flag if wrong."],
-      "decided": null
-    },
     {
       "id": "holy",
       "rendering": "holy",
+      "mode": "translation",
       "status": "candidate",
+      "forms": {
+        "plural": "holy ones"
+      },
       "lemmas": [
-        { "lang": "heb", "strongs": "H6918", "translit": null, "lemma": "qadosh" },
-        { "lang": "grk", "strongs": "G40", "translit": null, "lemma": "hagios" }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "קדוש",
+          "strongs": "H6918",
+          "translit": "qadosh",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.19.6",
+              "token": "6918"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἅγιος",
+          "strongs": null,
+          "translit": "hagios",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.18",
+              "token": "ἅγιος"
+            }
+          ]
+        }
       ],
-      "senses": [],
-      "rationale": null,
-      "refs": [
-        "http://biblehub.com/hebrew/6918.htm",
-        "http://biblehub.com/greek/40.htm"
-      ],
-      "notes": ["Bears on the 'Holy Ones vs. Saints' normalization goal in README."],
-      "decided": null
-    },
-    {
-      "id": "chasid",
-      "rendering": "devoted one",
-      "status": "candidate",
-      "lemmas": [
-        { "lang": "heb", "strongs": "H2623", "translit": null, "lemma": "chasid" }
-      ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed qadosh–hagios research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.",
+        "decision": null
+      },
+      "rationale": "Provisional holy / holy ones proposal for human review. OSHB records H6918 as an adjective in Exod.19.6; MorphGNT records the adjective lemma ἅγιος at MATT.1.18. Neither occurrence approves this rendering.",
       "notes": [
-        "KJV renders 'saints' throughout Psalms (30:4, 116:15), colliding with qedoshim (entry `holy`, H6918/G40) — flagship I2 case from README ('Holy Ones vs. Saints').",
-        "Derived from chesed (covenant-loyalty); decide rendering together with chesed's PR1 pass so the derivation stays visible ('devoted ones'/'loyal ones' provisional).",
-        "hagios/qadosh take 'holy' / substantive 'holy ones'; chasid must not share an English word with them."
+        "Fresh research candidate; no prior rendering decisions or approvals are inherited.",
+        "The plural substantive form holy ones is proposed grammar, not a separate sense or alternative rendering.",
+        "Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.",
+        "Review the complete distribution and contrast with the distinct H6944 noun before deciding."
       ],
-      "decided": null
+      "decision": null
     },
     {
-      "id": "chashab",
-      "rendering": "reckon",
+      "id": "qodesh",
+      "rendering": "qodesh",
+      "mode": "transliteration",
       "status": "candidate",
+      "forms": {},
       "lemmas": [
-        { "lang": "heb", "strongs": "H2803", "translit": null, "lemma": "chashab" }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "קדש",
+          "strongs": "H6944",
+          "translit": "qodesh",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.3.5",
+              "token": "6944"
+            }
+          ]
+        }
       ],
-      "senses": [],
-      "rationale": null,
-      "refs": ["https://www.blueletterbible.org/lang/lexicon/lexicon.cfm?Strongs=H2803&t=KJV"],
-      "notes": [],
-      "decided": null
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Research a single correspondence without borrowing the holy entry’s Greek lemma or inventing LXX evidence.",
+        "decision": null
+      },
+      "rationale": "Provisional transliteration keeps this distinct noun visible while researching a stable rendering. OSHB identifies H6944 at Exod.3.5 with noun morphology, distinct from H6918 in Exod.19.6.",
+      "notes": [
+        "A neighboring distinct lemma, not a sense split of qadosh.",
+        "Conventional qodesh is a research label; the final transliteration and grammatical forms require human review.",
+        "No inherited approval, corpus application, or claim of Greek equivalence."
+      ],
+      "decision": null
     },
     {
-      "id": "yada",
-      "rendering": "know",
+      "id": "reshith",
+      "rendering": "reshith",
+      "mode": "transliteration",
       "status": "candidate",
+      "forms": {},
       "lemmas": [
-        { "lang": "heb", "strongs": "H3045", "translit": null, "lemma": "yada" }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ראשית",
+          "strongs": "H7225",
+          "translit": "reshith",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "b/7225"
+            },
+            {
+              "source": "oshb",
+              "ref": "Deut.26.2",
+              "token": "m/7225"
+            },
+            {
+              "source": "oshb",
+              "ref": "Num.24.20",
+              "token": "7225"
+            },
+            {
+              "source": "oshb",
+              "ref": "Prov.1.7",
+              "token": "7225"
+            }
+          ]
+        }
       ],
-      "senses": [],
-      "rationale": null,
-      "refs": ["https://www.blueletterbible.org/lang/lexicon/lexicon.cfm?t=kjv&strongs=h3045"],
-      "notes": ["DICT.txt said H3405 but its own URL cites H3045 (yada). H3405 is Jericho — took H3045 as intended; flag if wrong."],
-      "decided": null
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.",
+        "decision": null
+      },
+      "rationale": "Propose reshith, not a beginning/firstfruits/chief switching scheme. Gen.1.1 supplies a temporal opening, Deut.26.2 the first of harvested produce, Num.24.20 a position among nations, and Prov.1.7 the relation of fear to knowledge. Firstness is a possible conceptual gloss but an awkward concrete English noun; beginning alone obscures the selected produce. No etymology serves as semantic proof.",
+      "notes": [
+        "Keep H1061 firstfruits and H7223 first distinct pending their corpus review.",
+        "OSHB tags Gen.1.1 Ncfsa (absolute), and b/7225 contains no article marker. Neither annotation alone settles opening-clause syntax.",
+        "Can one English noun carry both priority and first portion without implying chronological origin everywhere? Reader-facing loanword spelling remains unapproved.",
+        "See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals."
+      ],
+      "decision": null
     },
     {
-      "id": "yare",
-      "rendering": "fear",
-      "status": "candidate",
+      "id": "bara",
+      "rendering": "bara",
+      "mode": "transliteration",
+      "status": "decided",
+      "forms": {},
       "lemmas": [
-        { "lang": "heb", "strongs": "H3373", "translit": null, "lemma": "yare'" }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ברא",
+          "strongs": "H1254",
+          "translit": "bara",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "1254 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Ps.51.12",
+              "token": "1254 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Josh.17.15",
+              "token": "c/1254 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Ezek.23.47",
+              "token": "c/1254 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "1Sam.2.29",
+              "token": "l/1254 b"
+            }
+          ]
+        }
       ],
-      "senses": [],
-      "rationale": null,
-      "refs": ["https://www.blueletterbible.org/lang/lexicon/lexicon.cfm?Strongs=H3373&t=KJV"],
-      "notes": ["DICT.txt gave 'fear/afraid' — conjugation range, single sense assumed."],
-      "decided": null
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.",
+        "decision": null
+      },
+      "rationale": "Matt chose bara as the loanword for now, after considering hew and prepare. Hew competes with H2672/H6458/H1438 and imports cutting imagery into creation contexts; prepare risks H3559 and strains sword-cutting. This is a current, revisable human rendering decision, not an inherited create approval or a resolution of grammatical forms and homonymous identity scope.",
+      "notes": [
+        "Numeric H1254 aggregates 1254 a and 1254 b; the latter is the fattening Hiphil in 1Sam.2.29. Adjudicate source identity granularity rather than silently filtering, adding sense entries, or allowing stem-specific synonyms.",
+        "Num.16.30 and Isa.45.7 test novelty and darkness/adversity; the verb alone does not establish creation from nothing.",
+        "The base loanword bara is approved for now. Inflected forms remain unapproved; do not invent baraed or silently flatten source stems. BDB I groups creation/cutting, while BDB II separates fattening (https://biblehub.com/hebrew/1254.htm, Brown-Driver-Briggs section). The H1254 numeric research bucket and fattening attestation remain evidence, not authorization to apply this decision automatically to 1254 b. Resolve identity scope before corpus application.",
+        "See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals."
+      ],
+      "decision": { "by": "Matt Currier", "date": "2026-10-29", "rationale": "Explicit instruction to take bara as a loanword for now. Approves the current base rendering only; grammatical forms, Greek correspondence, and homonymous identity boundaries remain open." }
     },
     {
-      "id": "dikaios",
-      "rendering": null,
+      "id": "elohim",
+      "rendering": "elohim",
+      "mode": "transliteration",
       "status": "candidate",
+      "forms": {},
       "lemmas": [
-        { "lang": "grk", "strongs": "G1342", "translit": null, "lemma": "dikaios" }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אלהים",
+          "strongs": "H430",
+          "translit": "elohim",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "430"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.20.3",
+              "token": "430"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.21.6",
+              "token": "d/430"
+            },
+            {
+              "source": "oshb",
+              "ref": "Ps.82.6",
+              "token": "430"
+            }
+          ]
+        }
       ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": ["DICT.txt: 'righteous?just' — rendering unresolved between righteous and just."],
-      "decided": null
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.",
+        "decision": null
+      },
+      "rationale": "Propose elohim across Gen.1.1, other elohim in Exod.20.3, and plural predication in Ps.82.6. Gen.1.1 has plural noun morphology with a singular verb. God/gods could express grammatical number but requires a policy distinguishing syntax from morphological number and must not collapse H410 or H433. Exod.21.6 is institutionally difficult: YLT chooses God, which does not prove the referent.",
+      "notes": [
+        "Plural morphology does not establish multiple referents in Gen.1.1; singular syntax there does not authorize singularity everywhere.",
+        "Number, capitalization, and possessive conventions remain open; forms intentionally unset.",
+        "Keep H410 el, H433 eloah, and H3068 the divine name distinct. No Greek equivalence inferred from English God.",
+        "See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals."
+      ],
+      "decision": null
     },
     {
-      "id": "platos",
-      "rendering": "breadth",
+      "id": "erets",
+      "rendering": "land",
+      "mode": "translation",
       "status": "candidate",
+      "forms": {
+        "plural": "lands"
+      },
       "lemmas": [
-        { "lang": "grk", "strongs": "G4114", "translit": null, "lemma": "platos" }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ארץ",
+          "strongs": "H776",
+          "translit": "erets",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "d/776"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.10",
+              "token": "776"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.12.1",
+              "token": "m/776"
+            }
+          ]
+        }
       ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": ["Dimensions group with mekos, bathos, hypsos."],
-      "decided": null
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.",
+        "decision": null
+      },
+      "rationale": "Propose land, plural lands. Gen.1.10 names the dry region erets; Gen.12.1 applies it to departure and destination territories. Land can name the terrestrial domain in the heavens/land pair without requiring the modern planetary sense of Earth. Cosmological breadth is the principal review cost, not a claim that all occurrences mean local parcels.",
+      "notes": [
+        "Never alternate earth/country/land by context. If land fails the distribution, reconsider the one choice, including an erets loanword.",
+        "Contrast H127 adamah in Gen.2.7 and Deut.26.2, H3004 yabbashah in Gen.1.10, and H8398 tebel before final allocation.",
+        "Lands is proposed grammatical inflection, not a territorial sense split; possessive realization remains a syntax task.",
+        "See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals."
+      ],
+      "decision": null
     },
     {
-      "id": "mekos",
-      "rendering": "length",
+      "id": "shamayim",
+      "rendering": "heavens",
+      "mode": "translation",
       "status": "candidate",
+      "forms": {},
       "lemmas": [
-        { "lang": "grk", "strongs": "G3372", "translit": null, "lemma": "mekos" }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שמים",
+          "strongs": "H8064",
+          "translit": "shamayim",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "d/8064"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.8",
+              "token": "8064"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.20",
+              "token": "d/8064"
+            },
+            {
+              "source": "oshb",
+              "ref": "Deut.10.14",
+              "token": "c/8064"
+            }
+          ]
+        }
       ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": ["Dimensions group."],
-      "decided": null
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.",
+        "decision": null
+      },
+      "rationale": "Propose heavens across the named expanse in Gen.1.8, bird-flight setting in Gen.1.20, and heavens of heavens in Deut.10.14. Sky/heaven switching hides the repeated lemma. Heavens can describe visible sky and elevated divine-domain discourse without assuming a single modern physical model.",
+      "notes": [
+        "OSHB tags Ncmpa, masculine plural, not a dual code. Do not derive dual semantics from the ending alone.",
+        "Keep H7549 raqia distinct: naming it shamayim does not collapse two lexical identities. Review H7834 shachaq before allocating sky-like vocabulary.",
+        "No alternate singular heaven is supplied as a contextual synonym; construct realization is not implemented in the token gloss.",
+        "See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals."
+      ],
+      "decision": null
     },
     {
-      "id": "bathos",
-      "rendering": "depth",
+      "id": "ruach",
+      "rendering": "ruach",
+      "mode": "transliteration",
       "status": "candidate",
+      "forms": {
+        "plural": "ruachot"
+      },
       "lemmas": [
-        { "lang": "grk", "strongs": "G899", "translit": null, "lemma": "bathos" }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "רוח",
+          "strongs": "H7307",
+          "translit": "ruach",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.2",
+              "token": "c/7307"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.8.1",
+              "token": "7307"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.14.21",
+              "token": "b/7307"
+            },
+            {
+              "source": "oshb",
+              "ref": "Ezek.37.9",
+              "token": "7307"
+            },
+            {
+              "source": "oshb",
+              "ref": "Ps.51.12",
+              "token": "c/7307"
+            }
+          ]
+        }
       ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": ["DICT.txt wrote 'depth -> bathos' (reversed vs. siblings); normalized to lemma -> rendering. Dimensions group."],
-      "decided": null
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.",
+        "decision": null
+      },
+      "rationale": "Propose ruach, plural ruachot, without wind/breath/spirit switching. Gen.8.1 and Exod.14.21 concern moving air; native Ps.51.12 an inward renewed ruach. Ezek.37.9 repeats H7307 four times, including four ruachot and an addressed singular; YLT switches winds/Spirit within the verse. Spirit overpersonalizes the east wind; wind underdescribes the inward and life-giving settings.",
+      "notes": [
+        "Gen.1.2 has construct Ncbsc and a feminine singular participle. Divine spirit versus wind from God remains a syntactic/exegetical question, not permission to switch the rendering.",
+        "Keep H5397 neshamah in Gen.2.7 and H5315 nephesh distinct. Separate Aramaic H7308 is outside this Hebrew numeric count.",
+        "Ruachot is a proposed loanword plural supported by the plural surface in Ezek.37.9, not an approved transliteration convention.",
+        "See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals."
+      ],
+      "decision": null
     },
     {
-      "id": "hypsos",
-      "rendering": "height",
+      "id": "tohu",
+      "rendering": "tohu",
+      "mode": "transliteration",
       "status": "candidate",
+      "forms": {},
       "lemmas": [
-        { "lang": "grk", "strongs": "G5311", "translit": null, "lemma": "hypsos" }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "תהו",
+          "strongs": "H8414",
+          "translit": "tohu",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.2",
+              "token": "8414"
+            },
+            {
+              "source": "oshb",
+              "ref": "Jer.4.23",
+              "token": "8414"
+            },
+            {
+              "source": "oshb",
+              "ref": "Isa.34.11",
+              "token": "8414"
+            },
+            {
+              "source": "oshb",
+              "ref": "Isa.40.17",
+              "token": "c/8414"
+            },
+            {
+              "source": "oshb",
+              "ref": "1Sam.12.21",
+              "token": "d/8414"
+            },
+            {
+              "source": "oshb",
+              "ref": "Isa.49.4",
+              "token": "l/8414"
+            }
+          ]
+        }
       ],
-      "senses": [],
-      "rationale": null,
-      "refs": [],
-      "notes": ["Dimensions group."],
-      "decided": null
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.",
+        "decision": null
+      },
+      "rationale": "Propose tohu to preserve the Genesis/Jeremiah echo without restricting it to shapeless matter. Gen.1.2 and Jer.4.23 pair it with bohu; Isa.34.11 distributes the pair across line and stones. Isa.40.17 values nations, 1Sam.12.21 describes what neither profits nor delivers, and Isa.49.4 concerns expended strength. Formlessness is too geometrical; wasteness offers desolation/futility overlap but is awkward and may imply prior destruction in Genesis.",
+      "notes": [
+        "Isa.45.18 contrasts tohu with inhabiting; this does not supply a complete definition or a chronology of creation.",
+        "Keep H922 distinct, as well as H1892 hevel and H7385 riq (both alongside tohu in Isa.49.4), and H657 in Isa.40.17. One emptiness/vanity bucket erases co-occurrence.",
+        "No root-derived argument or contextual forms. A loanword still needs explanation and human adjudication.",
+        "See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals."
+      ],
+      "decision": null
     },
     {
-      "id": "g5281",
-      "rendering": null,
+      "id": "bohu",
+      "rendering": "bohu",
+      "mode": "transliteration",
       "status": "candidate",
+      "forms": {},
       "lemmas": [
-        { "lang": "grk", "strongs": "G5281", "translit": null, "lemma": null }
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "בהו",
+          "strongs": "H922",
+          "translit": "bohu",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.2",
+              "token": "c/922"
+            },
+            {
+              "source": "oshb",
+              "ref": "Isa.34.11",
+              "token": "922"
+            },
+            {
+              "source": "oshb",
+              "ref": "Jer.4.23",
+              "token": "c/922"
+            }
+          ]
+        }
       ],
+<<<<<<< HEAD
       "senses": [],
       "rationale": null,
       "refs": [],
@@ -867,6 +986,21 @@
         "YLT 'first' in 39 H259 verses and 14 εἷς verses — those move to 'one'."
       ],
       "decided": null
+=======
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.",
+        "decision": null
+      },
+      "rationale": "Propose bohu, distinct from tohu. All three indexed occurrences are inspected: Gen.1.2 and Jer.4.23 give the adjacent pair; Isa.34.11 has line of tohu and stones of bohu. Void/emptiness suggests absence or desolation, but this tiny always-associated distribution does not establish a sharp independent semantic boundary. The loanword retains a distinction without asserting formless/empty as two technical stages.",
+      "notes": [
+        "Not a sense split or a duplicate rendering of tohu. Darkness, deep, and waters in the passage caution against a claim of exhaustive physical emptiness.",
+        "Void/emptiness are research comparators, not alternate renderings; investigate H7385 riq and other absence vocabulary before allocation.",
+        "All evidence is Hebrew with labeled YLT reference; no checked Greek correspondence.",
+        "See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals."
+      ],
+      "decision": null
+>>>>>>> 6d4949b (planning)
     }
   ]
 }

@@ -16,10 +16,10 @@ let verseCount = 0
 let remapped = 0
 let dropped = 0
 
-// bible.csv follows KJV versification; WLC differs in ~2k verses (VerseMap.xml).
+// Research index uses KJV/YLT coordinates; evidence validation uses native WLC.
 const verseMap = parseVerseMap(fs.readFileSync(path.join(OSHB_DIR, 'VerseMap.xml'), 'utf8'))
 
-for (const file of fs.readdirSync(OSHB_DIR).filter(f => f.endsWith('.xml'))) {
+for (const file of fs.readdirSync(OSHB_DIR).filter(f => f.endsWith('.xml')).sort()) {
   const base = file.replace(/\.xml$/, '')
   if (base === 'VerseMap') continue
   const book = oshbBookToCharis(base)
@@ -43,7 +43,7 @@ for (const file of fs.readdirSync(OSHB_DIR).filter(f => f.endsWith('.xml'))) {
   }
 }
 
-for (const file of fs.readdirSync(GNT_DIR).filter(f => /^\d+-.*\.txt$/.test(f))) {
+for (const file of fs.readdirSync(GNT_DIR).filter(f => /^\d+-.*\.txt$/.test(f)).sort()) {
   const book = morphGntFileToCharis(Number(file.slice(0, 2)))
   for (const v of parseMorphGnt(fs.readFileSync(path.join(GNT_DIR, file), 'utf8'), book)) {
     table[formatCoord(v.coord)] = v.words.map(w => w.lemma)

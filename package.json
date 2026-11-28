@@ -1,72 +1,49 @@
 {
-  "homepage": "https://theonize.github.io/charis",
+
   "name": "charis",
   "version": "0.1.0",
   "private": true,
-  "description": "Charis: a lexically-equivalent, canonically-consistent Bible version. App in src/, translation tooling in tool/ + scripts/ per docs/TOOLING.md.",
+  "engines": { "node": "^22.12.0 || ^24.0.0 || >=26.0.0" },
+  "description": "Charis: human-gated Hebrew–Greek glossary and source-text research.",
   "license": "CC-BY-SA-4.0",
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
-    "verify": "vitest run --silent && tsc --noEmit && tsx scripts/check-all.ts",
+    "verify": "vitest run --silent && npm run research:test && tsc --noEmit && npm run check-all",
+    "glossary": "tsx scripts/glossary.ts",
+    "glossary:check": "tsx scripts/glossary.ts --check",
+    "stats": "tsx scripts/glossary.ts --stats",
     "dict-lint": "tsx scripts/dict-lint.ts",
     "glean": "tsx scripts/glean.ts",
     "concord": "tsx scripts/concord.ts",
+<<<<<<< HEAD
     "check-structure": "tsx scripts/check-structure.ts",
     "check-collisions": "tsx scripts/check-collisions.ts",
     "check-mapping": "tsx scripts/check-mapping.ts",
     "check-alignment": "tsx scripts/check-alignment.ts",
     "check-assign": "tsx scripts/check-assign.ts",
+=======
+
+>>>>>>> 6d4949b (planning)
     "translit": "tsx scripts/translit.ts",
-    "impute": "tsx scripts/impute.ts",
-    "check-all": "tsx scripts/check-all.ts",
-    "stats": "tsx scripts/stats.ts",
+    "research:genesis": "python3 scripts/passage_research.py",
+    "research:check": "python3 scripts/passage_research.py --check",
+    "research:test": "python3 -m unittest discover -s scripts -p test_passage_research.py",
+    "check-all": "npm run dict-lint && npm run glossary -- --check && npm run research:check",
     "fetch-sources": "tsx scripts/fetch-sources.ts",
     "build-lemmas": "tsx scripts/build-lemmas.ts",
-    "build-app-data": "tsx scripts/build-app-data.ts",
-    "rebuild": "npm run build-lemmas && npm run build-app-data",
-    "app:start": "react-scripts start",
-    "app:build": "react-scripts build",
-    "app:test": "react-scripts test",
-    "app:eject": "react-scripts eject",
-    "predeploy": "npm run app:build",
-    "deploy": "gh-pages -d build"
+    "rebuild": "npm run build-lemmas && npm run glossary && npm run research:genesis"
   },
   "dependencies": {
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
+
     "ajv": "^8.17.0",
-    "ajv-formats": "^3.0.0",
-    "gh-pages": "^6.2.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-scripts": "5.0.1",
-    "web-vitals": "^2.1.4"
+    "ajv-formats": "^3.0.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
     "tsx": "^4.19.0",
     "typescript": "^5.6.0",
-    "vitest": "^3.0.0"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "vitest": "^5.0.5"
   }
 }

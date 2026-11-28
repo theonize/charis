@@ -1,5 +1,4 @@
-import { loadDict, lintDict } from '../tool/dict.js'
-import { DICT_PATH, report } from './lib.js'
-
-const { errors, warnings } = lintDict(loadDict(process.argv[2] ?? DICT_PATH))
-process.exit(report('dict-lint', errors, warnings) ? 0 : 1)
+// Preserve the historical positional dictionary path; share the full validation gate.
+const args = process.argv.slice(2)
+process.argv.splice(2, process.argv.length - 2, '--lint', ...(args.length === 1 && !args[0]!.startsWith('--') ? ['--dict', args[0]!] : args))
+import('./glossary.js')

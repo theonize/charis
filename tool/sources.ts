@@ -60,8 +60,8 @@ function osisToCharisId(osis: string): string {
 
 /**
  * Parse OSHB VerseMap.xml: WLC↔KJV versification differences.
- * Returns WLC coord id (Charis codes) → KJV coord id. bible.csv follows KJV
- * versification, so lemma ingestion remaps WLC coords through this table.
+ * Returns WLC coord id (project codes) → KJV coord id for reference research.
+ * Native-source glossary attestations do not use this remapping.
  */
 export function parseVerseMap(xml: string): Map<string, VerseMapEntry> {
   const map = new Map<string, VerseMapEntry>()

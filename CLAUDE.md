@@ -1,10 +1,10 @@
 # Charis — agent instructions
 
-Lexically-equivalent Bible translation. **Read `docs/README.md` first**;
-precedence: PREMISES > INVARIANTS > PROCESSES > TOOLING > this file.
+Read `docs/README.md` first. Precedence: PREMISES > INVARIANTS > PROCESSES > TOOLING > this file.
 
 ## Hard rules
 
+<<<<<<< HEAD
 - Rendering decisions (which English word for a lemma) are HUMAN-gated.
   Propose in dict.json as `candidate`; never promote to `decided` yourself.
 - The writing pass is dict-driven and near-deterministic: judgment goes into
@@ -24,9 +24,20 @@ precedence: PREMISES > INVARIANTS > PROCESSES > TOOLING > this file.
 - Derived data (`data/lemmas.json`, `embeddings.db`) is gitignored and
   rebuilt by script; vendored sources (`data/sources/`) are committed and only
   changed via `npm run fetch-sources` SHA bumps.
+=======
+- Current phase: glossary and source research. The previous translated corpus and viewer are retired; do not recreate them as a shortcut.
+- One source lemma has one rendering or transliterated loanword, with grammatical forms. No sense splits, contextual synonyms, or hidden alternate renderings.
+- Rendering choices, transliteration conventions, and singular Hebrew–Greek correspondences are HUMAN-gated. Propose in `dict.json` as `candidate`; never promote yourself. Reset approval is not vocabulary approval.
+- `dict.json` is the sole glossary authority; generate the readable review rather than editing it independently.
+- Ground source identities and attestations in retained source data. Do not invent LXX support or confuse an inflected token with a lemma.
+- Preserve source data, provenance, licenses, reference texts, and verse-coordinate metadata. Vendored `data/sources/` changes only through explicit pinned-source updates, not manual edits.
+- Run `npm run verify` before declaring changes complete. Do not commit or push unless asked. For requested lexical commits, keep one entry/correspondence per commit and explain the change and rationale.
+- Read `docs/TOOLING.md` for current commands. Do not resurrect obsolete imputation, app, or deployment commands from history.
+>>>>>>> 6d4949b (planning)
 
-## Tooling map
+## Research boundaries
 
+<<<<<<< HEAD
 | Task | Command |
 |---|---|
 | find occurrences | `npm run glean -- <term> [--prefix]` / `npm run concord -- <word>` |
@@ -37,6 +48,8 @@ precedence: PREMISES > INVARIANTS > PROCESSES > TOOLING > this file.
 | transliterate | `npm run translit -- <heb|grk> <word>` |
 | rebuild derived data | `npm run rebuild` / `npm run build-lemmas` |
 | progress | `npm run stats` |
+=======
+Reference English is not approved Charis vocabulary. Mechanical transliteration output is not automatically the approved loanword spelling. Validation can check schema, uniqueness, provenance links, and generated consistency; humans adjudicate semantic fit and grammatical forms.
+>>>>>>> 6d4949b (planning)
 
-Corpus quirks: NT epistle IDs embed the ordinal (`THES/1/1:1`); ~35 verses
-lack lemma coverage (SBLGNT omissions etc.) — check-mapping reports them.
+NT epistle coordinates can embed the ordinal, e.g. `THES/1/1:1`. Source/reference versifications and omissions differ; inspect mapping warnings rather than fabricating coverage.

@@ -1,7 +1,8 @@
 # Premises
 
-The axioms of the Charis translation. Everything else in `docs/` derives from these. If a proposed change conflicts with a premise, the change loses — or the premise is amended here, explicitly, in version control.
+Charis is a scholarly, lexically consistent Bible translation. The active project is currently its glossary and research foundation, not a published translated corpus.
 
+<<<<<<< HEAD
 ## P1 — Lexical equivalence (reversible)
 
 Every English term in the text traces to exactly **one** source term, everywhere it occurs, modulo grammatical conjugation: from any English word, its original is recoverable. English → source is a function; this is the invariant that does not bend.
@@ -14,39 +15,42 @@ A *source term* is a Hebrew/Aramaic lemma together with the Greek lemma(s) that 
 - **Supplied words are marked.** English with no source lexeme (supplied copulas, articles, case prepositions) is outside P1 and must be marked `[like this]` — the machine analogue of italics — so that every unmarked word is reversible.
 
 (Amended 2026-11-06: previously "one lemma ↔ one English lemma" with a sense-split exception. The revision keeps reversibility absolute and makes multiplicity on the source side explicit and bounded.)
+=======
+## P1 — One lemma, one rendering
 
-## P2 — Canonical consistency
+Each original-language lemma has one stable English rendering or transliterated loanword wherever it occurs. Grammatical inflection is permitted; contextual synonyms, paraphrastic substitutions, and sense splits are not. Study a word's full range of usage to choose its rendering, not to create exceptions. If English cannot carry the range, consider transliteration.
+>>>>>>> 6d4949b (planning)
 
-The canon is treated as a single, self-referential corpus. A rendering decision made in Genesis binds Revelation. Intra-canon allusion, quotation (esp. NT quoting LXX/Hebrew), and shared technical vocabulary must survive translation — if the original texts echo each other, the English must echo too.
+## P2 — Singular cross-language correspondence
+
+An adopted Hebrew–Greek correspondence is singular: a lemma does not acquire different counterparts by context. Corresponding lemmas share their rendering. Distinct terms must remain distinguishable; a broad semantic category is not a license to merge them. Unresolved correspondences remain unresolved rather than being forced.
+
+The LXX can supply evidence, not automatic equivalence. Keep observed translation pairings separate from the project's proposed or approved correspondence. Do not claim LXX support without a checked source and passage.
 
 ## P3 — Precision over familiarity
 
-When English offers a precise, rare word and a fuzzy, common word, take the precise one. "Fifty-cent words" are acceptable costs for exact meaning: *propitiation*, *paraclete*, *immutable*, *emanation*. The reader has a dictionary; the text should not lie to avoid sending them to it.
+Scholarly and academic vocabulary is welcome. Choose the precise word rather than a familiar approximation. Readability cannot justify erasing lexical distinctions.
 
-## P4 — Transliteration over lossy translation
+## P4 — Transliteration is legitimate
 
-Original words that are loanable are transliterated, not translated (Yahweh, shalom, aparxy). Hebrew via revised ASCII-friendly Michigan/Claremont; Greek via the project mapping in README. Rationale: spelling and word composition carry meaning; a derived English word is computable from the transliteral, not vice-versa.
+Names and useful technical vocabulary may be loanwords. Record the source spelling, transliteration, grammatical forms, and rationale in the glossary. Existing mechanical transliteration tables are research tools, not blanket approval of every resulting reader-facing spelling. A reader-facing convention or exception needs explicit human approval.
 
-## P5 — Source-text fidelity of form
+## P5 — Human lexical authority
 
-Preserve original word order, via conjugation and punctuation, as far as English tolerates. Structure is signal.
+Rendering choices, loanword spellings, and cross-language correspondences are human-gated. Assistants propose candidates; they do not approve them. Approval of the reset is not approval of its starter vocabulary or of old dictionary choices.
 
-## P6 — Info-tech framing is legitimate
+## P6 — Source-grounded research
 
-The corpus is treated as a system: words are identifiers, usage is cross-referenced, meaning is resolved by scope and reference, not tradition. Concepts from information theory, systems, and philosophy (state, covenant-as-protocol, name-as-identifier, type/antitype) are valid analytic and lexical tools when they sharpen rather than distort.
+Source texts and attested occurrences are evidence. English reference translations are aids, not lexical authorities. Preserve grammatical and lexical distinctions and canonical echoes; do not infer a universal equivalence from one convenient verse. No free-hand translated corpus is produced in this phase.
 
-## P7 — Process is the product
+## P7 — One canonical glossary
 
-Version control gives dependability and visibility. Every rendering decision is a commit with rationale; the diff history *is* the translation's apparatus. No decision lives only in someone's head.
+`dict.json` is the machine-readable authority. The readable glossary is generated from it. Definitions and research notes may explain usage but may not introduce alternate renderings. Derived artifacts must have reproducible generators.
 
-## P8 — Base text
+## P8 — History rather than active baggage
 
-Initial basis is Young's Literal Translation (public domain, already word-order-faithful), corrected against the original-language texts. YLT is scaffolding, not authority.
+Retired translation drafts, viewer code, and obsolete decisions belong in git history, not competing active datasets. Record rationale for new lexical decisions. Do not inherit old approval statuses during the reset.
 
-## P9 — Machine-first structure
+## P9 — Open and attributable
 
-Output formats are simple and parsable (CSV/JSON, one verse per record). Tradition baggage (verse-formatting conventions, red letters, section headings) is excluded from canonical data; presentation layers may add it.
-
-## P10 — Open source
-
-CC BY-SA 4.0. All data, mappings, and tooling public.
+Project-authored material is CC BY-SA 4.0. Retained sources keep their own licenses and provenance. Do not imply that the project license replaces upstream terms.
