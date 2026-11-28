@@ -907,6 +907,45 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G2073; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## gaal
+
+- Rendering: **redeem** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Proposed "redeem" as the verb for buying back or reclaiming a person or property. The repository's OSHB data has 105 H1350 tokens: 104 tagged 1350 a \(bare, or with c/, d/, l/ and m/ prefixes\) and 1 tagged 1350 b. MorphGNT lists the Greek lemma as λυτρόομαι \(not λυτρόω\) with 3 tokens: Luke 24:21, Titus 2:14 and 1 Pet 1:18. No existing entry owns redeem or its inflections. The word ransom appears only in an open note on the atone/kopher entry, so it stays free for a possible separate kopher or λύτρον entry. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed research pairing of H1350 with λυτρόομαι; both are attested independently in the vendored corpora, but those independent attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: λυτρόομαι
+
+Transliteration: lytroomai; Strong’s: not supplied by source.
+
+Source lemma spelling: λυτρόομαι (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: LUKE.24.21 — lemma token: λυτρόομαι
+
+### heb: גאל
+
+Transliteration: gaal; Strong’s: H1350.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1350 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.15.13 — lemma token: 1350 a
+
+Grammatical forms:
+
+- past: redeemed
+- pastParticiple: redeemed
+- presentParticiple: redeeming
+- thirdPerson: redeems
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- OSHB splits the identity into 1350 a and 1350 b; check whether the single 1350 b token is a homonym that belongs elsewhere.
+- Open: the participle גֹּאֵל \(kinsman-redeemer, avenger of blood\) may need its own noun entry \(redeemer?\) rather than the presentParticiple form.
+- Open: related Greek words ἀπολύτρωσις, λυτρωτής, λύτρον and ἀντίλυτρον, and the Hebrew neighbor פדה H6299, need their own entries; keep them distinct from this one.
+- Hebrew headword and transliteration labels are manual research aids, not authenticated source headwords.
+
 ## hayah
 
 - Rendering: **be** (translation; decided)

@@ -3446,6 +3446,62 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "gaal",
+      "rendering": "redeem",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "redeemed",
+        "pastParticiple": "redeemed",
+        "presentParticiple": "redeeming",
+        "thirdPerson": "redeems"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "גאל",
+          "strongs": "H1350",
+          "translit": "gaal",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.15.13",
+              "token": "1350 a"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "λυτρόομαι",
+          "strongs": null,
+          "translit": "lytroomai",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "LUKE.24.21",
+              "token": "λυτρόομαι"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of H1350 with λυτρόομαι; both are attested independently in the vendored corpora, but those independent attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.",
+        "decision": null
+      },
+      "rationale": "Proposed \"redeem\" as the verb for buying back or reclaiming a person or property. The repository's OSHB data has 105 H1350 tokens: 104 tagged 1350 a (bare, or with c/, d/, l/ and m/ prefixes) and 1 tagged 1350 b. MorphGNT lists the Greek lemma as λυτρόομαι (not λυτρόω) with 3 tokens: Luke 24:21, Titus 2:14 and 1 Pet 1:18. No existing entry owns redeem or its inflections. The word ransom appears only in an open note on the atone/kopher entry, so it stays free for a possible separate kopher or λύτρον entry. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "OSHB splits the identity into 1350 a and 1350 b; check whether the single 1350 b token is a homonym that belongs elsewhere.",
+        "Open: the participle גֹּאֵל (kinsman-redeemer, avenger of blood) may need its own noun entry (redeemer?) rather than the presentParticiple form.",
+        "Open: related Greek words ἀπολύτρωσις, λυτρωτής, λύτρον and ἀντίλυτρον, and the Hebrew neighbor פדה H6299, need their own entries; keep them distinct from this one.",
+        "Hebrew headword and transliteration labels are manual research aids, not authenticated source headwords."
+      ],
+      "decision": null
     }
   ]
 }
