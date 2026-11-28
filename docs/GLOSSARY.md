@@ -295,8 +295,8 @@ Research notes:
 
 ## berit
 
-- Rendering: **covenant** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **covenant** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "covenant" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The binding arrangement God makes with Noah, Abraham, Israel and David, which the NT takes up as the old and new covenant. Covenant is the established English term and fits both lemmas. No current entry owns covenant: chesed is described as covenant loyalty but has not been researched and owns no rendering. Using testament for διαθήκη would split the Hebrew–Greek pair, so it is left out. Source distribution by the repository parsers \(OSHB; H1285: 284 tokens including prefixed forms; διαθήκη: 33 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed berit–διαθήκη pairing as a research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for the pairing is unverified.
 - Correspondence decision: None (human review required)
