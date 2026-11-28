@@ -2822,6 +2822,63 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "kaphar",
+      "rendering": "atone",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "thirdPerson": "atones",
+        "past": "atoned",
+        "pastParticiple": "atoned",
+        "presentParticiple": "atoning"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "כפר",
+          "strongs": "H3722",
+          "translit": "kaphar",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Lev.16.30",
+              "token": "3722 a"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἱλάσκομαι",
+          "strongs": null,
+          "translit": "hilaskomai",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "LUKE.18.13",
+              "token": "ἱλάσκομαι"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed kaphar–ἱλάσκομαι pairing as a fresh research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing (including the ἐξιλάσκομαι compound commonly cited for kaphar) is unverified.",
+        "decision": null
+      },
+      "rationale": "The cultic act of making atonement (Lev.16.30, the Day of Atonement) and, in the NT, God being propitious toward sinners (Luke.18.13; Heb.2.17). Atone is a single English verb that covers both without importing the contested propitiate/expiate choice; no existing entry owns atone or its inflections. Source distribution by the repository parsers (OSHB; H3722: 103 tokens, of which 102 tagged 3722 a and 1 tagged 3722 b; ἱλάσκομαι: 2 tokens, LUKE.18.13 and HEB.2.17). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "OSHB 3722 b (Gen.6.14, to coat with pitch) is a homonym distinct from 3722 a; the numeric identity H3722 aggregates both, and the rendering applies to 3722 a only. Whether the homonym needs its own entry is open.",
+        "Open: the nouns atonement (kippurim H3725), mercy seat (kapporet H3727, ἱλαστήριον) and propitiation (ἱλασμός) are related but separate lemmas; none is owned here and atonement is not listed as a form of atone.",
+        "Open: whether ransom (kopher H3724) should be distinguished from atone.",
+        "Forms are English verb inflections supplied for human review.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }
