@@ -1191,8 +1191,8 @@ Research notes:
 
 ## maor
 
-- Rendering: **luminary** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **luminary** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "luminary" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: A light-bearer \(Gen.1.14\), distinct from or \(H216, proposed as light\). Source distribution by the repository parsers \(OSHB; H3974: 19 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. φωστήρ is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
