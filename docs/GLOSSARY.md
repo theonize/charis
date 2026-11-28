@@ -71,6 +71,33 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3004; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## avon
+
+- Rendering: **crooked** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded "Avon \~ Crooked" with no rationale. The proposal points at the root idea of bending or twisting rather than the conventional iniquity. Source distribution by the repository parsers \(OSHB; H5771: 232 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: עון
+
+Transliteration: avon; Strong’s: H5771.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5771 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.4.13 — lemma token: 5771
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`avon\`\) as a candidate.
+- The earlier dictionary had no Strong's number \(it guessed H5771, unverified\). H5771 is assigned at import and attested in OSHB; confirm that it is the intended lemma.
+- Crooked is an adjective proposed for a noun; the part of speech needs review.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## badal
 
 - Rendering: **separate** (translation; candidate)
