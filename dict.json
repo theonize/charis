@@ -2983,6 +2983,57 @@
         "Transliteration labels are manual research aids, not ratified project spellings. The Hebrew headword is a manual label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers."
       ],
       "decision": null
+    },
+    {
+      "id": "shalom",
+      "rendering": "peace",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שלום",
+          "strongs": "H7965",
+          "translit": "shalom",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Num.6.26",
+              "token": "7965"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "εἰρήνη",
+          "strongs": null,
+          "translit": "eirene",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.10.13",
+              "token": "εἰρήνη"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed shalom–eirene research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.",
+        "decision": null
+      },
+      "rationale": "Provisional peace proposal for human review. OSHB H7965 occurs in 237 tokens (137 bare 7965 plus prefixed forms such as b/7965, l/7965, i/7965), e.g. the Aaronic blessing at Num.6.26; MorphGNT lemma εἰρήνη occurs in 91 tokens, e.g. MATT.10.13. No existing entry owns peace or any related English term. Neither occurrence approves this rendering.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: shalom also covers welfare/wholeness/well-being (e.g. greetings, asking after someone's shalom); a single rendering peace must be tested against those uses before any alternate is considered.",
+        "No plural form proposed; English plural of peace is not expected in the corpus.",
+        "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified spellings. MorphGNT does not supply Strong's numbers.",
+        "Review neighbouring roots (H7999 shalem verb, H8002 shelem peace offering) so they are not silently rendered peace."
+      ],
+      "decision": null
     }
   ]
 }

@@ -1695,6 +1695,42 @@ Research notes:
 - rea \(H7453\) is the commoner word rendered neighbor in reference English and would need a different term.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## shalom
+
+- Rendering: **peace** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Provisional peace proposal for human review. OSHB H7965 occurs in 237 tokens \(137 bare 7965 plus prefixed forms such as b/7965, l/7965, i/7965\), e.g. the Aaronic blessing at Num.6.26; MorphGNT lemma εἰρήνη occurs in 91 tokens, e.g. MATT.10.13. No existing entry owns peace or any related English term. Neither occurrence approves this rendering.
+- Correspondence: **candidate** — Proposed shalom–eirene research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence decision: None (human review required)
+
+### grk: εἰρήνη
+
+Transliteration: eirene; Strong’s: not supplied by source.
+
+Source lemma spelling: εἰρήνη (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.10.13 — lemma token: εἰρήνη
+
+### heb: שלום
+
+Transliteration: shalom; Strong’s: H7965.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7965 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Num.6.26 — lemma token: 7965
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: shalom also covers welfare/wholeness/well-being \(e.g. greetings, asking after someone's shalom\); a single rendering peace must be tested against those uses before any alternate is considered.
+- No plural form proposed; English plural of peace is not expected in the corpus.
+- Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified spellings. MorphGNT does not supply Strong's numbers.
+- Review neighbouring roots \(H7999 shalem verb, H8002 shelem peace offering\) so they are not silently rendered peace.
+
 ## shamayim
 
 - Rendering: **heavens** (translation; candidate)
