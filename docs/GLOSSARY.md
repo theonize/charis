@@ -106,6 +106,41 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`bohu\`\), which proposed the same loanword beside tohu; Jer.4.23 echoes Gen.1.2 and the loanword keeps the echo.
 - The earlier research found no NT lemma to pair: the LXX rendering it names \(ἀκατασκεύαστος, unverified\) is absent from the NT.
 
+## choshek
+
+- Rendering: **darkness** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Absence of light; the antonym of or \(H216\) in Gen.1.2–5. Source distribution by the repository parsers \(OSHB and MorphGNT; H2822: 80 tokens; σκότος: 30 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed choshek–σκότος pairing carried from the earlier research as a candidate. 2Cor.4.6 \(light shining out of darkness\) echoes Gen.1.3. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: σκότος
+
+Transliteration: skotos; Strong’s: not supplied by source.
+
+Source lemma spelling: σκότος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.6.23 — lemma token: σκότος
+
+### heb: חשך
+
+Transliteration: choshek; Strong’s: H2822.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2822 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.2 — lemma token: c/2822
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`choshek\`\) as a candidate.
+- σκοτία \(John 1:5\) and araphel \(H6205\) are separate lemmas and would each need a term of their own.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G4655; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## elohim
 
 - Rendering: **elohim** (transliteration; candidate)
