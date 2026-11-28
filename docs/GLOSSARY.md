@@ -728,3 +728,29 @@ Research notes:
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`tohu\`\), which proposed the same loanword: no single English word covers formlessness, emptiness, vanity and waste without collision \(vanity is the claim of hevel, H1892\).
 - The earlier research rejected ἀόρατος as a counterpart: in the NT it means invisible \(Col.1.15\). An LXX rendering is not lexical equivalence, and the LXX reading itself is unverified.
+
+## tov
+
+- Rendering: **good** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The Gen.1.4 refrain: that it is good. Source distribution by the repository parsers \(OSHB; H2896: 565 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Open human decision recorded in the earlier research: καλός and ἀγαθός are both major equivalents and the NT uses both; only one can share good, and the other needs a distinct term. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
+- Correspondence decision: None (human review required)
+
+### heb: טוב
+
+Transliteration: tov; Strong’s: H2896.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2896 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.4 — lemma token: 2896 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`tov\`\) as a candidate.
+- OSHB tags Gen.1.4 as 2896 a; the numeric identity aggregates the variants.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
