@@ -1119,6 +1119,41 @@ Research notes:
 - Forms are English verb inflections supplied for human review.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## kavod
+
+- Rendering: **glory** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Provisional glory proposal for human review. OSHB records numeric identity 3519 on 200 tokens \(136 bare, the rest with prefixes such as c/, b/, d/, l/, m/, k/\); Exod.33.18 \(Moses: show me your glory\) is a bare 3519 token. MorphGNT records the lemma δόξα on 165 tokens, including JOHN.1.14. glory is the one English term proposed and is not owned by any existing entry; it is kept distinct from holy \(qadosh/hagios\) and from any future honor or weight renderings. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed kavod–doxa research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence decision: None (human review required)
+
+### grk: δόξα
+
+Transliteration: doxa; Strong’s: not supplied by source.
+
+Source lemma spelling: δόξα (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: JOHN.1.14 — lemma token: δόξα
+
+### heb: כבוד
+
+Transliteration: kavod; Strong’s: H3519.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3519 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.33.18 — lemma token: 3519
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- No forms proposed: glory is used here as an uninflected mass noun; plural glories and verb glorify \(H3513 / δοξάζω\) are open questions belonging to separate entries, not this one.
+- Open question: H3519 also covers honor, wealth and abundance senses \(e.g. Gen.31.1\); reviewers should decide whether one rendering suits the full distribution.
+- Transliteration labels are manual research aids, not ratified project spellings. The Hebrew headword is a manual label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers.
+
 ## layil
 
 - Rendering: **night** (translation; candidate)
