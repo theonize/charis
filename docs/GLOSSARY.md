@@ -293,6 +293,43 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3342; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## berit
+
+- Rendering: **covenant** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The binding arrangement God makes with Noah, Abraham, Israel and David, which the NT takes up as the old and new covenant. Covenant is the established English term and fits both lemmas. No current entry owns covenant: chesed is described as covenant loyalty but has not been researched and owns no rendering. Using testament for διαθήκη would split the Hebrew–Greek pair, so it is left out. Source distribution by the repository parsers \(OSHB; H1285: 284 tokens including prefixed forms; διαθήκη: 33 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed berit–διαθήκη pairing as a research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for the pairing is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: διαθήκη
+
+Transliteration: diathēkē; Strong’s: not supplied by source.
+
+Source lemma spelling: διαθήκη (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.26.28 — lemma token: διαθήκη
+
+### heb: ברית
+
+Transliteration: berit; Strong’s: H1285.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1285 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.6.18 — lemma token: 1285
+
+Grammatical forms:
+
+- plural: covenants
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: Heb.9.16-17 and Gal.3.15 use διαθήκη in the sense of a will or testament. Record the strain rather than adding testament as a hidden synonym; any alternate would need a separate PR2 case and a human decision.
+- Open question: whether the idiom karat berit \(cut a covenant\) is handled in grammar or in a separate entry for karat.
+- The plural covenants is English inflection; Rom.9.4 has the plural διαθῆκαι.
+- OSHB records the lemma as 1285 at Gen.6.18; prefixed forms \(b/, c/, d/, k/, l/, m/\) carry the same numeric identity.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## bohu
 
 - Rendering: **bohu** (transliteration; candidate)
