@@ -1959,8 +1959,8 @@ Research notes:
 
 ## torah
 
-- Rendering: **law** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **law** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "law" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The divine instruction given to Israel, the Torah as corpus, and in Paul the principle of law contrasted with grace. Law is the established English term for νόμος throughout the NT argument \(Rom, Gal\) and keeps the Paul-and-Moses vocabulary on one word; instruction captures Hebrew nuance but would split NT usage, and a torah loanword would be opaque in Pauline contexts about law in general \(Rom.7.23\). No existing entry owns law, laws, torah, or instruction. Source distribution by direct scan of the vendored sources \(OSHB H8451: 222 tokens including prefixed forms such as d/8451, b/8451, c/8451; MorphGNT νόμος: 193 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed torah–νόμος pairing as a research candidate. The independent Hebrew \(OSHB\) and NT Greek \(MorphGNT\) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
 - Correspondence decision: None (human review required)

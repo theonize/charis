@@ -3340,7 +3340,7 @@
       "id": "torah",
       "rendering": "law",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "laws"
       },
@@ -3388,7 +3388,11 @@
         "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords.",
         "MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"law\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
