@@ -104,12 +104,16 @@ Rendering (candidate): **land** (translation); forms: `{"plural": "lands"}`. Dec
 
 Propose land, plural lands. Gen.1.10 names the dry region erets; Gen.12.1 applies it to departure and destination territories. Land can name the terrestrial domain in the heavens/land pair without requiring the modern planetary sense of Earth. Cosmological breadth is the principal review cost, not a claim that all occurrences mean local parcels.
 
-- Never alternate earth/country/land by context. If land fails the distribution, reconsider the one choice, including an erets loanword.
 - Contrast H127 adamah in Gen.2.7 and Deut.26.2, H3004 yabbashah in Gen.1.10, and H8398 tebel before final allocation.
 - Lands is proposed grammatical inflection, not a territorial sense split; possessive realization remains a syntax task.
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
+- The reset note here said never to alternate earth, country and land by context. Under P1 no unrecorded contextual synonym is permitted, but an enumerated, separately approved alternate is; earth is recorded as such a candidate and country is not proposed.
+- Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `erets`): the γῆ pairing and the earth alternate, as candidates. adamah (H127) is proposed as ground so that land and earth both stay with erets.
+- The earlier dictionary recorded Strong's G1093; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
-Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+Alternate (candidate): **earth**; forms: `{}`. Decision: `null`. The world as a whole (Gen.1.1), where the earlier dictionary made earth the primary term and land the alternate; the current proposal reverses that. Collapse test pending: land alone reads the heavens and the land in Gen.1.1; earth alone reads the earth of Egypt. The choice is interpretive in the flood narrative (Gen.6–8) and at Gen.41.57, where an alternate imports a reading that a single term would not.
+
+Greek correspondence: candidate. Proposed erets–γῆ pairing carried from the earlier research as a candidate. Both name the terrestrial world and a bounded territory. γῆ has 248 MorphGNT tokens. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 
 ### shamayim — H8064
 
