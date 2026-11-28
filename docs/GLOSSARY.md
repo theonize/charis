@@ -384,6 +384,31 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`character\`\) as a candidate.
 - The earlier dictionary recorded Strong's G5481; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## charis
+
+- Rendering: **\(unresolved\)** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Unresolved. The earlier dictionary recorded "?charity?" as an undecided idea. This is the lemma the project is named for. Source distribution by the repository parsers \(MorphGNT; χάρις: 155 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. chen \(H2580\) is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### grk: χάρις
+
+Transliteration: charis; Strong’s: not supplied by source.
+
+Source lemma spelling: χάρις (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: LUKE.1.30 — lemma token: χάρις
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`charis\`\) as a candidate.
+- Charity, grace and a charis loanword are research comparators, not renderings.
+
 ## chashab
 
 - Rendering: **reckon** (translation; candidate)

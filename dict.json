@@ -2429,6 +2429,40 @@
         "A loanword (angelos or angel) and messenger are research comparators, not renderings."
       ],
       "decision": null
+    },
+    {
+      "id": "charis",
+      "rendering": null,
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "χάρις",
+          "strongs": null,
+          "translit": "charis",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "LUKE.1.30",
+              "token": "χάρις"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. chen (H2580) is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "Unresolved. The earlier dictionary recorded \"?charity?\" as an undecided idea. This is the lemma the project is named for. Source distribution by the repository parsers (MorphGNT; χάρις: 155 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `charis`) as a candidate.",
+        "Charity, grace and a charis loanword are research comparators, not renderings."
+      ],
+      "decision": null
     }
   ]
 }
