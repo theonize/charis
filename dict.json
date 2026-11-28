@@ -2666,7 +2666,7 @@
       "id": "diakonos",
       "rendering": "deacon",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "deacons"
       },
@@ -2697,7 +2697,11 @@
         "Diaconate was listed beside deacon; it is a derived noun, not a grammatical form, and is not carried.",
         "The plural deacons is English inflection supplied at import."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"deacon\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "sheol",
