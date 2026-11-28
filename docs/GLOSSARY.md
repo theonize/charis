@@ -1617,8 +1617,8 @@ Research notes:
 
 ## reshith
 
-- Rendering: **reshith** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **reshith** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "reshith" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose reshith, not a beginning/firstfruits/chief switching scheme. Gen.1.1 supplies a temporal opening, Deut.26.2 the first of harvested produce, Num.24.20 a position among nations, and Prov.1.7 the relation of fear to knowledge. Firstness is a possible conceptual gloss but an awkward concrete English noun; beginning alone obscures the selected produce. No etymology serves as semantic proof.
 - Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 - Correspondence decision: None (human review required)
