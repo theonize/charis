@@ -3034,6 +3034,59 @@
         "Review neighbouring roots (H7999 shalem verb, H8002 shelem peace offering) so they are not silently rendered peace."
       ],
       "decision": null
+    },
+    {
+      "id": "nephesh",
+      "rendering": "soul",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "souls"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "נפש",
+          "strongs": "H5315",
+          "translit": "nephesh",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.2.7",
+              "token": "l/5315"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ψυχή",
+          "strongs": null,
+          "translit": "psychē",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.2.20",
+              "token": "ψυχή"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed nephesh–ψυχή research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.",
+        "decision": null
+      },
+      "rationale": "Provisional soul / souls proposal for human review. Soul is proposed as one English word that can stand concordantly for the living self across both lemmas (Gen.2.7 'a living soul'; MATT.2.20 'those seeking the child's soul'). Life would likely collide with vocabulary a future chay (H2416) / ζωή entry may need (no such entry exists yet), and self with reflexive pronouns. Source distribution by OSHB and MorphGNT: H5315 757 tokens (prefixed forms included, e.g. l/5315); ψυχή 102 tokens. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: whether the loanword nephesh (mode transliteration) better avoids Greek-dualist connotations of soul; left for human adjudication rather than proposed as an alternate.",
+        "Open question: contexts where nephesh denotes a corpse (e.g. Num.6.6) or appetite/throat; record them rather than adding hidden renderings.",
+        "Contrast with ruach/πνεῦμα (spirit) and leb/καρδία (heart) entries if present; the line between soul and spirit must stay one-to-one.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT does not supply Strong's numbers."
+      ],
+      "decision": null
     }
   ]
 }
