@@ -1808,7 +1808,7 @@
       "id": "tereo",
       "rendering": "keep",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "kept",
         "pastParticiple": "kept"
@@ -1839,7 +1839,11 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `tereo`) as a candidate.",
         "The earlier dictionary had no Strong's number and a romanized lemma; the Greek spelling τηρέω is supplied at import and checked against MorphGNT."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"keep\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "avon",

@@ -1899,8 +1899,8 @@ Research notes:
 
 ## tereo
 
-- Rendering: **keep** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **keep** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "keep" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded only the scratch line "tyrew: kept", with no rationale. Keep is inferred here as the headword of kept; that inference is part of the candidate and needs review. Source distribution by the repository parsers \(MorphGNT; τηρέω: 71 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. shamar \(H8104\) is the obvious candidate to research and would then share keep. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
