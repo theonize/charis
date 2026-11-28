@@ -36,8 +36,8 @@ Research notes:
 
 ## adamah
 
-- Rendering: **ground** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **ground** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "ground" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Tillable soil, and the namesake of adam \(H120\): in Gen.2.7 adam is formed from the adamah. Ground keeps land for erets \(H776\). Source distribution by the repository parsers \(OSHB; H127: 225 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier research noted that the LXX also renders adamah with γῆ, which is proposed as the counterpart of erets; a term cannot be shared, so the NT cannot echo adamah separately. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
 - Correspondence decision: None (human review required)
