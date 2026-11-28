@@ -6,6 +6,32 @@ Candidate renderings and correspondences are proposals, not approvals. Source at
 
 One lemma per language per entry. Every English term has exactly one owning entry; an entry normally has one rendering or transliteration with grammatical forms and may list enumerated alternates, each owned by it alone.
 
+## adamah
+
+- Rendering: **ground** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Tillable soil, and the namesake of adam \(H120\): in Gen.2.7 adam is formed from the adamah. Ground keeps land for erets \(H776\). Source distribution by the repository parsers \(OSHB; H127: 225 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research noted that the LXX also renders adamah with γῆ, which is proposed as the counterpart of erets; a term cannot be shared, so the NT cannot echo adamah separately. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
+- Correspondence decision: None (human review required)
+
+### heb: אדמה
+
+Transliteration: adamah; Strong’s: H127.
+
+Manual Hebrew headword label; not source-verified. Source identity: H127 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.25 — lemma token: d/127
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`adamah\`\) as a candidate.
+- Reference English also renders this lemma land and earth; under P1 those spellings belong to erets, so they are not available here.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## bara
 
 - Rendering: **bara** (transliteration; decided)
