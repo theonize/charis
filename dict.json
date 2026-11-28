@@ -3613,6 +3613,62 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "shuv",
+      "rendering": "return",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "returned",
+        "pastParticiple": "returned",
+        "presentParticiple": "returning",
+        "thirdPerson": "returns"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שׁוב",
+          "strongs": "H7725",
+          "translit": "shuv",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.19",
+              "token": "7725"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἐπιστρέφω",
+          "strongs": null,
+          "translit": "epistrephō",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.10.13",
+              "token": "ἐπιστρέφω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed shuv–ἐπιστρέφω pairing as a research candidate. The independent Hebrew and NT Greek attestations do not establish equivalence. No LXX corpus is vendored, so LXX support for the pairing is unverified.",
+        "decision": null
+      },
+      "rationale": "The basic verb of turning back or going back, physically or toward God. Return covers the movement back to a starting point (Gen.3.19, until you return to the ground) and the covenantal turning back, and leaves repent free for μετανοέω, which is a separate lemma that needs its own entry. Source distribution by the repository parsers (OSHB and MorphGNT; H7725: 1073 tokens including prefixed forms; ἐπιστρέφω: 36 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: transitive and Hiphil uses (bring back, restore, answer) and ἐπιστρέφω used of turning around physically may not fit return; a later human decision might add an alternate such as turn. No alternate is proposed here, and turn stays unowned.",
+        "Open question: shuv also pairs with ἀποστρέφω and other στρέφω compounds; this pairing is only one option.",
+        "OSHB records the Gen.3.19 token as lemma 7725; elsewhere it appears with prefixes (c/7725, l/7725, b/7725, and so on), and the numeric identity aggregates them.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }
