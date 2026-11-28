@@ -502,6 +502,43 @@ Research notes:
 - Decide together with chesed so that the two renderings stay related.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## chattat
+
+- Rendering: **sin** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Provisional sin / sins proposal for human review. OSHB records H2403 in 299 tokens \(variants 2403 a: 2, 2403 b: 297, with prefixes\), first at Gen.4.7 as 2403 b; MorphGNT records the noun lemma ἁμαρτία in 172 tokens, first at MATT.1.21. No existing entry owns sin or sins. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed chattat–hamartia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence decision: None (human review required)
+
+### grk: ἁμαρτία
+
+Transliteration: hamartia; Strong’s: not supplied by source.
+
+Source lemma spelling: ἁμαρτία (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.21 — lemma token: ἁμαρτία
+
+### heb: חטאת
+
+Transliteration: chattat; Strong’s: H2403.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2403 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.4.7 — lemma token: 2403 b
+
+Grammatical forms:
+
+- plural: sins
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: H2403 also denotes the sin offering \(e.g. Lev 4\); whether that sense takes the single rendering sin or needs a human-gated alternate \(e.g. sin offering\) under PR2 is unresolved and not proposed here.
+- Open question: neighbors H2399 חטא, H6588 פשע and the verb H2398 need distinct renderings; H5771 עון is already owned by the existing avon entry \(candidate rendering crooked\). sin must not be reused for any of them.
+- OSHB distinguishes 2403 a and 2403 b; the numeric identity aggregates both.
+- The plural sins is English inflection, not a separate sense.
+- Transliteration labels are manual research aids, not ratified project-table spellings. The Hebrew headword is a manual research label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers.
+
 ## chesed
 
 - Rendering: **steadfast love** (translation; candidate)

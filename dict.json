@@ -2879,6 +2879,60 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "chattat",
+      "rendering": "sin",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "sins"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "חטאת",
+          "strongs": "H2403",
+          "translit": "chattat",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.4.7",
+              "token": "2403 b"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἁμαρτία",
+          "strongs": null,
+          "translit": "hamartia",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.21",
+              "token": "ἁμαρτία"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed chattat–hamartia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.",
+        "decision": null
+      },
+      "rationale": "Provisional sin / sins proposal for human review. OSHB records H2403 in 299 tokens (variants 2403 a: 2, 2403 b: 297, with prefixes), first at Gen.4.7 as 2403 b; MorphGNT records the noun lemma ἁμαρτία in 172 tokens, first at MATT.1.21. No existing entry owns sin or sins. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: H2403 also denotes the sin offering (e.g. Lev 4); whether that sense takes the single rendering sin or needs a human-gated alternate (e.g. sin offering) under PR2 is unresolved and not proposed here.",
+        "Open question: neighbors H2399 חטא, H6588 פשע and the verb H2398 need distinct renderings; H5771 עון is already owned by the existing avon entry (candidate rendering crooked). sin must not be reused for any of them.",
+        "OSHB distinguishes 2403 a and 2403 b; the numeric identity aggregates both.",
+        "The plural sins is English inflection, not a separate sense.",
+        "Transliteration labels are manual research aids, not ratified project-table spellings. The Hebrew headword is a manual research label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers."
+      ],
+      "decision": null
     }
   ]
 }
