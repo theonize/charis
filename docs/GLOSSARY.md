@@ -1274,6 +1274,42 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`mekos\`\) as a candidate.
 - The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## nephesh
+
+- Rendering: **soul** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Provisional soul / souls proposal for human review. Soul is proposed as one English word that can stand concordantly for the living self across both lemmas \(Gen.2.7 'a living soul'; MATT.2.20 'those seeking the child's soul'\). Life would likely collide with vocabulary a future chay \(H2416\) / ζωή entry may need \(no such entry exists yet\), and self with reflexive pronouns. Source distribution by OSHB and MorphGNT: H5315 757 tokens \(prefixed forms included, e.g. l/5315\); ψυχή 102 tokens. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed nephesh–ψυχή research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence decision: None (human review required)
+
+### grk: ψυχή
+
+Transliteration: psychē; Strong’s: not supplied by source.
+
+Source lemma spelling: ψυχή (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.2.20 — lemma token: ψυχή
+
+### heb: נפש
+
+Transliteration: nephesh; Strong’s: H5315.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5315 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.2.7 — lemma token: l/5315
+
+Grammatical forms:
+
+- plural: souls
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: whether the loanword nephesh \(mode transliteration\) better avoids Greek-dualist connotations of soul; left for human adjudication rather than proposed as an alternate.
+- Open question: contexts where nephesh denotes a corpse \(e.g. Num.6.6\) or appetite/throat; record them rather than adding hidden renderings.
+- Contrast with ruach/πνεῦμα \(spirit\) and leb/καρδία \(heart\) entries if present; the line between soul and spirit must stay one-to-one.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT does not supply Strong's numbers.
+
 ## ner
 
 - Rendering: **lamp** (translation; candidate)
