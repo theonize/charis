@@ -1763,6 +1763,42 @@ Research notes:
 - OSHB tags Gen.1.4 as 2896 a; the numeric identity aggregates the variants.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## tsedaqah
+
+- Rendering: **righteousness** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The abstract noun of right standing and right conduct. Righteousness is the established English noun and keeps the Gen.15.6 / Rom.4.3 line \(reckoned as righteousness\) visible in one term. Source distribution by the repository parsers \(OSHB; H6666: 159 tokens, including prefixed forms such as c/6666 and b/6666; MorphGNT; δικαιοσύνη: 91 tokens\). Counts establish distribution, not semantic fit. The neighbor entry dikaios \(δίκαιος\) has rendering null and leaves righteous versus just undecided; this entry takes only the noun righteousness, which no entry currently owns, and does not settle the adjective.
+- Correspondence: **candidate** — Proposed research pairing of tsedaqah \(H6666\) with δικαιοσύνη. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: δικαιοσύνη
+
+Transliteration: dikaiosynē; Strong’s: not supplied by source.
+
+Source lemma spelling: δικαιοσύνη (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.3.15 — lemma token: δικαιοσύνη
+
+### heb: צדקה
+
+Transliteration: tsedaqah; Strong’s: H6666.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6666 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.15.6 — lemma token: 6666
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open: whether tsedeq \(H6664\) needs its own entry and English term, or would share this correspondence. It cannot share the rendering righteousness under I2.
+- Open: if dikaios is later rendered just, consider whether justice belongs here instead so the word family stays together. Its relation to mishpat \(H4941\) and to the δικαιόω verb family also needs a decision.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma.
+
 ## yada
 
 - Rendering: **know** (translation; candidate)

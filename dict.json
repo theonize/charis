@@ -2720,6 +2720,57 @@
         "OSHB records prefixed forms such as c/2617 a and l/2617 a. The attestation token is the unprefixed lemma attribute at Gen.19.19."
       ],
       "decision": null
+    },
+    {
+      "id": "tsedaqah",
+      "rendering": "righteousness",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "צדקה",
+          "strongs": "H6666",
+          "translit": "tsedaqah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.15.6",
+              "token": "6666"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "δικαιοσύνη",
+          "strongs": null,
+          "translit": "dikaiosynē",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.3.15",
+              "token": "δικαιοσύνη"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of tsedaqah (H6666) with δικαιοσύνη. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.",
+        "decision": null
+      },
+      "rationale": "The abstract noun of right standing and right conduct. Righteousness is the established English noun and keeps the Gen.15.6 / Rom.4.3 line (reckoned as righteousness) visible in one term. Source distribution by the repository parsers (OSHB; H6666: 159 tokens, including prefixed forms such as c/6666 and b/6666; MorphGNT; δικαιοσύνη: 91 tokens). Counts establish distribution, not semantic fit. The neighbor entry dikaios (δίκαιος) has rendering null and leaves righteous versus just undecided; this entry takes only the noun righteousness, which no entry currently owns, and does not settle the adjective.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open: whether tsedeq (H6664) needs its own entry and English term, or would share this correspondence. It cannot share the rendering righteousness under I2.",
+        "Open: if dikaios is later rendered just, consider whether justice belongs here instead so the word family stays together. Its relation to mishpat (H4941) and to the δικαιόω verb family also needs a decision.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
+        "MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma."
+      ],
+      "decision": null
     }
   ]
 }
