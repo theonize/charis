@@ -1966,7 +1966,7 @@
       "id": "shaken",
       "rendering": "neighbor",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1996,7 +1996,11 @@
         "rea (H7453) is the commoner word rendered neighbor in reference English and would need a different term.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"neighbor\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "palas",
