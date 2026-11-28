@@ -699,8 +699,8 @@ Research notes:
 
 ## el
 
-- Rendering: **El** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **El** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "El" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Loanword. El, Eloah and Elohim are one root family; transliteration keeps the derivation visible where God would obscure it. Already familiar in English through Beth-El, Immanu-El and El Shaddai. Source distribution by the repository parsers \(OSHB; H410: 245 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. θεός is proposed as the counterpart of elohim and cannot also be paired here.
 - Correspondence decision: None (human review required)

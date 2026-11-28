@@ -1690,7 +1690,7 @@
       "id": "el",
       "rendering": "El",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1720,7 +1720,11 @@
         "The NT flattens El, Eloah and Elohim to θεός: record quotation divergence rather than hiding it.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"El\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "eloah",
