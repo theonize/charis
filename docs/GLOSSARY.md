@@ -262,8 +262,16 @@ Research notes:
 - Rendering: **heavens** (translation; candidate)
 - Rendering decision: None (human review required)
 - Rationale: Propose heavens across the named expanse in Gen.1.8, bird-flight setting in Gen.1.20, and heavens of heavens in Deut.10.14. Sky/heaven switching hides the repeated lemma. Heavens can describe visible sky and elevated divine-domain discourse without assuming a single modern physical model.
-- Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+- Correspondence: **candidate** — Proposed shamayim–οὐρανός pairing carried from the earlier research as a candidate. The realm above and the divine dwelling in both languages; NT heaven and earth \(Matt.5.18\) echoes Gen.1.1. οὐρανός has 273 MorphGNT tokens. Hebrew is plural-only while Greek number varies, which bears on the heavens/heaven question. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
+
+### grk: οὐρανός
+
+Transliteration: ouranos; Strong’s: not supplied by source.
+
+Source lemma spelling: οὐρανός (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.3.2 — lemma token: οὐρανός
 
 ### heb: שמים
 
@@ -286,6 +294,9 @@ Research notes:
 - Keep H7549 raqia distinct: naming it shamayim does not collapse two lexical identities. Review H7834 shachaq before allocating sky-like vocabulary.
 - No alternate singular heaven is supplied as a contextual synonym; construct realization is not implemented in the token gloss.
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`shamayim\`\): the οὐρανός pairing, as a candidate. That entry proposed the singular heaven; the current proposal is heavens. Heaven is the same word in another number, not an alternate, and no singular form is recorded yet.
+- Firmament or expanse belongs to raqia \(H7549\), not here; sky is left unowned.
+- The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
 ## tohu
 
