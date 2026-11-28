@@ -2204,7 +2204,7 @@
       "id": "chasid",
       "rendering": "devoted one",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "devoted ones"
       },
@@ -2236,7 +2236,11 @@
         "Decide together with chesed so that the two renderings stay related.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"devoted one\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "chashab",
