@@ -464,6 +464,45 @@ Research notes:
 - Conventional qodesh is a research label; the final transliteration and grammatical forms require human review.
 - No inherited approval, corpus application, or claim of Greek equivalence.
 
+## raah
+
+- Rendering: **see** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The verb of perception. MorphGNT lemmatizes εἶδον and ὤφθη under ὁράω. The Niphal \(appear\) is the passive and is proposed as be seen, leaving appear for φαίνω. Source distribution by the repository parsers \(OSHB and MorphGNT; H7200: 1314 tokens; ὁράω: 476 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed raah–ὁράω pairing carried from the earlier research as a candidate. Both are the default verb of seeing. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: ὁράω
+
+Transliteration: horao; Strong’s: not supplied by source.
+
+Source lemma spelling: ὁράω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.2.2 — lemma token: ὁράω
+
+### heb: ראה
+
+Transliteration: raah; Strong’s: H7200.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7200 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.4 — lemma token: c/7200
+
+Grammatical forms:
+
+- past: saw
+- pastParticiple: seen
+- presentParticiple: seeing
+- thirdPerson: sees
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`raah\`\) as a candidate.
+- βλέπω, θεωρέω and θεάομαι are separate lemmas needing distinct terms; behold is the natural claim of hinneh and ἰδού.
+- Listed forms are English inflection supplied at import; the earlier dictionary listed none.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G3708; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## rachaph
 
 - Rendering: **flutter** (translation; candidate)
