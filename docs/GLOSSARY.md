@@ -218,6 +218,41 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`bohu\`\), which proposed the same loanword beside tohu; Jer.4.23 echoes Gen.1.2 and the loanword keeps the echo.
 - The earlier research found no NT lemma to pair: the LXX rendering it names \(ἀκατασκεύαστος, unverified\) is absent from the NT.
 
+## boqer
+
+- Rendering: **morning** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Morning, as in the Gen.1.5 refrain. Source distribution by the repository parsers \(OSHB and MorphGNT; H1242: 214 tokens; πρωΐα: 2 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed boqer–πρωΐα pairing carried from the earlier research as a candidate. Paired noun to noun \(Matt.27.1, John 21.4\); πρωΐα has two NT tokens. The earlier research names the adverb πρωΐ as the LXX rendering at Gen.1.5. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: πρωΐα
+
+Transliteration: proia; Strong’s: not supplied by source.
+
+Source lemma spelling: πρωΐα (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.27.1 — lemma token: πρωΐα
+
+### heb: בקר
+
+Transliteration: boqer; Strong’s: H1242.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1242 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.5 — lemma token: 1242
+
+Grammatical forms:
+
+- plural: mornings
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`boqer\`\) as a candidate.
+- The adverb πρωΐ is a separate lemma and would take a distinct term such as early.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G4405; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## choshek
 
 - Rendering: **darkness** (translation; candidate)
