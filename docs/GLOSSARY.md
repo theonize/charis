@@ -1339,8 +1339,8 @@ Research notes:
 
 ## oneidizo
 
-- Rendering: **upbraid** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **upbraid** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "upbraid" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(MorphGNT; ὀνειδίζω: 10 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
