@@ -126,6 +126,8 @@ def build_artifacts(root):
         review += [f"### {entry['id']} — {entry['lemmas'][0]['strongs']}", '',
                    f"Rendering ({entry['status']}): **{entry['rendering'] or '[unresolved]'}** ({entry['mode']}); forms: `{json.dumps(entry['forms'], ensure_ascii=False)}`. Decision: `{json.dumps(entry['decision'], ensure_ascii=False)}`.", '',
                    entry['rationale'], '', *('- ' + note for note in entry['notes']), '',
+                   *(line for a in entry.get('alternates', []) for line in (
+                       f"Alternate ({a['status']}): **{a['rendering']}**; forms: `{json.dumps(a['forms'], ensure_ascii=False)}`. Decision: `{json.dumps(a['decision'], ensure_ascii=False)}`. {a['rationale']}", '')),
                    'Greek correspondence: ' + entry['correspondence']['status'] + '. ' + entry['correspondence']['rationale'], '']
     notes = (root / 'docs/research/GENESIS-1-1-5-NOTES.md').read_text()
     artifacts['docs/research/GENESIS-1-1-5.md'] = notes + '\n' + '\n'.join(review + lines)

@@ -17,5 +17,14 @@ test('renders deterministic complete review material without mutating canonical 
   expect(JSON.stringify(d)).toBe(before)
   const other = structuredClone(d.entries[0]!); other.id = 'aaa'
   expect(renderGlossary({ ...d, entries: [d.entries[0]!, other] })).toBe(renderGlossary({ ...d, entries: [other, d.entries[0]!] }))
-  expect(glossaryStats(d)).toEqual({ entries: 1, candidate: 1, decided: 0, lemmas: 1, correspondences: { unresolved: 1, candidate: 0, decided: 0 } })
+  expect(glossaryStats(d)).toEqual({ entries: 1, candidate: 1, decided: 0, lemmas: 1, alternates: 0, correspondences: { unresolved: 1, candidate: 0, decided: 0 } })
+})
+
+test('renders enumerated alternates with their own gate, and only when present', () => {
+  expect(renderGlossary(d)).not.toContain('Alternate rendering')
+  const withAlternate = structuredClone(d)
+  withAlternate.entries[0]!.alternates = [{ rendering: 'sacred', status: 'candidate', forms: { plural: 'sacred ones' }, rationale: 'Collapse loses <meaning>.', decision: null }]
+  const output = renderGlossary(withAlternate)
+  for (const text of ['Alternate rendering: **sacred** (candidate)', 'None (human review required)', 'sacred ones', 'Collapse loses &lt;meaning&gt;.']) expect(output).toContain(text)
+  expect(glossaryStats(withAlternate).alternates).toBe(1)
 })

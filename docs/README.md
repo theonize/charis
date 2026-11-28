@@ -2,7 +2,7 @@
 
 Read in order; conflicts resolve upward:
 
-1. [PREMISES.md](PREMISES.md) — one lemma, one rendering; no sense splits; human approval.
+1. [PREMISES.md](PREMISES.md) — reversible lexical equivalence (one owner per English term); human approval.
 2. [INVARIANTS.md](INVARIANTS.md) — glossary integrity and validation boundaries.
 3. [PROCESSES.md](PROCESSES.md) — source research and candidate adjudication.
 4. [TOOLING.md](TOOLING.md) — active research and glossary commands.

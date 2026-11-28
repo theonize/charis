@@ -5,7 +5,7 @@ Read `docs/README.md` first. Precedence: PREMISES > INVARIANTS > PROCESSES > TOO
 ## Hard rules
 
 - Current phase: glossary and source research. The previous translated corpus and viewer are retired; do not recreate them as a shortcut.
-- One source lemma has one rendering or transliterated loanword, with grammatical forms. No sense splits, contextual synonyms, or hidden alternate renderings.
+- English → source is a function (P1/I2, absolute): each English term, by spelling and modulo grammatical inflection, is owned by exactly one glossary entry. An entry normally has one rendering or transliterated loanword with grammatical forms; it may carry enumerated `alternates`, each owned by no other entry and each separately human-gated. No contextual synonyms or hidden renderings: a term not recorded in `dict.json` does not exist.
 - Rendering choices, transliteration conventions, and singular Hebrew–Greek correspondences are HUMAN-gated. Propose in `dict.json` as `candidate`; never promote yourself. Reset approval is not vocabulary approval.
 - `dict.json` is the sole glossary authority; generate the readable review rather than editing it independently.
 - Ground source identities and attestations in retained source data. Do not invent LXX support or confuse an inflected token with a lemma.

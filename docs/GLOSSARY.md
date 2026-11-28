@@ -4,7 +4,7 @@
 
 Candidate renderings and correspondences are proposals, not approvals. Source attestations establish occurrence only; they do not prove Hebrew–Greek equivalence. LXX is not vendored.
 
-One lemma per language per entry; one rendering or transliteration with grammatical forms. No sense splits.
+One lemma per language per entry. Every English term has exactly one owning entry; an entry normally has one rendering or transliteration with grammatical forms and may list enumerated alternates, each owned by it alone.
 
 ## bara
 

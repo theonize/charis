@@ -4,7 +4,7 @@
 
 The project restarts from its glossary rather than revising the previous translated text. The author approved retiring the old translation and viewer, obsolete translation-only tooling, old dictionary decisions, and redundant generated output. Source evidence and useful research tooling remain.
 
-No previous rendering approval carries forward. The initial glossary is a small candidate set for review, not a claim of full vocabulary coverage. There are no sense splits: each source lemma gets one stable rendering or loanword with grammatical forms.
+No previous rendering approval carries forward. The initial glossary is a small candidate set for review, not a claim of full vocabulary coverage. Each source lemma gets one stable primary rendering or loanword with grammatical forms. It may additionally own enumerated alternates, provided no English term has two owners (P1, decided 2026-11-06). The reset was first drafted with a "no sense splits" rule, before that decision was merged into it; the starter glossary proposes no alternates.
 
 ## Historical recovery
 
@@ -13,6 +13,12 @@ The pre-reset revision is `4ecd56aa9990ba160ccf44160f822c6e9ad0d8f5`. The reset 
 ```sh
 git show 4ecd56aa9990ba160ccf44160f822c6e9ad0d8f5:dict.json
 git show 4ecd56aa9990ba160ccf44160f822c6e9ad0d8f5:asset/bible.csv
+```
+
+The reset was written from that revision and so predates the 2026-11-05 work on reversible mapping. Its Genesis 1:1–5 starter candidates (old schema, including the proposed `earth`/`land`, `be`/`become`, and `spirit`/`wind` alternates) and its `assign.json` selection format were not carried into the reset; they remain at `710dad40a1835a7b356a901b4b31cf7efa497db5`:
+
+```sh
+git show 710dad40a1835a7b356a901b4b31cf7efa497db5:dict.json
 ```
 
 Use `git ls-tree -r --name-only` with that revision to locate other old files. Historical files are evidence of earlier work, not active lexical authority. Do not restore an entire old tree over new work merely to consult it.

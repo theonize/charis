@@ -10,11 +10,14 @@ export type Lemma = { lemma: string; translit: string; attestations: Attestation
   { lang: 'heb'; lemmaKind: 'manual-headword'; strongs: string } |
   { lang: 'grk'; lemmaKind: 'source-lemma'; strongs: null }
 )
+/** An additional English term owned by the same entry (P1): enumerated, human-gated, never shared. */
+export interface Alternate { rendering: string; status: 'candidate' | 'decided'; forms: Record<string, string>; rationale: string; decision: Decision | null }
 export interface Entry {
   id: string; rendering: string | null; mode: 'translation' | 'transliteration'
   status: 'candidate' | 'decided'; forms: Record<string, string>; lemmas: Lemma[]
   correspondence: { status: 'unresolved' | 'candidate' | 'decided'; rationale: string; decision: Decision | null }
   rationale: string; notes: string[]; decision: Decision | null
+  alternates?: Alternate[]
 }
 export interface Glossary { version: 2; entries: Entry[] }
 
@@ -22,6 +25,8 @@ const addFormats = addFormatsModule as unknown as typeof addFormatsModule.defaul
 const ajv = new Ajv({ allErrors: true })
 addFormats(ajv)
 const validate = ajv.compile<Glossary>(schema)
+
+const termKey = (word: string) => word.normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase()
 
 export function validateGlossary(input: unknown): { errors: string[] } {
   if (!validate(input)) return { errors: (validate.errors ?? []).map(e => `schema ${e.instancePath}: ${e.message}`) }
@@ -50,10 +55,20 @@ export function validateGlossary(input: unknown): { errors: string[] } {
         identities.add(key)
       }
     }
-    for (const word of [e.rendering, ...Object.values(e.forms)]) {
+    const alternates = e.alternates ?? []
+    if (alternates.length && e.rendering === null) errors.push(`${e.id}: alternates require a primary rendering`)
+    const headwords = new Set(e.rendering === null ? [] : [termKey(e.rendering)])
+    for (const a of alternates) {
+      if (a.status === 'candidate' && a.decision !== null) errors.push(`${e.id}: candidate alternate cannot carry approval: ${a.rendering}`)
+      if (a.status === 'decided' && (!a.decision || e.status !== 'decided')) errors.push(`${e.id}: decided alternate requires a human decision and a decided entry: ${a.rendering}`)
+      if (headwords.has(termKey(a.rendering))) errors.push(`${e.id}: alternate repeats a term of its own entry: ${a.rendering}`)
+      headwords.add(termKey(a.rendering))
+    }
+    // English → source is a function: every term (rendering, alternate, or listed form) has one owning entry.
+    for (const word of [e.rendering, ...Object.values(e.forms), ...alternates.flatMap(a => [a.rendering, ...Object.values(a.forms)])]) {
       if (word === null) continue
-      if (/[\/|;\r\n]/.test(word)) errors.push(`${e.id}: one rendering/form only, not alternatives`)
-      const key = word.normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase()
+      if (/[\/|;\r\n]/.test(word)) errors.push(`${e.id}: one term per rendering/form/alternate, not inline alternatives`)
+      const key = termKey(word)
       const owner = renderings.get(key)
       if (owner && owner !== e.id) errors.push(`${e.id}: rendering/form collision with ${owner}: ${word}`)
       renderings.set(key, e.id)

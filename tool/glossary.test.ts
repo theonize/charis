@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import * as glossary from './glossary.js'
-import type { Glossary } from './glossary.js'
+import type { Alternate, Glossary } from './glossary.js'
 
 export const sample = () => ({ version: 2, entries: [{
   id: 'holy', rendering: 'holy', mode: 'translation', status: 'candidate', forms: {},
@@ -58,6 +58,45 @@ test('requires explicit human gates and rejects invalid language identities', ()
   const d = sample() as unknown as Glossary
   d.entries[0]!.status = 'decided'; d.entries[0]!.decision = { by: 'Human reviewer', date: '2026-10-29', rationale: 'Human-approved rationale' }
   expect(glossary.validateGlossary(d).errors).toEqual([])
+})
+
+test('an entry may own several English terms, but no term has two owners (P1/I2)', () => {
+  const alternate = () => ({ rendering: 'sacred', status: 'candidate', forms: { plural: 'sacred ones' }, rationale: 'Collapse to holy loses meaning.', decision: null })
+  const other = () => { const e = structuredClone(sample().entries[0]!); e.id = 'other'; e.rendering = 'different'; e.lemmas[0]!.strongs = 'H6944'; e.lemmas[0]!.lemma = 'קדש'; return e }
+  const d = sample() as unknown as Glossary
+  d.entries[0]!.alternates = [alternate() as Alternate]
+  expect(glossary.validateGlossary(d).errors).toEqual([])
+  // Another entry may not claim the alternate, or one of its forms, in any role.
+  for (const claim of [{ rendering: ' SACRED ' }, { forms: { plural: 'sacred ones' } }, { alternates: [{ ...alternate(), forms: {} }] }, { alternates: [{ ...alternate(), rendering: 'hallowed', forms: { plural: 'Holy' } }] }]) {
+    const rival = Object.assign(other(), claim)
+    expect(glossary.validateGlossary({ ...d, entries: [...d.entries, rival] }).errors.join(' ')).toMatch(/collision/)
+  }
+  // Alternates are enumerated terms, never inline lists, repeats, or riders on an unresolved entry.
+  for (const mutate of [
+    (g: Glossary) => { g.entries[0]!.alternates![0]!.rendering = 'sacred/hallowed' },
+    (g: Glossary) => { g.entries[0]!.alternates![0]!.rendering = 'Holy' },
+    (g: Glossary) => { g.entries[0]!.alternates!.push(structuredClone(g.entries[0]!.alternates![0]!)) },
+    (g: Glossary) => { g.entries[0]!.rendering = null },
+    (g: Glossary) => { Object.assign(g.entries[0]!.alternates![0]!, { senses: [] }) },
+    (g: Glossary) => { Object.assign(g.entries[0]!.alternates![0]!, { rendering: null }) },
+  ]) {
+    const g = structuredClone(d); mutate(g)
+    expect(glossary.validateGlossary(g).errors.length).toBeGreaterThan(0)
+  }
+})
+
+test('each alternate is separately human-gated', () => {
+  const decision = { by: 'Human reviewer', date: '2026-11-28', rationale: 'Human-approved rationale' }
+  const d = sample() as unknown as Glossary
+  d.entries[0]!.alternates = [{ rendering: 'sacred', status: 'candidate', forms: {}, rationale: 'Collapse to holy loses meaning.', decision: null }]
+  const mutated = (mutate: (g: Glossary) => void) => { const g = structuredClone(d); mutate(g); return glossary.validateGlossary(g).errors }
+  expect(mutated(g => { g.entries[0]!.alternates![0]!.decision = decision }).length).toBeGreaterThan(0)
+  expect(mutated(g => { g.entries[0]!.alternates![0]!.status = 'decided' }).length).toBeGreaterThan(0)
+  // A decided alternate cannot outrun its entry's primary rendering.
+  expect(mutated(g => { Object.assign(g.entries[0]!.alternates![0]!, { status: 'decided', decision }) }).length).toBeGreaterThan(0)
+  expect(mutated(g => { Object.assign(g.entries[0]!, { status: 'decided', decision }); Object.assign(g.entries[0]!.alternates![0]!, { status: 'decided', decision }) })).toEqual([])
+  // Approving the primary does not approve its alternates.
+  expect(mutated(g => { Object.assign(g.entries[0]!, { status: 'decided', decision }) })).toEqual([])
 })
 
 test('does not allow unresolved renderings with forms or synonym alternatives', () => {

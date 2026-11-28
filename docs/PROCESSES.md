@@ -4,8 +4,8 @@
 
 1. Choose a short source passage as a discovery window (the first pilot is Genesis 1:1–5), inventory every source token, then select a small lexical group with important distinctions. A passage-led study is not a batch of verses to rewrite.
 2. Identify each source lemma from the vendored texts. Gather occurrences and grammatical forms; distinguish a lemma from an inflected token.
-3. Build corpus-wide occurrence counts and retain raw native references, source tokens, lemma attributes, and morphology. Separate numeric lexical IDs from prefix/function markers; preserve homograph annotations rather than silently collapsing their evidence. Inspect difficult contrast passages in the source with explicitly labeled reference English, checking versification. Counts establish distribution, not semantic fit. Difficult contexts test the single rendering; they do not authorize sense splits.
-4. Propose one English rendering or a transliterated loanword. Record rationale, forms, occurrence evidence, and unresolved questions.
+3. Build corpus-wide occurrence counts and retain raw native references, source tokens, lemma attributes, and morphology. Separate numeric lexical IDs from prefix/function markers; preserve homograph annotations rather than silently collapsing their evidence. Inspect difficult contrast passages in the source with explicitly labeled reference English, checking versification. Counts establish distribution, not semantic fit. Difficult contexts test the primary rendering first; an alternate is proposed only through PR2.
+4. Propose one primary English rendering or a transliterated loanword. Record rationale, forms, occurrence evidence, and unresolved questions.
 5. Research any proposed cross-language correspondence. Separate checked textual pairings from an adopted equivalence. If no checked LXX evidence exists, say so.
 6. Check neighboring entries for collisions and lost distinctions.
 7. Save as `candidate` in `dict.json` with null decisions (and null rendering when unresolved); generate the readable glossary, research dossier, and run verification. Any passage trial must be mechanically generated from dictionary plus source tokens, in source order, with unresolved vocabulary and grammar/prefix gaps visible. Label base token glosses as incomplete research apparatus, never a fluent translation.
@@ -13,7 +13,16 @@
 
 ## PR2 — A rendering does not fit
 
-Reconsider the single rendering against all occurrences. Consider a more precise academic term or transliteration. Record unresolved difficulty honestly. Do not introduce alternate contextual renderings, numbered senses with separate words, or exceptions hidden in grammatical forms.
+Reconsider the primary rendering against all occurrences. Consider a more precise academic term or transliteration. Record unresolved difficulty honestly.
+
+When one source term still resists a single English term, P1 permits several, each owned by it alone:
+
+1. Group the occurrences by usage and draft the proposed alternate: its term, rationale, defining passages, and grammatical forms.
+2. Check ownership. The proposed term must be unowned (I2) — test it against the terms other lemmas would naturally claim, not only against current entries.
+3. Adversarial pass: try to collapse back to the primary rendering. An alternate survives only if collapse demonstrably loses meaning. Note where the choice between terms is itself interpretive; the alternate then imports interpretation at those passages.
+4. Record it under the entry's `alternates` as `candidate` with a null decision. The human adjudicates each alternate separately; approving a primary rendering does not approve its alternates.
+
+Do not introduce contextual renderings outside `alternates`, or exceptions hidden in grammatical forms or notes.
 
 ## PR3 — Transliteration
 

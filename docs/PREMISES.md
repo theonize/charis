@@ -2,9 +2,18 @@
 
 Charis is a scholarly, lexically consistent Bible translation. The active project is currently its glossary and research foundation, not a published translated corpus.
 
-## P1 — One lemma, one rendering
+## P1 — Lexical equivalence (reversible)
 
-Each original-language lemma has one stable English rendering or transliterated loanword wherever it occurs. Grammatical inflection is permitted; contextual synonyms, paraphrastic substitutions, and sense splits are not. Study a word's full range of usage to choose its rendering, not to create exceptions. If English cannot carry the range, consider transliteration.
+Every English term traces to exactly **one** source term, everywhere it occurs, modulo grammatical inflection: from any English word, its original is recoverable. English → source is a function; this is the invariant that does not bend.
+
+A source term normally owns one stable English rendering or transliterated loanword. It **may** own more than one, provided none of them is owned by any other source term: the English vocabulary is partitioned by source, never shared. Each additional term is an enumerated, separately approved alternate in the glossary.
+
+- **Identity is spelling.** An English term is its spelling, whatever its part of speech. Inflected forms belong to their headword's owner.
+- **One term is the default.** Study a word's full range of usage to choose its rendering before proposing a second. If English cannot carry the range, consider transliteration first. An alternate must survive an attempt to collapse it back into the primary rendering.
+- **No hidden vocabulary.** Contextual synonyms, paraphrastic substitutions, and renderings not recorded in the glossary are not permitted. Multiplicity is explicit and bounded, or it does not exist.
+- **Selection is data.** When translation resumes, which of a source term's renderings stands at each occurrence must be recorded per occurrence, never decided silently verse by verse.
+
+(Decided 2026-11-06 and carried into the glossary-first reset 2026-11-28. The reset was drafted from the earlier "one lemma, one rendering; no sense splits" rule, which this replaces.)
 
 ## P2 — Singular cross-language correspondence
 
@@ -30,7 +39,7 @@ Source texts and attested occurrences are evidence. English reference translatio
 
 ## P7 — One canonical glossary
 
-`dict.json` is the machine-readable authority. The readable glossary is generated from it. Definitions and research notes may explain usage but may not introduce alternate renderings. Derived artifacts must have reproducible generators.
+`dict.json` is the machine-readable authority. The readable glossary is generated from it. Definitions and research notes may explain usage but may not introduce renderings: every term, including an alternate, is an explicit glossary field. Derived artifacts must have reproducible generators.
 
 ## P8 — History rather than active baggage
 

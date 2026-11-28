@@ -28,7 +28,7 @@ Charis is in its glossary/research phase. There is no active translated corpus, 
 ## Authority and derived artifacts
 
 - `dict.json`: hand-reviewed canonical glossary. Every starter entry is a candidate; no old approvals are inherited.
-- `tool/glossary.schema.json`: machine-readable structure, including rejection of sense-split fields.
+- `tool/glossary.schema.json`: machine-readable structure. An entry's additional English terms are explicit `alternates` (`rendering`, `status`, `forms`, `rationale`, `decision`); the legacy `senses` field is rejected.
 - `docs/GLOSSARY.md`: generated review of the canonical glossary. Regenerate after editing the dictionary; do not maintain it by hand.
 - `data/sources/`: retained vendored source evidence. Source documentation records upstream provenance and licenses; never edit source texts in place.
 - `data/lemmas.json`: derived occurrence index, regenerated from source texts. Not a replacement for inspecting source morphology or a proof of translation equivalence.
@@ -54,6 +54,6 @@ Edit `docs/research/GENESIS-1-1-5-NOTES.md` for authored research discussion and
 
 Hebrew `lemmaKind: "manual-headword"` marks `lemma` as a manually supplied Hebrew-script label, not a source-verified lexical headword. OSHB supplies numeric lemma attributes (checked against `strongs` and the attestation token); its word text is inflected. Script validation cannot authenticate a Hebrew headword or its association with that identity; human lexical review remains necessary. Greek `lemmaKind: "source-lemma"` marks the spelling checked against MorphGNT. Greek `strongs` must be null because no sourced mapping is retained.
 
-Mechanical validation enforces data shape, identity ownership, singular correspondence structure, rendering collisions, and reproducible review output. It cannot determine that a candidate fits every context, that two lemmas are equivalent, or that a listed form is linguistically appropriate. Those remain human judgments.
+Mechanical validation enforces data shape, identity ownership, singular correspondence structure, single ownership of every English term (renderings, alternates, and forms), and reproducible review output. It cannot determine that a candidate fits every context, that two lemmas are equivalent, or that a listed form is linguistically appropriate. Those remain human judgments.
 
 No LXX alignment corpus is claimed by this reset. Record actual checked witnesses before citing LXX support. Future translation application must be built against the approved glossary, not revived from obsolete scripts with different rules.

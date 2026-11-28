@@ -1,8 +1,8 @@
 # Charis
 
-One lemma, one rendering, throughout the canon.
+Every English word traces to one original, throughout the canon.
 
-Charis is an open-source Bible translation project for readers willing to learn its vocabulary. Precision takes priority over familiarity; scholarly English and transliterated loanwords are welcome. Grammatical inflection is allowed. Contextual synonym-swapping and sense splits are not.
+Charis is an open-source Bible translation project for readers willing to learn its vocabulary. Precision takes priority over familiarity; scholarly English and transliterated loanwords are welcome. Grammatical inflection is allowed. A source word normally has one rendering; where it has more, each is an enumerated term that belongs to it alone. Contextual synonym-swapping is not allowed.
 
 ## Current phase: glossary first
 
@@ -14,7 +14,7 @@ The earlier translated text and viewer have been retired into git history. This 
 - [docs/TOOLING.md](docs/TOOLING.md) — research and validation commands.
 - [docs/RESET.md](docs/RESET.md) — reset scope and historical recovery.
 
-Source lemmas receive a stable rendering or loanword. An approved Hebrew–Greek correspondence is singular and shares that rendering. LXX usage may support a proposal, but an observed translation pairing is not automatically an approved equivalence. Distinct words must retain their distinctions.
+Source lemmas receive a stable rendering or loanword, and no English term is shared between two of them. An approved Hebrew–Greek correspondence is singular and shares its renderings. LXX usage may support a proposal, but an observed translation pairing is not automatically an approved equivalence. Distinct words must retain their distinctions.
 
 Rendering, correspondence, and loanword decisions require human approval. A green test suite validates the data and tools, not the correctness of a lexical judgment.
 

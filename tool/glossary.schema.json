@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Charis glossary (no sense splits)",
+  "title": "Charis glossary (reversible: each English term has one owning entry)",
   "type": "object", "additionalProperties": false,
   "required": ["version", "entries"],
   "properties": {
@@ -46,6 +46,18 @@
         "attestations": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/definitions/attestation"}}
       }
     },
+    "forms": {"type": "object", "propertyNames": {"enum": ["plural", "possessive", "past", "pastParticiple", "presentParticiple", "thirdPerson", "comparative", "superlative"]}, "additionalProperties": {"$ref": "#/definitions/text"}},
+    "alternate": {
+      "type": "object", "additionalProperties": false,
+      "required": ["rendering", "status", "forms", "rationale", "decision"],
+      "properties": {
+        "rendering": {"$ref": "#/definitions/text"},
+        "status": {"enum": ["candidate", "decided"]},
+        "forms": {"$ref": "#/definitions/forms"},
+        "rationale": {"$ref": "#/definitions/text"},
+        "decision": {"anyOf": [{"type": "null"}, {"$ref": "#/definitions/decision"}]}
+      }
+    },
     "entry": {
       "type": "object", "additionalProperties": false,
       "required": ["id", "rendering", "mode", "status", "forms", "lemmas", "correspondence", "rationale", "notes", "decision"],
@@ -54,7 +66,8 @@
         "rendering": {"anyOf": [{"type": "null"}, {"$ref": "#/definitions/text"}]},
         "mode": {"enum": ["translation", "transliteration"]},
         "status": {"enum": ["candidate", "decided"]},
-        "forms": {"type": "object", "propertyNames": {"enum": ["plural", "possessive", "past", "pastParticiple", "presentParticiple", "thirdPerson", "comparative", "superlative"]}, "additionalProperties": {"$ref": "#/definitions/text"}},
+        "forms": {"$ref": "#/definitions/forms"},
+        "alternates": {"type": "array", "description": "Additional English terms owned by this entry alone (P1). Optional; each is separately human-gated.", "items": {"$ref": "#/definitions/alternate"}},
         "lemmas": {"type": "array", "minItems": 1, "maxItems": 2, "items": {"$ref": "#/definitions/lemma"}},
         "correspondence": {"$ref": "#/definitions/gate"},
         "rationale": {"$ref": "#/definitions/text"},

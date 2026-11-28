@@ -4,15 +4,17 @@ These rules govern the glossary phase. A passing glossary check is not evidence 
 
 ## I1 — Unique lemma ownership
 
-Each source lemma belongs to one glossary entry. Check source identities, including original Greek lemma strings where Strong's numbers are unavailable. No sense-based subentries or alternate contextual renderings are permitted.
+Each source lemma belongs to one glossary entry. Check source identities, including original Greek lemma strings where Strong's numbers are unavailable. A lemma is never split across entries to give it a second rendering; additional terms are `alternates` of its one entry.
 
-## I2 — Distinct renderings and singular correspondence
+## I2 — English-term ownership (absolute) and singular correspondence
 
-Distinct entries cannot claim the same rendering. A shared rendering across languages belongs to one explicit correspondence entry, with at most one lemma per language. Pairing evidence and uncertainty must be recorded; duplicate entries are not a workaround.
+Every English term claimed in the glossary — a primary rendering, an alternate, or any listed form of either; compared by spelling, case-insensitively — is owned by exactly one entry. There is no intentional-collision exception. An entry may own several terms; no term may have two owners. A shared rendering across languages belongs to one explicit correspondence entry, with at most one lemma per language. Pairing evidence and uncertainty must be recorded; duplicate entries are not a workaround.
+
+**Check:** `dict-lint` inverts every entry's owned terms; any term with two owners is an error. Each alternate carries its own candidate/decided gate and cannot be decided ahead of its entry.
 
 ## I3 — Explicit grammatical forms
 
-Forms express the grammar of the chosen rendering, not replacement vocabulary. Mechanical checks validate structure; human review must establish that forms are inflections rather than synonyms.
+Forms express the grammar of the rendering or alternate they belong to, not replacement vocabulary. A different word is an alternate, never a form. Mechanical checks validate structure; human review must establish that forms are inflections rather than synonyms.
 
 ## I4 — Human approval
 
