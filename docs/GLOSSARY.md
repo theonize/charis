@@ -1769,8 +1769,8 @@ Research notes:
 
 ## shamayim
 
-- Rendering: **heavens** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **heavens** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "heavens" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose heavens across the named expanse in Gen.1.8, bird-flight setting in Gen.1.20, and heavens of heavens in Deut.10.14. Sky/heaven switching hides the repeated lemma. Heavens can describe visible sky and elevated divine-domain discourse without assuming a single modern physical model.
 - Correspondence: **candidate** — Proposed shamayim–οὐρανός pairing carried from the earlier research as a candidate. The realm above and the divine dwelling in both languages; NT heaven and earth \(Matt.5.18\) echoes Gen.1.1. οὐρανός has 273 MorphGNT tokens. Hebrew is plural-only while Greek number varies, which bears on the heavens/heaven question. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
