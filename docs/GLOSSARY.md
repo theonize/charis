@@ -1433,6 +1433,33 @@ Research notes:
 - The vocalized spelling Yahweh is a reader-facing convention that needs explicit approval \(P4\).
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## yare
+
+- Rendering: **fear** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded fear/afraid for this lemma with no rationale. Source distribution by the repository parsers \(OSHB; H3373: 54 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: ירא
+
+Transliteration: yare; Strong’s: H3373.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3373 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.22.12 — lemma token: 3373
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`yare\`\) as a candidate.
+- H3373 is the adjective \(fearing\); the verb is H3372. The proposal fear/afraid mixed a noun or verb with an adjective: decide which identity and which single term are meant.
+- Afraid was listed beside fear in the original; it is not carried as a form or an alternate.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## yom
 
 - Rendering: **day** (translation; candidate)

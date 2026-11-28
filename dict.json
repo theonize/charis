@@ -2152,6 +2152,42 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "yare",
+      "rendering": "fear",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ירא",
+          "strongs": "H3373",
+          "translit": "yare",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.22.12",
+              "token": "3373"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded fear/afraid for this lemma with no rationale. Source distribution by the repository parsers (OSHB; H3373: 54 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `yare`) as a candidate.",
+        "H3373 is the adjective (fearing); the verb is H3372. The proposal fear/afraid mixed a noun or verb with an adjective: decide which identity and which single term are meant.",
+        "Afraid was listed beside fear in the original; it is not carried as a form or an alternate.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }
