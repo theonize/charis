@@ -6,7 +6,7 @@
       "id": "holy",
       "rendering": "holy",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "holy ones"
       },
@@ -52,7 +52,11 @@
         "Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.",
         "Review the complete distribution and contrast with the distinct H6944 noun before deciding."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"holy\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "qodesh",

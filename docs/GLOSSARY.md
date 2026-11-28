@@ -943,8 +943,8 @@ Research notes:
 
 ## holy
 
-- Rendering: **holy** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **holy** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "holy" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional holy / holy ones proposal for human review. OSHB records H6918 as an adjective in Exod.19.6; MorphGNT records the adjective lemma ἅγιος at MATT.1.18. Neither occurrence approves this rendering.
 - Correspondence: **candidate** — Proposed qadosh–hagios research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
