@@ -1590,8 +1590,8 @@ Research notes:
 
 ## rachaph
 
-- Rendering: **flutter** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **flutter** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "flutter" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Three occurrences: Gen.1.2 \(over the waters\), Deut.32.11 \(an eagle over her young, the echo that glosses Gen.1.2\) and Jer.23.9 \(all my bones flutter\). Flutter fits all three; hover fails Jer.23.9. Source distribution by the repository parsers \(OSHB; H7363: 3 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier research rejected ἐπιφέρω: NT ἐπιφέρω means bring upon or inflict \(Rom.3.5, Jude 9\). No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
 - Correspondence decision: None (human review required)
