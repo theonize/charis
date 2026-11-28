@@ -85,6 +85,11 @@ Matt chose bara as the loanword for now, after considering hew and prepare. Hew 
 - Num.16.30 and Isa.45.7 test novelty and darkness/adversity; the verb alone does not establish creation from nothing.
 - The base loanword bara is approved for now. Inflected forms remain unapproved; do not invent baraed or silently flatten source stems. BDB I groups creation/cutting, while BDB II separates fattening (https://biblehub.com/hebrew/1254.htm, Brown-Driver-Briggs section). The H1254 numeric research bucket and fattening attestation remain evidence, not authorization to apply this decision automatically to 1254 b. Resolve identity scope before corpus application.
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
+- Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `create`): the term create, as a candidate alternate. That entry was marked applied and decided (2026-07-25); no earlier approval is carried forward. The decision recorded on this entry (the loanword bara, 2026-10-29) is unchanged.
+- The earlier entry also listed creator, creators, creation and createth; they are derived or archaic words, not grammatical forms, and are not carried.
+- The earlier research named κτίζω as the Greek counterpart to research.
+
+Alternate (candidate): **create**; forms: `{"past": "created", "pastParticiple": "created", "presentParticiple": "creating", "thirdPerson": "creates"}`. Decision: `null`. The earlier dictionary rendered this lemma create: the divine-making verb, whose Qal subject is always Elohim. Make was rejected as the claim of asah (H6213) and fashion as the claim of yatsar (H3335). Carried as a candidate alternate beside the decided loanword bara; it does not alter that decision.
 
 Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 
