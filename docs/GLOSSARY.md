@@ -485,6 +485,41 @@ Research notes:
 - Firmament or expanse belongs to raqia \(H7549\), not here; sky is left unowned.
 - The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## tehom
+
+- Rendering: **abyss** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The primeval or subterranean deep. Abyss is precise and already naturalized in English from the proposed Greek counterpart; it leaves deep for amoq \(H6013\). Source distribution by the repository parsers \(OSHB and MorphGNT; H8415: 36 tokens; ἄβυσσος: 9 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed tehom–ἄβυσσος pairing carried from the earlier research as a candidate. English abyss derives from the Greek lemma. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: ἄβυσσος
+
+Transliteration: abyssos; Strong’s: not supplied by source.
+
+Source lemma spelling: ἄβυσσος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: LUKE.8.31 — lemma token: ἄβυσσος
+
+### heb: תהום
+
+Transliteration: tehom; Strong’s: H8415.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8415 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.2 — lemma token: 8415
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`tehom\`\) as a candidate.
+- Rom.10.7 \(into the abyss\) reworks Deut.30.13, whose Hebrew has yam \(H3220\), not tehom: record the divergence rather than bending either entry.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G12; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## tohu
 
 - Rendering: **tohu** (transliteration; candidate)
