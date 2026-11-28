@@ -3283,7 +3283,7 @@
       "id": "nephesh",
       "rendering": "soul",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "souls"
       },
@@ -3330,7 +3330,11 @@
         "Contrast with ruach/πνεῦμα (spirit) and leb/καρδία (heart) entries if present; the line between soul and spirit must stay one-to-one.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT does not supply Strong's numbers."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"soul\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "torah",

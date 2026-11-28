@@ -1276,8 +1276,8 @@ Research notes:
 
 ## nephesh
 
-- Rendering: **soul** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **soul** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "soul" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional soul / souls proposal for human review. Soul is proposed as one English word that can stand concordantly for the living self across both lemmas \(Gen.2.7 'a living soul'; MATT.2.20 'those seeking the child's soul'\). Life would likely collide with vocabulary a future chay \(H2416\) / ζωή entry may need \(no such entry exists yet\), and self with reflexive pronouns. Source distribution by OSHB and MorphGNT: H5315 757 tokens \(prefixed forms included, e.g. l/5315\); ψυχή 102 tokens. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed nephesh–ψυχή research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
