@@ -2360,6 +2360,41 @@
         "The earlier dictionary recorded Strong's G5311; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "hypomone",
+      "rendering": null,
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ὑπομονή",
+          "strongs": null,
+          "translit": "hypomone",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "LUKE.8.15",
+              "token": "ὑπομονή"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "Unresolved. The earlier dictionary held only a bare Strong's number, G5281, with no lemma and no rendering. Source distribution by the repository parsers (MorphGNT; ὑπομονή: 32 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `g5281`) as a candidate.",
+        "The lemma ὑπομονή is supplied at import as the word conventionally numbered G5281 and is attested in MorphGNT; confirm that it was the intended word.",
+        "The earlier dictionary recorded Strong's G5281; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }

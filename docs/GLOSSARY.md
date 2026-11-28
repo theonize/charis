@@ -751,6 +751,32 @@ Research notes:
 - Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.
 - Review the complete distribution and contrast with the distinct H6944 noun before deciding.
 
+## hypomone
+
+- Rendering: **\(unresolved\)** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Unresolved. The earlier dictionary held only a bare Strong's number, G5281, with no lemma and no rendering. Source distribution by the repository parsers \(MorphGNT; ὑπομονή: 32 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### grk: ὑπομονή
+
+Transliteration: hypomone; Strong’s: not supplied by source.
+
+Source lemma spelling: ὑπομονή (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: LUKE.8.15 — lemma token: ὑπομονή
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`g5281\`\) as a candidate.
+- The lemma ὑπομονή is supplied at import as the word conventionally numbered G5281 and is attested in MorphGNT; confirm that it was the intended word.
+- The earlier dictionary recorded Strong's G5281; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## hypostasis
 
 - Rendering: **nature** (translation; candidate)
