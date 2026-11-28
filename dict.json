@@ -2071,6 +2071,46 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "chashab",
+      "rendering": "reckon",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "reckoned",
+        "pastParticiple": "reckoned",
+        "presentParticiple": "reckoning",
+        "thirdPerson": "reckons"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "חשב",
+          "strongs": "H2803",
+          "translit": "chashab",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.15.6",
+              "token": "c/2803"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. λογίζομαι is the obvious candidate to research (Rom.4.3 quotes Gen.15.6). The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Gen.15.6 (reckoned to him as righteousness) is the first occurrence. Source distribution by the repository parsers (OSHB; H2803: 124 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `chashab`) as a candidate.",
+        "Listed forms are regular English inflection supplied at import.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }

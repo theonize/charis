@@ -333,6 +333,35 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`character\`\) as a candidate.
 - The earlier dictionary recorded Strong's G5481; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## chashab
+
+- Rendering: **reckon** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Gen.15.6 \(reckoned to him as righteousness\) is the first occurrence. Source distribution by the repository parsers \(OSHB; H2803: 124 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. λογίζομαι is the obvious candidate to research \(Rom.4.3 quotes Gen.15.6\). The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: חשב
+
+Transliteration: chashab; Strong’s: H2803.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2803 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.15.6 — lemma token: c/2803
+
+Grammatical forms:
+
+- past: reckoned
+- pastParticiple: reckoned
+- presentParticiple: reckoning
+- thirdPerson: reckons
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`chashab\`\) as a candidate.
+- Listed forms are regular English inflection supplied at import.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## chasid
 
 - Rendering: **devoted one** (translation; candidate)
