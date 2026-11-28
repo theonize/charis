@@ -1059,6 +1059,32 @@ Research notes:
 - OSHB tags Gen.1.4 as 2896 a; the numeric identity aggregates the variants.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## yahweh
+
+- Rendering: **Yahweh** (transliteration; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Loanword for the divine name; the earlier project README cited Yahweh as its canonical example of transliteration. Source distribution by the repository parsers \(OSHB; H3068: 6521 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: יהוה
+
+Transliteration: yahweh; Strong’s: H3068.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3068 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.2.4 — lemma token: 3068
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`yahweh\`\) as a candidate.
+- The vocalized spelling Yahweh is a reader-facing convention that needs explicit approval \(P4\).
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## yom
 
 - Rendering: **day** (translation; candidate)

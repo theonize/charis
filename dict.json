@@ -1642,6 +1642,41 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
       "decision": null
+    },
+    {
+      "id": "yahweh",
+      "rendering": "Yahweh",
+      "mode": "transliteration",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "יהוה",
+          "strongs": "H3068",
+          "translit": "yahweh",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.2.4",
+              "token": "3068"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.",
+        "decision": null
+      },
+      "rationale": "Loanword for the divine name; the earlier project README cited Yahweh as its canonical example of transliteration. Source distribution by the repository parsers (OSHB; H3068: 6521 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `yahweh`) as a candidate.",
+        "The vocalized spelling Yahweh is a reader-facing convention that needs explicit approval (P4).",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }
