@@ -71,8 +71,16 @@ Research notes:
 - Rendering: **elohim** (transliteration; candidate)
 - Rendering decision: None (human review required)
 - Rationale: Propose elohim across Gen.1.1, other elohim in Exod.20.3, and plural predication in Ps.82.6. Gen.1.1 has plural noun morphology with a singular verb. God/gods could express grammatical number but requires a policy distinguishing syntax from morphological number and must not collapse H410 or H433. Exod.21.6 is institutionally difficult: YLT chooses God, which does not prove the referent.
-- Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+- Correspondence: **candidate** — Proposed elohim–θεός pairing carried from the earlier research as a candidate. The earlier dictionary keyed its elohim work on H430 and θεός together. θεός has 1307 MorphGNT tokens. The NT uses θεός for El and Eloah as well, so the pairing flattens a Hebrew distinction that must be recorded, not hidden. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
+
+### grk: θεός
+
+Transliteration: theos; Strong’s: not supplied by source.
+
+Source lemma spelling: θεός (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.23 — lemma token: θεός
 
 ### heb: אלהים
 
@@ -95,6 +103,8 @@ Research notes:
 - Number, capitalization, and possessive conventions remain open; forms intentionally unset.
 - Keep H410 el, H433 eloah, and H3068 the divine name distinct. No Greek equivalence inferred from English God.
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`elohim\`\): the θεός pairing, as a candidate. That entry was marked decided \(2026-07-24\) with the capitalized spelling Elohim; no earlier approval is carried forward and capitalization remains open.
+- The earlier dictionary recorded Strong's G2316; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
 ## erets
 
