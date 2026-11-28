@@ -32,6 +32,45 @@ Research notes:
 - Reference English also renders this lemma land and earth; under P1 those spellings belong to erets, so they are not available here.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## amar
+
+- Rendering: **say** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The commonest speech verb. MorphGNT lemmatizes εἶπον under λέγω. Source distribution by the repository parsers \(OSHB and MorphGNT; H559: 5318 tokens; λέγω: 2345 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed amar–λέγω pairing carried from the earlier research as a candidate. Both are the default verb of saying. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: λέγω
+
+Transliteration: lego; Strong’s: not supplied by source.
+
+Source lemma spelling: λέγω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.16 — lemma token: λέγω
+
+### heb: אמר
+
+Transliteration: amar; Strong’s: H559.
+
+Manual Hebrew headword label; not source-verified. Source identity: H559 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.3 — lemma token: c/559
+
+Grammatical forms:
+
+- past: said
+- pastParticiple: said
+- presentParticiple: saying
+- thirdPerson: says
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`amar\`\) as a candidate.
+- Speak is reserved for dabar \(H1696\) and λαλέω, which are not yet entered.
+- Listed forms are regular English inflection supplied at import; the earlier dictionary listed none.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G3004; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## bara
 
 - Rendering: **bara** (transliteration; decided)

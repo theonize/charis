@@ -956,6 +956,62 @@
         "The earlier dictionary recorded Strong's G5204; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "amar",
+      "rendering": "say",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "said",
+        "pastParticiple": "said",
+        "presentParticiple": "saying",
+        "thirdPerson": "says"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אמר",
+          "strongs": "H559",
+          "translit": "amar",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.3",
+              "token": "c/559"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "λέγω",
+          "strongs": null,
+          "translit": "lego",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.16",
+              "token": "λέγω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed amar–λέγω pairing carried from the earlier research as a candidate. Both are the default verb of saying. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.",
+        "decision": null
+      },
+      "rationale": "The commonest speech verb. MorphGNT lemmatizes εἶπον under λέγω. Source distribution by the repository parsers (OSHB and MorphGNT; H559: 5318 tokens; λέγω: 2345 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `amar`) as a candidate.",
+        "Speak is reserved for dabar (H1696) and λαλέω, which are not yet entered.",
+        "Listed forms are regular English inflection supplied at import; the earlier dictionary listed none.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
+        "The earlier dictionary recorded Strong's G3004; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }
