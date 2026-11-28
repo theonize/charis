@@ -1864,8 +1864,8 @@ Research notes:
 
 ## tehom
 
-- Rendering: **abyss** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **abyss** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "abyss" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The primeval or subterranean deep. Abyss is precise and already naturalized in English from the proposed Greek counterpart; it leaves deep for amoq \(H6013\). Source distribution by the repository parsers \(OSHB and MorphGNT; H8415: 36 tokens; ἄβυσσος: 9 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed tehom–ἄβυσσος pairing carried from the earlier research as a candidate. English abyss derives from the Greek lemma. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
