@@ -2141,8 +2141,8 @@ Research notes:
 
 ## yom
 
-- Rendering: **day** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **day** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "day" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The ordinary noun for day, named in Gen.1.5. Source distribution by the repository parsers \(OSHB and MorphGNT; H3117: 2304 tokens; ἡμέρα: 389 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed yom–ἡμέρα pairing carried from the earlier research as a candidate. Both are the ordinary noun for day. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
