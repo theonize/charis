@@ -311,6 +311,46 @@ Research notes:
 - The earlier entry also listed createth, creator, creators and creation. Createth is an archaic third-person inflection for which the glossary has no form slot beside creates; creator, creators and creation are derived nouns, not grammatical forms. None is carried.
 - The earlier research named κτίζω as the Greek counterpart to research.
 
+## barak
+
+- Rendering: **bless** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The verb of conferring or pronouncing blessing \(God blessing creatures, people blessing God or one another\). Bless is the established, unambiguous English verb and is not owned by any existing entry. Source distribution by direct inspection \(OSHB H1288: 330 tokens — 205 bare 1288, 107 c/1288, 10 l/1288, 6 c/l/1288, 1 d/1288, 1 b/1288; MorphGNT εὐλογέω: 41 tokens\). It contrasts with shalom \(peace\), whose rationale mentions the Aaronic blessing only descriptively. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed barak–εὐλογέω pairing as a research candidate. The independent Hebrew \(OSHB\) and NT Greek \(MorphGNT\) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: εὐλογέω
+
+Transliteration: eulogeo; Strong’s: not supplied by source.
+
+Source lemma spelling: εὐλογέω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.14.19 — lemma token: εὐλογέω
+
+### heb: ברך
+
+Transliteration: barak; Strong’s: H1288.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1288 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.22 — lemma token: c/1288
+
+Grammatical forms:
+
+- past: blessed
+- pastParticiple: blessed
+- presentParticiple: blessing
+- thirdPerson: blesses
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- OSHB tags Gen.1.22 as c/1288 \(conjunction prefix\); the numeric identity aggregates prefixed forms.
+- Open question: barak sometimes is used as a euphemism for cursing \(e.g. Job 1.5, 1 Kgs 21.10\). Rendering it bless there must be adjudicated by a human, not handled by quietly substituting a synonym.
+- Open question: the adjective blessed \(ashre H835 / μακάριος\) and the noun blessing \(berakah H1293 / εὐλογία\) are separate lemmas. Under P1 the inflections blessed and blessing listed here would belong to this entry, so those neighbors will need distinct renderings \(e.g. happy for ashre/μακάριος\), or the forms here must be reconsidered. The archaic past form blest is not listed.
+- Hebrew also has a homonym barak, to kneel \(also numbered under H1288 in some lexica\); check the stem and sense before treating every H1288 token as bless.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## bathos
 
 - Rendering: **depth** (translation; decided)

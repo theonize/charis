@@ -3726,6 +3726,63 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers."
       ],
       "decision": null
+    },
+    {
+      "id": "barak",
+      "rendering": "bless",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "thirdPerson": "blesses",
+        "past": "blessed",
+        "pastParticiple": "blessed",
+        "presentParticiple": "blessing"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ברך",
+          "strongs": "H1288",
+          "translit": "barak",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.22",
+              "token": "c/1288"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "εὐλογέω",
+          "strongs": null,
+          "translit": "eulogeo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.14.19",
+              "token": "εὐλογέω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed barak–εὐλογέω pairing as a research candidate. The independent Hebrew (OSHB) and NT Greek (MorphGNT) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.",
+        "decision": null
+      },
+      "rationale": "The verb of conferring or pronouncing blessing (God blessing creatures, people blessing God or one another). Bless is the established, unambiguous English verb and is not owned by any existing entry. Source distribution by direct inspection (OSHB H1288: 330 tokens — 205 bare 1288, 107 c/1288, 10 l/1288, 6 c/l/1288, 1 d/1288, 1 b/1288; MorphGNT εὐλογέω: 41 tokens). It contrasts with shalom (peace), whose rationale mentions the Aaronic blessing only descriptively. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "OSHB tags Gen.1.22 as c/1288 (conjunction prefix); the numeric identity aggregates prefixed forms.",
+        "Open question: barak sometimes is used as a euphemism for cursing (e.g. Job 1.5, 1 Kgs 21.10). Rendering it bless there must be adjudicated by a human, not handled by quietly substituting a synonym.",
+        "Open question: the adjective blessed (ashre H835 / μακάριος) and the noun blessing (berakah H1293 / εὐλογία) are separate lemmas. Under P1 the inflections blessed and blessing listed here would belong to this entry, so those neighbors will need distinct renderings (e.g. happy for ashre/μακάριος), or the forms here must be reconsidered. The archaic past form blest is not listed.",
+        "Hebrew also has a homonym barak, to kneel (also numbered under H1288 in some lexica); check the stem and sense before treating every H1288 token as bless.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
     }
   ]
 }
