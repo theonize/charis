@@ -1081,8 +1081,8 @@ Research notes:
 
 ## kaphar
 
-- Rendering: **atone** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **atone** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "atone" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The cultic act of making atonement \(Lev.16.30, the Day of Atonement\) and, in the NT, God being propitious toward sinners \(Luke.18.13; Heb.2.17\). Atone is a single English verb that covers both without importing the contested propitiate/expiate choice; no existing entry owns atone or its inflections. Source distribution by the repository parsers \(OSHB; H3722: 103 tokens, of which 102 tagged 3722 a and 1 tagged 3722 b; ἱλάσκομαι: 2 tokens, LUKE.18.13 and HEB.2.17\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed kaphar–ἱλάσκομαι pairing as a fresh research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing \(including the ἐξιλάσκομαι compound commonly cited for kaphar\) is unverified.
 - Correspondence decision: None (human review required)
