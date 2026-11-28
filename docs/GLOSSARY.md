@@ -2088,8 +2088,8 @@ Research notes:
 
 ## yahweh
 
-- Rendering: **Yahweh** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **Yahweh** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "Yahweh" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Loanword for the divine name; the earlier project README cited Yahweh as its canonical example of transliteration. Source distribution by the repository parsers \(OSHB; H3068: 6521 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
