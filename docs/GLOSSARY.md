@@ -846,6 +846,31 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G5204; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## mekos
+
+- Rendering: **length** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: One of four dimension nouns in Eph.3.18 \(breadth, length, depth, height\), recorded together in the earlier dictionary without a rationale. Source distribution by the repository parsers \(MorphGNT; μῆκος: 3 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### grk: μῆκος
+
+Transliteration: mekos; Strong’s: not supplied by source.
+
+Source lemma spelling: μῆκος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: EPH.3.18 — lemma token: μῆκος
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`mekos\`\) as a candidate.
+- The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## oneidizo
 
 - Rendering: **upbraid** (translation; candidate)
