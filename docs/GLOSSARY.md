@@ -424,6 +424,32 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4655; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## dikaios
+
+- Rendering: **\(unresolved\)** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Unresolved. The earlier dictionary recorded "righteous?just" without choosing between them. Source distribution by the repository parsers \(MorphGNT; δίκαιος: 79 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. tsaddiq \(H6662\) is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### grk: δίκαιος
+
+Transliteration: dikaios; Strong’s: not supplied by source.
+
+Source lemma spelling: δίκαιος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.19 — lemma token: δίκαιος
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`dikaios\`\) as a candidate.
+- Righteous and just are research comparators, not renderings.
+- The earlier dictionary recorded Strong's G1342; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## echad
 
 - Rendering: **one** (translation; candidate)
