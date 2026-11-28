@@ -755,6 +755,42 @@ Research notes:
 - The earlier dictionary also held a competing proposal, God for θεός \(a scratch line in the original DICT.txt\), which it treated as superseded by this entry or needing re-adjudication. It is a research comparator, not a rendering.
 - The earlier dictionary recorded that its corpus-wide application of this rendering was incomplete where El \(H410\) or Eloah \(H433\) share a verse with elohim. That translated corpus is retired; the point stands that the three lemmas co-occur and must be told apart by source identity, not by English string.
 
+## emunah
+
+- Rendering: **faithfulness** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Emunah denotes steadiness, firmness and reliability \(Exod.17.12, Moses' hands were steady\), most often of God's covenant reliability; faithfulness carries that sense and can also stand in the NT for pistis as trusting fidelity, keeping one English term across both languages as P1/I2 require. Faith is the conventional NT rendering but loses the Hebrew sense of steadfastness; the faith/faithfulness choice is the main open question for human review. Neither term is owned by any existing entry. Source distribution by the repository parsers \(OSHB H530: 49 tokens, including prefixed forms b/, c/, l/, d/, c/d/; MorphGNT πίστις: 242 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed emunah–πίστις research pairing. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing \(e.g. at Hab.2.4\) is unverified and not claimed as checked.
+- Correspondence decision: None (human review required)
+
+### grk: πίστις
+
+Transliteration: pistis; Strong’s: not supplied by source.
+
+Source lemma spelling: πίστις (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.8.10 — lemma token: πίστις
+
+### heb: אמונה
+
+Transliteration: emunah; Strong’s: H530.
+
+Manual Hebrew headword label; not source-verified. Source identity: H530 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.17.12 — lemma token: 530
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: primary faith versus faithfulness. faith is unowned; if humans prefer it as the primary rendering or as a PR2 alternate, that needs its own gate. No alternate is proposed here.
+- Related lemmas still to research for separate ownership: the verb aman \(H539\) / πιστεύω \(believe, trust\) and the adjective πιστός \(faithful\); faithful should not be absorbed here without a decision.
+- No plural form is recorded; English plurals are rare and unattested as needed.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## erets
 
 - Rendering: **land** (translation; candidate)
