@@ -2022,8 +2022,8 @@ Research notes:
 
 ## tsedaqah
 
-- Rendering: **righteousness** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **righteousness** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "righteousness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The abstract noun of right standing and right conduct. Righteousness is the established English noun and keeps the Gen.15.6 / Rom.4.3 line \(reckoned as righteousness\) visible in one term. Source distribution by the repository parsers \(OSHB; H6666: 159 tokens, including prefixed forms such as c/6666 and b/6666; MorphGNT; δικαιοσύνη: 91 tokens\). Counts establish distribution, not semantic fit. The neighbor entry dikaios \(δίκαιος\) has rendering null and leaves righteous versus just undecided; this entry takes only the noun righteousness, which no entry currently owns, and does not settle the adjective.
 - Correspondence: **candidate** — Proposed research pairing of tsedaqah \(H6666\) with δικαιοσύνη. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
 - Correspondence decision: None (human review required)
