@@ -1055,8 +1055,8 @@ Research notes:
 
 ## kabah
 
-- Rendering: **quench** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **quench** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "quench" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H3518: 24 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. σβέννυμι is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
