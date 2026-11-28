@@ -2114,8 +2114,8 @@ Research notes:
 
 ## yare
 
-- Rendering: **fear** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **fear** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "fear" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded fear/afraid for this lemma with no rationale. Source distribution by the repository parsers \(OSHB; H3373: 54 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
