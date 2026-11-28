@@ -502,6 +502,43 @@ Research notes:
 - Decide together with chesed so that the two renderings stay related.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## chesed
+
+- Rendering: **steadfast love** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Chesed is the covenant word for loyal, committed love, the kindness owed and given within a bond, and it is the most frequent Hebrew term in its semantic field. Steadfast love keeps both parts of that meaning, the loyalty and the love, where mercy would cut it down to pity toward the undeserving and would collide with rachamim \(H7356\) or eleeo-family research. No existing entry owns steadfast love, love, mercy, kindness or loyalty. Source distribution by the repository parsers: OSHB numeric identity 2617 occurs in 251 tokens. Of these, 249 are tagged 2617 a \(chesed, kindness\) and 2 are tagged 2617 b, the homonym meaning shame \(e.g. Lev.20.17\), which falls outside this entry. MorphGNT ἔλεος occurs in 27 tokens. Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed research pairing of chesed \(H2617\) with ἔλεος. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: ἔλεος
+
+Transliteration: eleos; Strong’s: not supplied by source.
+
+Source lemma spelling: ἔλεος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: LUKE.1.50 — lemma token: ἔλεος
+
+### heb: חסד
+
+Transliteration: chesed; Strong’s: H2617.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2617 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.19.19 — lemma token: 2617 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- Open question: does the NT ἔλεος \(often mercy, as in Luke 1:50 echoing Ps 103:17\) carry enough of the covenant-loyalty sense to share the rendering steadfast love? Humans must decide whether a single English term fits both.
+- Open question: a loanword chesed \(mode transliteration\) is an alternative if steadfast love proves too wordy or too narrow. Love alone should stay free for ahav/agape research.
+- Only the homonym 2617 a belongs to this entry. The 2617 b \(shame\) tokens need their own treatment or must be explicitly excluded.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- OSHB records prefixed forms such as c/2617 a and l/2617 a. The attestation token is the unprefixed lemma attribute at Gen.19.19.
+
 ## choshek
 
 - Rendering: **darkness** (translation; candidate)
