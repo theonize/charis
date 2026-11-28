@@ -1012,6 +1012,57 @@
         "The earlier dictionary recorded Strong's G3004; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
       "decision": null
+    },
+    {
+      "id": "or",
+      "rendering": "light",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אור",
+          "strongs": "H216",
+          "translit": "or",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.3",
+              "token": "216"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "φῶς",
+          "strongs": null,
+          "translit": "phos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.4.16",
+              "token": "φῶς"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed or–φῶς pairing carried from the earlier research as a candidate. 2Cor.4.6 echoes Gen.1.3. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.",
+        "decision": null
+      },
+      "rationale": "Light, the noun, as in Gen.1.3. Source distribution by the repository parsers (OSHB and MorphGNT; H216: 121 tokens; φῶς: 72 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `or`) as a candidate.",
+        "The verb or (H215, give light) would claim the same spelling; identity is spelling (P1), so if it is entered it needs a distinct term or must be resolved with this entry.",
+        "maor (H3974) is proposed as luminary.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
+        "The earlier dictionary recorded Strong's G5457; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
+      ],
+      "decision": null
     }
   ]
 }

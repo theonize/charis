@@ -367,6 +367,42 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G5204; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## or
+
+- Rendering: **light** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Light, the noun, as in Gen.1.3. Source distribution by the repository parsers \(OSHB and MorphGNT; H216: 121 tokens; φῶς: 72 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed or–φῶς pairing carried from the earlier research as a candidate. 2Cor.4.6 echoes Gen.1.3. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence decision: None (human review required)
+
+### grk: φῶς
+
+Transliteration: phos; Strong’s: not supplied by source.
+
+Source lemma spelling: φῶς (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.4.16 — lemma token: φῶς
+
+### heb: אור
+
+Transliteration: or; Strong’s: H216.
+
+Manual Hebrew headword label; not source-verified. Source identity: H216 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.3 — lemma token: 216
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`or\`\) as a candidate.
+- The verb or \(H215, give light\) would claim the same spelling; identity is spelling \(P1\), so if it is entered it needs a distinct term or must be resolved with this entry.
+- maor \(H3974\) is proposed as luminary.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- The earlier dictionary recorded Strong's G5457; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
 ## panim
 
 - Rendering: **face** (translation; candidate)
