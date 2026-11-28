@@ -1426,8 +1426,8 @@ Research notes:
 
 ## panim
 
-- Rendering: **face** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **face** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "face" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Plural-form noun: Gen.1.2 upon the face of the abyss. Most occurrences sit inside compound prepositions \(lifnei, mipnei, al-pnei\); rendering those compositionally keeps the noun visible. Source distribution by the repository parsers \(OSHB and MorphGNT; H6440: 2127 tokens; πρόσωπον: 76 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed panim–πρόσωπον pairing carried from the earlier research as a candidate. Both name the face and are used for presence. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
