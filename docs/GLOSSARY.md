@@ -1042,6 +1042,46 @@ Research notes:
 - The first OSHB occurrence is Lev.6.5 in native WLC versification.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## kaphar
+
+- Rendering: **atone** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The cultic act of making atonement \(Lev.16.30, the Day of Atonement\) and, in the NT, God being propitious toward sinners \(Luke.18.13; Heb.2.17\). Atone is a single English verb that covers both without importing the contested propitiate/expiate choice; no existing entry owns atone or its inflections. Source distribution by the repository parsers \(OSHB; H3722: 103 tokens, of which 102 tagged 3722 a and 1 tagged 3722 b; ἱλάσκομαι: 2 tokens, LUKE.18.13 and HEB.2.17\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed kaphar–ἱλάσκομαι pairing as a fresh research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing \(including the ἐξιλάσκομαι compound commonly cited for kaphar\) is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: ἱλάσκομαι
+
+Transliteration: hilaskomai; Strong’s: not supplied by source.
+
+Source lemma spelling: ἱλάσκομαι (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: LUKE.18.13 — lemma token: ἱλάσκομαι
+
+### heb: כפר
+
+Transliteration: kaphar; Strong’s: H3722.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3722 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Lev.16.30 — lemma token: 3722 a
+
+Grammatical forms:
+
+- past: atoned
+- pastParticiple: atoned
+- presentParticiple: atoning
+- thirdPerson: atones
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-28; no approval implied.
+- OSHB 3722 b \(Gen.6.14, to coat with pitch\) is a homonym distinct from 3722 a; the numeric identity H3722 aggregates both, and the rendering applies to 3722 a only. Whether the homonym needs its own entry is open.
+- Open: the nouns atonement \(kippurim H3725\), mercy seat \(kapporet H3727, ἱλαστήριον\) and propitiation \(ἱλασμός\) are related but separate lemmas; none is owned here and atonement is not listed as a form of atone.
+- Open: whether ransom \(kopher H3724\) should be distinguished from atone.
+- Forms are English verb inflections supplied for human review.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## layil
 
 - Rendering: **night** (translation; candidate)
