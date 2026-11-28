@@ -641,6 +641,32 @@ Research notes:
 - Hypostasis is itself a candidate loanword \(P4\) and may fit better than nature.
 - The earlier dictionary recorded Strong's G5287; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## kabah
+
+- Rendering: **quench** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H3518: 24 tokens\). Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. σβέννυμι is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
+- Correspondence decision: None (human review required)
+
+### heb: כבה
+
+Transliteration: kabah; Strong’s: H3518.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3518 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Lev.6.5 — lemma token: 3518
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`kabah\`\) as a candidate.
+- The first OSHB occurrence is Lev.6.5 in native WLC versification.
+- Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+
 ## layil
 
 - Rendering: **night** (translation; candidate)
