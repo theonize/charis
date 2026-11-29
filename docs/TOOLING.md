@@ -18,12 +18,14 @@ Charis is in its glossary/research phase. There is no active translated corpus, 
 | Rebuild source lemma index | `npm run build-lemmas` |
 | Find reference English occurrences | `npm run glean -- <term> [--prefix]` |
 | Search reference English | `npm run concord -- <word>` |
+| Inspect a vendored LXX verse (native reference) | `npm run lxx -- Gen.1.1` |
+| LXX occurrences of an exact lexeme, by book | `npm run lxx -- --lemma <lemma>` |
 | Mechanical transliteration | `npm run translit -- <heb\|grk> <word>` |
 | Glossary progress | `npm run stats` |
 | Generate Genesis 1:1–5 inventory, occurrence index, evidence, and dossier | `npm run research:genesis` |
 | Check Genesis research artifacts are current | `npm run research:check` |
 | Run source research regression tests (Python 3, standard library) | `npm run research:test` |
-| Refresh pinned source copies (explicit source-update task only) | `npm run fetch-sources` |
+| Refresh pinned source copies (explicit source-update task only) | `npm run fetch-sources [-- morphgnt\|oshb\|lxx]` |
 
 ## Authority and derived artifacts
 
@@ -56,4 +58,4 @@ Hebrew `lemmaKind: "manual-headword"` marks `lemma` as a manually supplied Hebre
 
 Mechanical validation enforces data shape, identity ownership, singular correspondence structure, single ownership of every English term (renderings, alternates, and forms), and reproducible review output. It cannot determine that a candidate fits every context, that two lemmas are equivalent, or that a listed form is linguistically appropriate. Those remain human judgments.
 
-No LXX alignment corpus is claimed by this reset. Record actual checked witnesses before citing LXX support. Future translation application must be built against the approved glossary, not revived from obsolete scripts with different rules.
+`data/sources/lxx/` retains the Rahlfs 1935 LXX with lexemes and morphology (CC BY-NC-SA 4.0, CCAT-derived; terms and caveats in `data/sources/SOURCES.md`). It is a Greek-only witness, not a Hebrew–Greek alignment: `npm run lxx` shows that a lexeme occurs in an LXX verse, never which Hebrew word it renders. References are upstream-native and LXX versification differs from WLC and KJV, so check the verse rather than assuming the same number. Lexeme spelling conventions differ from MorphGNT (unnormalized Unicode, active headwords such as `λυτρόω`), so a zero-hit lookup is not proof of absence. Cite LXX support only with the reference actually inspected; glossary attestations still accept only OSHB and MorphGNT sources, and entry notes saying no LXX corpus is vendored predate this source and have not been rechecked. Future translation application must be built against the approved glossary, not revived from obsolete scripts with different rules.
