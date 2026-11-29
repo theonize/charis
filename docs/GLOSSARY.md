@@ -8,8 +8,8 @@ One lemma per language per entry. Every English term has exactly one owning entr
 
 ## adam
 
-- Rendering: **man** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **man** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "man" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. adam is the namesake of adamah \(H127, proposed as ground\): Gen.2.7. Source distribution by the repository parsers \(OSHB; H120: 552 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. ἄνθρωπος is the obvious candidate to research and would then share man. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -36,8 +36,8 @@ Research notes:
 
 ## adamah
 
-- Rendering: **ground** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **ground** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "ground" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Tillable soil, and the namesake of adam \(H120\): in Gen.2.7 adam is formed from the adamah. Ground keeps land for erets \(H776\). Source distribution by the repository parsers \(OSHB; H127: 225 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier research noted that the LXX also renders adamah with γῆ, which is proposed as the counterpart of erets; a term cannot be shared, so the NT cannot echo adamah separately. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
 - Correspondence decision: None (human review required)
@@ -62,8 +62,8 @@ Research notes:
 
 ## amar
 
-- Rendering: **say** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **say** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "say" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The commonest speech verb. MorphGNT lemmatizes εἶπον under λέγω. Source distribution by the repository parsers \(OSHB and MorphGNT; H559: 5318 tokens; λέγω: 2345 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed amar–λέγω pairing carried from the earlier research as a candidate. Both are the default verb of saying. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -126,8 +126,8 @@ Research notes:
 
 ## avon
 
-- Rendering: **crooked** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **crooked** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "crooked" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded "Avon \~ Crooked" with no rationale. The proposal points at the root idea of bending or twisting rather than the conventional iniquity. Source distribution by the repository parsers \(OSHB; H5771: 232 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -153,8 +153,8 @@ Research notes:
 
 ## badal
 
-- Rendering: **separate** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **separate** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "separate" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Hiphil make a division \(Gen.1.4, 6, 14, 18; Lev.20.24, 26 of Israel separated from the peoples\). Keeps divide free for chalaq \(H2505\). Source distribution by the repository parsers \(OSHB and MorphGNT; H914: 42 tokens; ἀφορίζω: 10 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed badal–ἀφορίζω pairing carried from the earlier research as a candidate. Pairing is by shared definition \(Matt.25.32, Acts 13.2, Rom.1.1\), not by LXX equivalence: the earlier research names διαχωρίζω as the LXX rendering at Gen.1.4 and called it absent from the NT. That is not so: MorphGNT has it once, at Luke 9.33, lemmatized διαχωρίζομαι. It is therefore a rival candidate counterpart that the earlier research did not weigh. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -234,8 +234,8 @@ Research notes:
 
 ## bathos
 
-- Rendering: **depth** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **depth** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "depth" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: One of four dimension nouns in Eph.3.18 \(breadth, length, depth, height\), recorded together in the earlier dictionary without a rationale. Source distribution by the repository parsers \(MorphGNT; βάθος: 8 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -260,8 +260,8 @@ Research notes:
 
 ## bein
 
-- Rendering: **between** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **between** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "between" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Preposition, usually doubled: Gen.1.4 between the light and between the darkness. The doubling is kept. Source distribution by the repository parsers \(OSHB and MorphGNT; H996: 410 tokens; μεταξύ: 9 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed bein–μεταξύ pairing carried from the earlier research as a candidate. Pairing is by shared definition; the earlier research names ἀνὰ μέσον as the LXX rendering, a phrase rather than a lemma. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -295,8 +295,8 @@ Research notes:
 
 ## berit
 
-- Rendering: **covenant** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **covenant** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "covenant" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The binding arrangement God makes with Noah, Abraham, Israel and David, which the NT takes up as the old and new covenant. Covenant is the established English term and fits both lemmas. No current entry owns covenant: chesed is described as covenant loyalty but has not been researched and owns no rendering. Using testament for διαθήκη would split the Hebrew–Greek pair, so it is left out. Source distribution by the repository parsers \(OSHB; H1285: 284 tokens including prefixed forms; διαθήκη: 33 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed berit–διαθήκη pairing as a research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for the pairing is unverified.
 - Correspondence decision: None (human review required)
@@ -332,8 +332,8 @@ Research notes:
 
 ## bohu
 
-- Rendering: **bohu** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **bohu** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "bohu" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose bohu, distinct from tohu. All three indexed occurrences are inspected: Gen.1.2 and Jer.4.23 give the adjacent pair; Isa.34.11 has line of tohu and stones of bohu. Void/emptiness suggests absence or desolation, but this tiny always-associated distribution does not establish a sharp independent semantic boundary. The loanword retains a distinction without asserting formless/empty as two technical stages.
 - Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 - Correspondence decision: None (human review required)
@@ -363,8 +363,8 @@ Research notes:
 
 ## boqer
 
-- Rendering: **morning** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **morning** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "morning" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Morning, as in the Gen.1.5 refrain. Source distribution by the repository parsers \(OSHB and MorphGNT; H1242: 214 tokens; πρωΐα: 2 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed boqer–πρωΐα pairing carried from the earlier research as a candidate. Paired noun to noun \(Matt.27.1, John 21.4\); πρωΐα has two NT tokens. The earlier research names the adverb πρωΐ as the LXX rendering at Gen.1.5. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -398,8 +398,8 @@ Research notes:
 
 ## character
 
-- Rendering: **character** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **character** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "character" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded character with no rationale. English character derives from this Greek lemma. Source distribution by the repository parsers \(MorphGNT; χαρακτήρ: 1 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. χαρακτήρ has a single token in MorphGNT \(Heb.1.3\), so it is a hapax legomenon in the NT corpus and may remain unpaired under P2; whether to treat it so is a human call.
 - Correspondence decision: None (human review required)
@@ -448,8 +448,8 @@ Research notes:
 
 ## chashab
 
-- Rendering: **reckon** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **reckon** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "reckon" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Gen.15.6 \(reckoned to him as righteousness\) is the first occurrence. Source distribution by the repository parsers \(OSHB; H2803: 124 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. λογίζομαι is the obvious candidate to research \(Rom.4.3 quotes Gen.15.6\). The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -477,8 +477,8 @@ Research notes:
 
 ## chasid
 
-- Rendering: **devoted one** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **devoted one** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "devoted one" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Derived from chesed \(covenant loyalty\); devoted one keeps the derivation visible and is provisional until chesed itself is researched. Source distribution by the repository parsers \(OSHB; H2623: 34 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. ὅσιος is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -504,8 +504,8 @@ Research notes:
 
 ## chattat
 
-- Rendering: **sin** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **sin** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "sin" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional sin / sins proposal for human review. OSHB records H2403 in 299 tokens \(variants 2403 a: 2, 2403 b: 297, with prefixes\), first at Gen.4.7 as 2403 b; MorphGNT records the noun lemma ἁμαρτία in 172 tokens, first at MATT.1.21. No existing entry owns sin or sins. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed chattat–hamartia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
@@ -541,8 +541,8 @@ Research notes:
 
 ## chesed
 
-- Rendering: **steadfast love** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **steadfast love** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "steadfast love" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Chesed is the covenant word for loyal, committed love, the kindness owed and given within a bond, and it is the most frequent Hebrew term in its semantic field. Steadfast love keeps both parts of that meaning, the loyalty and the love, where mercy would cut it down to pity toward the undeserving and would collide with rachamim \(H7356\) or eleeo-family research. No existing entry owns steadfast love, love, mercy, kindness or loyalty. Source distribution by the repository parsers: OSHB numeric identity 2617 occurs in 251 tokens. Of these, 249 are tagged 2617 a \(chesed, kindness\) and 2 are tagged 2617 b, the homonym meaning shame \(e.g. Lev.20.17\), which falls outside this entry. MorphGNT ἔλεος occurs in 27 tokens. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed research pairing of chesed \(H2617\) with ἔλεος. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
 - Correspondence decision: None (human review required)
@@ -578,8 +578,8 @@ Research notes:
 
 ## choshek
 
-- Rendering: **darkness** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **darkness** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "darkness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Absence of light; the antonym of or \(H216\) in Gen.1.2–5. Source distribution by the repository parsers \(OSHB and MorphGNT; H2822: 80 tokens; σκότος: 30 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed choshek–σκότος pairing carried from the earlier research as a candidate. 2Cor.4.6 \(light shining out of darkness\) echoes Gen.1.3. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -613,8 +613,8 @@ Research notes:
 
 ## diakonos
 
-- Rendering: **deacon** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **deacon** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "deacon" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded deacon \(and diaconate\) with no rationale. English deacon derives from this Greek lemma. Source distribution by the repository parsers \(MorphGNT; διάκονος: 29 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -665,8 +665,8 @@ Research notes:
 
 ## echad
 
-- Rendering: **one** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **one** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "one" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Cardinal one: Gen.1.5 day one is cardinal, not ordinal; Deut.6.4. First is the claim of rishon \(H7223\) and πρῶτος, so echad never takes first; the NT first day of the week \(John 20.1\) then reads one of the sabbaths, preserving the Gen.1.5 echo. Source distribution by the repository parsers \(OSHB and MorphGNT; H259: 976 tokens; εἷς: 342 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed echad–εἷς pairing carried from the earlier research as a candidate. Both are the cardinal one. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -699,8 +699,8 @@ Research notes:
 
 ## el
 
-- Rendering: **El** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **El** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "El" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Loanword. El, Eloah and Elohim are one root family; transliteration keeps the derivation visible where God would obscure it. Already familiar in English through Beth-El, Immanu-El and El Shaddai. Source distribution by the repository parsers \(OSHB; H410: 245 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. θεός is proposed as the counterpart of elohim and cannot also be paired here.
 - Correspondence decision: None (human review required)
@@ -726,8 +726,8 @@ Research notes:
 
 ## eloah
 
-- Rendering: **Eloah** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **Eloah** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "Eloah" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Loanword, with El: the long singular of the El root family, concentrated in Job. Keeps the derivation visible beside El and Elohim. Source distribution by the repository parsers \(OSHB; H433: 60 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. θεός is proposed as the counterpart of elohim and cannot also be paired here.
 - Correspondence decision: None (human review required)
@@ -752,8 +752,8 @@ Research notes:
 
 ## elohim
 
-- Rendering: **elohim** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **elohim** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "elohim" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose elohim across Gen.1.1, other elohim in Exod.20.3, and plural predication in Ps.82.6. Gen.1.1 has plural noun morphology with a singular verb. God/gods could express grammatical number but requires a policy distinguishing syntax from morphological number and must not collapse H410 or H433. Exod.21.6 is institutionally difficult: YLT chooses God, which does not prove the referent.
 - Correspondence: **candidate** — Proposed elohim–θεός pairing carried from the earlier research as a candidate. The earlier dictionary keyed its elohim work on H430 and θεός together. θεός has 1307 MorphGNT tokens. The NT uses θεός for El and Eloah as well, so the pairing flattens a Hebrew distinction that must be recorded, not hidden. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -794,8 +794,8 @@ Research notes:
 
 ## emunah
 
-- Rendering: **faithfulness** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **faithfulness** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "faithfulness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Emunah denotes steadiness, firmness and reliability \(Exod.17.12, Moses' hands were steady\), most often of God's covenant reliability; faithfulness carries that sense and can also stand in the NT for pistis as trusting fidelity, keeping one English term across both languages as P1/I2 require. Faith is the conventional NT rendering but loses the Hebrew sense of steadfastness; the faith/faithfulness choice is the main open question for human review. Neither term is owned by any existing entry. Source distribution by the repository parsers \(OSHB H530: 49 tokens, including prefixed forms b/, c/, l/, d/, c/d/; MorphGNT πίστις: 242 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed emunah–πίστις research pairing. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing \(e.g. at Hab.2.4\) is unverified and not claimed as checked.
 - Correspondence decision: None (human review required)
@@ -830,8 +830,8 @@ Research notes:
 
 ## erets
 
-- Rendering: **land** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **land** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "land" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose land, plural lands. Gen.1.10 names the dry region erets; Gen.12.1 applies it to departure and destination territories. Land can name the terrestrial domain in the heavens/land pair without requiring the modern planetary sense of Earth. Cosmological breadth is the principal review cost, not a claim that all occurrences mean local parcels.
 - Correspondence: **candidate** — Proposed erets–γῆ pairing carried from the earlier research as a candidate. Both name the terrestrial world and a bounded territory. γῆ has 248 MorphGNT tokens. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -874,8 +874,8 @@ Research notes:
 
 ## erev
 
-- Rendering: **evening** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **evening** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "evening" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Evening, as in the Gen.1.5 refrain. Between the evenings \(Exod.12.6\) renders compositionally. Source distribution by the repository parsers \(OSHB and MorphGNT; H6153: 134 tokens; ἑσπέρα: 3 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed erev–ἑσπέρα pairing carried from the earlier research as a candidate. ἑσπέρα has three NT tokens \(first at Luke 24.29\). No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -909,8 +909,8 @@ Research notes:
 
 ## hayah
 
-- Rendering: **be** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **be** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "be" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The commonest verb in Genesis 1:1–5. The earlier research proposed be as the primary term with become as an enumerated alternate. Source distribution by the repository parsers \(OSHB; H1961: 3575 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier research bound two Greek lemmas to this entry by term: εἰμί carrying be and γίνομαι carrying become. The glossary allows one lemma per language per entry, so neither is recorded as a lemma here; whether one Hebrew lemma may pair with two Greek lemmas is an open human decision. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
 - Correspondence decision: None (human review required)
@@ -943,8 +943,8 @@ Research notes:
 
 ## holy
 
-- Rendering: **holy** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **holy** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "holy" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional holy / holy ones proposal for human review. OSHB records H6918 as an adjective in Exod.19.6; MorphGNT records the adjective lemma ἅγιος at MATT.1.18. Neither occurrence approves this rendering.
 - Correspondence: **candidate** — Proposed qadosh–hagios research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
@@ -1004,8 +1004,8 @@ Research notes:
 
 ## hypostasis
 
-- Rendering: **nature** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **nature** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "nature" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded nature with a question mark: the rendering was itself doubted, and no rationale was given. Source distribution by the repository parsers \(MorphGNT; ὑπόστασις: 5 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1030,8 +1030,8 @@ Research notes:
 
 ## hypsos
 
-- Rendering: **height** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **height** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "height" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: One of four dimension nouns in Eph.3.18 \(breadth, length, depth, height\), recorded together in the earlier dictionary without a rationale. Source distribution by the repository parsers \(MorphGNT; ὕψος: 6 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1055,8 +1055,8 @@ Research notes:
 
 ## kabah
 
-- Rendering: **quench** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **quench** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "quench" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H3518: 24 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. σβέννυμι is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1081,8 +1081,8 @@ Research notes:
 
 ## kaphar
 
-- Rendering: **atone** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **atone** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "atone" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The cultic act of making atonement \(Lev.16.30, the Day of Atonement\) and, in the NT, God being propitious toward sinners \(Luke.18.13; Heb.2.17\). Atone is a single English verb that covers both without importing the contested propitiate/expiate choice; no existing entry owns atone or its inflections. Source distribution by the repository parsers \(OSHB; H3722: 103 tokens, of which 102 tagged 3722 a and 1 tagged 3722 b; ἱλάσκομαι: 2 tokens, LUKE.18.13 and HEB.2.17\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed kaphar–ἱλάσκομαι pairing as a fresh research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing \(including the ἐξιλάσκομαι compound commonly cited for kaphar\) is unverified.
 - Correspondence decision: None (human review required)
@@ -1121,8 +1121,8 @@ Research notes:
 
 ## kavod
 
-- Rendering: **glory** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **glory** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "glory" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional glory proposal for human review. OSHB records numeric identity 3519 on 200 tokens \(136 bare, the rest with prefixes such as c/, b/, d/, l/, m/, k/\); Exod.33.18 \(Moses: show me your glory\) is a bare 3519 token. MorphGNT records the lemma δόξα on 165 tokens, including JOHN.1.14. glory is the one English term proposed and is not owned by any existing entry; it is kept distinct from holy \(qadosh/hagios\) and from any future honor or weight renderings. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed kavod–doxa research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
@@ -1156,8 +1156,8 @@ Research notes:
 
 ## layil
 
-- Rendering: **night** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **night** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "night" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The ordinary noun for night, named in Gen.1.5. Source distribution by the repository parsers \(OSHB and MorphGNT; H3915: 235 tokens; νύξ: 61 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed layil–νύξ pairing carried from the earlier research as a candidate. Both are the ordinary noun for night. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -1191,8 +1191,8 @@ Research notes:
 
 ## maor
 
-- Rendering: **luminary** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **luminary** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "luminary" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: A light-bearer \(Gen.1.14\), distinct from or \(H216, proposed as light\). Source distribution by the repository parsers \(OSHB; H3974: 19 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. φωστήρ is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1217,8 +1217,8 @@ Research notes:
 
 ## mayim
 
-- Rendering: **water** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **water** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "water" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Plural-only Hebrew noun; the plural form waters is proposed grammar for the Hebrew number, not a second term. Source distribution by the repository parsers \(OSHB and MorphGNT; H4325: 582 tokens; ὕδωρ: 76 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed mayim–ὕδωρ pairing carried from the earlier research as a candidate. Both are the ordinary noun for water. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -1251,8 +1251,8 @@ Research notes:
 
 ## mekos
 
-- Rendering: **length** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **length** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "length" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: One of four dimension nouns in Eph.3.18 \(breadth, length, depth, height\), recorded together in the earlier dictionary without a rationale. Source distribution by the repository parsers \(MorphGNT; μῆκος: 3 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1276,8 +1276,8 @@ Research notes:
 
 ## nephesh
 
-- Rendering: **soul** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **soul** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "soul" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional soul / souls proposal for human review. Soul is proposed as one English word that can stand concordantly for the living self across both lemmas \(Gen.2.7 'a living soul'; MATT.2.20 'those seeking the child's soul'\). Life would likely collide with vocabulary a future chay \(H2416\) / ζωή entry may need \(no such entry exists yet\), and self with reflexive pronouns. Source distribution by OSHB and MorphGNT: H5315 757 tokens \(prefixed forms included, e.g. l/5315\); ψυχή 102 tokens. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed nephesh–ψυχή research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
@@ -1312,8 +1312,8 @@ Research notes:
 
 ## ner
 
-- Rendering: **lamp** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **lamp** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "lamp" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H5216: 48 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. λύχνος is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1339,8 +1339,8 @@ Research notes:
 
 ## oneidizo
 
-- Rendering: **upbraid** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **upbraid** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "upbraid" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(MorphGNT; ὀνειδίζω: 10 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1364,8 +1364,8 @@ Research notes:
 
 ## or
 
-- Rendering: **light** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **light** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "light" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Light, the noun, as in Gen.1.3. Source distribution by the repository parsers \(OSHB and MorphGNT; H216: 121 tokens; φῶς: 72 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed or–φῶς pairing carried from the earlier research as a candidate. 2Cor.4.6 echoes Gen.1.3. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -1400,8 +1400,8 @@ Research notes:
 
 ## palas
 
-- Rendering: **ponder** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **ponder** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "ponder" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H6424: 6 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1426,8 +1426,8 @@ Research notes:
 
 ## panim
 
-- Rendering: **face** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **face** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "face" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Plural-form noun: Gen.1.2 upon the face of the abyss. Most occurrences sit inside compound prepositions \(lifnei, mipnei, al-pnei\); rendering those compositionally keeps the noun visible. Source distribution by the repository parsers \(OSHB and MorphGNT; H6440: 2127 tokens; πρόσωπον: 76 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed panim–πρόσωπον pairing carried from the earlier research as a candidate. Both name the face and are used for presence. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -1461,8 +1461,8 @@ Research notes:
 
 ## platos
 
-- Rendering: **breadth** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **breadth** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "breadth" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: One of four dimension nouns in Eph.3.18 \(breadth, length, depth, height\), recorded together in the earlier dictionary without a rationale. Source distribution by the repository parsers \(MorphGNT; πλάτος: 4 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1486,8 +1486,8 @@ Research notes:
 
 ## qara
 
-- Rendering: **call** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **call** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "call" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Call, name, summon, cry out; Gen.1.5 is naming. Source distribution by the repository parsers \(OSHB and MorphGNT; H7121: 739 tokens; καλέω: 148 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed qara–καλέω pairing carried from the earlier research as a candidate. Both are the default verb of calling and naming. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -1525,8 +1525,8 @@ Research notes:
 
 ## qodesh
 
-- Rendering: **qodesh** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **qodesh** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "qodesh" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional transliteration keeps this distinct noun visible while researching a stable rendering. OSHB identifies H6944 at Exod.3.5 with noun morphology, distinct from H6918 in Exod.19.6.
 - Correspondence: **unresolved** — No Greek counterpart selected. Research a single correspondence without borrowing the holy entry’s Greek lemma or inventing LXX evidence.
 - Correspondence decision: None (human review required)
@@ -1551,8 +1551,8 @@ Research notes:
 
 ## raah
 
-- Rendering: **see** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **see** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "see" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The verb of perception. MorphGNT lemmatizes εἶδον and ὤφθη under ὁράω. The Niphal \(appear\) is the passive and is proposed as be seen, leaving appear for φαίνω. Source distribution by the repository parsers \(OSHB and MorphGNT; H7200: 1314 tokens; ὁράω: 476 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed raah–ὁράω pairing carried from the earlier research as a candidate. Both are the default verb of seeing. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -1590,8 +1590,8 @@ Research notes:
 
 ## rachaph
 
-- Rendering: **flutter** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **flutter** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "flutter" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Three occurrences: Gen.1.2 \(over the waters\), Deut.32.11 \(an eagle over her young, the echo that glosses Gen.1.2\) and Jer.23.9 \(all my bones flutter\). Flutter fits all three; hover fails Jer.23.9. Source distribution by the repository parsers \(OSHB; H7363: 3 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier research rejected ἐπιφέρω: NT ἐπιφέρω means bring upon or inflict \(Rom.3.5, Jude 9\). No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
 - Correspondence decision: None (human review required)
@@ -1617,8 +1617,8 @@ Research notes:
 
 ## reshith
 
-- Rendering: **reshith** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **reshith** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "reshith" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose reshith, not a beginning/firstfruits/chief switching scheme. Gen.1.1 supplies a temporal opening, Deut.26.2 the first of harvested produce, Num.24.20 a position among nations, and Prov.1.7 the relation of fear to knowledge. Firstness is a possible conceptual gloss but an awkward concrete English noun; beginning alone obscures the selected produce. No etymology serves as semantic proof.
 - Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 - Correspondence decision: None (human review required)
@@ -1655,8 +1655,8 @@ Research notes:
 
 ## ruach
 
-- Rendering: **ruach** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **ruach** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "ruach" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose ruach, plural ruachot, without wind/breath/spirit switching. Gen.8.1 and Exod.14.21 concern moving air; native Ps.51.12 an inward renewed ruach. Ezek.37.9 repeats H7307 four times, including four ruachot and an addressed singular; YLT switches winds/Spirit within the verse. Spirit overpersonalizes the east wind; wind underdescribes the inward and life-giving settings.
 - Correspondence: **candidate** — Proposed ruach–πνεῦμα pairing carried from the earlier research as a candidate. Both cover moving air as breath or wind and as animating or divine spirit. The earlier dictionary records this pairing as a user decision of 2026-11-06; it is carried as a candidate, not as an approval. πνεῦμα has 379 MorphGNT tokens. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -1706,8 +1706,8 @@ Research notes:
 
 ## shaken
 
-- Rendering: **neighbor** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **neighbor** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "neighbor" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H7934: 21 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1733,8 +1733,8 @@ Research notes:
 
 ## shalom
 
-- Rendering: **peace** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **peace** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "peace" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional peace proposal for human review. OSHB H7965 occurs in 237 tokens \(137 bare 7965 plus prefixed forms such as b/7965, l/7965, i/7965\), e.g. the Aaronic blessing at Num.6.26; MorphGNT lemma εἰρήνη occurs in 91 tokens, e.g. MATT.10.13. No existing entry owns peace or any related English term. Neither occurrence approves this rendering.
 - Correspondence: **candidate** — Proposed shalom–eirene research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
@@ -1769,8 +1769,8 @@ Research notes:
 
 ## shamayim
 
-- Rendering: **heavens** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **heavens** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "heavens" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose heavens across the named expanse in Gen.1.8, bird-flight setting in Gen.1.20, and heavens of heavens in Deut.10.14. Sky/heaven switching hides the repeated lemma. Heavens can describe visible sky and elevated divine-domain discourse without assuming a single modern physical model.
 - Correspondence: **candidate** — Proposed shamayim–οὐρανός pairing carried from the earlier research as a candidate. The realm above and the divine dwelling in both languages; NT heaven and earth \(Matt.5.18\) echoes Gen.1.1. οὐρανός has 273 MorphGNT tokens. Hebrew is plural-only while Greek number varies, which bears on the heavens/heaven question. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -1810,8 +1810,8 @@ Research notes:
 
 ## sheol
 
-- Rendering: **sheol** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **sheol** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "sheol" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Loanword: no English word names the place without importing later ideas. Source distribution by the repository parsers \(OSHB; H7585: 66 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. ᾅδης is the obvious candidate to research. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1838,8 +1838,8 @@ Research notes:
 
 ## tapeinos
 
-- Rendering: **humility** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **humility** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "humility" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(MorphGNT; ταπεινός: 8 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1864,8 +1864,8 @@ Research notes:
 
 ## tehom
 
-- Rendering: **abyss** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **abyss** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "abyss" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The primeval or subterranean deep. Abyss is precise and already naturalized in English from the proposed Greek counterpart; it leaves deep for amoq \(H6013\). Source distribution by the repository parsers \(OSHB and MorphGNT; H8415: 36 tokens; ἄβυσσος: 9 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed tehom–ἄβυσσος pairing carried from the earlier research as a candidate. English abyss derives from the Greek lemma. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)
@@ -1899,8 +1899,8 @@ Research notes:
 
 ## tereo
 
-- Rendering: **keep** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **keep** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "keep" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded only the scratch line "tyrew: kept", with no rationale. Keep is inferred here as the headword of kept; that inference is part of the candidate and needs review. Source distribution by the repository parsers \(MorphGNT; τηρέω: 71 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. shamar \(H8104\) is the obvious candidate to research and would then share keep. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -1925,8 +1925,8 @@ Research notes:
 
 ## tohu
 
-- Rendering: **tohu** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **tohu** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "tohu" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose tohu to preserve the Genesis/Jeremiah echo without restricting it to shapeless matter. Gen.1.2 and Jer.4.23 pair it with bohu; Isa.34.11 distributes the pair across line and stones. Isa.40.17 values nations, 1Sam.12.21 describes what neither profits nor delivers, and Isa.49.4 concerns expended strength. Formlessness is too geometrical; wasteness offers desolation/futility overlap but is awkward and may imply prior destruction in Genesis.
 - Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
 - Correspondence decision: None (human review required)
@@ -1959,8 +1959,8 @@ Research notes:
 
 ## torah
 
-- Rendering: **law** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **law** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "law" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The divine instruction given to Israel, the Torah as corpus, and in Paul the principle of law contrasted with grace. Law is the established English term for νόμος throughout the NT argument \(Rom, Gal\) and keeps the Paul-and-Moses vocabulary on one word; instruction captures Hebrew nuance but would split NT usage, and a torah loanword would be opaque in Pauline contexts about law in general \(Rom.7.23\). No existing entry owns law, laws, torah, or instruction. Source distribution by direct scan of the vendored sources \(OSHB H8451: 222 tokens including prefixed forms such as d/8451, b/8451, c/8451; MorphGNT νόμος: 193 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed torah–νόμος pairing as a research candidate. The independent Hebrew \(OSHB\) and NT Greek \(MorphGNT\) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
 - Correspondence decision: None (human review required)
@@ -1996,8 +1996,8 @@ Research notes:
 
 ## tov
 
-- Rendering: **good** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **good** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "good" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The Gen.1.4 refrain: that it is good. Source distribution by the repository parsers \(OSHB; H2896: 565 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. Open human decision recorded in the earlier research: καλός and ἀγαθός are both major equivalents and the NT uses both; only one can share good, and the other needs a distinct term. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
 - Correspondence decision: None (human review required)
@@ -2022,8 +2022,8 @@ Research notes:
 
 ## tsedaqah
 
-- Rendering: **righteousness** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **righteousness** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "righteousness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The abstract noun of right standing and right conduct. Righteousness is the established English noun and keeps the Gen.15.6 / Rom.4.3 line \(reckoned as righteousness\) visible in one term. Source distribution by the repository parsers \(OSHB; H6666: 159 tokens, including prefixed forms such as c/6666 and b/6666; MorphGNT; δικαιοσύνη: 91 tokens\). Counts establish distribution, not semantic fit. The neighbor entry dikaios \(δίκαιος\) has rendering null and leaves righteous versus just undecided; this entry takes only the noun righteousness, which no entry currently owns, and does not settle the adjective.
 - Correspondence: **candidate** — Proposed research pairing of tsedaqah \(H6666\) with δικαιοσύνη. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
 - Correspondence decision: None (human review required)
@@ -2058,8 +2058,8 @@ Research notes:
 
 ## yada
 
-- Rendering: **know** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **know** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "know" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded this proposal without a rationale; it is carried as an unexamined candidate and needs fresh research against the full distribution. Source distribution by the repository parsers \(OSHB; H3045: 953 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. γινώσκω and οἶδα are both candidates; only one can share know. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -2088,8 +2088,8 @@ Research notes:
 
 ## yahweh
 
-- Rendering: **Yahweh** (transliteration; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **Yahweh** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "Yahweh" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Loanword for the divine name; the earlier project README cited Yahweh as its canonical example of transliteration. Source distribution by the repository parsers \(OSHB; H3068: 6521 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -2114,8 +2114,8 @@ Research notes:
 
 ## yare
 
-- Rendering: **fear** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **fear** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "fear" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The earlier dictionary recorded fear/afraid for this lemma with no rationale. Source distribution by the repository parsers \(OSHB; H3373: 54 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. The earlier dictionary recorded none; a counterpart is expected under P2 and remains to be researched.
 - Correspondence decision: None (human review required)
@@ -2141,8 +2141,8 @@ Research notes:
 
 ## yom
 
-- Rendering: **day** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **day** (translation; decided)
+- Rendering decision: Matt Currier — 2026-11-28: Primary rendering "day" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The ordinary noun for day, named in Gen.1.5. Source distribution by the repository parsers \(OSHB and MorphGNT; H3117: 2304 tokens; ἡμέρα: 389 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed yom–ἡμέρα pairing carried from the earlier research as a candidate. Both are the ordinary noun for day. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
 - Correspondence decision: None (human review required)

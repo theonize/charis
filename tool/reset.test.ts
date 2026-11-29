@@ -12,7 +12,9 @@ test('glossary preserves explicit human decisions and no active translation/view
   expect(dict.entries.length).toBeGreaterThan(0)
   const bara = dict.entries.find(e => e.id === 'bara')!
   expect(bara).toMatchObject({ rendering: 'bara', mode: 'transliteration', status: 'decided', forms: {}, decision: { by: 'Matt Currier', date: '2026-10-29' } })
-  expect(dict.entries.filter(e => e.id !== 'bara').every(e => e.status === 'candidate' && e.decision === null)).toBe(true)
+  // Decided entries carry an explicit human decision (2026-11-28: renderings approved by Matt Currier); every other entry stays an undecided candidate.
+  expect(dict.entries.every(e => e.status === 'decided' ? !!(e.decision && e.decision.by && e.decision.date && e.decision.rationale) : e.status === 'candidate' && e.decision === null)).toBe(true)
+  expect(dict.entries.filter(e => e.rendering === null).every(e => e.status === 'candidate')).toBe(true)
   expect(dict.entries.every(e => e.correspondence.status !== 'decided' && e.correspondence.decision === null)).toBe(true)
   for (const removed of ['asset/bible.csv', 'asset/bible.xlsx', 'asset/work.xlsx', 'asset/DICT.txt', 'asset/json/charis.json', 'scripts/impute.ts', 'scripts/build-app-data.ts', 'src/index.js', 'public/index.html', '.github/workflows/deploy.yml', '.claude/skills/imputation/SKILL.md', '.claude/skills/verse-review/SKILL.md']) expect(fs.existsSync(path.join(ROOT, removed)), removed).toBe(false)
   for (const retained of ['asset/BOOK.txt', 'asset/bhs.json', 'asset/gnt.json', 'NET.json', 'asset/xref.csv', 'asset/json/ylt.json', 'asset/json/ylt.raw.json', 'asset/json/books.json', 'asset/json/referenceCoords.js', 'asset/json/original.json', 'data/sources/SOURCES.md', 'data/sources/oshb/LICENSE.md', 'data/translit-heb.json', 'data/translit-grk.json']) expect(fs.existsSync(path.join(ROOT, retained)), retained).toBe(true)

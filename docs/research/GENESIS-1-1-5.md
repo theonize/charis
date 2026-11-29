@@ -59,7 +59,7 @@ The generated sections that follow provide the current proposals, exact counts, 
 
 ### reshith — H7225
 
-Rendering (candidate): **reshith** (transliteration); forms: `{}`. Decision: `null`.
+Rendering (decided): **reshith** (transliteration); forms: `{}`. Decision: `{"by": "Matt Currier", "date": "2026-11-28", "rationale": "Primary rendering \"reshith\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."}`.
 
 Propose reshith, not a beginning/firstfruits/chief switching scheme. Gen.1.1 supplies a temporal opening, Deut.26.2 the first of harvested produce, Num.24.20 a position among nations, and Prov.1.7 the relation of fear to knowledge. Firstness is a possible conceptual gloss but an awkward concrete English noun; beginning alone obscures the selected produce. No etymology serves as semantic proof.
 
@@ -95,7 +95,7 @@ Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus o
 
 ### elohim — H430
 
-Rendering (candidate): **elohim** (transliteration); forms: `{}`. Decision: `null`.
+Rendering (decided): **elohim** (transliteration); forms: `{}`. Decision: `{"by": "Matt Currier", "date": "2026-11-28", "rationale": "Primary rendering \"elohim\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."}`.
 
 Propose elohim across Gen.1.1, other elohim in Exod.20.3, and plural predication in Ps.82.6. Gen.1.1 has plural noun morphology with a singular verb. God/gods could express grammatical number but requires a policy distinguishing syntax from morphological number and must not collapse H410 or H433. Exod.21.6 is institutionally difficult: YLT chooses God, which does not prove the referent.
 
@@ -112,7 +112,7 @@ Greek correspondence: candidate. Proposed elohim–θεός pairing carried from
 
 ### erets — H776
 
-Rendering (candidate): **land** (translation); forms: `{"plural": "lands"}`. Decision: `null`.
+Rendering (decided): **land** (translation); forms: `{"plural": "lands"}`. Decision: `{"by": "Matt Currier", "date": "2026-11-28", "rationale": "Primary rendering \"land\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."}`.
 
 Propose land, plural lands. Gen.1.10 names the dry region erets; Gen.12.1 applies it to departure and destination territories. Land can name the terrestrial domain in the heavens/land pair without requiring the modern planetary sense of Earth. Cosmological breadth is the principal review cost, not a claim that all occurrences mean local parcels.
 
@@ -129,7 +129,7 @@ Greek correspondence: candidate. Proposed erets–γῆ pairing carried from the
 
 ### shamayim — H8064
 
-Rendering (candidate): **heavens** (translation); forms: `{}`. Decision: `null`.
+Rendering (decided): **heavens** (translation); forms: `{}`. Decision: `{"by": "Matt Currier", "date": "2026-11-28", "rationale": "Primary rendering \"heavens\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."}`.
 
 Propose heavens across the named expanse in Gen.1.8, bird-flight setting in Gen.1.20, and heavens of heavens in Deut.10.14. Sky/heaven switching hides the repeated lemma. Heavens can describe visible sky and elevated divine-domain discourse without assuming a single modern physical model.
 
@@ -145,7 +145,7 @@ Greek correspondence: candidate. Proposed shamayim–οὐρανός pairing car
 
 ### ruach — H7307
 
-Rendering (candidate): **ruach** (transliteration); forms: `{"plural": "ruachot"}`. Decision: `null`.
+Rendering (decided): **ruach** (transliteration); forms: `{"plural": "ruachot"}`. Decision: `{"by": "Matt Currier", "date": "2026-11-28", "rationale": "Primary rendering \"ruach\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."}`.
 
 Propose ruach, plural ruachot, without wind/breath/spirit switching. Gen.8.1 and Exod.14.21 concern moving air; native Ps.51.12 an inward renewed ruach. Ezek.37.9 repeats H7307 four times, including four ruachot and an addressed singular; YLT switches winds/Spirit within the verse. Spirit overpersonalizes the east wind; wind underdescribes the inward and life-giving settings.
 
@@ -164,7 +164,7 @@ Greek correspondence: candidate. Proposed ruach–πνεῦμα pairing carried 
 
 ### tohu — H8414
 
-Rendering (candidate): **tohu** (transliteration); forms: `{}`. Decision: `null`.
+Rendering (decided): **tohu** (transliteration); forms: `{}`. Decision: `{"by": "Matt Currier", "date": "2026-11-28", "rationale": "Primary rendering \"tohu\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."}`.
 
 Propose tohu to preserve the Genesis/Jeremiah echo without restricting it to shapeless matter. Gen.1.2 and Jer.4.23 pair it with bohu; Isa.34.11 distributes the pair across line and stones. Isa.40.17 values nations, 1Sam.12.21 describes what neither profits nor delivers, and Isa.49.4 concerns expended strength. Formlessness is too geometrical; wasteness offers desolation/futility overlap but is awkward and may imply prior destruction in Genesis.
 
@@ -179,7 +179,7 @@ Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus o
 
 ### bohu — H922
 
-Rendering (candidate): **bohu** (transliteration); forms: `{}`. Decision: `null`.
+Rendering (decided): **bohu** (transliteration); forms: `{}`. Decision: `{"by": "Matt Currier", "date": "2026-11-28", "rationale": "Primary rendering \"bohu\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."}`.
 
 Propose bohu, distinct from tohu. All three indexed occurrences are inspected: Gen.1.2 and Jer.4.23 give the adjacent pair; Isa.34.11 has line of tohu and stones of bohu. Void/emptiness suggests absence or desolation, but this tiny always-associated distribution does not establish a sharp independent semantic boundary. The loanword retains a distinction without asserting formless/empty as two technical stages.
 
@@ -217,58 +217,58 @@ Generated by `npm run research:genesis`. Do not edit this dossier; edit GENESIS-
 
 | Native ref / position / source word ID | Surface | Raw lemma | Morphology | Base token gloss |
 |---|---|---|---|---|
-| Gen.1.1 / 1 / 01xeN | בְּ/רֵאשִׁ֖ית | `b/7225` | `HR/Ncfsa` | ⟦marker:b?⟧ + ⟦candidate:reshith⟧ ⟦grammar:HR/Ncfsa?⟧ |
+| Gen.1.1 / 1 / 01xeN | בְּ/רֵאשִׁ֖ית | `b/7225` | `HR/Ncfsa` | ⟦marker:b?⟧ + ⟦decided:reshith⟧ ⟦grammar:HR/Ncfsa?⟧ |
 | Gen.1.1 / 2 / 01Nvk | בָּרָ֣א | `1254 a` | `HVqp3ms` | ⟦decided:bara⟧ ⟦grammar:HVqp3ms?⟧ |
-| Gen.1.1 / 3 / 01TyA | אֱלֹהִ֑ים | `430` | `HNcmpa` | ⟦candidate:elohim⟧ ⟦grammar:HNcmpa?⟧ |
+| Gen.1.1 / 3 / 01TyA | אֱלֹהִ֑ים | `430` | `HNcmpa` | ⟦decided:elohim⟧ ⟦grammar:HNcmpa?⟧ |
 | Gen.1.1 / 4 / 01vuQ | אֵ֥ת | `853` | `HTo` | ⟦unresolved:H853⟧ ⟦grammar:HTo?⟧ |
-| Gen.1.1 / 5 / 01TSc | הַ/שָּׁמַ֖יִם | `d/8064` | `HTd/Ncmpa` | ⟦marker:d?⟧ + ⟦candidate:heavens⟧ ⟦grammar:HTd/Ncmpa?⟧ |
+| Gen.1.1 / 5 / 01TSc | הַ/שָּׁמַ֖יִם | `d/8064` | `HTd/Ncmpa` | ⟦marker:d?⟧ + ⟦decided:heavens⟧ ⟦grammar:HTd/Ncmpa?⟧ |
 | Gen.1.1 / 6 / 01k5P | וְ/אֵ֥ת | `c/853` | `HC/To` | ⟦marker:c?⟧ + ⟦unresolved:H853⟧ ⟦grammar:HC/To?⟧ |
-| Gen.1.1 / 7 / 01nPh | הָ/אָֽרֶץ | `d/776` | `HTd/Ncbsa` | ⟦marker:d?⟧ + ⟦candidate:land⟧ ⟦grammar:HTd/Ncbsa?⟧ |
-| Gen.1.2 / 1 / 01LN3 | וְ/הָ/אָ֗רֶץ | `c/d/776` | `HC/Td/Ncbsa` | ⟦marker:c?⟧ + ⟦marker:d?⟧ + ⟦candidate:land⟧ ⟦grammar:HC/Td/Ncbsa?⟧ |
-| Gen.1.2 / 2 / 01Qzf | הָיְתָ֥ה | `1961` | `HVqp3fs` | ⟦candidate:be⟧ ⟦grammar:HVqp3fs?⟧ |
-| Gen.1.2 / 3 / 01aPd | תֹ֨הוּ֙ | `8414` | `HNcmsa` | ⟦candidate:tohu⟧ ⟦grammar:HNcmsa?⟧ |
-| Gen.1.2 / 4 / 01eYX | וָ/בֹ֔הוּ | `c/922` | `HC/Ncmsa` | ⟦marker:c?⟧ + ⟦candidate:bohu⟧ ⟦grammar:HC/Ncmsa?⟧ |
-| Gen.1.2 / 5 / 01C5U | וְ/חֹ֖שֶׁךְ | `c/2822` | `HC/Ncmsa` | ⟦marker:c?⟧ + ⟦candidate:darkness⟧ ⟦grammar:HC/Ncmsa?⟧ |
+| Gen.1.1 / 7 / 01nPh | הָ/אָֽרֶץ | `d/776` | `HTd/Ncbsa` | ⟦marker:d?⟧ + ⟦decided:land⟧ ⟦grammar:HTd/Ncbsa?⟧ |
+| Gen.1.2 / 1 / 01LN3 | וְ/הָ/אָ֗רֶץ | `c/d/776` | `HC/Td/Ncbsa` | ⟦marker:c?⟧ + ⟦marker:d?⟧ + ⟦decided:land⟧ ⟦grammar:HC/Td/Ncbsa?⟧ |
+| Gen.1.2 / 2 / 01Qzf | הָיְתָ֥ה | `1961` | `HVqp3fs` | ⟦decided:be⟧ ⟦grammar:HVqp3fs?⟧ |
+| Gen.1.2 / 3 / 01aPd | תֹ֨הוּ֙ | `8414` | `HNcmsa` | ⟦decided:tohu⟧ ⟦grammar:HNcmsa?⟧ |
+| Gen.1.2 / 4 / 01eYX | וָ/בֹ֔הוּ | `c/922` | `HC/Ncmsa` | ⟦marker:c?⟧ + ⟦decided:bohu⟧ ⟦grammar:HC/Ncmsa?⟧ |
+| Gen.1.2 / 5 / 01C5U | וְ/חֹ֖שֶׁךְ | `c/2822` | `HC/Ncmsa` | ⟦marker:c?⟧ + ⟦decided:darkness⟧ ⟦grammar:HC/Ncmsa?⟧ |
 | Gen.1.2 / 6 / 01qNN | עַל | `5921 a` | `HR` | ⟦unresolved:H5921⟧ ⟦grammar:HR?⟧ |
-| Gen.1.2 / 7 / 01EVS | פְּנֵ֣י | `6440` | `HNcbpc` | ⟦candidate:face⟧ ⟦grammar:HNcbpc?⟧ |
-| Gen.1.2 / 8 / 01PB6 | תְה֑וֹם | `8415` | `HNcbsa` | ⟦candidate:abyss⟧ ⟦grammar:HNcbsa?⟧ |
-| Gen.1.2 / 9 / 0137c | וְ/ר֣וּחַ | `c/7307` | `HC/Ncbsc` | ⟦marker:c?⟧ + ⟦candidate:ruach⟧ ⟦grammar:HC/Ncbsc?⟧ |
-| Gen.1.2 / 10 / 01x9c | אֱלֹהִ֔ים | `430` | `HNcmpa` | ⟦candidate:elohim⟧ ⟦grammar:HNcmpa?⟧ |
-| Gen.1.2 / 11 / 01yNB | מְרַחֶ֖פֶת | `7363 b` | `HVprfsa` | ⟦candidate:flutter⟧ ⟦grammar:HVprfsa?⟧ |
+| Gen.1.2 / 7 / 01EVS | פְּנֵ֣י | `6440` | `HNcbpc` | ⟦decided:face⟧ ⟦grammar:HNcbpc?⟧ |
+| Gen.1.2 / 8 / 01PB6 | תְה֑וֹם | `8415` | `HNcbsa` | ⟦decided:abyss⟧ ⟦grammar:HNcbsa?⟧ |
+| Gen.1.2 / 9 / 0137c | וְ/ר֣וּחַ | `c/7307` | `HC/Ncbsc` | ⟦marker:c?⟧ + ⟦decided:ruach⟧ ⟦grammar:HC/Ncbsc?⟧ |
+| Gen.1.2 / 10 / 01x9c | אֱלֹהִ֔ים | `430` | `HNcmpa` | ⟦decided:elohim⟧ ⟦grammar:HNcmpa?⟧ |
+| Gen.1.2 / 11 / 01yNB | מְרַחֶ֖פֶת | `7363 b` | `HVprfsa` | ⟦decided:flutter⟧ ⟦grammar:HVprfsa?⟧ |
 | Gen.1.2 / 12 / 0129t | עַל | `5921 a` | `HR` | ⟦unresolved:H5921⟧ ⟦grammar:HR?⟧ |
-| Gen.1.2 / 13 / 01KZG | פְּנֵ֥י | `6440` | `HNcbpc` | ⟦candidate:face⟧ ⟦grammar:HNcbpc?⟧ |
-| Gen.1.2 / 14 / 01TZE | הַ/מָּֽיִם | `d/4325` | `HTd/Ncmpa` | ⟦marker:d?⟧ + ⟦candidate:water⟧ ⟦grammar:HTd/Ncmpa?⟧ |
-| Gen.1.3 / 1 / 01thY | וַ/יֹּ֥אמֶר | `c/559` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦candidate:say⟧ ⟦grammar:HC/Vqw3ms?⟧ |
-| Gen.1.3 / 2 / 01JM7 | אֱלֹהִ֖ים | `430` | `HNcmpa` | ⟦candidate:elohim⟧ ⟦grammar:HNcmpa?⟧ |
-| Gen.1.3 / 3 / 01fpo | יְהִ֣י | `1961` | `HVqj3ms` | ⟦candidate:be⟧ ⟦grammar:HVqj3ms?⟧ |
-| Gen.1.3 / 4 / 01W26 | א֑וֹר | `216` | `HNcbsa` | ⟦candidate:light⟧ ⟦grammar:HNcbsa?⟧ |
-| Gen.1.3 / 5 / 01yw4 | וַֽ/יְהִי | `c/1961` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦candidate:be⟧ ⟦grammar:HC/Vqw3ms?⟧ |
-| Gen.1.3 / 6 / 01jbg | אֽוֹר | `216` | `HNcbsa` | ⟦candidate:light⟧ ⟦grammar:HNcbsa?⟧ |
-| Gen.1.4 / 1 / 01USR | וַ/יַּ֧רְא | `c/7200` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦candidate:see⟧ ⟦grammar:HC/Vqw3ms?⟧ |
-| Gen.1.4 / 2 / 01v6U | אֱלֹהִ֛ים | `430` | `HNcmpa` | ⟦candidate:elohim⟧ ⟦grammar:HNcmpa?⟧ |
+| Gen.1.2 / 13 / 01KZG | פְּנֵ֥י | `6440` | `HNcbpc` | ⟦decided:face⟧ ⟦grammar:HNcbpc?⟧ |
+| Gen.1.2 / 14 / 01TZE | הַ/מָּֽיִם | `d/4325` | `HTd/Ncmpa` | ⟦marker:d?⟧ + ⟦decided:water⟧ ⟦grammar:HTd/Ncmpa?⟧ |
+| Gen.1.3 / 1 / 01thY | וַ/יֹּ֥אמֶר | `c/559` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦decided:say⟧ ⟦grammar:HC/Vqw3ms?⟧ |
+| Gen.1.3 / 2 / 01JM7 | אֱלֹהִ֖ים | `430` | `HNcmpa` | ⟦decided:elohim⟧ ⟦grammar:HNcmpa?⟧ |
+| Gen.1.3 / 3 / 01fpo | יְהִ֣י | `1961` | `HVqj3ms` | ⟦decided:be⟧ ⟦grammar:HVqj3ms?⟧ |
+| Gen.1.3 / 4 / 01W26 | א֑וֹר | `216` | `HNcbsa` | ⟦decided:light⟧ ⟦grammar:HNcbsa?⟧ |
+| Gen.1.3 / 5 / 01yw4 | וַֽ/יְהִי | `c/1961` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦decided:be⟧ ⟦grammar:HC/Vqw3ms?⟧ |
+| Gen.1.3 / 6 / 01jbg | אֽוֹר | `216` | `HNcbsa` | ⟦decided:light⟧ ⟦grammar:HNcbsa?⟧ |
+| Gen.1.4 / 1 / 01USR | וַ/יַּ֧רְא | `c/7200` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦decided:see⟧ ⟦grammar:HC/Vqw3ms?⟧ |
+| Gen.1.4 / 2 / 01v6U | אֱלֹהִ֛ים | `430` | `HNcmpa` | ⟦decided:elohim⟧ ⟦grammar:HNcmpa?⟧ |
 | Gen.1.4 / 3 / 015SS | אֶת | `853` | `HTo` | ⟦unresolved:H853⟧ ⟦grammar:HTo?⟧ |
-| Gen.1.4 / 4 / 01GzE | הָ/א֖וֹר | `d/216` | `HTd/Ncbsa` | ⟦marker:d?⟧ + ⟦candidate:light⟧ ⟦grammar:HTd/Ncbsa?⟧ |
+| Gen.1.4 / 4 / 01GzE | הָ/א֖וֹר | `d/216` | `HTd/Ncbsa` | ⟦marker:d?⟧ + ⟦decided:light⟧ ⟦grammar:HTd/Ncbsa?⟧ |
 | Gen.1.4 / 5 / 01qCU | כִּי | `3588 a` | `HC` | ⟦unresolved:H3588⟧ ⟦grammar:HC?⟧ |
-| Gen.1.4 / 6 / 01g2y | ט֑וֹב | `2896 a` | `HAamsa` | ⟦candidate:good⟧ ⟦grammar:HAamsa?⟧ |
-| Gen.1.4 / 7 / 01jQb | וַ/יַּבְדֵּ֣ל | `c/914` | `HC/Vhw3ms` | ⟦marker:c?⟧ + ⟦candidate:separate⟧ ⟦grammar:HC/Vhw3ms?⟧ |
-| Gen.1.4 / 8 / 01794 | אֱלֹהִ֔ים | `430` | `HNcmpa` | ⟦candidate:elohim⟧ ⟦grammar:HNcmpa?⟧ |
-| Gen.1.4 / 9 / 01CsU | בֵּ֥ין | `996` | `HR` | ⟦candidate:between⟧ ⟦grammar:HR?⟧ |
-| Gen.1.4 / 10 / 01XR4 | הָ/א֖וֹר | `d/216` | `HTd/Ncbsa` | ⟦marker:d?⟧ + ⟦candidate:light⟧ ⟦grammar:HTd/Ncbsa?⟧ |
-| Gen.1.4 / 11 / 01KvS | וּ/בֵ֥ין | `c/996` | `HC/R` | ⟦marker:c?⟧ + ⟦candidate:between⟧ ⟦grammar:HC/R?⟧ |
-| Gen.1.4 / 12 / 01dBc | הַ/חֹֽשֶׁךְ | `d/2822` | `HTd/Ncmsa` | ⟦marker:d?⟧ + ⟦candidate:darkness⟧ ⟦grammar:HTd/Ncmsa?⟧ |
-| Gen.1.5 / 1 / 01nAB | וַ/יִּקְרָ֨א | `c/7121` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦candidate:call⟧ ⟦grammar:HC/Vqw3ms?⟧ |
-| Gen.1.5 / 2 / 01kfX | אֱלֹהִ֤ים | `430` | `HNcmpa` | ⟦candidate:elohim⟧ ⟦grammar:HNcmpa?⟧ |
-| Gen.1.5 / 3 / 01Wkf | לָ/אוֹר֙ | `l/216` | `HRd/Ncbsa` | ⟦marker:l?⟧ + ⟦candidate:light⟧ ⟦grammar:HRd/Ncbsa?⟧ |
-| Gen.1.5 / 4 / 01wrL | י֔וֹם | `3117` | `HNcmsa` | ⟦candidate:day⟧ ⟦grammar:HNcmsa?⟧ |
-| Gen.1.5 / 5 / 013TL | וְ/לַ/חֹ֖שֶׁךְ | `c/l/2822` | `HC/Rd/Ncmsa` | ⟦marker:c?⟧ + ⟦marker:l?⟧ + ⟦candidate:darkness⟧ ⟦grammar:HC/Rd/Ncmsa?⟧ |
-| Gen.1.5 / 6 / 01LeN | קָ֣רָא | `7121` | `HVqp3ms` | ⟦candidate:call⟧ ⟦grammar:HVqp3ms?⟧ |
-| Gen.1.5 / 7 / 01sMn | לָ֑יְלָה | `3915` | `HNcmsa` | ⟦candidate:night⟧ ⟦grammar:HNcmsa?⟧ |
-| Gen.1.5 / 8 / 01Y3z | וַֽ/יְהִי | `c/1961` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦candidate:be⟧ ⟦grammar:HC/Vqw3ms?⟧ |
-| Gen.1.5 / 9 / 01NQN | עֶ֥רֶב | `6153` | `HNcmsa` | ⟦candidate:evening⟧ ⟦grammar:HNcmsa?⟧ |
-| Gen.1.5 / 10 / 01uLf | וַֽ/יְהִי | `c/1961` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦candidate:be⟧ ⟦grammar:HC/Vqw3ms?⟧ |
-| Gen.1.5 / 11 / 01kA7 | בֹ֖קֶר | `1242` | `HNcmsa` | ⟦candidate:morning⟧ ⟦grammar:HNcmsa?⟧ |
-| Gen.1.5 / 12 / 013TS | י֥וֹם | `3117` | `HNcmsa` | ⟦candidate:day⟧ ⟦grammar:HNcmsa?⟧ |
-| Gen.1.5 / 13 / 01NFp | אֶחָֽד | `259` | `HAcmsa` | ⟦candidate:one⟧ ⟦grammar:HAcmsa?⟧ |
+| Gen.1.4 / 6 / 01g2y | ט֑וֹב | `2896 a` | `HAamsa` | ⟦decided:good⟧ ⟦grammar:HAamsa?⟧ |
+| Gen.1.4 / 7 / 01jQb | וַ/יַּבְדֵּ֣ל | `c/914` | `HC/Vhw3ms` | ⟦marker:c?⟧ + ⟦decided:separate⟧ ⟦grammar:HC/Vhw3ms?⟧ |
+| Gen.1.4 / 8 / 01794 | אֱלֹהִ֔ים | `430` | `HNcmpa` | ⟦decided:elohim⟧ ⟦grammar:HNcmpa?⟧ |
+| Gen.1.4 / 9 / 01CsU | בֵּ֥ין | `996` | `HR` | ⟦decided:between⟧ ⟦grammar:HR?⟧ |
+| Gen.1.4 / 10 / 01XR4 | הָ/א֖וֹר | `d/216` | `HTd/Ncbsa` | ⟦marker:d?⟧ + ⟦decided:light⟧ ⟦grammar:HTd/Ncbsa?⟧ |
+| Gen.1.4 / 11 / 01KvS | וּ/בֵ֥ין | `c/996` | `HC/R` | ⟦marker:c?⟧ + ⟦decided:between⟧ ⟦grammar:HC/R?⟧ |
+| Gen.1.4 / 12 / 01dBc | הַ/חֹֽשֶׁךְ | `d/2822` | `HTd/Ncmsa` | ⟦marker:d?⟧ + ⟦decided:darkness⟧ ⟦grammar:HTd/Ncmsa?⟧ |
+| Gen.1.5 / 1 / 01nAB | וַ/יִּקְרָ֨א | `c/7121` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦decided:call⟧ ⟦grammar:HC/Vqw3ms?⟧ |
+| Gen.1.5 / 2 / 01kfX | אֱלֹהִ֤ים | `430` | `HNcmpa` | ⟦decided:elohim⟧ ⟦grammar:HNcmpa?⟧ |
+| Gen.1.5 / 3 / 01Wkf | לָ/אוֹר֙ | `l/216` | `HRd/Ncbsa` | ⟦marker:l?⟧ + ⟦decided:light⟧ ⟦grammar:HRd/Ncbsa?⟧ |
+| Gen.1.5 / 4 / 01wrL | י֔וֹם | `3117` | `HNcmsa` | ⟦decided:day⟧ ⟦grammar:HNcmsa?⟧ |
+| Gen.1.5 / 5 / 013TL | וְ/לַ/חֹ֖שֶׁךְ | `c/l/2822` | `HC/Rd/Ncmsa` | ⟦marker:c?⟧ + ⟦marker:l?⟧ + ⟦decided:darkness⟧ ⟦grammar:HC/Rd/Ncmsa?⟧ |
+| Gen.1.5 / 6 / 01LeN | קָ֣רָא | `7121` | `HVqp3ms` | ⟦decided:call⟧ ⟦grammar:HVqp3ms?⟧ |
+| Gen.1.5 / 7 / 01sMn | לָ֑יְלָה | `3915` | `HNcmsa` | ⟦decided:night⟧ ⟦grammar:HNcmsa?⟧ |
+| Gen.1.5 / 8 / 01Y3z | וַֽ/יְהִי | `c/1961` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦decided:be⟧ ⟦grammar:HC/Vqw3ms?⟧ |
+| Gen.1.5 / 9 / 01NQN | עֶ֥רֶב | `6153` | `HNcmsa` | ⟦decided:evening⟧ ⟦grammar:HNcmsa?⟧ |
+| Gen.1.5 / 10 / 01uLf | וַֽ/יְהִי | `c/1961` | `HC/Vqw3ms` | ⟦marker:c?⟧ + ⟦decided:be⟧ ⟦grammar:HC/Vqw3ms?⟧ |
+| Gen.1.5 / 11 / 01kA7 | בֹ֖קֶר | `1242` | `HNcmsa` | ⟦decided:morning⟧ ⟦grammar:HNcmsa?⟧ |
+| Gen.1.5 / 12 / 013TS | י֥וֹם | `3117` | `HNcmsa` | ⟦decided:day⟧ ⟦grammar:HNcmsa?⟧ |
+| Gen.1.5 / 13 / 01NFp | אֶחָֽד | `259` | `HAcmsa` | ⟦decided:one⟧ ⟦grammar:HAcmsa?⟧ |
 
 ## Checked contrast passages — source plus reference English
 

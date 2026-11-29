@@ -6,7 +6,7 @@
       "id": "holy",
       "rendering": "holy",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "holy ones"
       },
@@ -52,13 +52,17 @@
         "Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.",
         "Review the complete distribution and contrast with the distinct H6944 noun before deciding."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"holy\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "qodesh",
       "rendering": "qodesh",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -87,13 +91,17 @@
         "Conventional qodesh is a research label; the final transliteration and grammatical forms require human review.",
         "No inherited approval, corpus application, or claim of Greek equivalence."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"qodesh\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "reshith",
       "rendering": "reshith",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "alternates": [
         {
@@ -150,7 +158,11 @@
         "The earlier research named ἀρχή as the likely Greek counterpart, not ἀπαρχή (which the LXX is said to use only in the offering passages; unverified). ἀρχή also carries a rule or authority sense that would need its own treatment before pairing.",
         "reshith itself is used of first produce in offering passages (Lev.2.12, Deut.18.4), beside the separate lemma bikkurim (H1061); Exod.23.19 has both. The earlier decision dropped firstfruit as a rendering of this lemma rather than splitting it, leaving that English word to bikkurim."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"reshith\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "bara",
@@ -233,7 +245,7 @@
       "id": "elohim",
       "rendering": "elohim",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -296,13 +308,17 @@
         "The earlier dictionary also held a competing proposal, God for θεός (a scratch line in the original DICT.txt), which it treated as superseded by this entry or needing re-adjudication. It is a research comparator, not a rendering.",
         "The earlier dictionary recorded that its corpus-wide application of this rendering was incomplete where El (H410) or Eloah (H433) share a verse with elohim. That translated corpus is retired; the point stands that the three lemmas co-occur and must be told apart by source identity, not by English string."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"elohim\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "erets",
       "rendering": "land",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "lands"
       },
@@ -369,13 +385,17 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `erets`): the γῆ pairing and the earth alternate, as candidates. adamah (H127) is proposed as ground so that land and earth both stay with erets.",
         "The earlier dictionary recorded Strong's G1093; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"land\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "shamayim",
       "rendering": "heavens",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -437,13 +457,17 @@
         "Firmament or expanse belongs to raqia (H7549), not here; sky is left unowned.",
         "The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"heavens\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "ruach",
       "rendering": "ruach",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "ruachot"
       },
@@ -527,13 +551,17 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `ruach`): the πνεῦμα pairing and the spirit and wind terms, as candidates. If the loanword is kept as the only term, both alternates fall away; if English terms are preferred, the loanword does.",
         "The earlier dictionary recorded Strong's G4151; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"ruach\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "tohu",
       "rendering": "tohu",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -590,13 +618,17 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `tohu`), which proposed the same loanword: no single English word covers formlessness, emptiness, vanity and waste without collision (vanity is the claim of hevel, H1892).",
         "The earlier research rejected ἀόρατος as a counterpart: in the NT it means invisible (Col.1.15). An LXX rendering is not lexical equivalence, and the LXX reading itself is unverified."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"tohu\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "bohu",
       "rendering": "bohu",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -638,13 +670,17 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `bohu`), which proposed the same loanword beside tohu; Jer.4.23 echoes Gen.1.2 and the loanword keeps the echo.",
         "The earlier research found no NT lemma to pair: the LXX rendering it names (ἀκατασκεύαστος, unverified) is absent from the NT."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"bohu\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "hayah",
       "rendering": "be",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "alternates": [
         {
@@ -685,13 +721,17 @@
         "Hebrew verbless clauses have no verb; an English copula supplied there is a supplied word (P1) and is not a rendering of hayah.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"be\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "adamah",
       "rendering": "ground",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -720,13 +760,17 @@
         "Reference English also renders this lemma land and earth; under P1 those spellings belong to erets, so they are not available here.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"ground\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "choshek",
       "rendering": "darkness",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -770,13 +814,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G4655; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"darkness\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "panim",
       "rendering": "face",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -820,13 +868,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G4383; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"face\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "tehom",
       "rendering": "abyss",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -870,13 +922,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G12; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"abyss\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "rachaph",
       "rendering": "flutter",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -906,13 +962,17 @@
         "Three tokens: rare, but not a hapax legomenon, so the P2 exception does not apply.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"flutter\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "mayim",
       "rendering": "water",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "waters"
       },
@@ -957,13 +1017,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G5204; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"water\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "amar",
       "rendering": "say",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "said",
         "pastParticiple": "said",
@@ -1013,13 +1077,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G3004; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"say\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "or",
       "rendering": "light",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1064,13 +1132,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G5457; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"light\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "raah",
       "rendering": "see",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "saw",
         "pastParticiple": "seen",
@@ -1120,13 +1192,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G3708; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"see\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "tov",
       "rendering": "good",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1155,13 +1231,17 @@
         "OSHB tags Gen.1.4 as 2896 a; the numeric identity aggregates the variants.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"good\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "badal",
       "rendering": "separate",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "separated",
         "pastParticiple": "separated",
@@ -1210,13 +1290,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G873; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"separate\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "bein",
       "rendering": "between",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1260,13 +1344,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G3342; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"between\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "qara",
       "rendering": "call",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "called",
         "pastParticiple": "called",
@@ -1316,13 +1404,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G2564; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"call\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "yom",
       "rendering": "day",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "days"
       },
@@ -1367,13 +1459,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G2250; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"day\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "layil",
       "rendering": "night",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "nights"
       },
@@ -1419,13 +1515,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G3571; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"night\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "erev",
       "rendering": "evening",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "evenings"
       },
@@ -1471,13 +1571,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G2073; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"evening\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "boqer",
       "rendering": "morning",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "mornings"
       },
@@ -1523,13 +1627,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G4405; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"morning\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "echad",
       "rendering": "one",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1572,13 +1680,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "The earlier dictionary recorded Strong's G1520; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"one\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "el",
       "rendering": "El",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1608,13 +1720,17 @@
         "The NT flattens El, Eloah and Elohim to θεός: record quotation divergence rather than hiding it.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"El\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "eloah",
       "rendering": "Eloah",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1643,13 +1759,17 @@
         "The earlier dictionary recorded this as ratified on 2026-07-24. The reset carries no earlier approval forward, so it is a candidate again.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"Eloah\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "yahweh",
       "rendering": "Yahweh",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1678,13 +1798,17 @@
         "The vocalized spelling Yahweh is a reader-facing convention that needs explicit approval (P4).",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"Yahweh\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "tereo",
       "rendering": "keep",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "kept",
         "pastParticiple": "kept"
@@ -1715,13 +1839,17 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `tereo`) as a candidate.",
         "The earlier dictionary had no Strong's number and a romanized lemma; the Greek spelling τηρέω is supplied at import and checked against MorphGNT."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"keep\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "avon",
       "rendering": "crooked",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1751,13 +1879,17 @@
         "Crooked is an adjective proposed for a noun; the part of speech needs review.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"crooked\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "tapeinos",
       "rendering": "humility",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1786,13 +1918,17 @@
         "ταπεινός is an adjective and humility is a noun; the abstract noun in Greek is ταπεινοφροσύνη. Review the part of speech before deciding.",
         "The earlier dictionary recorded Strong's G5011; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"humility\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "oneidizo",
       "rendering": "upbraid",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1820,13 +1956,17 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `oneidizo`) as a candidate.",
         "The earlier dictionary recorded Strong's G3679; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"upbraid\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "shaken",
       "rendering": "neighbor",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1856,13 +1996,17 @@
         "rea (H7453) is the commoner word rendered neighbor in reference English and would need a different term.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"neighbor\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "palas",
       "rendering": "ponder",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1891,13 +2035,17 @@
         "The first OSHB occurrence is Ps.58.3 in native WLC versification.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"ponder\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "hypostasis",
       "rendering": "nature",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1926,13 +2074,17 @@
         "Hypostasis is itself a candidate loanword (P4) and may fit better than nature.",
         "The earlier dictionary recorded Strong's G5287; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"nature\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "character",
       "rendering": "character",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1960,13 +2112,17 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `character`) as a candidate.",
         "The earlier dictionary recorded Strong's G5481; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"character\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "kabah",
       "rendering": "quench",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -1995,13 +2151,17 @@
         "The first OSHB occurrence is Lev.6.5 in native WLC versification.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"quench\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "adam",
       "rendering": "man",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "men"
       },
@@ -2034,13 +2194,17 @@
         "The plural men is English inflection supplied at import.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"man\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "chasid",
       "rendering": "devoted one",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "devoted ones"
       },
@@ -2072,13 +2236,17 @@
         "Decide together with chesed so that the two renderings stay related.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"devoted one\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "chashab",
       "rendering": "reckon",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "reckoned",
         "pastParticiple": "reckoned",
@@ -2112,13 +2280,17 @@
         "Listed forms are regular English inflection supplied at import.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"reckon\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "yada",
       "rendering": "know",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "knew",
         "pastParticiple": "known",
@@ -2153,13 +2325,17 @@
         "Listed forms are English inflection supplied at import.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"know\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "yare",
       "rendering": "fear",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2189,7 +2365,11 @@
         "Afraid was listed beside fear in the original; it is not carried as a form or an alternate.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"fear\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "dikaios",
@@ -2230,7 +2410,7 @@
       "id": "platos",
       "rendering": "breadth",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2258,13 +2438,17 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `platos`) as a candidate.",
         "The earlier dictionary recorded Strong's G4114; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"breadth\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "mekos",
       "rendering": "length",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2292,13 +2476,17 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `mekos`) as a candidate.",
         "The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"length\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "bathos",
       "rendering": "depth",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2327,13 +2515,17 @@
         "Abyss is proposed for tehom and ἄβυσσος; depth must stay distinct from it.",
         "The earlier dictionary recorded Strong's G899; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"depth\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "hypsos",
       "rendering": "height",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2361,7 +2553,11 @@
         "Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `hypsos`) as a candidate.",
         "The earlier dictionary recorded Strong's G5311; MorphGNT supplies no Strong's numbers, so none is recorded as identity here."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"height\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "hypomone",
@@ -2470,7 +2666,7 @@
       "id": "diakonos",
       "rendering": "deacon",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "deacons"
       },
@@ -2501,13 +2697,17 @@
         "Diaconate was listed beside deacon; it is a derived noun, not a grammatical form, and is not carried.",
         "The plural deacons is English inflection supplied at import."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"deacon\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "sheol",
       "rendering": "sheol",
       "mode": "transliteration",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2538,13 +2738,17 @@
         "The original DICT.txt carried a progress marker here (last = Isa.7.11) for applying this rendering to the translated corpus. That corpus is retired, so the marker has no current meaning.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"sheol\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "maor",
       "rendering": "luminary",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "luminaries"
       },
@@ -2575,13 +2779,17 @@
         "The original list also gave illumined and illumination; they are derived words, not grammatical forms, and are not carried.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"luminary\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "ner",
       "rendering": "lamp",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "lamps"
       },
@@ -2613,13 +2821,17 @@
         "The plural lamps is English inflection supplied at import.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"lamp\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "berit",
       "rendering": "covenant",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "covenants"
       },
@@ -2667,13 +2879,17 @@
         "OSHB records the lemma as 1285 at Gen.6.18; prefixed forms (b/, c/, d/, k/, l/, m/) carry the same numeric identity.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"covenant\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "chesed",
       "rendering": "steadfast love",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2719,13 +2935,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "OSHB records prefixed forms such as c/2617 a and l/2617 a. The attestation token is the unprefixed lemma attribute at Gen.19.19."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"steadfast love\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "tsedaqah",
       "rendering": "righteousness",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2770,13 +2990,17 @@
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
         "MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"righteousness\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "emunah",
       "rendering": "faithfulness",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2821,13 +3045,17 @@
         "No plural form is recorded; English plurals are rare and unattested as needed.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"faithfulness\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "kaphar",
       "rendering": "atone",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "thirdPerson": "atones",
         "past": "atoned",
@@ -2878,13 +3106,17 @@
         "Forms are English verb inflections supplied for human review.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"atone\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "chattat",
       "rendering": "sin",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "sins"
       },
@@ -2932,13 +3164,17 @@
         "The plural sins is English inflection, not a separate sense.",
         "Transliteration labels are manual research aids, not ratified project-table spellings. The Hebrew headword is a manual research label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"sin\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "kavod",
       "rendering": "glory",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -2982,13 +3218,17 @@
         "Open question: H3519 also covers honor, wealth and abundance senses (e.g. Gen.31.1); reviewers should decide whether one rendering suits the full distribution.",
         "Transliteration labels are manual research aids, not ratified project spellings. The Hebrew headword is a manual label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"glory\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "shalom",
       "rendering": "peace",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -3033,13 +3273,17 @@
         "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified spellings. MorphGNT does not supply Strong's numbers.",
         "Review neighbouring roots (H7999 shalem verb, H8002 shelem peace offering) so they are not silently rendered peace."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"peace\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "nephesh",
       "rendering": "soul",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "souls"
       },
@@ -3086,13 +3330,17 @@
         "Contrast with ruach/πνεῦμα (spirit) and leb/καρδία (heart) entries if present; the line between soul and spirit must stay one-to-one.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT does not supply Strong's numbers."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"soul\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "torah",
       "rendering": "law",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "laws"
       },
@@ -3140,7 +3388,11 @@
         "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords.",
         "MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-11-28",
+        "rationale": "Primary rendering \"law\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
