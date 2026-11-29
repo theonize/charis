@@ -3393,6 +3393,659 @@
         "date": "2026-11-28",
         "rationale": "Primary rendering \"law\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "qahal",
+      "rendering": "assembly",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "assemblies"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "קהל",
+          "strongs": "H6951",
+          "translit": "qahal",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Deut.5.22",
+              "token": "6951"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἐκκλησία",
+          "strongs": null,
+          "translit": "ekklesia",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.16.18",
+              "token": "ἐκκλησία"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed qahal–ekklesia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.",
+        "decision": null
+      },
+      "rationale": "\"Assembly\" names a gathered body of people without importing the institutional and architectural senses of \"church\" or the transliterated loanword, and it fits both civic and covenantal gatherings. Source distribution by direct OSHB/MorphGNT counts: H6951 123 tokens (lemma attributes 6951, b/6951, d/6951, l/6951, m/6951, c/6951, c/b/6951, c/d/6951); ἐκκλησία 114 tokens. No existing entry owns assembly/assemblies. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: H5712 עֵדָה (edah, often 'congregation') is a near neighbor; it needs its own entry and a distinct rendering so that 'assembly' stays uniquely owned by qahal.",
+        "Open question: whether 'church' or a loanword (ekklesia) is preferable in NT contexts is a human decision; this candidate proposes 'assembly' uniformly.",
+        "Open question: συναγωγή also translates qahal/edah in Greek tradition and needs separate research; no LXX facts were checked.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
+    },
+    {
+      "id": "gaal",
+      "rendering": "redeem",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "redeemed",
+        "pastParticiple": "redeemed",
+        "presentParticiple": "redeeming",
+        "thirdPerson": "redeems"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "גאל",
+          "strongs": "H1350",
+          "translit": "gaal",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.15.13",
+              "token": "1350 a"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "λυτρόομαι",
+          "strongs": null,
+          "translit": "lytroomai",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "LUKE.24.21",
+              "token": "λυτρόομαι"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of H1350 with λυτρόομαι; both are attested independently in the vendored corpora, but those independent attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.",
+        "decision": null
+      },
+      "rationale": "Proposed \"redeem\" as the verb for buying back or reclaiming a person or property. The repository's OSHB data has 105 H1350 tokens: 104 tagged 1350 a (bare, or with c/, d/, l/ and m/ prefixes) and 1 tagged 1350 b. MorphGNT lists the Greek lemma as λυτρόομαι (not λυτρόω) with 3 tokens: Luke 24:21, Titus 2:14 and 1 Pet 1:18. No existing entry owns redeem or its inflections. The word ransom appears only in an open note on the atone/kopher entry, so it stays free for a possible separate kopher or λύτρον entry. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "OSHB splits the identity into 1350 a and 1350 b; check whether the single 1350 b token is a homonym that belongs elsewhere.",
+        "Open: the participle גֹּאֵל (kinsman-redeemer, avenger of blood) may need its own noun entry (redeemer?) rather than the presentParticiple form.",
+        "Open: related Greek words ἀπολύτρωσις, λυτρωτής, λύτρον and ἀντίλυτρον, and the Hebrew neighbor פדה H6299, need their own entries; keep them distinct from this one.",
+        "Hebrew headword and transliteration labels are manual research aids, not authenticated source headwords."
+      ],
+      "decision": null
+    },
+    {
+      "id": "yasha",
+      "rendering": "save",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "thirdPerson": "saves",
+        "past": "saved",
+        "pastParticiple": "saved",
+        "presentParticiple": "saving"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ישע",
+          "strongs": "H3467",
+          "translit": "yasha",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.14.30",
+              "token": "c/3467"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "σῴζω",
+          "strongs": null,
+          "translit": "sozo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.21",
+              "token": "σῴζω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of H3467 with σῴζω. The independent OSHB and MorphGNT attestations do not establish equivalence; no LXX corpus is vendored, so LXX support for this correspondence is unverified.",
+        "decision": null
+      },
+      "rationale": "\"save\" is the plain English verb covering both rescue from danger and deliverance in the Hebrew (OSHB H3467: 206 tokens, including prefixed variants c/, l/, d/, m/, c/l/; stem distribution not verified here) and the Greek (MorphGNT σῴζω: 106 tokens). No existing entry owns \"deliver\"; if one is later proposed for a neighboring family, the two should stay separable. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: whether nominal derivatives (e.g. yeshuah, soteria) need separate entries, and whether \"save\" fits healing contexts of σῴζω (e.g. Mark 5:34).",
+        "English forms are supplied English inflections pending human review.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
+    },
+    {
+      "id": "bachar",
+      "rendering": "choose",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "thirdPerson": "chooses",
+        "past": "chose",
+        "pastParticiple": "chosen",
+        "presentParticiple": "choosing"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "בחר",
+          "strongs": "H977",
+          "translit": "bachar",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.6.2",
+              "token": "977"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἐκλέγομαι",
+          "strongs": null,
+          "translit": "eklegomai",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MARK.13.20",
+              "token": "ἐκλέγομαι"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of H977 with ἐκλέγομαι. The independent OSHB and MorphGNT attestations do not establish equivalence, and no LXX corpus is vendored, so LXX support for the pairing is unverified.",
+        "decision": null
+      },
+      "rationale": "Both lemmas denote selecting or choosing (OSHB H977: 170 tokens, 138 bare 977 plus 31 c/977 and 1 d/977; MorphGNT ἐκλέγομαι: 22 tokens). The plain English verb \"choose\" covers human and divine choice without the theological narrowing of \"elect\"; no existing entry owns choose, chose, chosen, elect, or select. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open: whether the related adjective בָּחִיר / ἐκλεκτός (chosen one, elect) should be a separate entry, and whether \"chosen\" as a participial form here would conflict with such an entry.",
+        "Open: niphal/passive senses (be chosen, be preferable) may need review of the forms.",
+        "OSHB records prefixed tokens such as c/977 and d/977; the numeric identity aggregates them.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
+    },
+    {
+      "id": "shuv",
+      "rendering": "return",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "returned",
+        "pastParticiple": "returned",
+        "presentParticiple": "returning",
+        "thirdPerson": "returns"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שׁוב",
+          "strongs": "H7725",
+          "translit": "shuv",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.19",
+              "token": "7725"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἐπιστρέφω",
+          "strongs": null,
+          "translit": "epistrephō",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.10.13",
+              "token": "ἐπιστρέφω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed shuv–ἐπιστρέφω pairing as a research candidate. The independent Hebrew and NT Greek attestations do not establish equivalence. No LXX corpus is vendored, so LXX support for the pairing is unverified.",
+        "decision": null
+      },
+      "rationale": "The basic verb of turning back or going back, physically or toward God. Return covers the movement back to a starting point (Gen.3.19, until you return to the ground) and the covenantal turning back, and leaves repent free for μετανοέω, which is a separate lemma that needs its own entry. Source distribution by the repository parsers (OSHB and MorphGNT; H7725: 1073 tokens including prefixed forms; ἐπιστρέφω: 36 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: transitive and Hiphil uses (bring back, restore, answer) and ἐπιστρέφω used of turning around physically may not fit return; a later human decision might add an alternate such as turn. No alternate is proposed here, and turn stays unowned.",
+        "Open question: shuv also pairs with ἀποστρέφω and other στρέφω compounds; this pairing is only one option.",
+        "OSHB records the Gen.3.19 token as lemma 7725; elsewhere it appears with prefixes (c/7725, l/7725, b/7725, and so on), and the numeric identity aggregates them.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
+    },
+    {
+      "id": "ahav",
+      "rendering": "love",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "thirdPerson": "loves",
+        "past": "loved",
+        "pastParticiple": "loved",
+        "presentParticiple": "loving"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אהב",
+          "strongs": "H157",
+          "translit": "ahav",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.22.2",
+              "token": "157"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἀγαπάω",
+          "strongs": null,
+          "translit": "agapao",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.5.43",
+              "token": "ἀγαπάω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed ahav (H157)–ἀγαπάω research pairing only. The independent OSHB and MorphGNT attestations do not establish translation equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.",
+        "decision": null
+      },
+      "rationale": "Ahav is the general Hebrew verb of love (Gen.22.2, whom you love); ἀγαπάω is the principal NT verb of love (Matt.5.43, you shall love your neighbor). Plain love is the natural English verb and is not owned by any entry; chesed deliberately owns only the compound steadfast love and its notes reserve love for ahav/agape research. Source distribution by the repository parsers: OSHB numeric identity 157 occurs in 211 tokens (143 unprefixed, 68 with prefixes such as c/157, l/157, s/157, d/157); MorphGNT ἀγαπάω occurs in 143 tokens. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: owning love as a verb spelling also claims the noun love by spelling (P1/I2); decide whether the nouns ahavah (H160) and ἀγάπη share this entry or need distinct terms before either is proposed.",
+        "Open question: φιλέω also means love in the NT and cannot reuse this term; its rendering must differ (e.g. be fond of / befriend) or be adjudicated.",
+        "Open question: substantive participle uses of 157 (friend/lover senses) may need a substantive form such as lover or friend; none is proposed here and no specific attestations have been verified.",
+        "OSHB records prefixed forms such as c/157 and l/157; the attestation token is the unprefixed lemma attribute at Gen.22.2.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers."
+      ],
+      "decision": null
+    },
+    {
+      "id": "barak",
+      "rendering": "bless",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "thirdPerson": "blesses",
+        "past": "blessed",
+        "pastParticiple": "blessed",
+        "presentParticiple": "blessing"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ברך",
+          "strongs": "H1288",
+          "translit": "barak",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.22",
+              "token": "c/1288"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "εὐλογέω",
+          "strongs": null,
+          "translit": "eulogeo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.14.19",
+              "token": "εὐλογέω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed barak–εὐλογέω pairing as a research candidate. The independent Hebrew (OSHB) and NT Greek (MorphGNT) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.",
+        "decision": null
+      },
+      "rationale": "The verb of conferring or pronouncing blessing (God blessing creatures, people blessing God or one another). Bless is the established, unambiguous English verb and is not owned by any existing entry. Source distribution by direct inspection (OSHB H1288: 330 tokens — 205 bare 1288, 107 c/1288, 10 l/1288, 6 c/l/1288, 1 d/1288, 1 b/1288; MorphGNT εὐλογέω: 41 tokens). It contrasts with shalom (peace), whose rationale mentions the Aaronic blessing only descriptively. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "OSHB tags Gen.1.22 as c/1288 (conjunction prefix); the numeric identity aggregates prefixed forms.",
+        "Open question: barak sometimes is used as a euphemism for cursing (e.g. Job 1.5, 1 Kgs 21.10). Rendering it bless there must be adjudicated by a human, not handled by quietly substituting a synonym.",
+        "Open question: the adjective blessed (ashre H835 / μακάριος) and the noun blessing (berakah H1293 / εὐλογία) are separate lemmas. Under P1 the inflections blessed and blessing listed here would belong to this entry, so those neighbors will need distinct renderings (e.g. happy for ashre/μακάριος), or the forms here must be reconsidered. The archaic past form blest is not listed.",
+        "Hebrew also has a homonym barak, to kneel (also numbered under H1288 in some lexica); check the stem and sense before treating every H1288 token as bless.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
+      ],
+      "decision": null
+    },
+    {
+      "id": "zevach",
+      "rendering": "sacrifice",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "sacrifices"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "זבח",
+          "strongs": "H2077",
+          "translit": "zevach",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.31.54",
+              "token": "2077"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "θυσία",
+          "strongs": null,
+          "translit": "thysia",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.9.13",
+              "token": "θυσία"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of H2077 זֶבַח with θυσία. The independent OSHB and MorphGNT attestations do not establish equivalence; no LXX corpus is vendored, so LXX support for this correspondence is unverified.",
+        "decision": null
+      },
+      "rationale": "\"sacrifice\" is the plain English noun for the slaughtered offering denoted by zevach and the cultic offering denoted by θυσία. Source distribution by the repository parsers: OSHB H2077 occurs in 162 tokens (103 bare 2077, the rest with prefixes such as c/, l/, m/, d/, b/); MorphGNT θυσία occurs in 28 tokens. The term is not used by any existing entry. It must stay distinct from future entries for the general offering vocabulary (e.g. qorban, minchah, olah, δῶρον, προσφορά), so \"offering\" is deliberately not claimed here. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: the verb זָבַח (H2076) and θύω would need their own entries; whether \"sacrifice\" as a verb (sacrificed, sacrificing) belongs here or to a verb entry is unresolved, so verb forms are left out.",
+        "Open question: θυσία sometimes translates minchah in the LXX (unverified here); the boundary with an offering/minchah entry needs human review.",
+        "OSHB tags the Gen.31.54 occurrence as 2077; the numeric identity aggregates the prefixed tokens.",
+        "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords."
+      ],
+      "decision": null
+    },
+    {
+      "id": "mashiach",
+      "rendering": "anointed",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "משיח",
+          "strongs": "H4899",
+          "translit": "mashiach",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "1Sam.2.10",
+              "token": "4899"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "Χριστός",
+          "strongs": null,
+          "translit": "christos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.1",
+              "token": "Χριστός"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of mashiach (H4899) with Χριστός: both are verbal-adjective/substantive forms meaning 'anointed'. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.",
+        "decision": null
+      },
+      "rationale": "Both lemmas denote one who has been anointed (king, priest, or the expected deliverer). The translation 'anointed' exposes the shared meaning in both testaments and avoids splitting one concept between a Hebraism (Messiah) and a Hellenism (Christ); it also avoids the NT reader taking Christ as a surname. Transliteration (mashiach/messiah or christos/christ) was weighed: it preserves the titular use but hides the metaphor and would force a choice of which source language to privilege. Source distribution by direct count of the vendored files (OSHB H4899: 39 tokens, incl. prefixed b/, d/, l/ forms; MorphGNT Χριστός: 528 tokens). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: whether titular NT uses (e.g. 'Jesus Christ' formulas) read acceptably as 'Jesus the Anointed', or whether a transliterated loanword with mode transliteration is preferable; human adjudication needed.",
+        "Open question: noun-like plural ('anointed ones', e.g. Ps.105.15) is phrasal, so no inflected forms are recorded; humans should decide grammatical forms.",
+        "The verb mashach (H4886) and χρίω are neighbor lemmas that would want a coordinated rendering (e.g. 'anoint'); not yet entered, and 'anoint' is not owned by any entry.",
+        "OSHB records the 1Sam.2.10 token as lemma 4899 on מְשִׁיחֽוֹ (with suffix); the numeric identity aggregates prefixed tokens.",
+        "Transliteration labels are manual research aids; the Hebrew headword is a manual label, not an authenticated OSHB headword.",
+        "MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma."
+      ],
+      "decision": null
+    },
+    {
+      "id": "navi",
+      "rendering": "prophet",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "prophets"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "נביא",
+          "strongs": "H5030",
+          "translit": "navi",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Deut.18.18",
+              "token": "5030"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "προφήτης",
+          "strongs": null,
+          "translit": "prophētēs",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.22",
+              "token": "προφήτης"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed navi–prophētēs research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.",
+        "decision": null
+      },
+      "rationale": "Provisional prophet / prophets proposal for human review. OSHB records H5030 in 317 tokens (bare 5030 at Deut.18.18 among prefixed variants such as d/5030); MorphGNT records the noun lemma προφήτης in 144 tokens, first at MATT.1.22. The English loan 'prophet' derives from προφήτης and is the established term for the office; it is distinct from the cognate verb and abstract noun (H5012, προφητεύω, προφητεία) and from the separately lemmatized ψευδοπροφήτης, which need their own entries. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "The plural prophets is English inflection, not a separate sense.",
+        "Open: whether H5030 feminine counterpart H5031 (prophetess) and the verb/noun cognates should get separate entries; whether seer terms (H7203, H2374) must be kept distinct.",
+        "Transliteration labels are manual research aids, not ratified project-table spellings. The Hebrew headword is a manual research label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers."
+      ],
+      "decision": null
+    },
+    {
+      "id": "kohen",
+      "rendering": "priest",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "priests"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "כהן",
+          "strongs": "H3548",
+          "translit": "kohen",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.14.18",
+              "token": "3548"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἱερεύς",
+          "strongs": null,
+          "translit": "hiereus",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.8.4",
+              "token": "ἱερεύς"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed kohen–hiereus research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.",
+        "decision": null
+      },
+      "rationale": "Provisional priest / priests proposal for human review. OSHB records the noun H3548 in 750 tokens (96 bare 3548, the rest with prefixes such as d/3548, l/3548, c/d/3548), first at Gen.14.18 (Melchizedek). MorphGNT records the noun lemma ἱερεύς in 31 tokens, e.g. MATT.8.4. Priest is the conventional single-word English noun for the cultic office in both lemmas and is not owned by any existing entry; it is kept distinct from holy (H6918/ἅγιος), which names a quality rather than an office. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "The plural priests is English inflection, not a separate sense.",
+        "Open questions: whether non-Israelite priests (e.g. Gen.41.45 of On) and the H3547 verb or ἱερατεύω/ἱεράτευμα/ἀρχιερεύς (high priest) need separate entries, and how priesthood/priestly would be owned; none are proposed here.",
+        "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers."
+      ],
+      "decision": null
+    },
+    {
+      "id": "malkut",
+      "rendering": "kingdom",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "kingdoms"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מלכות",
+          "strongs": "H4438",
+          "translit": "malkut",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Num.24.7",
+              "token": "4438"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "βασιλεία",
+          "strongs": null,
+          "translit": "basileia",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.3.2",
+              "token": "βασιλεία"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed malkut–βασιλεία pairing as a fresh research candidate: both denote royal rule and the domain ruled. Independent Hebrew and NT Greek attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support is unverified.",
+        "decision": null
+      },
+      "rationale": "Royal dominion: both the reign (exercise of kingship) and the realm ruled. Kingdom covers both senses in English and is the established rendering of the NT phrase kingdom of heaven/God (Matt.3.2). Source distribution by the repository parsers (OSHB and MorphGNT; H4438: 91 tokens, concentrated in late books such as Esther, Daniel, Chronicles; βασιλεία: 162 tokens). Kingdom is not owned by any existing entry; realm already appears only in prose, not as an owned term. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-28; no approval implied.",
+        "Open question: whether reign (duration/act of ruling, e.g. 'in the Nth year of his malkut') needs a PR2 alternate or a separate entry; not proposed here.",
+        "Open question: neighbor lemmas mamlakah (H4467) and melukah (H4410) also mean kingdom and need distinct renderings under P1; Aramaic malku (H4437) in Daniel is likewise unresolved.",
+        "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.",
+        "OSHB lemma attribute variants observed: 4438 (58), l/4438 (15), b/4438 (8), d/4438 (5), c/4438 (3), c/b/4438 (2)."
+      ],
+      "decision": null
     }
   ]
 }
