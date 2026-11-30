@@ -390,7 +390,7 @@ def show_verse(ref, root=ROOT):
         rows, notes = load_hebrew(root, [match.group(1)])
         result.update(source='oshb', noteReadings=[lemma for where, lemma in notes if where == ref], tokens=[
             dict(position=r['position'], surface=r['surface'], lemma=r['lemmaRaw'], morphology=r['morphology'],
-                 entries=[identities['H' + n]['entry'] for n in lexical_numbers(r['lemmaRaw']) if 'H' + n in identities])
+                 entries=sorted({identities['H' + n]['entry'] for n in lexical_identities(r['lemmaRaw']) if 'H' + n in identities}))
             for r in rows if r['ref'] == ref])
     elif match and match.group(1) in MORPHGNT_BOOKS:
         result.update(source='morphgnt', tokens=[

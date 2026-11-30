@@ -297,6 +297,20 @@ class SurveyTests(unittest.TestCase):
         self.assertIn('malkut as form (plural)', clash_out)
         self.assertIn('mamlakah as form (plural)', clash_out)
 
+    def test_the_verse_view_finds_an_entry_held_by_homograph_letter(self):
+        m = self.m
+        lettered = entry('chesed', 'steadfast love', [{'lang': 'heb', 'strongs': 'H2617a'}])
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for part in ['data/sources/oshb', 'asset']:
+                (root / part).parent.mkdir(parents=True, exist_ok=True)
+                (root / part).symlink_to(m.ROOT / part)
+            (root / 'dict.json').write_text(json.dumps({'entries': [lettered]}), encoding='utf-8')
+            tokens = m.show_verse('Gen.19.19', root)['tokens']
+            other = m.show_verse('Lev.20.17', root)['tokens']
+        self.assertEqual([t['entries'] for t in tokens if t['lemma'] == '2617 a'], [['chesed']])
+        self.assertEqual([t['entries'] for t in other if t['lemma'] == '2617 b'], [[]])
+
     def test_suggested_counterparts_are_reported_without_becoming_owners(self):
         m = self.m
         logos = {'lang': 'grk', 'lemma': 'λόγος', 'strongs': None}
