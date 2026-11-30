@@ -2,14 +2,16 @@
 name: dict-research
 description: Research a Hebrew, Aramaic or Greek lemma for the Charis glossary before anything is written to dict.json - source identity, token and verse counts, morphology, hapax and proper-name status, neighbouring lemmas, who owns an English term, and the evidence for a cross-language counterpart. Use this whenever the task is to research, survey, look up or gather evidence on a lemma, Strong's number, Greek word or possible rendering, to find or test a Hebrew-Greek pair, or to check whether a lemma or English term is already taken, even when the request does not say research. Read-only.
 argument-hint: "[H-number | Greek lemma | English term] ..."
-allowed-tools: Bash(npm run survey *) Bash(npm run lxx *) Bash(npm run glean *) Bash(npm run concord *) Bash(npm run translit *) Bash(npm run stats *)
+allowed-tools: Bash(npm run survey *) Bash(npm run -s survey *) Bash(npm run lxx *) Bash(npm run -s lxx *) Bash(npm run glean *) Bash(npm run -s glean *) Bash(npm run concord *) Bash(npm run -s concord *)
 ---
 
 # Research a lemma
 
-Gather source evidence about one or more lemmas and report it. This skill changes nothing: no edits to `dict.json`, no generated files, no commits. Its product is a research note in the conversation, which `dict-propose` or the author can act on.
+Gather source evidence about one or more lemmas and report it. This skill changes nothing: no edits to `dict.json`, no generated files, no commits. Its product is a research note in the conversation, which `dict-propose` or the author can act on. It weighs English terms but does not choose one: choosing is the proposal.
 
-The rules live in `docs/PREMISES.md`, `docs/INVARIANTS.md`, `docs/PROCESSES.md` and `docs/TOOLING.md`, in that order of precedence. Read them if they are not already in context. This file is only a procedure for PR1 steps 2 to 6 and PR5. Where it disagrees with those documents, follow them and tell the author the skill is stale.
+The rules live in `docs/PREMISES.md`, `docs/INVARIANTS.md`, `docs/PROCESSES.md` and `docs/TOOLING.md`, in that order of precedence. Read them if they are not already in context. This file is only a procedure for PR1 steps 2, 3, 5 and 6 and for PR5. Where it disagrees with those documents, follow them and tell the author the skill is stale.
+
+The `allowed-tools` line above only spares a permission prompt for the commands used most. It is not a limit: read any file, and run any other command that changes nothing.
 
 Target: $ARGUMENTS
 
@@ -17,22 +19,31 @@ Target: $ARGUMENTS
 
 A lemma is identified by its source, never by an English word.
 
-- **Hebrew or Aramaic**: the OSHB numeric lemma ID, written `H<number>` (`H2617`). Prefix markers (`b/`, `c/`, `l/` and so on) are not identities. A homograph letter (`2617 a`, `2617 b`) splits one number into distinct words that an entry may or may not cover, so note which.
+- **Hebrew or Aramaic**: the OSHB numeric lemma ID, written `H<number>` (`H2617`). Prefix markers (`b/`, `c/`, `l/` and so on) are not identities. A homograph letter (`2617 a`, `2617 b`) splits one number into distinct words that an entry may or may not cover, so note which. Aramaic words have numbers of their own and are entered as Hebrew-side lemmas.
 - **Greek**: the lemma exactly as MorphGNT spells it (`κύριος`). No Greek Strong's numbers are retained, so never supply one.
 
-Given an English word or a passage instead, work back to the source:
+Four reference notations are in play, and a filter written in the wrong one matches nothing without saying so:
+
+| Where | Looks like | Notes |
+|---|---|---|
+| OSHB, native | `Gen.2.4`, `1Chr.5.41`, `Ps.51.6` | Hebrew versification |
+| MorphGNT, native | `MATT.3.3`, `THES/1.1.1`, `RVEL.1.18` | Charis book codes |
+| Reference English (YLT), as `glean` prints it | `GEN/2:4`, `PSLM/51:4`, `ISAH/40:8` | codes from `asset/BOOK.txt`; English versification |
+| LXX, upstream-native | `Ps.50.6`, `DanTh.3.24`, `JoshB.11.10` | its own numbering (Psalms run one lower for most of the book) and some book names of its own (`2Esdr` is Ezra and Nehemiah) |
+
+Given an English word or a passage instead of an identity, work back to the source:
 
 ```
-npm run glean -- kingdom             # YLT verses with the word: reference English, never Charis vocabulary
-npm run survey -- --verse Num.24.7   # the source tokens of one verse: surface, lemma, morphology
+npm run -s glean -- kingdom             # YLT verses with the word: reference English, never Charis vocabulary
+npm run -s survey -- --verse Num.24.7   # the source tokens of one verse, then its YLT verse
 ```
 
-`glean` prints Charis coordinates (`NUM/24:7`). `--verse` takes native references: `Num.24.7` for OSHB, `MATT.3.3` or `THES/1.1.1` for MorphGNT. English and source versification differ in places, so confirm the word really stands in the verse you opened. Take the identity from the lemma column: an inflected token is not a lemma.
+Take the identity from the lemma column: an inflected token is not a lemma. (`-s` only drops npm's banner lines.)
 
 ## 2. Survey the sources
 
 ```
-npm run survey -- H4438 βασιλεία     # any number of identities; add --json to parse the result
+npm run -s survey -- H4438 βασιλεία     # any number of identities; --json is complete where the text view shortens
 ```
 
 Keep these from the output, with their labels:
@@ -40,24 +51,34 @@ Keep these from the output, with their labels:
 - **Tokens and verses.** Main-text word tokens and distinct native verses. Cite both with their units ("91 tokens in 82 verses"), because a bare number invites the tokens-for-verses mistake.
 - **Note readings.** Qere and other alternatives, listed but never counted. Older entries cite totals that include them, so a count there can be a few higher. That is a difference of convention, not an error in the source.
 - **Lexical components.** Homograph letters, and `+` on the first word of a multi-word name, where tokens outnumber occurrences.
-- **Morphology.** OSHB part of speech, and how many tokens are tagged `Np` (proper noun). MorphGNT has no proper-noun tag, so a capitalised Greek lemma is a hint, not a ruling.
+- **Morphology.** OSHB part of speech and how many tokens are tagged `Np` (proper noun); a tag carried by only a few tokens is listed with its references. MorphGNT has no proper-noun tag, so a capitalised Greek lemma is a hint, not a ruling.
+- **Language.** Shown when any token is Aramaic.
+- **Consonantal forms.** The spellings the lemma takes. For a name they are the main fact. For any number they are how you confirm it is the word you meant, since the sources carry no headword.
 - **Hapax.** One token in its own corpus.
-- **Samples.** Occurrences already written as glossary attestations. Use them instead of composing one by hand: an attestation is checked against the exact lemma token at that reference.
 - **Glossary entry.** Whether the identity is already owned (I1). If it is, the work is a revision of that entry, not a new one.
+
+An identity that is absent is reported as absent and the command still succeeds. Absence from the other testament is evidence, so record it.
 
 ## 3. Check what the English would collide with
 
 Every English term has exactly one owner (P1, I2). For each term you would consider, including its inflected forms:
 
 ```
-npm run survey -- --term kingdom --term kingdoms --term reign
+npm run -s survey -- --term kingdom --term kingdoms --term reign
 ```
 
-An unowned term is not yet free. PR2 asks that it be tested against the lemmas that would naturally claim it, so survey the neighbours as well: the same root, the same semantic field, and the words of the other language usually glossed the same way. List each neighbour with its counts and whether it has an entry. Most later collisions start here.
+An unowned term is not yet free. PR2 asks that it be tested against the lemmas that would naturally claim it, so survey the neighbours as well: the same root, the same semantic field, and the words of the other language usually glossed the same way. Their numbers may come from what you know of the languages, but confirm each from its consonantal forms and one opened verse before listing it, because a wrong number returns an equally tidy block. Read the notes of neighbouring entries too: several reserve a term for a lemma not yet entered. Most later collisions start here.
 
 ## 4. Read the hard passages
 
-Counts show where a lemma occurs, not what it means. Pick the passages most likely to break a single rendering (different referents, idioms, legal or cultic uses, poetry) and open each with `--verse`. `npm run concord -- <word>` and `glean` show how the reference English handled them; label it as YLT every time you quote it. Note where one English term would strain. That is the evidence an alternate under PR2 would need, and weighing it is the author's work.
+Counts show where a lemma occurs, not what it means.
+
+```
+npm run -s survey -- --refs H1697 --book Deut   # every occurrence in one book: reference, surface, lemma, morphology
+npm run -s survey -- --verse Deut.19.15         # one verse in full, with its YLT verse beneath
+```
+
+Use `--refs` to find the passages most likely to break a single rendering (different referents, idioms, legal or cultic uses, poetry) and open each with `--verse`. Say whether the passages were chosen or sampled, since chosen passages prove nothing about proportions. The YLT line is reference English, labelled as such every time it is quoted. Read it against the tokens above it: the YLT asset is misaligned in places (Genesis 18:10 to 14 is one verse off). Note where one English term would strain. That is the evidence an alternate under PR2 would need, and weighing it is the author's work.
 
 ## 5. Look for the counterpart
 
@@ -70,25 +91,30 @@ Whether an exception applies is the author's ruling. Report the evidence and say
 
 Otherwise gather checked witnesses, and keep each one separate from the pairing it might support:
 
-- **The NT taking up a Hebrew passage.** `npm run survey -- --xref Ps.16.10` lists the verses of the other testament linked to a verse. They are leads, not quotations. Open both sides with `--verse` and say which Greek lemma stands where the Hebrew one does.
-- **The LXX.** `npm run lxx -- Gen.1.1` shows a verse and `npm run lxx -- --lemma βασιλεία` counts a lexeme by book. It is Greek only and not an alignment, with its own versification and its own headword spellings, so a zero can be a spelling difference. Cite only references you opened, as "LXX Gen.1.1 (inspected)".
+- **The NT taking up a Hebrew passage.** `npm run -s survey -- --xref Isa.40.8` lists the verses of the other testament linked to a verse, and `--has ῥῆμα --has λόγος` keeps only those containing a candidate. They are leads, not quotations. Open both sides with `--verse` and say which Greek lemma stands where the Hebrew one does. Calling a passage a quotation or an allusion is your judgement, so label it as that.
+- **The LXX.** `npm run -s lxx -- Gen.1.1` shows a verse and `npm run -s lxx -- --lemma βασιλεία` counts a lexeme by book. It is Greek only and not an alignment, so which Greek word answers the Hebrew is your reading of the verse. It has its own versification, lacks some verses, and spells headwords its own way, so a zero can be a spelling difference. Cite only references you opened, as "LXX Gen.1.1 (inspected)".
 - **Singularity.** A lemma already paired cannot pair again. The survey shows the owning entry and its lemmas. If the natural counterpart is taken, say so and name the entry. That is a finding to report, not an obstacle to work around.
+
+When two free candidates each have checked witnesses, do not pick one. Report both with their witnesses; the correspondence stays unresolved and the choice is the author's. The same holds for an Aramaic word that is the twin of a Hebrew one, and for a name the source spells in more than one way: the rules do not yet say how they share an entry or a term, so report the question instead of settling it.
 
 One convenient verse is a lead, not a correspondence (P6). Say how many passages you checked and what you left unchecked.
 
 ## 6. Report
 
-Reply with a research note in this shape, one per identity. Keep every heading and write "not checked" under it rather than dropping it, so that the gaps stay visible.
+Reply with a research note in this shape, one per identity. Keep every heading and write "not checked" under it rather than dropping it, so that the gaps stay visible. Use a table under a heading that has more than a handful of rows.
 
 ```
 ### <identity>: <one line on what the lemma is>
-**Distribution**: N tokens in M verses (main text); note readings; components; where it concentrates
+**Distribution**: N tokens in M verses (main text); note readings; components; forms; where it concentrates
 **Morphology and exceptions**: part of speech; proper-noun tokens; hapax or not; which P2 exception might apply, and the evidence
-**Glossary state**: existing entry or none; each term considered and who owns it
+**Glossary state**: existing entry or none
+**Terms weighed**: each English term considered, who owns it, where it fits and where it strains
 **Neighbours**: lemma, counts, entry or none, the term each would claim
-**Passages opened**: reference, what the source shows, the YLT wording (labelled)
-**Counterpart evidence**: candidate, the witnesses checked with their references, what is still unverified
+**Passages opened**: reference, what the source shows, the YLT wording (labelled); chosen or sampled
+**Counterpart evidence**: each candidate, the witnesses checked with their references, what is still unverified
 **Open questions for the author**
 ```
 
 End by saying plainly what the note does not establish: counts are not meaning, reference English is not Charis vocabulary, and occurring together is not equivalence.
+
+The note lives in the conversation. Apart from the Genesis pilot, nothing in the repository holds per-lemma research yet, so if it has to outlive the conversation ask the author where it should go.

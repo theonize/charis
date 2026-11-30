@@ -79,9 +79,9 @@ The author often settles something without approving an entry. Record it where i
 ## 5. Regenerate, verify, commit
 
 ```
-npm run glossary
-npm run research:genesis
-npm run verify
+npm run -s glossary
+npm run -s research:genesis
+npm run -s verify
 ```
 
 Run all three, in that order, after each entry. Commits follow CLAUDE.md: only when the author asked for them. When they have, make one commit per entry, with its regenerated files in the same commit:
