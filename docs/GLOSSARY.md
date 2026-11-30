@@ -1379,9 +1379,9 @@ Research notes:
 
 - Fresh research candidate proposed 2026-11-30; no approval implied.
 - Critical open question: the NT frequently uses κύριος where the Hebrew had the divine name \(OT quotations, e.g. Matt.3.3 / Isa.40.3; 'the angel of the Lord', Matt.1.20\). Charis renders H3068 as 'Yahweh' \(decided\). Rendering κύριος 'lord' in these passages hides that link; rendering it 'Yahweh' would be a contextual synonym, which P1 forbids. Needs human adjudication, possibly via an alternate under PR2.
-- Open question: H136 \(adonai, 445 tokens in 430 verses\), the divine title, is a separate identity with no entry. If it also renders as 'lord', P1 would require it to be merged into this entry or given a different English term. Not entered here.
-- Open question: vocative/address uses \('sir', John 4:11\) are rendered 'lord' under one-term-default; humans should confirm that this reads acceptably.
-- Neighbor lemmas: κυριεύω \(to rule over\) and δεσπότης \(master\) need coordinated renderings; 'master' is currently unowned.
+- Open question: H136 \(adonai, 445 tokens in 430 verses\), the divine title, is a separate identity with no entry. If it also renders as 'lord', P1 would require it to be merged into this entry or given a different English term. Not entered here. Deferred by the author 2026-11-30.
+- Vocative/address uses \('sir', John 4:11\) rendered 'lord' under one-term-default: confirmed by the author 2026-11-30 \(PR review; not an entry approval\).
+- Neighbor lemmas: κυριεύω, κυριότης, κυριακός and κυρία proposed as separate candidates \(author request 2026-11-30\); κατακυριεύω and δεσπότης not yet entered; 'master' is currently unowned.
 - Transliteration labels and the Hebrew headword are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers.
 
 ## layil
