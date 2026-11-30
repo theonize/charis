@@ -19,6 +19,7 @@
     "concord": "tsx scripts/concord.ts",
 
     "translit": "tsx scripts/translit.ts",
+    "lxx": "tsx scripts/lxx.ts",
     "research:genesis": "python3 scripts/passage_research.py",
     "research:check": "python3 scripts/passage_research.py --check",
     "research:test": "python3 -m unittest discover -s scripts -p test_passage_research.py",
