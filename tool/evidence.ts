@@ -16,7 +16,8 @@ export function validateAttestations(dict: Glossary, sourceRoot = SOURCES): { er
   const errors = validateGlossary(dict).errors
   if (errors.length) return { errors }
   const cache = new Map<string, SourceVerse[]>()
-  for (const e of dict.entries) for (const l of e.lemmas) for (const a of l.attestations) {
+  // A suggested counterpart is checked like a lemma: it must occur where it is said to.
+  for (const e of dict.entries) for (const l of [...e.lemmas, ...(e.correspondence.suggestions ?? [])]) for (const a of l.attestations) {
     try {
       if ((l.lang === 'grk' ? 'morphgnt' : 'oshb') !== a.source) throw new Error('source/language mismatch')
       const m = /^([1-3]?[A-Za-z]+(?:\/[1-3])?)\.([1-9][0-9]*)\.([0-9]+)$/.exec(a.ref)

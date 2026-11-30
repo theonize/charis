@@ -35,7 +35,7 @@ Charis is in its glossary/research phase. There is no active translated corpus, 
 ## Authority and derived artifacts
 
 - `dict.json`: hand-reviewed canonical glossary. Every starter entry is a candidate; no old approvals are inherited.
-- `tool/glossary.schema.json`: machine-readable structure. An entry's additional English terms are explicit `alternates` (`rendering`, `status`, `forms`, `rationale`, `decision`); the legacy `senses` field is rejected.
+- `tool/glossary.schema.json`: machine-readable structure. An entry's additional English terms are explicit `alternates` (`rendering`, `status`, `forms`, `rationale`, `decision`); the legacy `senses` field is rejected. A correspondence may list `suggestions`: lemmas of another language recorded as possible counterparts, each with its rationale and attestations, without being claimed.
 - `docs/GLOSSARY.md`: generated review of the canonical glossary. Regenerate after editing the dictionary; do not maintain it by hand.
 - `data/sources/`: retained vendored source evidence. Source documentation records upstream provenance and licenses; never edit source texts in place.
 - `data/lemmas.json`: derived occurrence index, regenerated from source texts. Not a replacement for inspecting source morphology or a proof of translation equivalence.

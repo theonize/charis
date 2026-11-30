@@ -15,13 +15,26 @@
       "required": ["by", "date", "rationale"],
       "properties": {"by": {"$ref": "#/definitions/text"}, "date": {"type": "string", "format": "date"}, "rationale": {"$ref": "#/definitions/text"}}
     },
-    "gate": {
+    "correspondence": {
       "type": "object", "additionalProperties": false,
       "required": ["status", "rationale", "decision"],
       "properties": {
-        "status": {"enum": ["unresolved", "candidate", "decided"]},
+        "status": {"enum": ["unresolved", "suggested", "candidate", "decided"], "description": "One lemma: unresolved, or suggested when possible counterparts are listed. Lemmas sharing the entry: candidate, or decided by a human."},
         "rationale": {"$ref": "#/definitions/text"},
-        "decision": {"anyOf": [{"type": "null"}, {"$ref": "#/definitions/decision"}]}
+        "decision": {"anyOf": [{"type": "null"}, {"$ref": "#/definitions/decision"}]},
+        "suggestions": {"type": "array", "minItems": 1, "description": "Possible counterparts recorded without claiming them. Research below the level of a candidate: no gate, and a lemma may be suggested by several entries.", "items": {"$ref": "#/definitions/suggestion"}}
+      }
+    },
+    "suggestion": {
+      "type": "object", "additionalProperties": false,
+      "required": ["lang", "lemma", "strongs", "rationale", "attestations"],
+      "allOf": [{"if": {"properties": {"lang": {"const": "grk"}}}, "then": {"properties": {"strongs": {"type": "null"}}}, "else": {"properties": {"lemma": {"type": "string", "pattern": "^[א-ת][א-ת\\u0591-\\u05BD\\u05BF\\u05C1-\\u05C2\\u05C4-\\u05C5\\u05C7]*$"}, "strongs": {"type": "string", "pattern": "^H[1-9][0-9]{0,3}$"}}}}],
+      "properties": {
+        "lang": {"enum": ["heb", "arc", "grk"]},
+        "lemma": {"$ref": "#/definitions/text"},
+        "strongs": {"anyOf": [{"type": "null"}, {"type": "string", "pattern": "^H[1-9][0-9]{0,3}$"}]},
+        "rationale": {"$ref": "#/definitions/text"},
+        "attestations": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/definitions/attestation"}}
       }
     },
     "attestation": {
@@ -69,7 +82,7 @@
         "forms": {"$ref": "#/definitions/forms"},
         "alternates": {"type": "array", "description": "Additional English terms owned by this entry alone (P1). Optional; each is separately human-gated.", "items": {"$ref": "#/definitions/alternate"}},
         "lemmas": {"type": "array", "minItems": 1, "maxItems": 3, "items": {"$ref": "#/definitions/lemma"}},
-        "correspondence": {"$ref": "#/definitions/gate"},
+        "correspondence": {"$ref": "#/definitions/correspondence"},
         "rationale": {"$ref": "#/definitions/text"},
         "notes": {"type": "array", "items": {"$ref": "#/definitions/text"}},
         "decision": {"anyOf": [{"type": "null"}, {"$ref": "#/definitions/decision"}]}

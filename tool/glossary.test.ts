@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import * as glossary from './glossary.js'
-import type { Alternate, Glossary } from './glossary.js'
+import type { Alternate, Glossary, Suggestion } from './glossary.js'
 
 export const sample = () => ({ version: 2, entries: [{
   id: 'holy', rendering: 'holy', mode: 'translation', status: 'candidate', forms: {},
@@ -74,6 +74,42 @@ test('Aramaic is a third language beside Hebrew and Greek, one lemma each', () =
 })
 
 const d0 = (d: Glossary) => d.entries[0]!
+
+test('a suggested counterpart is research below a candidate and claims nothing', () => {
+  const suggestion = (lemma = 'ἅγιος') => ({ lang: 'grk', lemma, strongs: null, rationale: 'Stands where the Hebrew stands in two passages that were opened.', attestations: [{ source: 'morphgnt', ref: 'MATT.1.18', token: lemma }] }) as Suggestion
+  const suggested = () => {
+    const d = sample() as unknown as Glossary
+    d0(d).correspondence = { status: 'suggested', rationale: 'Two Greek words answer it; neither is chosen.', decision: null, suggestions: [suggestion(), suggestion('ὅσιος')] }
+    return d
+  }
+  expect(glossary.validateGlossary(suggested()).errors).toEqual([])
+  const mutated = (mutate: (d: Glossary) => void) => { const d = suggested(); mutate(d); return glossary.validateGlossary(d).errors }
+  // The status says what the entry holds: one lemma with suggestions is suggested, and nothing else.
+  for (const status of ['unresolved', 'candidate', 'decided'] as const)
+    expect(mutated(d => { d0(d).correspondence.status = status }).length, status).toBeGreaterThan(0)
+  expect(mutated(d => { delete d0(d).correspondence.suggestions }).join(' ')).toMatch(/suggested when that lemma lists possible counterparts/)
+  expect(mutated(d => { d0(d).correspondence.suggestions = [] }).length).toBeGreaterThan(0)
+  // A suggestion has no gate: nothing about it can be decided.
+  expect(mutated(d => { d0(d).correspondence.decision = { by: 'Reviewer', date: '2026-11-30', rationale: 'reason' } }).join(' ')).toMatch(/decision gate mismatch/)
+  // It may not rival a lemma of its own entry, and it is listed once.
+  expect(mutated(d => { d0(d).correspondence.suggestions!.push({ lang: 'heb', lemma: 'קדש', strongs: 'H6944', rationale: 'Same language.', attestations: [{ source: 'oshb', ref: 'Exod.3.5', token: '6944' }] }) }).join(' ')).toMatch(/language the entry already holds/)
+  expect(mutated(d => { d0(d).correspondence.suggestions!.push(suggestion('ἅγιος'.normalize('NFD'))) }).join(' ')).toMatch(/duplicate suggestion/)
+  for (const invalid of [{ strongs: 'G40' }, { lang: 'heb' }, { attestations: [] }, { rationale: ' ' }, { lemmaKind: 'source-lemma' }])
+    expect(mutated(d => { Object.assign(d0(d).correspondence.suggestions![0]!, invalid) }).length, JSON.stringify(invalid)).toBeGreaterThan(0)
+  // It claims nothing: another entry may hold the suggested lemma, and a third may suggest it as well.
+  const d = suggested()
+  const holder = structuredClone(d0(sample() as unknown as Glossary)); Object.assign(holder, { id: 'hagios', rendering: 'saintly' })
+  holder.lemmas = [{ lang: 'grk', lemmaKind: 'source-lemma', lemma: 'ἅγιος', strongs: null, translit: 'hagios', attestations: [{ source: 'morphgnt', ref: 'MATT.1.18', token: 'ἅγιος' }] }]
+  const third = structuredClone(d0(d)); Object.assign(third, { id: 'qodesh', rendering: 'sanctity' }); Object.assign(third.lemmas[0]!, { lemma: 'קדש', strongs: 'H6944' })
+  expect(glossary.validateGlossary({ ...d, entries: [d0(d), holder, third] }).errors).toEqual([])
+  // Lemmas sharing an entry stay candidate or decided, and may still list a counterpart in a language not yet held.
+  const pair = suggested()
+  d0(pair).lemmas.push(holder.lemmas[0]!)
+  d0(pair).correspondence = { status: 'candidate', rationale: 'Hebrew and Greek proposed; the Aramaic twin is only a lead.', decision: null, suggestions: [{ lang: 'arc', lemma: 'קדיש', strongs: 'H6922', rationale: 'Same word in Daniel.', attestations: [{ source: 'oshb', ref: 'Dan.4.5', token: '6922' }] }] }
+  expect(glossary.validateGlossary(pair).errors).toEqual([])
+  d0(pair).correspondence.status = 'suggested'
+  expect(glossary.validateGlossary(pair).errors.length).toBeGreaterThan(0)
+})
 
 test('requires explicit human gates and rejects invalid language identities', () => {
   for (const mutate of [

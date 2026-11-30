@@ -48,6 +48,12 @@ def queue(entries):
     if empty:
         lines.append('  ' + ', '.join(f"{e['id']} ({' + '.join(identity(l) for l in e['lemmas'])})" for e in empty))
 
+    leads = [e for e in entries if e['correspondence'].get('suggestions')]
+    lines += ['', f'SUGGESTED counterparts, none chosen ({len(leads)})']
+    for e in leads:
+        names = ', '.join(identity(s) for s in e['correspondence']['suggestions'])
+        lines.append(f"  {e['id']:<14} {' + '.join(identity(l) for l in e['lemmas'])}  —  suggested: {names}  —  correspondence {e['correspondence']['status']}")
+
     pairs = [e for e in entries if e['correspondence']['status'] == 'candidate']
     lines += ['', f'CORRESPONDENCES awaiting a decision ({len(pairs)})']
     for e in pairs:
@@ -59,9 +65,9 @@ def queue(entries):
         lines.append(f"  {e['id']:<14} {a['rendering']}{forms(a['forms'])}  —  entry {e['status']}"
                      + ('' if e['status'] == 'decided' else ' (an alternate cannot be decided before its entry)'))
 
-    single = sum(e['correspondence']['status'] == 'unresolved' for e in entries)
-    lines += ['', f'SINGLE-LEMMA entries: {single}. Their correspondence stays unresolved: an open gap, unless the '
-                  'rationale records a P2 exception (hapax, or a proper name with no counterpart name).']
+    single = sum(len(e['lemmas']) == 1 for e in entries)
+    lines += ['', f'SINGLE-LEMMA entries: {single}. Their correspondence is unresolved or suggested: an open gap, unless '
+                  'the rationale records a P2 exception (hapax, or a proper name with no counterpart name).']
     return lines
 
 
@@ -77,6 +83,9 @@ def card(entry):
         lines.append(f"lemma ({lemma['lang']}): {lemma['lemma']}{number}  translit {lemma['translit']}  attested {refs}")
     lines += [f"correspondence: {entry['correspondence']['status']} — {entry['correspondence']['rationale']}",
               f"correspondence decision: {decision(entry['correspondence']['decision'])}"]
+    for suggestion in entry['correspondence'].get('suggestions', []):
+        refs = ', '.join(a['ref'] for a in suggestion['attestations'])
+        lines.append(f"suggested counterpart, not claimed ({suggestion['lang']}): {identity(suggestion)}  attested {refs} — {suggestion['rationale']}")
     for alternate in entry.get('alternates', []):
         lines += [f"alternate: {alternate['rendering']!r}{forms(alternate['forms'])}  ({alternate['status']}) — {alternate['rationale']}",
                   f"alternate decision: {decision(alternate['decision'])}"]

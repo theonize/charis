@@ -43,6 +43,25 @@ test('an Aramaic lemma is attested at an Aramaic word, and a Hebrew lemma at a H
   expect(validateAttestations(wrongSource).errors.join(' ')).toMatch(/source\/language mismatch/)
 })
 
+test('a suggested counterpart must occur where it is said to, like a lemma', () => {
+  const suggested = (): Glossary => {
+    const d = fixture()
+    d.entries[0]!.lemmas.pop()
+    d.entries[0]!.correspondence = { status: 'suggested', rationale: 'One Greek word is a lead; nothing is chosen.', decision: null, suggestions: [
+      { lang: 'grk', lemma: 'ἅγιος', strongs: null, rationale: 'Opened at one verse.', attestations: [{ source: 'morphgnt', ref: 'MATT.1.18', token: 'ἅγιος' }] },
+      { lang: 'arc', lemma: 'קדיש', strongs: 'H6922', rationale: 'Same word in Daniel.', attestations: [{ source: 'oshb', ref: 'Dan.4.5', token: '6922' }] },
+    ] }
+    return d
+  }
+  expect(validateAttestations(suggested()).errors).toEqual([])
+  for (const mutate of [
+    (d: Glossary) => { d.entries[0]!.correspondence.suggestions![0]!.attestations[0]!.ref = 'MATT.1.1' },
+    (d: Glossary) => { d.entries[0]!.correspondence.suggestions![0]!.lemma = 'θεός' },
+    (d: Glossary) => { d.entries[0]!.correspondence.suggestions![1]!.lang = 'heb' },
+    (d: Glossary) => { d.entries[0]!.correspondence.suggestions![1]!.strongs = 'H6918' },
+  ]) { const d = suggested(); mutate(d); expect(validateAttestations(d).errors.length).toBeGreaterThan(0) }
+})
+
 test('checks attestations against actual vendored verse lemma tokens, not English or LXX', () => {
   expect(validateAttestations(fixture()).errors).toEqual([])
   for (const mutate of [
