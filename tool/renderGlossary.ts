@@ -4,7 +4,13 @@ const compare = (a: string, b: string) => a < b ? -1 : a > b ? 1 : 0
 const approval = (d: Decision | null) => d ? `${esc(d.by)} — ${esc(d.date)}: ${esc(d.rationale)}` : 'None (human review required)'
 
 export function glossaryStats(d: Glossary) {
-  return { entries: d.entries.length, candidate: d.entries.filter(e => e.status === 'candidate').length, decided: d.entries.filter(e => e.status === 'decided').length, lemmas: d.entries.reduce((n, e) => n + e.lemmas.length, 0), alternates: d.entries.reduce((n, e) => n + (e.alternates?.length ?? 0), 0), correspondences: {
+  const lemmas = d.entries.flatMap(e => e.lemmas)
+  const holds = (e: Glossary['entries'][number], ...langs: string[]) => e.lemmas.some(l => langs.includes(l.lang))
+  return { entries: d.entries.length, candidate: d.entries.filter(e => e.status === 'candidate').length, decided: d.entries.filter(e => e.status === 'decided').length, lemmas: lemmas.length,
+    languages: { heb: lemmas.filter(l => l.lang === 'heb').length, arc: lemmas.filter(l => l.lang === 'arc').length, grk: lemmas.filter(l => l.lang === 'grk').length },
+    // P2 looks across the testaments: Hebrew and Aramaic stand on one side, Greek on the other.
+    testamentGaps: { withoutGreek: d.entries.filter(e => !holds(e, 'grk')).length, withoutHebrewOrAramaic: d.entries.filter(e => !holds(e, 'heb', 'arc')).length },
+    alternates: d.entries.reduce((n, e) => n + (e.alternates?.length ?? 0), 0), correspondences: {
     unresolved: d.entries.filter(e => e.correspondence.status === 'unresolved').length,
     candidate: d.entries.filter(e => e.correspondence.status === 'candidate').length,
     decided: d.entries.filter(e => e.correspondence.status === 'decided').length,
@@ -17,9 +23,11 @@ export function renderGlossary(d: Glossary): string {
     lines.push(`## ${esc(e.id)}`, '', `- Rendering: **${esc(e.rendering ?? '(unresolved)')}** (${e.mode}; ${e.status})`, `- Rendering decision: ${approval(e.decision)}`, `- Rationale: ${esc(e.rationale)}`, `- Correspondence: **${e.correspondence.status}** — ${esc(e.correspondence.rationale)}`, `- Correspondence decision: ${approval(e.correspondence.decision)}`, '')
     for (const l of [...e.lemmas].sort((a, b) => compare(a.lang, b.lang))) {
       lines.push(`### ${l.lang}: ${esc(l.lemma)}`, '', `Transliteration: ${esc(l.translit)}; Strong’s: ${esc(l.strongs ?? 'not supplied by source')}.`, '')
-      lines.push(l.lang === 'heb'
-        ? `Manual Hebrew headword label; not source-verified. Source identity: ${esc(l.strongs)} (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`
-        : `Source lemma spelling: ${esc(l.lemma)} (checked against MorphGNT). No sourced Strong’s mapping.`, '')
+      lines.push(l.lang === 'grk'
+        ? `Source lemma spelling: ${esc(l.lemma)} (checked against MorphGNT). No sourced Strong’s mapping.`
+        : l.lang === 'arc'
+          ? `Manual Aramaic headword label; not source-verified. Source identity: ${esc(l.strongs)} (checked against OSHB numeric lemma attributes, at a word OSHB tags as Aramaic). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`
+          : `Manual Hebrew headword label; not source-verified. Source identity: ${esc(l.strongs)} (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`, '')
       for (const a of [...l.attestations].sort((a, b) => compare(`${a.source}:${a.ref}:${a.token}`, `${b.source}:${b.ref}:${b.token}`))) lines.push(`- ${a.source}: ${esc(a.ref)} — lemma token: ${esc(a.token)}`)
       lines.push('')
     }

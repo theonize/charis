@@ -4,10 +4,10 @@ import schema from './glossary.schema.json'
 
 export interface Decision { by: string; date: string; rationale: string }
 export interface Attestation { source: 'oshb' | 'morphgnt'; ref: string; token: string }
-// Hebrew spelling is a manual label, not a headword authenticated by OSHB.
+// Hebrew and Aramaic spellings are manual labels, not headwords authenticated by OSHB.
 // MorphGNT supplies lexical spelling but no sourced Strong’s mapping.
 export type Lemma = { lemma: string; translit: string; attestations: Attestation[] } & (
-  { lang: 'heb'; lemmaKind: 'manual-headword'; strongs: string } |
+  { lang: 'heb' | 'arc'; lemmaKind: 'manual-headword'; strongs: string } |
   { lang: 'grk'; lemmaKind: 'source-lemma'; strongs: null }
 )
 /** An additional English term owned by the same entry (P1): enumerated, human-gated, never shared. */

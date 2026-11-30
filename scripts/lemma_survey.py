@@ -168,9 +168,9 @@ def load_glossary(root=ROOT):
     for entry in dictionary['entries']:
         summary = dict(entry=entry['id'], rendering=entry['rendering'], status=entry['status'],
                        correspondence=entry['correspondence']['status'],
-                       lemmas=[l['strongs'] if l['lang'] == 'heb' else l['lemma'] for l in entry['lemmas']])
+                       lemmas=[l['lemma'] if l['lang'] == 'grk' else l['strongs'] for l in entry['lemmas']])
         for lemma in entry['lemmas']:
-            identities[lemma['strongs'] if lemma['lang'] == 'heb' else 'grk:' + nfc(lemma['lemma'])] = summary
+            identities['grk:' + nfc(lemma['lemma']) if lemma['lang'] == 'grk' else lemma['strongs']] = summary
         owned = [(entry['rendering'], 'rendering')] + [(v, f'form ({k})') for k, v in entry['forms'].items()]
         for alternate in entry.get('alternates', []):
             owned.append((alternate['rendering'], f"alternate ({alternate['status']})"))

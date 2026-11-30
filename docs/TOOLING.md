@@ -69,7 +69,7 @@ Counting convention: word tokens in the main text, at native references. Reading
 
 ## Validation limits
 
-Hebrew `lemmaKind: "manual-headword"` marks `lemma` as a manually supplied Hebrew-script label, not a source-verified lexical headword. OSHB supplies numeric lemma attributes (checked against `strongs` and the attestation token); its word text is inflected. Script validation cannot authenticate a Hebrew headword or its association with that identity; human lexical review remains necessary. Greek `lemmaKind: "source-lemma"` marks the spelling checked against MorphGNT. Greek `strongs` must be null because no sourced mapping is retained.
+A lemma's `lang` is `heb`, `arc` (Aramaic) or `grk`. OSHB tags every word Hebrew or Aramaic, and an attestation is accepted only at a word tagged with the lemma's language. Hebrew and Aramaic `lemmaKind: "manual-headword"` marks `lemma` as a manually supplied Hebrew-script label, not a source-verified lexical headword. OSHB supplies numeric lemma attributes (checked against `strongs` and the attestation token); its word text is inflected. Script validation cannot authenticate a Hebrew headword or its association with that identity; human lexical review remains necessary. Greek `lemmaKind: "source-lemma"` marks the spelling checked against MorphGNT. Greek `strongs` must be null because no sourced mapping is retained.
 
 Mechanical validation enforces data shape, identity ownership, singular correspondence structure, single ownership of every English term (renderings, alternates, and forms), and reproducible review output. It cannot determine that a candidate fits every context, that two lemmas are equivalent, or that a listed form is linguistically appropriate. Those remain human judgments.
 

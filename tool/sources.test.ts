@@ -25,16 +25,30 @@ describe('parseOshbXml', () => {
     expect(verses[0]).toEqual({
       coord: { book: 'GEN', chapter: 1, verse: 1 },
       words: [
-        { strongs: 'H7225', lemma: 'b/7225' },
-        { strongs: 'H1254', lemma: '1254 a' },
-        { strongs: 'H430', lemma: '430' },
+        { strongs: 'H7225', lemma: 'b/7225', language: 'heb' },
+        { strongs: 'H1254', lemma: '1254 a', language: 'heb' },
+        { strongs: 'H430', lemma: '430', language: 'heb' },
       ],
     })
   })
 
   test('multi-prefix lemma "c/d/776" yields the final number', () => {
     const verses = parseOshbXml(OSHB_SAMPLE, 'GEN')
-    expect(verses[1]!.words).toEqual([{ strongs: 'H776', lemma: 'c/d/776' }])
+    expect(verses[1]!.words).toEqual([{ strongs: 'H776', lemma: 'c/d/776', language: 'heb' }])
+  })
+
+  test('keeps the language OSHB tags each word with, wherever the attributes stand', () => {
+    const xml = `<verse osisID="Dan.2.4">
+      <w lemma="4430" morph="ANcmsd/Td" id="a">מַלְכָּ/א</w>
+      <w morph="HVqw3mp" lemma="c/1696">וַ/יְדַבְּרוּ</w>
+      <w lemma="559">untagged</w>
+      <w morph="HC">no lemma</w>
+    </verse>`
+    expect(parseOshbXml(xml, 'DAN')[0]!.words).toEqual([
+      { strongs: 'H4430', lemma: '4430', language: 'arc' },
+      { strongs: 'H1696', lemma: 'c/1696', language: 'heb' },
+      { strongs: 'H559', lemma: '559' },
+    ])
   })
 })
 

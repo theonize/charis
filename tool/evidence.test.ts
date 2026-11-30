@@ -27,6 +27,22 @@ test('rejects non-Hebrew headword labels without claiming to authenticate Hebrew
   }
 })
 
+test('an Aramaic lemma is attested at an Aramaic word, and a Hebrew lemma at a Hebrew one', () => {
+  const aramaic = (): Glossary => ({ version: 2, entries: [{ id: 'king', rendering: 'king', mode: 'translation', status: 'candidate', forms: {}, rationale: 'Research', notes: [], decision: null, correspondence: { status: 'candidate', rationale: 'Same word in the two languages; provisional', decision: null }, lemmas: [
+    { lang: 'heb', lemmaKind: 'manual-headword', lemma: 'מלך', strongs: 'H4428', translit: 'melek', attestations: [{ source: 'oshb', ref: 'Gen.14.1', token: '4428' }] },
+    { lang: 'arc', lemmaKind: 'manual-headword', lemma: 'מלך', strongs: 'H4430', translit: 'melek', attestations: [{ source: 'oshb', ref: 'Dan.2.4', token: '4430' }] },
+  ] }] })
+  expect(validateAttestations(aramaic()).errors).toEqual([])
+  // The same numbers under the wrong language are refused, with the reason.
+  const swapped = aramaic(); swapped.entries[0]!.lemmas[0]!.lang = 'arc'; swapped.entries[0]!.lemmas[1]!.lang = 'heb'
+  expect(validateAttestations(swapped).errors).toEqual([
+    'king: oshb Gen.14.1: attested word is not tagged Aramaic by OSHB',
+    'king: oshb Dan.2.4: attested word is not tagged Hebrew by OSHB',
+  ])
+  const wrongSource = aramaic(); wrongSource.entries[0]!.lemmas[1]!.attestations[0]!.source = 'morphgnt'
+  expect(validateAttestations(wrongSource).errors.join(' ')).toMatch(/source\/language mismatch/)
+})
+
 test('checks attestations against actual vendored verse lemma tokens, not English or LXX', () => {
   expect(validateAttestations(fixture()).errors).toEqual([])
   for (const mutate of [

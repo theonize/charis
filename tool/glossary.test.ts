@@ -44,6 +44,37 @@ test('enforces lemma identity, one per language, and rendering/form collisions',
   expect(glossary.validateGlossary({ ...base, entries: [...base.entries, duplicate] }).errors.join(' ')).toMatch(/collision/)
 })
 
+test('Aramaic is a third language beside Hebrew and Greek, one lemma each', () => {
+  const aramaic = () => ({ lang: 'arc', lemmaKind: 'manual-headword', lemma: 'מלך', strongs: 'H4430', translit: 'melek', attestations: [{ source: 'oshb', ref: 'Dan.2.4', token: '4430' }] })
+  const greek = () => ({ lang: 'grk', lemmaKind: 'source-lemma', lemma: 'βασιλεύς', strongs: null, translit: 'basileus', attestations: [{ source: 'morphgnt', ref: 'MATT.1.6', token: 'βασιλεύς' }] })
+  type L = Glossary['entries'][number]['lemmas'][number]
+  const triple = () => {
+    const d = sample() as unknown as Glossary
+    Object.assign(d.entries[0]!.lemmas[0]!, { lemma: 'מלך', strongs: 'H4428', translit: 'melek' })
+    d.entries[0]!.lemmas.push(aramaic() as L, greek() as L)
+    d.entries[0]!.correspondence.status = 'candidate'
+    return d
+  }
+  // The Hebrew word and its Aramaic twin may carry the same label: the language is part of the identity.
+  expect(glossary.validateGlossary(triple()).errors).toEqual([])
+  const mutated = (mutate: (d: Glossary) => void) => { const d = triple(); mutate(d); return glossary.validateGlossary(d).errors }
+  expect(mutated(d => { d.entries[0]!.lemmas.push(Object.assign(aramaic(), { strongs: 'H4437', lemma: 'מלכו' }) as L) }).length).toBeGreaterThan(0)
+  expect(mutated(d => { d.entries[0]!.lemmas = [d.entries[0]!.lemmas[1]!, Object.assign(aramaic(), { strongs: 'H4437', lemma: 'מלכו' }) as L] }).join(' ')).toMatch(/one lemma per language/)
+  for (const invalid of [{ strongs: null }, { strongs: 'G935' }, { lemmaKind: 'source-lemma' }, { lemma: 'melek' }])
+    expect(mutated(d => { Object.assign(d.entries[0]!.lemmas[1]!, invalid) }).length, JSON.stringify(invalid)).toBeGreaterThan(0)
+  // An Aramaic lemma on its own is an entry like any other, with an open gap.
+  const alone = sample() as unknown as Glossary
+  d0(alone).lemmas = [aramaic() as L]
+  expect(glossary.validateGlossary(alone).errors).toEqual([])
+  // One number is one identity, whichever language it is entered under.
+  const twice = triple()
+  const rival = structuredClone(sample().entries[0]!) as unknown as Glossary['entries'][number]
+  Object.assign(rival, { id: 'other', rendering: 'different' }); Object.assign(rival.lemmas[0]!, { strongs: 'H4430', lemma: 'מלכא' })
+  expect(glossary.validateGlossary({ ...twice, entries: [...twice.entries, rival] }).errors.join(' ')).toMatch(/duplicate lemma H4430/)
+})
+
+const d0 = (d: Glossary) => d.entries[0]!
+
 test('requires explicit human gates and rejects invalid language identities', () => {
   for (const mutate of [
     (d: Glossary) => { d.entries[0]!.status = 'decided' },
