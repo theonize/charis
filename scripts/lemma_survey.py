@@ -162,15 +162,19 @@ def load_lxx(root=ROOT):
 
 
 def load_glossary(root=ROOT):
-    """Identity -> owning entry, and term key -> every entry claiming that term (one, unless they collide)."""
+    """Identity -> owning entry; term key -> every entry claiming that term (one, unless they collide);
+    identity -> the entries that list it as a suggested counterpart, which claims nothing."""
     dictionary = json.loads((root / 'dict.json').read_text(encoding='utf-8'))
-    identities, terms = {}, {}
+    identities, terms, suggested_by = {}, {}, {}
+    key = lambda item: 'grk:' + nfc(item['lemma']) if item['lang'] == 'grk' else item['strongs']
     for entry in dictionary['entries']:
         summary = dict(entry=entry['id'], rendering=entry['rendering'], status=entry['status'],
                        correspondence=entry['correspondence']['status'],
-                       lemmas=[l['strongs'] if l['lang'] == 'heb' else l['lemma'] for l in entry['lemmas']])
+                       lemmas=[l['lemma'] if l['lang'] == 'grk' else l['strongs'] for l in entry['lemmas']])
         for lemma in entry['lemmas']:
-            identities[lemma['strongs'] if lemma['lang'] == 'heb' else 'grk:' + nfc(lemma['lemma'])] = summary
+            identities[key(lemma)] = summary
+        for suggestion in entry['correspondence'].get('suggestions', []):
+            suggested_by.setdefault(key(suggestion), []).append(entry['id'])
         owned = [(entry['rendering'], 'rendering')] + [(v, f'form ({k})') for k, v in entry['forms'].items()]
         for alternate in entry.get('alternates', []):
             owned.append((alternate['rendering'], f"alternate ({alternate['status']})"))
@@ -178,7 +182,7 @@ def load_glossary(root=ROOT):
         for word, role in owned:
             if word is not None:
                 terms.setdefault(term_key(word), []).append(dict(summary, term=word, role=role))
-    return identities, terms
+    return identities, terms, suggested_by
 
 
 def base_reference(ref):
@@ -302,7 +306,7 @@ def pick_samples(hits, limit=3):
     return sorted(chosen, key=lambda h: h['order'])
 
 
-def survey_hebrew(identity, rows, notes, glossary):
+def survey_hebrew(identity, rows, notes, glossary, suggested_by=None):
     number = identity[1:]
     hits = hebrew_hits(identity, rows)
     pos = Counter(h['pos'] for h in hits)
@@ -320,10 +324,10 @@ def survey_hebrew(identity, rows, notes, glossary):
         samples=[dict(ref=h['ref'], surface=h['surface'], lemma=h['lemmaRaw'], morphology=h['morphology'],
                       attestation=dict(source='oshb', ref=h['ref'], token=h['lemmaRaw']) if h['usable'] else None)
                  for h in pick_samples(hits)],
-        glossary=glossary.get(identity))
+        glossary=glossary.get(identity), suggestedBy=(suggested_by or {}).get(identity, []))
 
 
-def survey_greek(lemma, rows, lxx, glossary):
+def survey_greek(lemma, rows, lxx, glossary, suggested_by=None):
     lemma = nfc(lemma)
     hits = [r for r in rows if r['lemma'] == lemma]
     result = dict(
@@ -335,7 +339,7 @@ def survey_greek(lemma, rows, lxx, glossary):
         samples=[dict(ref=h['ref'], surface=h['surface'], lemma=h['lemma'], morphology=f"{h['pos']} {h['parse']}",
                       attestation=dict(source='morphgnt', ref=h['ref'], token=h['lemma']))
                  for h in pick_samples(hits)],
-        glossary=glossary.get('grk:' + lemma))
+        glossary=glossary.get('grk:' + lemma), suggestedBy=(suggested_by or {}).get('grk:' + lemma, []))
     if not hits:
         known = sorted({r['lemma'] for r in rows})
         result['suggestions'] = ([l for l in known if fold(l) == fold(lemma)]
@@ -368,7 +372,7 @@ def list_occurrences(identity, hebrew_rows, greek_rows, book=None):
 def show_verse(ref, root=ROOT):
     match = NATIVE_REF.fullmatch(ref)
     research = _passage_research()
-    identities, _ = load_glossary(root)
+    identities, _, _ = load_glossary(root)
     result = dict(kind='verse', ref=ref, source=None, found=False, tokens=[], noteReadings=[], reference=[])
     if match and match.group(1) in research.BOOKS:
         rows, notes = load_hebrew(root, [match.group(1)])
@@ -514,6 +518,8 @@ def render_identity(result):
         for sample in result['samples']:
             attestation = json.dumps(sample['attestation'], ensure_ascii=False) if sample['attestation'] else 'not usable as an attestation (another number follows in the attribute)'
             lines.append(f"  sample {sample['ref']}  {sample['surface']}  [{sample['morphology']}]  {attestation}")
+    if result['suggestedBy']:
+        lines.append('  suggested as a counterpart, not claimed, by: ' + ', '.join(result['suggestedBy']))
     if 'lxx' in result:
         lines.append(f"  LXX (Rahlfs, identical lexeme): {plural(result['lxx']['tokens'], 'word')} in {plural(result['lxx']['books'], 'book')}")
     return lines
@@ -601,7 +607,7 @@ def main(argv=None, root=ROOT):
     need_greek = any(not is_hebrew(i) for i in args.identities) or bool(args.has and xref_books & set(research.BOOKS))
     hebrew_rows, hebrew_notes = load_hebrew(root) if need_hebrew else ([], [])
     greek_rows = load_greek(root) if need_greek else []
-    identities, terms = load_glossary(root)
+    identities, terms, suggested_by = load_glossary(root)
 
     results = []
     if args.refs or args.book:
@@ -609,8 +615,8 @@ def main(argv=None, root=ROOT):
     else:
         lxx = load_lxx(root) if any(not is_hebrew(i) for i in args.identities) else None
         for identity in args.identities:
-            results.append(survey_hebrew('H' + identity[1:], hebrew_rows, hebrew_notes, identities) if is_hebrew(identity)
-                           else survey_greek(identity, greek_rows, lxx, identities))
+            results.append(survey_hebrew('H' + identity[1:], hebrew_rows, hebrew_notes, identities, suggested_by) if is_hebrew(identity)
+                           else survey_greek(identity, greek_rows, lxx, identities, suggested_by))
     results += [show_verse(ref, root) for ref in args.verse]
     if args.xref:
         wanted = {('H' + i[1:]) if is_hebrew(i) else nfc(i) for i in args.has}

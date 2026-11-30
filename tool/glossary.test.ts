@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import * as glossary from './glossary.js'
-import type { Alternate, Glossary } from './glossary.js'
+import type { Alternate, Glossary, Suggestion } from './glossary.js'
 
 export const sample = () => ({ version: 2, entries: [{
   id: 'holy', rendering: 'holy', mode: 'translation', status: 'candidate', forms: {},
@@ -42,6 +42,73 @@ test('enforces lemma identity, one per language, and rendering/form collisions',
   expect(glossary.validateGlossary({ ...base, entries: [...base.entries, duplicate] }).errors.join(' ')).toMatch(/collision/)
   duplicate.rendering = 'different'; duplicate.forms = { plural: 'holy' }
   expect(glossary.validateGlossary({ ...base, entries: [...base.entries, duplicate] }).errors.join(' ')).toMatch(/collision/)
+})
+
+test('Aramaic is a third language beside Hebrew and Greek, one lemma each', () => {
+  const aramaic = () => ({ lang: 'arc', lemmaKind: 'manual-headword', lemma: 'מלך', strongs: 'H4430', translit: 'melek', attestations: [{ source: 'oshb', ref: 'Dan.2.4', token: '4430' }] })
+  const greek = () => ({ lang: 'grk', lemmaKind: 'source-lemma', lemma: 'βασιλεύς', strongs: null, translit: 'basileus', attestations: [{ source: 'morphgnt', ref: 'MATT.1.6', token: 'βασιλεύς' }] })
+  type L = Glossary['entries'][number]['lemmas'][number]
+  const triple = () => {
+    const d = sample() as unknown as Glossary
+    Object.assign(d.entries[0]!.lemmas[0]!, { lemma: 'מלך', strongs: 'H4428', translit: 'melek' })
+    d.entries[0]!.lemmas.push(aramaic() as L, greek() as L)
+    d.entries[0]!.correspondence.status = 'candidate'
+    return d
+  }
+  // The Hebrew word and its Aramaic twin may carry the same label: the language is part of the identity.
+  expect(glossary.validateGlossary(triple()).errors).toEqual([])
+  const mutated = (mutate: (d: Glossary) => void) => { const d = triple(); mutate(d); return glossary.validateGlossary(d).errors }
+  expect(mutated(d => { d.entries[0]!.lemmas.push(Object.assign(aramaic(), { strongs: 'H4437', lemma: 'מלכו' }) as L) }).length).toBeGreaterThan(0)
+  expect(mutated(d => { d.entries[0]!.lemmas = [d.entries[0]!.lemmas[1]!, Object.assign(aramaic(), { strongs: 'H4437', lemma: 'מלכו' }) as L] }).join(' ')).toMatch(/one lemma per language/)
+  for (const invalid of [{ strongs: null }, { strongs: 'G935' }, { lemmaKind: 'source-lemma' }, { lemma: 'melek' }])
+    expect(mutated(d => { Object.assign(d.entries[0]!.lemmas[1]!, invalid) }).length, JSON.stringify(invalid)).toBeGreaterThan(0)
+  // An Aramaic lemma on its own is an entry like any other, with an open gap.
+  const alone = sample() as unknown as Glossary
+  d0(alone).lemmas = [aramaic() as L]
+  expect(glossary.validateGlossary(alone).errors).toEqual([])
+  // One number is one identity, whichever language it is entered under.
+  const twice = triple()
+  const rival = structuredClone(sample().entries[0]!) as unknown as Glossary['entries'][number]
+  Object.assign(rival, { id: 'other', rendering: 'different' }); Object.assign(rival.lemmas[0]!, { strongs: 'H4430', lemma: 'מלכא' })
+  expect(glossary.validateGlossary({ ...twice, entries: [...twice.entries, rival] }).errors.join(' ')).toMatch(/duplicate lemma H4430/)
+})
+
+const d0 = (d: Glossary) => d.entries[0]!
+
+test('a suggested counterpart is research below a candidate and claims nothing', () => {
+  const suggestion = (lemma = 'ἅγιος') => ({ lang: 'grk', lemma, strongs: null, rationale: 'Stands where the Hebrew stands in two passages that were opened.', attestations: [{ source: 'morphgnt', ref: 'MATT.1.18', token: lemma }] }) as Suggestion
+  const suggested = () => {
+    const d = sample() as unknown as Glossary
+    d0(d).correspondence = { status: 'suggested', rationale: 'Two Greek words answer it; neither is chosen.', decision: null, suggestions: [suggestion(), suggestion('ὅσιος')] }
+    return d
+  }
+  expect(glossary.validateGlossary(suggested()).errors).toEqual([])
+  const mutated = (mutate: (d: Glossary) => void) => { const d = suggested(); mutate(d); return glossary.validateGlossary(d).errors }
+  // The status says what the entry holds: one lemma with suggestions is suggested, and nothing else.
+  for (const status of ['unresolved', 'candidate', 'decided'] as const)
+    expect(mutated(d => { d0(d).correspondence.status = status }).length, status).toBeGreaterThan(0)
+  expect(mutated(d => { delete d0(d).correspondence.suggestions }).join(' ')).toMatch(/suggested when that lemma lists possible counterparts/)
+  expect(mutated(d => { d0(d).correspondence.suggestions = [] }).length).toBeGreaterThan(0)
+  // A suggestion has no gate: nothing about it can be decided.
+  expect(mutated(d => { d0(d).correspondence.decision = { by: 'Reviewer', date: '2026-11-30', rationale: 'reason' } }).join(' ')).toMatch(/decision gate mismatch/)
+  // It may not rival a lemma of its own entry, and it is listed once.
+  expect(mutated(d => { d0(d).correspondence.suggestions!.push({ lang: 'heb', lemma: 'קדש', strongs: 'H6944', rationale: 'Same language.', attestations: [{ source: 'oshb', ref: 'Exod.3.5', token: '6944' }] }) }).join(' ')).toMatch(/language the entry already holds/)
+  expect(mutated(d => { d0(d).correspondence.suggestions!.push(suggestion('ἅγιος'.normalize('NFD'))) }).join(' ')).toMatch(/duplicate suggestion/)
+  for (const invalid of [{ strongs: 'G40' }, { lang: 'heb' }, { attestations: [] }, { rationale: ' ' }, { lemmaKind: 'source-lemma' }])
+    expect(mutated(d => { Object.assign(d0(d).correspondence.suggestions![0]!, invalid) }).length, JSON.stringify(invalid)).toBeGreaterThan(0)
+  // It claims nothing: another entry may hold the suggested lemma, and a third may suggest it as well.
+  const d = suggested()
+  const holder = structuredClone(d0(sample() as unknown as Glossary)); Object.assign(holder, { id: 'hagios', rendering: 'saintly' })
+  holder.lemmas = [{ lang: 'grk', lemmaKind: 'source-lemma', lemma: 'ἅγιος', strongs: null, translit: 'hagios', attestations: [{ source: 'morphgnt', ref: 'MATT.1.18', token: 'ἅγιος' }] }]
+  const third = structuredClone(d0(d)); Object.assign(third, { id: 'qodesh', rendering: 'sanctity' }); Object.assign(third.lemmas[0]!, { lemma: 'קדש', strongs: 'H6944' })
+  expect(glossary.validateGlossary({ ...d, entries: [d0(d), holder, third] }).errors).toEqual([])
+  // Lemmas sharing an entry stay candidate or decided, and may still list a counterpart in a language not yet held.
+  const pair = suggested()
+  d0(pair).lemmas.push(holder.lemmas[0]!)
+  d0(pair).correspondence = { status: 'candidate', rationale: 'Hebrew and Greek proposed; the Aramaic twin is only a lead.', decision: null, suggestions: [{ lang: 'arc', lemma: 'קדיש', strongs: 'H6922', rationale: 'Same word in Daniel.', attestations: [{ source: 'oshb', ref: 'Dan.4.5', token: '6922' }] }] }
+  expect(glossary.validateGlossary(pair).errors).toEqual([])
+  d0(pair).correspondence.status = 'suggested'
+  expect(glossary.validateGlossary(pair).errors.length).toBeGreaterThan(0)
 })
 
 test('requires explicit human gates and rejects invalid language identities', () => {

@@ -17,7 +17,36 @@ test('renders deterministic complete review material without mutating canonical 
   expect(JSON.stringify(d)).toBe(before)
   const other = structuredClone(d.entries[0]!); other.id = 'aaa'
   expect(renderGlossary({ ...d, entries: [d.entries[0]!, other] })).toBe(renderGlossary({ ...d, entries: [other, d.entries[0]!] }))
-  expect(glossaryStats(d)).toEqual({ entries: 1, candidate: 1, decided: 0, lemmas: 1, alternates: 0, correspondences: { unresolved: 1, candidate: 0, decided: 0 } })
+  expect(glossaryStats(d)).toEqual({ entries: 1, candidate: 1, decided: 0, lemmas: 1, languages: { heb: 1, arc: 0, grk: 0 }, testamentGaps: { withoutGreek: 1, withoutHebrewOrAramaic: 0 }, alternates: 0, correspondences: { unresolved: 1, suggested: 0, candidate: 0, decided: 0 } })
+})
+
+test('renders an Aramaic lemma as its own language and counts the gap toward Greek', () => {
+  const twins = structuredClone(d)
+  twins.entries[0]!.lemmas.push({ lang: 'arc', lemmaKind: 'manual-headword', lemma: 'קדיש', strongs: 'H6922', translit: 'qaddish', attestations: [{ source: 'oshb', ref: 'Dan.4.5', token: '6922' }] })
+  twins.entries[0]!.correspondence.status = 'candidate'
+  const output = renderGlossary(twins)
+  expect(output).toContain('### arc: קדיש')
+  expect(output).toContain('Manual Aramaic headword label; not source-verified. Source identity: H6922')
+  expect(output).toContain('at a word OSHB tags as Aramaic')
+  expect(output.indexOf('### arc:')).toBeLessThan(output.indexOf('### heb:'))
+  // Hebrew with its Aramaic twin is a pair, yet the entry still lacks its Greek side.
+  expect(glossaryStats(twins)).toMatchObject({ lemmas: 2, languages: { heb: 1, arc: 1, grk: 0 }, testamentGaps: { withoutGreek: 1, withoutHebrewOrAramaic: 0 }, correspondences: { unresolved: 0, suggested: 0, candidate: 1, decided: 0 } })
+})
+
+test('renders suggested counterparts as unclaimed leads and counts the level', () => {
+  expect(renderGlossary(d)).not.toContain('Suggested counterpart')
+  const suggested = structuredClone(d)
+  suggested.entries[0]!.correspondence = { status: 'suggested', rationale: 'Two leads.', decision: null, suggestions: [
+    { lang: 'grk', lemma: 'ἅγιος', strongs: null, rationale: 'Opened at <one> verse.', attestations: [{ source: 'morphgnt', ref: 'MATT.1.18', token: 'ἅγιος' }] },
+    { lang: 'arc', lemma: 'קדיש', strongs: 'H6922', rationale: 'Same word in Daniel.', attestations: [{ source: 'oshb', ref: 'Dan.4.5', token: '6922' }] },
+  ] }
+  const output = renderGlossary(suggested)
+  expect(output).toContain('- Correspondence: **suggested** — Two leads.')
+  expect(output).toContain('- Suggested counterpart, not claimed: **ἅγιος** (grk; attested MATT.1.18) — Opened at &lt;one&gt; verse.')
+  expect(output).toContain('- Suggested counterpart, not claimed: **קדיש** (arc, H6922; attested Dan.4.5) — Same word in Daniel.')
+  expect(output).toContain('a suggested counterpart is a research lead that claims nothing')
+  expect(glossaryStats(suggested).correspondences).toEqual({ unresolved: 0, suggested: 1, candidate: 0, decided: 0 })
+  expect(glossaryStats(suggested).lemmas).toBe(1)
 })
 
 test('renders enumerated alternates with their own gate, and only when present', () => {

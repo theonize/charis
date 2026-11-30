@@ -1,10 +1,12 @@
 import type { Coord } from './coords.js'
 
 export interface SourceWord {
-  /** Strong's number (Hebrew only — MorphGNT carries no Strong's). */
+  /** Strong's number (Hebrew and Aramaic only — MorphGNT carries no Strong's). */
   strongs?: string
-  /** Raw OSHB lemma attr (heb) or normalized Greek lemma (grk). */
+  /** Raw OSHB lemma attr (heb, arc) or normalized Greek lemma (grk). */
   lemma: string
+  /** Language OSHB tags the word with: its morphology code begins H or A. Absent for Greek. */
+  language?: 'heb' | 'arc'
 }
 
 export interface SourceVerse {
@@ -76,7 +78,9 @@ export function parseVerseMap(xml: string): Map<string, VerseMapEntry> {
 }
 
 const VERSE_RE = /<verse osisID="[^".]+\.(\d+)\.(\d+)">([\s\S]*?)<\/verse>/g
-const W_RE = /<w [^>]*lemma="([^"]+)"[^>]*>/g
+const W_RE = /<w ([^>]*)>/g
+const LEMMA_ATTR_RE = /\blemma="([^"]+)"/
+const MORPH_ATTR_RE = /\bmorph="([^"]+)"/
 const STRONGS_NUM_RE = /(\d+)/g
 
 /**
@@ -89,10 +93,13 @@ export function parseOshbXml(xml: string, charisBook: string): SourceVerse[] {
   for (const vm of xml.matchAll(VERSE_RE)) {
     const words: SourceWord[] = []
     for (const wm of vm[3]!.matchAll(W_RE)) {
-      const lemma = wm[1]!
-      const nums = lemma.match(STRONGS_NUM_RE)
-      if (!nums) continue
-      words.push({ strongs: `H${nums[nums.length - 1]}`, lemma })
+      const lemma = LEMMA_ATTR_RE.exec(wm[1]!)?.[1]
+      const nums = lemma?.match(STRONGS_NUM_RE)
+      if (!lemma || !nums) continue
+      const morph = MORPH_ATTR_RE.exec(wm[1]!)?.[1]
+      const word: SourceWord = { strongs: `H${nums[nums.length - 1]}`, lemma }
+      if (morph) word.language = morph.startsWith('A') ? 'arc' : 'heb'
+      words.push(word)
     }
     verses.push({
       coord: { book: charisBook, chapter: Number(vm[1]), verse: Number(vm[2]) },

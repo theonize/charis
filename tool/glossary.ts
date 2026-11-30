@@ -4,18 +4,23 @@ import schema from './glossary.schema.json'
 
 export interface Decision { by: string; date: string; rationale: string }
 export interface Attestation { source: 'oshb' | 'morphgnt'; ref: string; token: string }
-// Hebrew spelling is a manual label, not a headword authenticated by OSHB.
+// Hebrew and Aramaic spellings are manual labels, not headwords authenticated by OSHB.
 // MorphGNT supplies lexical spelling but no sourced Strong’s mapping.
 export type Lemma = { lemma: string; translit: string; attestations: Attestation[] } & (
-  { lang: 'heb'; lemmaKind: 'manual-headword'; strongs: string } |
+  { lang: 'heb' | 'arc'; lemmaKind: 'manual-headword'; strongs: string } |
   { lang: 'grk'; lemmaKind: 'source-lemma'; strongs: null }
+)
+/** A possible counterpart recorded without claiming it (P2): research below a candidate, with no gate. */
+export type Suggestion = { lemma: string; rationale: string; attestations: Attestation[] } & (
+  { lang: 'heb' | 'arc'; strongs: string } |
+  { lang: 'grk'; strongs: null }
 )
 /** An additional English term owned by the same entry (P1): enumerated, human-gated, never shared. */
 export interface Alternate { rendering: string; status: 'candidate' | 'decided'; forms: Record<string, string>; rationale: string; decision: Decision | null }
 export interface Entry {
   id: string; rendering: string | null; mode: 'translation' | 'transliteration'
   status: 'candidate' | 'decided'; forms: Record<string, string>; lemmas: Lemma[]
-  correspondence: { status: 'unresolved' | 'candidate' | 'decided'; rationale: string; decision: Decision | null }
+  correspondence: { status: 'unresolved' | 'suggested' | 'candidate' | 'decided'; rationale: string; decision: Decision | null; suggestions?: Suggestion[] }
   rationale: string; notes: string[]; decision: Decision | null
   alternates?: Alternate[]
 }
@@ -43,7 +48,9 @@ export function validateGlossary(input: unknown): { errors: string[] } {
     if (e.status === 'decided' && (!e.decision || !e.rendering)) errors.push(`${e.id}: decided requires rendering and human decision`)
     const c = e.correspondence
     if (c.status === 'decided' ? !c.decision : c.decision !== null) errors.push(`${e.id}: correspondence decision gate mismatch`)
-    if ((e.lemmas.length === 1) !== (c.status === 'unresolved')) errors.push(`${e.id}: correspondence must be unresolved for one lemma, candidate/decided for a pair`)
+    const suggestions = c.suggestions ?? []
+    const allowed = e.lemmas.length > 1 ? ['candidate', 'decided'] : suggestions.length ? ['suggested'] : ['unresolved']
+    if (!allowed.includes(c.status)) errors.push(`${e.id}: correspondence must be unresolved for one lemma, suggested when that lemma lists possible counterparts, candidate/decided for lemmas sharing the entry`)
     const languages = new Set<string>()
     for (const l of e.lemmas) {
       if (languages.has(l.lang)) errors.push(`${e.id}: at most one lemma per language`)
@@ -54,6 +61,15 @@ export function validateGlossary(input: unknown): { errors: string[] } {
         if (identities.has(key)) errors.push(`${e.id}: duplicate lemma ${key}`)
         identities.add(key)
       }
+    }
+    // A suggestion claims nothing: it may name a lemma another entry holds or also suggests. It may not
+    // rival a lemma of its own entry, and it is listed once.
+    const suggested = new Set<string>()
+    for (const s of suggestions) {
+      if (languages.has(s.lang)) errors.push(`${e.id}: suggestion in a language the entry already holds: ${s.lemma}`)
+      const key = s.strongs ?? `${s.lang}:${s.lemma.normalize('NFC').trim().toLowerCase()}`
+      if (suggested.has(key)) errors.push(`${e.id}: duplicate suggestion ${key}`)
+      suggested.add(key)
     }
     const alternates = e.alternates ?? []
     if (alternates.length && e.rendering === null) errors.push(`${e.id}: alternates require a primary rendering`)

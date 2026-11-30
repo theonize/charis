@@ -23,10 +23,12 @@ def load_module():
     return module
 
 
-def entry(identifier, rendering, lemmas, forms=None, alternates=None):
+def entry(identifier, rendering, lemmas, forms=None, alternates=None, suggestions=None):
+    correspondence = {'status': 'candidate' if len(lemmas) > 1 else 'suggested' if suggestions else 'unresolved'}
+    if suggestions:
+        correspondence['suggestions'] = suggestions
     return {'id': identifier, 'rendering': rendering, 'status': 'candidate', 'forms': forms or {},
-            'correspondence': {'status': 'candidate' if len(lemmas) == 2 else 'unresolved'},
-            'lemmas': lemmas, 'alternates': alternates or []}
+            'correspondence': correspondence, 'lemmas': lemmas, 'alternates': alternates or []}
 
 
 class SurveyTests(unittest.TestCase):
@@ -253,7 +255,7 @@ class SurveyTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             (root / 'dict.json').write_text(json.dumps({'entries': [malkut, charis, amar]}), encoding='utf-8')
-            identities, terms = m.load_glossary(root)
+            identities, terms, _ = m.load_glossary(root)
             clean_status, clean_out = self.run_main(['--json', '--term', 'KINGDOM', '--term', 'nothing'], root)
             same_status, same_out = self.run_main(['--term', 'said'], root)
             (root / 'dict.json').write_text(json.dumps({'entries': [malkut, charis, rival]}), encoding='utf-8')
@@ -278,6 +280,28 @@ class SurveyTests(unittest.TestCase):
         self.assertIn('COLLISION', clash_out)
         self.assertIn('malkut as form (plural)', clash_out)
         self.assertIn('mamlakah as form (plural)', clash_out)
+
+    def test_suggested_counterparts_are_reported_without_becoming_owners(self):
+        m = self.m
+        logos = {'lang': 'grk', 'lemma': 'λόγος', 'strongs': None}
+        davar = entry('davar', 'word', [{'lang': 'heb', 'strongs': 'H1697'}],
+                      suggestions=[{'lang': 'grk', 'lemma': 'ῥῆμα', 'strongs': None}, logos])
+        millah = entry('millah', None, [{'lang': 'arc', 'strongs': 'H4406'}],
+                       suggestions=[logos, {'lang': 'heb', 'strongs': 'H4405', 'lemma': 'מלה'}])
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'dict.json').write_text(json.dumps({'entries': [davar, millah]}), encoding='utf-8')
+            identities, _, suggested_by = m.load_glossary(root)
+        self.assertEqual(suggested_by, {'grk:ῥῆμα': ['davar'], 'grk:λόγος': ['davar', 'millah'], 'H4405': ['millah']})
+        # An Aramaic lemma is identified by its number, like a Hebrew one; a suggested lemma is owned by no one.
+        self.assertEqual((identities['H4406']['entry'], identities['H4406']['correspondence']), ('millah', 'suggested'))
+        self.assertNotIn('grk:λόγος', identities)
+        greek = m.survey_greek('λόγος', self.greek, None, identities, suggested_by)
+        self.assertEqual((greek['glossary'], greek['suggestedBy']), (None, ['davar', 'millah']))
+        self.assertIn('suggested as a counterpart, not claimed, by: davar, millah', '\n'.join(m.render(greek)))
+        hebrew = m.survey_hebrew('H4405', self.rows, self.notes, identities, suggested_by)
+        self.assertEqual(hebrew['suggestedBy'], ['millah'])
+        self.assertEqual(m.survey_hebrew('H1697', self.rows, self.notes, identities, suggested_by)['suggestedBy'], [])
 
 
 if __name__ == '__main__':
