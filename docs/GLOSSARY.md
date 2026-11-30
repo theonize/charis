@@ -1347,6 +1347,32 @@ Research notes:
 - Open questions: whether non-Israelite priests \(e.g. Gen.41.45 of On\) and the H3547 verb or ἱερατεύω/ἱεράτευμα/ἀρχιερεύς \(high priest\) need separate entries, and how priesthood/priestly would be owned; none are proposed here.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers.
 
+## kyria
+
+- Rendering: **lady** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Feminine of κύριος, used in 2 John 1, 5 \('the elect lady'\), whether of a woman or a congregation. 'lady' is the conventional feminine of 'lord' and keeps the pairing visible. Distribution: MorphGNT 2 tokens. Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. Research lead: גְּבִירָה \(H1404, 'mistress, queen-mother'\) is a plausible feminine counterpart, but no LXX corpus is vendored to check usage; not paired.
+- Correspondence decision: None (human review required)
+
+### grk: κυρία
+
+Transliteration: kyria; Strong’s: not supplied by source.
+
+Source lemma spelling: κυρία (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: JOHN/2.1.1 — lemma token: κυρία
+
+Grammatical forms:
+
+- plural: ladies
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-30 as a κύριος cognate \(entry \`kyrios\`\); no approval implied.
+- Open question: whether 'lady' is a personal address or a figure for a church is interpretive and left to the reader.
+- MorphGNT supplies no Strong's numbers; transliteration is a manual research label.
+
 ## kyriakos
 
 - Rendering: **dominical** (translation; candidate)

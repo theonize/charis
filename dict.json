@@ -4213,6 +4213,43 @@
         "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
       ],
       "decision": null
+    },
+    {
+      "id": "kyria",
+      "rendering": "lady",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "ladies"
+      },
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "κυρία",
+          "strongs": null,
+          "translit": "kyria",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "JOHN/2.1.1",
+              "token": "κυρία"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. Research lead: גְּבִירָה (H1404, 'mistress, queen-mother') is a plausible feminine counterpart, but no LXX corpus is vendored to check usage; not paired.",
+        "decision": null
+      },
+      "rationale": "Feminine of κύριος, used in 2 John 1, 5 ('the elect lady'), whether of a woman or a congregation. 'lady' is the conventional feminine of 'lord' and keeps the pairing visible. Distribution: MorphGNT 2 tokens. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-30 as a κύριος cognate (entry `kyrios`); no approval implied.",
+        "Open question: whether 'lady' is a personal address or a figure for a church is interpretive and left to the reader.",
+        "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
+      ],
+      "decision": null
     }
   ]
 }
