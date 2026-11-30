@@ -62,6 +62,18 @@ test('a suggested counterpart must occur where it is said to, like a lemma', () 
   ]) { const d = suggested(); mutate(d); expect(validateAttestations(d).errors.length).toBeGreaterThan(0) }
 })
 
+test('a lettered identity is attested only at a word carrying that homograph letter', () => {
+  const lettered = (strongs: string, ref: string, token: string): Glossary => {
+    const d = fixture(); d.entries[0]!.lemmas.pop(); d.entries[0]!.correspondence.status = 'unresolved'
+    Object.assign(d.entries[0]!.lemmas[0]!, { strongs, lemma: 'חסד', attestations: [{ source: 'oshb', ref, token }] }); return d
+  }
+  expect(validateAttestations(lettered('H2617a', 'Gen.19.19', '2617 a')).errors).toEqual([])
+  expect(validateAttestations(lettered('H2617b', 'Lev.20.17', '2617 b')).errors).toEqual([])
+  expect(validateAttestations(lettered('H2617', 'Lev.20.17', '2617 b')).errors).toEqual([])
+  expect(validateAttestations(lettered('H2617b', 'Gen.19.19', '2617 a')).errors.join(' ')).toMatch(/not attested/)
+  expect(validateAttestations(lettered('H2617a', 'Lev.20.17', '2617 b')).errors.join(' ')).toMatch(/not attested/)
+})
+
 test('checks attestations against actual vendored verse lemma tokens, not English or LXX', () => {
   expect(validateAttestations(fixture()).errors).toEqual([])
   for (const mutate of [

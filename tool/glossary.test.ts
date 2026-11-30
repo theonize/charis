@@ -111,6 +111,23 @@ test('a suggested counterpart is research below a candidate and claims nothing',
   expect(glossary.validateGlossary(pair).errors.length).toBeGreaterThan(0)
 })
 
+test('homographs are distinct lemmas: by number, and by letter where OSHB splits a number', () => {
+  const entry = (id: string, rendering: string, strongs: string, lemma = 'חסד') => {
+    const e = structuredClone(d0(sample() as unknown as Glossary)); Object.assign(e, { id, rendering }); Object.assign(e.lemmas[0]!, { strongs, lemma }); return e
+  }
+  const errors = (...entries: Glossary['entries']) => glossary.validateGlossary({ version: 2, entries }).errors
+  // Same spelling, different numbers: three words, three entries, three renderings.
+  expect(errors(entry('davar', 'word', 'H1697', 'דבר'), entry('dibber', 'speak', 'H1696', 'דבר'), entry('dever', 'pestilence', 'H1698', 'דבר'))).toEqual([])
+  // Same spelling and number, different letter: OSHB's two words of 2617.
+  expect(errors(entry('chesed', 'steadfast love', 'H2617a'), entry('chesed-reproach', 'reproach', 'H2617b'))).toEqual([])
+  expect(errors(entry('chesed', 'steadfast love', 'H2617a'), entry('other', 'different', 'H2617a')).join(' ')).toMatch(/duplicate lemma H2617a/)
+  // A bare number covers every homograph of it, so it cannot stand beside a lettered one, in either order.
+  expect(errors(entry('chesed', 'steadfast love', 'H2617'), entry('other', 'different', 'H2617b')).join(' ')).toMatch(/H2617 is entered both whole and by homograph letter/)
+  expect(errors(entry('other', 'different', 'H2617b'), entry('chesed', 'steadfast love', 'H2617')).join(' ')).toMatch(/entered both whole/)
+  for (const invalid of ['H2617A', 'H2617ab', 'H2617 a', 'Ha'])
+    expect(errors(entry('chesed', 'steadfast love', invalid)).length, invalid).toBeGreaterThan(0)
+})
+
 test('requires explicit human gates and rejects invalid language identities', () => {
   for (const mutate of [
     (d: Glossary) => { d.entries[0]!.status = 'decided' },

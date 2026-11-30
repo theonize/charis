@@ -19,7 +19,7 @@ Target: $ARGUMENTS
 
 A lemma is identified by its source, never by an English word.
 
-- **Hebrew or Aramaic**: the OSHB numeric lemma ID, written `H<number>` (`H2617`). Prefix markers (`b/`, `c/`, `l/` and so on) are not identities. A homograph letter (`2617 a`, `2617 b`) splits one number into distinct words that an entry may or may not cover, so note which. Aramaic words have numbers of their own and are entered as Aramaic (`arc`), never as Hebrew; the survey shows the language whenever a token is Aramaic.
+- **Hebrew or Aramaic**: the OSHB numeric lemma ID, written `H<number>` (`H2617`). Prefix markers (`b/`, `c/`, `l/` and so on) are not identities. A homograph letter (`2617 a`, `2617 b`) splits one number into distinct words, each of which can be its own lemma: survey them apart (`H2617a`, `H2617b`) and say whether they are one word or two. Aramaic words have numbers of their own and are entered as Aramaic (`arc`), never as Hebrew; the survey shows the language whenever a token is Aramaic.
 - **Greek**: the lemma exactly as MorphGNT spells it (`κύριος`). No Greek Strong's numbers are retained, so never supply one.
 
 Four reference notations are in play, and a filter written in the wrong one matches nothing without saying so:

@@ -26,7 +26,7 @@ describe('parseOshbXml', () => {
       coord: { book: 'GEN', chapter: 1, verse: 1 },
       words: [
         { strongs: 'H7225', lemma: 'b/7225', language: 'heb' },
-        { strongs: 'H1254', lemma: '1254 a', language: 'heb' },
+        { strongs: 'H1254', lemma: '1254 a', homograph: 'a', language: 'heb' },
         { strongs: 'H430', lemma: '430', language: 'heb' },
       ],
     })
