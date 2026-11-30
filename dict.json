@@ -4141,6 +4141,43 @@
         "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
       ],
       "decision": null
+    },
+    {
+      "id": "kyriotes",
+      "rendering": "lordship",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "lordships"
+      },
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "κυριότης",
+          "strongs": null,
+          "translit": "kyriotes",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "EPH.1.21",
+              "token": "κυριότης"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected and none is evident from the retained sources. Gap to close under P2 unless research shows no Hebrew lexical counterpart exists.",
+        "decision": null
+      },
+      "rationale": "Abstract noun of κύριος: dominion or a class of powers (Eph 1:21, Col 1:16 alongside thrones, rulers, authorities; 2 Pet 2:10, Jude 8 'despise lordship'). 'lordship' preserves the kyrios link and covers both the abstract and the angelic-rank uses. 'dominion' was considered and rejected: it severs the link and is likely needed elsewhere. Distribution: MorphGNT 4 tokens. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-30 as a κύριος cognate (entry `kyrios`); no approval implied.",
+        "Open question: whether the angelic-rank use (Col 1:16) reads acceptably as 'lordships'.",
+        "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
+      ],
+      "decision": null
     }
   ]
 }

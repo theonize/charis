@@ -1414,6 +1414,32 @@ Research notes:
 - Neighbor lemmas: κυριεύω, κυριότης, κυριακός and κυρία proposed as separate candidates \(author request 2026-11-30\); κατακυριεύω and δεσπότης not yet entered; 'master' is currently unowned.
 - Transliteration labels and the Hebrew headword are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers.
 
+## kyriotes
+
+- Rendering: **lordship** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Abstract noun of κύριος: dominion or a class of powers \(Eph 1:21, Col 1:16 alongside thrones, rulers, authorities; 2 Pet 2:10, Jude 8 'despise lordship'\). 'lordship' preserves the kyrios link and covers both the abstract and the angelic-rank uses. 'dominion' was considered and rejected: it severs the link and is likely needed elsewhere. Distribution: MorphGNT 4 tokens. Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected and none is evident from the retained sources. Gap to close under P2 unless research shows no Hebrew lexical counterpart exists.
+- Correspondence decision: None (human review required)
+
+### grk: κυριότης
+
+Transliteration: kyriotes; Strong’s: not supplied by source.
+
+Source lemma spelling: κυριότης (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: EPH.1.21 — lemma token: κυριότης
+
+Grammatical forms:
+
+- plural: lordships
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-30 as a κύριος cognate \(entry \`kyrios\`\); no approval implied.
+- Open question: whether the angelic-rank use \(Col 1:16\) reads acceptably as 'lordships'.
+- MorphGNT supplies no Strong's numbers; transliteration is a manual research label.
+
 ## layil
 
 - Rendering: **night** (translation; decided)
