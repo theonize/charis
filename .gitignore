@@ -45,3 +45,7 @@ pids
 data/lemmas.json
 
 embeddings.db
+
+# Python bytecode — written by the research tests that npm run verify runs
+__pycache__/
+*.pyc
