@@ -53,7 +53,7 @@ A suggested counterpart is below a candidate and has nothing to approve. When th
 1. Check that no other entry holds that lemma (`npm run -s survey -- <identity>`). If one does, stop and tell him: a lemma belongs to one entry (I1).
 2. Move it from `suggestions` into `lemmas`, adding the `lemmaKind` and `translit` a lemma needs.
 3. Set the correspondence to `candidate`, or to `decided` with his decision if he approved the pairing in so many words.
-4. Keep or drop the remaining suggestions as he says. If he did not say, keep them and ask.
+4. Take the other suggestions in that language out of the list, because the lint refuses a suggestion in a language the entry now holds. Keep what they recorded: add a dated note naming each as considered and not chosen, with a pointer to the research note. Suggestions in a language the entry still lacks stay where they are. If none are left, remove the `suggestions` field, which may not be empty.
 
 ## 4. Write the decision
 
