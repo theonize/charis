@@ -20,6 +20,10 @@ Charis is in its glossary/research phase. There is no active translated corpus, 
 | Search reference English | `npm run concord -- <word>` |
 | Inspect a vendored LXX verse (native reference) | `npm run lxx -- Gen.1.1` |
 | LXX occurrences of an exact lexeme, by book | `npm run lxx -- --lemma <lemma>` |
+| Source survey of lemma identities: counts, morphology, sample attestations | `npm run survey -- <H-number\|Greek lemma> ...` |
+| Source tokens of one native verse (OSHB or MorphGNT) | `npm run survey -- --verse Gen.2.4` |
+| Other-testament verses cross-referenced to a native verse | `npm run survey -- --xref Ps.16.10` |
+| Which glossary entry owns an English term | `npm run survey -- --term <word>` |
 | Mechanical transliteration | `npm run translit -- <heb\|grk> <word>` |
 | Glossary progress | `npm run stats` |
 | Generate Genesis 1:1–5 inventory, occurrence index, evidence, and dossier | `npm run research:genesis` |
@@ -51,6 +55,14 @@ Reference English helps locate and inspect passages. It must not be reported as 
 `npm run research:genesis` reads retained OSHB XML directly, preserving native coordinates, raw morphology, exact lemma components, and source word IDs. It indexes the eight first-batch numeric identities across all retained OT books, counting main-text words (not alternative note readings). See `docs/research/GENESIS-1-1-5.md` for the complete source inventory, dictionary-derived candidate review, mechanical base-token gloss, and inspected Hebrew/YLT contrast passages. The three JSON artifacts under `data/research/` retain raw occurrence evidence and SHA-256 input manifests.
 
 Edit `docs/research/GENESIS-1-1-5-NOTES.md` for authored research discussion and `dict.json` for proposals; regenerate the dossier, never hand-edit derived tables. After changing the dictionary, run both `npm run glossary` and `npm run research:genesis`, then `npm run verify`. The full gate runs the Python research tests and the stale-artifact check; `rebuild` regenerates the pilot as well. Python 3 is required; no extra Python packages are needed. Counts and passing tests are not semantic or human approval.
+
+## Source survey
+
+`npm run survey` reads the vendored texts directly and changes nothing. For each identity it reports word tokens and distinct native verses, OSHB homograph components and morphology (including how many tokens are tagged as proper nouns), MorphGNT part of speech, whether the lemma is a hapax, the glossary entry that owns it, and sample occurrences already in the form glossary attestations require. For a Greek lemma it adds the count of the identical lexeme in the vendored LXX, which is occurrence evidence only. `--json` gives machine-readable output.
+
+Counting convention: word tokens in the main text, at native references. Readings inside notes (qere and other alternatives) are listed separately and never added in, the same policy as the Genesis pilot. `data/lemmas.json` is built differently: it also counts note readings and uses remapped reference coordinates, so totals taken from it can be higher (H2617: 251 there; 247 main-text tokens plus 4 note readings). Say which convention a cited count follows, and whether it counts tokens or verses. In a multi-word name OSHB tags each word and marks the first with `+`, so tokens outnumber occurrences.
+
+`--xref` lists the verses of the other testament that `asset/xref.csv` links to a native verse, converted to native references through the retained VerseMap. They are leads for finding where the NT takes up a Hebrew passage, not quotations: open both verses with `--verse` before citing either.
 
 ## Validation limits
 
