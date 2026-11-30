@@ -39,12 +39,21 @@ Three things can be decided, and approving one never approves another.
 | Gate | What changes | Precondition |
 |---|---|---|
 | Rendering, with its listed forms | the entry's `status` and `decision` | a rendering that is not null |
-| Correspondence | `correspondence.status` and `correspondence.decision` | two lemmas |
+| Correspondence | `correspondence.status` and `correspondence.decision` | lemmas sharing the entry |
 | Alternate | that alternate's `status` and `decision` | its entry already decided |
 
 "Approve malkut" with nothing more is the rendering gate only, which is how every decision recorded so far has read. If the author may have meant the pairing as well, ask.
 
 Resolve a scope word such as "all" into an explicit list of ids and show that list in your report. An entry with a null rendering cannot be decided: report it as skipped.
+
+The correspondence gate covers the entry's whole set of lemmas. Adding or removing one (a Greek counterpart, or the Aramaic twin of the Hebrew lemma) changes what is claimed, so the status goes back to `candidate` with a null decision and a dated note of what was decided before.
+
+A suggested counterpart is below a candidate and has nothing to approve. When the author chooses one of an entry's suggestions:
+
+1. Check that no other entry holds that lemma (`npm run -s survey -- <identity>`). If one does, stop and tell him: a lemma belongs to one entry (I1).
+2. Move it from `suggestions` into `lemmas`, adding the `lemmaKind` and `translit` a lemma needs.
+3. Set the correspondence to `candidate`, or to `decided` with his decision if he approved the pairing in so many words.
+4. Keep or drop the remaining suggestions as he says. If he did not say, keep them and ask.
 
 ## 4. Write the decision
 
@@ -68,7 +77,7 @@ Leave the entry's own rationale, notes and open questions as they are. A decisio
 The author often settles something without approving an entry. Record it where it belongs and leave the gates alone:
 
 - **A question answered or deferred.** A dated note, in the form already in use: "… confirmed by the author 2026-11-30 (not an entry approval)".
-- **A P2 exception applies** (hapax, or a proper name with no counterpart name). Write it into the correspondence rationale with the evidence and the date. The status stays `unresolved` and the decision null, because the lint requires that of every single-lemma entry.
+- **A P2 exception applies** (hapax, or a proper name with no counterpart name). Write it into the correspondence rationale with the evidence and the date. The status stays `unresolved` (or `suggested`) and the decision null, because the lint requires that of every single-lemma entry.
 - **A rejection.** There is no rejected state. Add a dated note with the reason. If the term is withdrawn, set `rendering` to null and empty `forms`, which frees the term, and name it in a note as a comparator, not a rendering. Keep the entry: its research is still good.
 - **Reopening a decided entry.** Only on the author's explicit instruction. Set the status back to `candidate` and the decision to null, with a dated note saying what was reopened and why.
 

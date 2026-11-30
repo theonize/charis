@@ -19,7 +19,7 @@ Target: $ARGUMENTS
 
 A lemma is identified by its source, never by an English word.
 
-- **Hebrew or Aramaic**: the OSHB numeric lemma ID, written `H<number>` (`H2617`). Prefix markers (`b/`, `c/`, `l/` and so on) are not identities. A homograph letter (`2617 a`, `2617 b`) splits one number into distinct words that an entry may or may not cover, so note which. Aramaic words have numbers of their own and are entered as Hebrew-side lemmas.
+- **Hebrew or Aramaic**: the OSHB numeric lemma ID, written `H<number>` (`H2617`). Prefix markers (`b/`, `c/`, `l/` and so on) are not identities. A homograph letter (`2617 a`, `2617 b`) splits one number into distinct words that an entry may or may not cover, so note which. Aramaic words have numbers of their own and are entered as Aramaic (`arc`), never as Hebrew; the survey shows the language whenever a token is Aramaic.
 - **Greek**: the lemma exactly as MorphGNT spells it (`κύριος`). No Greek Strong's numbers are retained, so never supply one.
 
 Four reference notations are in play, and a filter written in the wrong one matches nothing without saying so:
@@ -95,7 +95,11 @@ Otherwise gather checked witnesses, and keep each one separate from the pairing 
 - **The LXX.** `npm run -s lxx -- Gen.1.1` shows a verse and `npm run -s lxx -- --lemma βασιλεία` counts a lexeme by book. It is Greek only and not an alignment, so which Greek word answers the Hebrew is your reading of the verse. It has its own versification, lacks some verses, and spells headwords its own way, so a zero can be a spelling difference. Cite only references you opened, as "LXX Gen.1.1 (inspected)".
 - **Singularity.** A lemma already paired cannot pair again. The survey shows the owning entry and its lemmas. If the natural counterpart is taken, say so and name the entry. That is a finding to report, not an obstacle to work around.
 
-When two free candidates each have checked witnesses, do not pick one. Report both with their witnesses; the correspondence stays unresolved and the choice is the author's. The same holds for an Aramaic word that is the twin of a Hebrew one, and for a name the source spells in more than one way: the rules do not yet say how they share an entry or a term, so report the question instead of settling it.
+When checked witnesses point to more than one counterpart, do not pick one. Report each with its witnesses: they belong in the entry as suggestions, which claim nothing, and choosing between them is the author's. `npm run -s survey -- <identity>` says which entries already suggest a lemma.
+
+An Aramaic word that is the same word as a Hebrew one (`H4430` beside `H4428`) can share that lemma's entry and rendering, one lemma per language. Survey both and report the twin. That pairing is a correspondence for the author to gate, and it does not answer the question of a Greek counterpart.
+
+A name the source spells in more than one way has no rule yet. Report the spellings and their counts instead of settling it.
 
 One convenient verse is a lead, not a correspondence (P6). Say how many passages you checked and what you left unchecked.
 
