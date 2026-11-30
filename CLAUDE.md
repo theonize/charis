@@ -6,7 +6,7 @@ Read `docs/README.md` first. Precedence: PREMISES > INVARIANTS > PROCESSES > TOO
 
 - Current phase: glossary and source research. The previous translated corpus and viewer are retired; do not recreate them as a shortcut.
 - English → source is a function (P1/I2, absolute): each English term, by spelling and modulo grammatical inflection, is owned by exactly one glossary entry. An entry normally has one rendering or transliterated loanword with grammatical forms; it may carry enumerated `alternates`, each owned by no other entry and each separately human-gated. No contextual synonyms or hidden renderings: a term not recorded in `dict.json` does not exist.
-- Every Greek lemma should have a Hebrew pair and every Hebrew lemma a Greek pair (P2); a single-language entry is a gap to close unless a P2 exception applies (true hapax legomenon, or transliterated proper name with no transliterated counterpart, e.g. Yahweh). Never fabricate a pair to close the gap.
+- Every Greek lemma should have a Hebrew pair and every Hebrew lemma a Greek pair (P2); a single-language entry is a gap to close unless a P2 exception applies (true hapax legomenon, or proper name with no counterpart name in the other testament, e.g. Yahweh). Never fabricate a pair to close the gap.
 - Rendering choices, transliteration conventions, and singular Hebrew–Greek correspondences are HUMAN-gated. Propose in `dict.json` as `candidate`; never promote yourself. Reset approval is not vocabulary approval.
 - `dict.json` is the sole glossary authority; generate the readable review rather than editing it independently.
 - Ground source identities and attestations in retained source data. Do not invent LXX support or confuse an inflected token with a lemma.
