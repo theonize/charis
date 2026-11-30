@@ -273,13 +273,15 @@ def reference_english(ref, root=ROOT):
 
 
 def hebrew_hits(identity, rows):
-    """Every main-text word whose lemma attribute carries this numeric identity."""
-    number, hits = identity[1:], []
+    """Every main-text word whose lemma attribute carries this identity: a number, or one homograph of it (H2617a)."""
+    number, letter, hits = identity[1:].rstrip('abcdefghijklmnopqrstuvwxyz'), identity[-1] if identity[-1].isalpha() and identity[-1] != 'H' else '', []
     for row in rows:
         numbers = row['numbers'] if 'numbers' in row else component_numbers(row['lemmaRaw'])
         if number not in numbers:
             continue
         index = numbers.index(number)
+        if letter and COMPONENT.fullmatch(row['lemmaRaw'].split('/')[index]).group(2) != letter:
+            continue
         segments = row['morphology'][1:].split('/') if row['morphology'] else []
         pieces = row['surface'].split('/')
         hits.append(dict(
@@ -307,7 +309,7 @@ def pick_samples(hits, limit=3):
 
 
 def survey_hebrew(identity, rows, notes, glossary, suggested_by=None):
-    number = identity[1:]
+    number = identity[1:].rstrip('abcdefghijklmnopqrstuvwxyz')
     hits = hebrew_hits(identity, rows)
     pos = Counter(h['pos'] for h in hits)
     rare = {tag: [h['ref'] for h in hits if h['pos'] == tag] for tag, count in pos.items() if count <= RARE and len(pos) > 1}
@@ -324,7 +326,7 @@ def survey_hebrew(identity, rows, notes, glossary, suggested_by=None):
         samples=[dict(ref=h['ref'], surface=h['surface'], lemma=h['lemmaRaw'], morphology=h['morphology'],
                       attestation=dict(source='oshb', ref=h['ref'], token=h['lemmaRaw']) if h['usable'] else None)
                  for h in pick_samples(hits)],
-        glossary=glossary.get(identity), suggestedBy=(suggested_by or {}).get(identity, []))
+        glossary=glossary.get(identity) or glossary.get('H' + number), suggestedBy=(suggested_by or {}).get(identity, []))
 
 
 def survey_greek(lemma, rows, lxx, glossary, suggested_by=None):
@@ -352,7 +354,7 @@ def survey_greek(lemma, rows, lxx, glossary, suggested_by=None):
 
 def list_occurrences(identity, hebrew_rows, greek_rows, book=None):
     """Every occurrence of an identity, in source order: the raw material for choosing passages and attestations."""
-    if re.fullmatch(r'[Hh]\d+', identity):
+    if re.fullmatch(r'[Hh]\d+[a-z]?', identity):
         identity, source = 'H' + identity[1:], 'oshb'
         hits = [dict(ref=h['ref'], book=h['book'], surface=h['surface'], lemma=h['lemmaRaw'], morphology=h['morphology'],
                      attestation=dict(source='oshb', ref=h['ref'], token=h['lemmaRaw']) if h['usable'] else None)
@@ -598,7 +600,7 @@ def main(argv=None, root=ROOT):
             parser.error(f'{identity}: write Hebrew and Aramaic identities as H{identity}')
 
     def is_hebrew(identity):
-        return re.fullmatch(r'[Hh]\d+', identity) is not None
+        return re.fullmatch(r'[Hh]\d+[a-z]?', identity) is not None
 
     research = _passage_research()
     xref_books = {NATIVE_REF.fullmatch(ref).group(1) for ref in args.xref if NATIVE_REF.fullmatch(ref)}

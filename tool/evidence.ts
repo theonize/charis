@@ -38,7 +38,7 @@ export function validateAttestations(dict: Glossary, sourceRoot = SOURCES): { er
         cache.set(file, a.source === 'oshb' ? parseOshbXml(text, code) : parseMorphGnt(text, code))
       }
       const verse = cache.get(file)!.find(v => v.coord.chapter === Number(ch) && v.coord.verse === Number(vs))
-      const words = (verse?.words ?? []).filter(w => w.lemma === a.token && (l.lang === 'grk' ? w.lemma.normalize('NFC') === l.lemma.normalize('NFC') : w.strongs === l.strongs))
+      const words = (verse?.words ?? []).filter(w => w.lemma === a.token && (l.lang === 'grk' ? w.lemma.normalize('NFC') === l.lemma.normalize('NFC') : w.strongs === l.strongs!.replace(/[a-z]$/, '') && (!/[a-z]$/.test(l.strongs!) || w.homograph === l.strongs!.slice(-1))))
       if (!words.length) throw new Error('lemma token not attested at reference')
       if (l.lang !== 'grk' && !words.some(w => w.language === l.lang)) throw new Error(`attested word is not tagged ${l.lang === 'arc' ? 'Aramaic' : 'Hebrew'} by OSHB`)
     } catch (error) { errors.push(`${e.id}: ${a.source} ${a.ref}: ${(error as Error).message}`) }

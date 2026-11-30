@@ -52,7 +52,8 @@ def token_gloss(row, dictionary):
     for component in row['lemmaRaw'].split('/'):
         if component in row['lexicalComponents']:
             identity = 'H' + component.split()[0]
-            entry = entries.get(identity)
+            # An entry may hold one homograph of a number (H1254a) or the whole number.
+            entry = entries.get('H' + component.replace(' ', '')) or entries.get(identity)
             chunks.append(f"⟦{entry['status']}:{entry['rendering']}⟧" if entry and entry['rendering']
                           else f'⟦unresolved:{identity}⟧')
         else:

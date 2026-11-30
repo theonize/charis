@@ -5,6 +5,8 @@ export interface SourceWord {
   strongs?: string
   /** Raw OSHB lemma attr (heb, arc) or normalized Greek lemma (grk). */
   lemma: string
+  /** Homograph letter of the word's own number, when OSHB gives one ("1254 a" -> a). */
+  homograph?: string
   /** Language OSHB tags the word with: its morphology code begins H or A. Absent for Greek. */
   language?: 'heb' | 'arc'
 }
@@ -98,6 +100,8 @@ export function parseOshbXml(xml: string, charisBook: string): SourceVerse[] {
       if (!lemma || !nums) continue
       const morph = MORPH_ATTR_RE.exec(wm[1]!)?.[1]
       const word: SourceWord = { strongs: `H${nums[nums.length - 1]}`, lemma }
+      const letter = /\d (\w)\+?$/.exec(lemma)?.[1]
+      if (letter) word.homograph = letter
       if (morph) word.language = morph.startsWith('A') ? 'arc' : 'heb'
       words.push(word)
     }

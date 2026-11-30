@@ -110,6 +110,15 @@ class SurveyTests(unittest.TestCase):
         self.assertEqual(bethel['forms'], {'בית': 72, 'אל': 72})
         self.assertIn('multi-word lemma', '\n'.join(m.render(bethel)))
 
+    def test_a_homograph_letter_narrows_the_identity(self):
+        m = self.m
+        kindness = m.survey_hebrew('H2617a', self.rows, self.notes, {'H2617': {'entry': 'chesed'}})
+        self.assertEqual((kindness['tokens'], kindness['components'], kindness['glossary']), (245, {'2617 a': 245}, {'entry': 'chesed'}))
+        other = m.survey_hebrew('H2617b', self.rows, self.notes, {'H2617b': {'entry': 'own'}, 'H2617': {'entry': 'chesed'}})
+        self.assertEqual((other['tokens'], other['glossary']), (2, {'entry': 'own'}))
+        self.assertEqual([o['ref'] for o in m.list_occurrences('H2617b', self.rows, self.greek)['occurrences']], ['Lev.20.17', 'Prov.14.34'])
+        self.assertEqual(self.run_main(['H2617b'])[0], 0)
+
     def test_an_absent_identity_is_a_result_not_an_error(self):
         m = self.m
         hebrew = m.survey_hebrew('H99999', self.rows, self.notes, {})

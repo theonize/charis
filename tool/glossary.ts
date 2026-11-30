@@ -39,6 +39,7 @@ export function validateGlossary(input: unknown): { errors: string[] } {
   const errors: string[] = []
   const ids = new Set<string>()
   const identities = new Set<string>()
+  const wholeNumbers = new Set<string>(), splitNumbers = new Set<string>()
   const renderings = new Map<string, string>()
   for (const e of dict.entries) {
     if (ids.has(e.id)) errors.push(`${e.id}: duplicate id`)
@@ -55,11 +56,17 @@ export function validateGlossary(input: unknown): { errors: string[] } {
     for (const l of e.lemmas) {
       if (languages.has(l.lang)) errors.push(`${e.id}: at most one lemma per language`)
       languages.add(l.lang)
-      const keys = [`${l.lang}:${l.lemma.normalize('NFC').trim().toLowerCase()}`]
-      if (l.strongs) keys.push(l.strongs)
-      for (const key of keys) {
-        if (identities.has(key)) errors.push(`${e.id}: duplicate lemma ${key}`)
-        identities.add(key)
+      // A Greek lemma is its MorphGNT spelling. A Hebrew or Aramaic lemma is its OSHB number, with the
+      // homograph letter when OSHB splits the number into distinct words; its label is not an identity,
+      // so words spelled alike may each have an entry.
+      const key = l.strongs ?? `${l.lang}:${l.lemma.normalize('NFC').trim().toLowerCase()}`
+      if (identities.has(key)) errors.push(`${e.id}: duplicate lemma ${key}`)
+      identities.add(key)
+      if (l.strongs) {
+        // A bare number covers every homograph of it, so it cannot stand beside a lettered one.
+        const base = l.strongs.replace(/[a-z]$/, ''), lettered = base !== l.strongs
+        if (lettered ? wholeNumbers.has(base) : splitNumbers.has(base)) errors.push(`${e.id}: ${base} is entered both whole and by homograph letter`)
+        ;(lettered ? splitNumbers : wholeNumbers).add(base)
       }
     }
     // A suggestion claims nothing: it may name a lemma another entry holds or also suggests. It may not

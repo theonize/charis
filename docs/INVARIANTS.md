@@ -4,7 +4,7 @@ These rules govern the glossary phase. A passing glossary check is not evidence 
 
 ## I1 — Unique lemma ownership
 
-Each source lemma belongs to one glossary entry. Check source identities, including original Greek lemma strings where Strong's numbers are unavailable. A lemma is never split across entries to give it a second rendering; additional terms are `alternates` of its one entry. An Aramaic lemma is entered as Aramaic (`arc`) under its own OSHB number, never as Hebrew.
+Each source lemma belongs to one glossary entry. A lemma is identified by its source identity, never by its spelling: words spelled alike are different lemmas when the source distinguishes them, and each may have its own entry and its own rendering. For Hebrew and Aramaic the identity is the OSHB number, with its homograph letter where OSHB splits one number into distinct words (`H2617a`, `H2617b`); a number is entered either whole or by letter, not both. Check source identities, including original Greek lemma strings where Strong's numbers are unavailable. A lemma is never split across entries to give it a second rendering; additional terms are `alternates` of its one entry. An Aramaic lemma is entered as Aramaic (`arc`) under its own OSHB number, never as Hebrew.
 
 ## I2 — English-term ownership (absolute) and singular correspondence
 
