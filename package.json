@@ -20,9 +20,10 @@
 
     "translit": "tsx scripts/translit.ts",
     "lxx": "tsx scripts/lxx.ts",
+    "survey": "python3 scripts/lemma_survey.py",
     "research:genesis": "python3 scripts/passage_research.py",
     "research:check": "python3 scripts/passage_research.py --check",
-    "research:test": "python3 -m unittest discover -s scripts -p test_passage_research.py",
+    "research:test": "python3 -m unittest discover -s scripts -p 'test_*.py'",
     "check-all": "npm run dict-lint && npm run glossary -- --check && npm run research:check",
     "fetch-sources": "tsx scripts/fetch-sources.ts",
     "build-lemmas": "tsx scripts/build-lemmas.ts",

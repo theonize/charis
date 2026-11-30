@@ -46,6 +46,9 @@ data/lemmas.json
 
 embeddings.db
 
+# agent worktrees (project skills under .claude/skills/ are tracked)
+.claude/worktrees/
+
 # Python bytecode — written by the research tests that npm run verify runs
 __pycache__/
 *.pyc

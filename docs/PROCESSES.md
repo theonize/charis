@@ -34,7 +34,7 @@ When two distinct terms would share a rendering, revisit the lexical proposals. 
 
 ## PR5 — Reference research
 
-Rebuild the lemma index from retained sources. Use gleaning and concordance against the reference text, remembering that its English vocabulary is not Charis's approved glossary. Verse mappings and source omissions must remain visible. Source updates use the pinned-source acquisition process, not manual edits to vendored texts.
+Rebuild the lemma index from retained sources. Use gleaning and concordance against the reference text, remembering that its English vocabulary is not Charis's approved glossary. Verse mappings and source omissions must remain visible. Keep research on a lemma as a note under `docs/research/lemma/`, as `docs/research/README.md` describes: a note is evidence, never glossary authority. Source updates use the pinned-source acquisition process, not manual edits to vendored texts.
 
 ## PR6 — Review and version control
 
