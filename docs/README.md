@@ -8,4 +8,5 @@ Read in order; conflicts resolve upward:
 4. [TOOLING.md](TOOLING.md) — active research and glossary commands.
 
 [GLOSSARY.md](GLOSSARY.md) is the generated review surface, not a second dictionary.
+[research/README.md](research/README.md) says how research notes are kept.
 [RESET.md](RESET.md) explains the glossary-first reset and historical recovery.

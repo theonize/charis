@@ -14,7 +14,7 @@ Task: $ARGUMENTS
 
 ## Before writing
 
-1. **Have the evidence.** If this conversation holds no research note for the lemma, run `dict-research` first. Counts, attestations and LXX references written from memory are how unverified claims reached earlier entries.
+1. **Have the evidence.** Read the lemma's note under `docs/research/lemma/`. If there is none, there or in this conversation, run `dict-research` first. Counts, attestations and LXX references written from memory are how unverified claims reached earlier entries.
 2. **Choose the rendering here.** The research note weighs terms; this is where one is proposed (PR1 step 4). One term is the default, a loanword comes before an alternate, and an alternate needs PR2.
 3. **Check the terms before writing.** `npm run -s survey -- --term <rendering> --term <each form>` shows who owns each one now. A term that is owned cannot be proposed again.
 4. **Work on a branch** from current `master`, in a worktree if another checkout is in use, so that the author can read the proposal before anything lands.
@@ -38,7 +38,7 @@ What the checks cannot tell you, field by field:
   - `attestations`: at least one, and one for each use the rationale leans on. Any line of `npm run -s survey -- --refs <identity>` is an attestation: its reference, with the lemma column as `token`. The lint checks each against the source.
 - `correspondence`: `unresolved` for a single lemma and `candidate` for a pair, with `decision: null` either way. The rationale keeps what was checked apart from what is proposed: name each witness with its reference, say plainly what was not checked, and call a passage a quotation or an allusion only as your own reading. If the entry may rest under a P2 exception, say which one and that the ruling is the author's.
 - `rationale`: why this term for this lemma across its range, which neighbours were weighed, and what each keeps for itself. Give counts with their unit and convention ("91 tokens in 82 verses, main text") and say that counts establish distribution, not semantic fit. Keep it to what a reviewer has to weigh; the verse-by-verse detail belongs in the research note.
-- `notes`: open questions, provenance, and dated rulings of the author's that are not approvals. A note may name a term in order to discuss it, as a comparator or as what the reference English writes, provided it says so. A term is a rendering only when it sits in `rendering`, `forms` or `alternates` (P7).
+- `notes`: open questions, provenance, and dated rulings of the author's that are not approvals. When a research note exists, one note points to it: `Research: docs/research/lemma/<id>.md`. A note may name a term in order to discuss it, as a comparator or as what the reference English writes, provided it says so. A term is a rendering only when it sits in `rendering`, `forms` or `alternates` (P7).
 - `alternates`: only through PR2. The alternate has to survive an honest attempt to fold it back into the primary rendering. Each one is `candidate` with `decision: null`.
 
 Some things have no rule yet. Report them as open questions in the notes instead of working around them: an Aramaic word that is the twin of a Hebrew one, which can neither join its entry nor share its term; a name the source spells in more than one way; a second lemma of the same language that belongs with the pair.
@@ -57,7 +57,7 @@ Run all three, in that order, after every change to `dict.json`. Expect `dict.js
 
 CLAUDE.md says not to commit or push unless asked. When the author has asked:
 
-- One entry or correspondence per commit, with its regenerated files in the same commit, so that every commit verifies on its own. Commit each entry before starting the next.
+- One entry or correspondence per commit, with its regenerated files and its research note in the same commit, so that every commit verifies on its own. Commit each entry before starting the next.
 - Subject for a new entry: `dict: propose <id> — <identities> → <rendering> (candidate)`, for example `dict: propose malkut — H4438/βασιλεία → kingdom (candidate)`. Subject for a revision: `dict: <id> — <what changed>`.
 - Body (I6): the lemma identities, the old and new rendering, the rationale, a `Correspondence:` paragraph, and the questions that remain.
 - Landing on `master`, and pushing it, always need the author's go-ahead.

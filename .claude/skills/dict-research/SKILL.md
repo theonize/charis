@@ -1,13 +1,13 @@
 ---
 name: dict-research
-description: Research a Hebrew, Aramaic or Greek lemma for the Charis glossary before anything is written to dict.json - source identity, token and verse counts, morphology, hapax and proper-name status, neighbouring lemmas, who owns an English term, and the evidence for a cross-language counterpart. Use this whenever the task is to research, survey, look up or gather evidence on a lemma, Strong's number, Greek word or possible rendering, to find or test a Hebrew-Greek pair, or to check whether a lemma or English term is already taken, even when the request does not say research. Read-only.
+description: Research a Hebrew, Aramaic or Greek lemma for the Charis glossary before anything is written to dict.json - source identity, token and verse counts, morphology, hapax and proper-name status, neighbouring lemmas, who owns an English term, and the evidence for a cross-language counterpart. Use this whenever the task is to research, survey, look up or gather evidence on a lemma, Strong's number, Greek word or possible rendering, to find or test a Hebrew-Greek pair, or to check whether a lemma or English term is already taken, even when the request does not say research. It never edits dict.json; the only file it writes is the lemma's research note.
 argument-hint: "[H-number | Greek lemma | English term] ..."
 allowed-tools: Bash(npm run survey *) Bash(npm run -s survey *) Bash(npm run lxx *) Bash(npm run -s lxx *) Bash(npm run glean *) Bash(npm run -s glean *) Bash(npm run concord *) Bash(npm run -s concord *)
 ---
 
 # Research a lemma
 
-Gather source evidence about one or more lemmas and report it. This skill changes nothing: no edits to `dict.json`, no generated files, no commits. Its product is a research note in the conversation, which `dict-propose` or the author can act on. It weighs English terms but does not choose one: choosing is the proposal.
+Gather source evidence about one or more lemmas and report it. This skill never edits `dict.json` or a generated file, and makes no commits. Its product is a research note, which `dict-propose` or the author can act on. It weighs English terms but does not choose one: choosing is the proposal.
 
 The rules live in `docs/PREMISES.md`, `docs/INVARIANTS.md`, `docs/PROCESSES.md` and `docs/TOOLING.md`, in that order of precedence. Read them if they are not already in context. This file is only a procedure for PR1 steps 2, 3, 5 and 6 and for PR5. Where it disagrees with those documents, follow them and tell the author the skill is stale.
 
@@ -101,20 +101,32 @@ One convenient verse is a lead, not a correspondence (P6). Say how many passages
 
 ## 6. Report
 
-Reply with a research note in this shape, one per identity. Keep every heading and write "not checked" under it rather than dropping it, so that the gaps stay visible. Use a table under a heading that has more than a handful of rows.
+For a quick lookup (who owns a term, how often a lemma occurs) answer in the conversation. For research meant to support a proposal, or to be kept, write the note to `docs/research/lemma/<entry id>.md`, using the id the entry has or would take, and reply with a short summary and the path. `docs/research/README.md` has the rules for these notes; update an existing note rather than starting a second one.
+
+The note has this shape. Keep every heading and write "not checked" under it rather than dropping it, so that the gaps stay visible. Use a table under a heading that has more than a handful of rows.
 
 ```
-### <identity>: <one line on what the lemma is>
-**Distribution**: N tokens in M verses (main text); note readings; components; forms; where it concentrates
-**Morphology and exceptions**: part of speech; proper-noun tokens; hapax or not; which P2 exception might apply, and the evidence
-**Glossary state**: existing entry or none
-**Terms weighed**: each English term considered, who owns it, where it fits and where it strains
-**Neighbours**: lemma, counts, entry or none, the term each would claim
-**Passages opened**: reference, what the source shows, the YLT wording (labelled); chosen or sampled
-**Counterpart evidence**: each candidate, the witnesses checked with their references, what is still unverified
-**Open questions for the author**
+# <entry id>
+
+- **Identities**: <lemmas covered>; considered: <counterparts considered>
+- **Checked**: <date>, by <whom>
+- **State**: no entry yet | entry proposed | entry decided
+
+## Distribution
+N tokens in M verses (main text); note readings; components; forms; where it concentrates
+## Morphology and exceptions
+part of speech; proper-noun tokens; hapax or not; which P2 exception might apply, and the evidence
+## Glossary state
+existing entry or none
+## Terms weighed
+each English term considered, who owns it, where it fits and where it strains
+## Neighbours
+lemma, counts, entry or none, the term each would claim
+## Passages opened
+reference, what the source shows, the YLT wording (labelled); chosen or sampled
+## Counterpart evidence
+each candidate, the witnesses checked with their references, what is still unverified
+## Open questions for the author
 ```
 
-End by saying plainly what the note does not establish: counts are not meaning, reference English is not Charis vocabulary, and occurring together is not equivalence.
-
-The note lives in the conversation. Apart from the Genesis pilot, nothing in the repository holds per-lemma research yet, so if it has to outlive the conversation ask the author where it should go.
+End the note by saying plainly what it does not establish: counts are not meaning, reference English is not Charis vocabulary, and occurring together is not equivalence.
