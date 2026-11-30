@@ -1347,6 +1347,43 @@ Research notes:
 - Open questions: whether non-Israelite priests \(e.g. Gen.41.45 of On\) and the H3547 verb or ἱερατεύω/ἱεράτευμα/ἀρχιερεύς \(high priest\) need separate entries, and how priesthood/priestly would be owned; none are proposed here.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers.
 
+## kyrios
+
+- Rendering: **lord** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Both lemmas cover the range master/owner/sovereign and polite address \('sir'\), and κύριος carries the NT confession of Jesus as Lord. 'lord' is the one English word that covers the human and divine uses without changing the term, so the reader can see Christological uses connect to ordinary ones. 'master' was considered; it narrows toward slave-ownership and loses the sovereign sense. Transliteration \(kyrios\) was considered and rejected for now because the ordinary human uses read naturally in English. Source distribution from data/lemmas.json \(OSHB H113: 329 verses; MorphGNT κύριος: 713 verses\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed research pairing of adon \(H113\) with κύριος: both denote one holding authority over persons or property \(master, owner, sovereign\) and both are used as respectful address. 1 Pet 3:6 cites Sarah calling Abraham 'lord' \(Gen.18.12, OSHB c/113\) with κύριος, which is internal NT evidence only. No LXX corpus is vendored, so LXX support is unverified.
+- Correspondence decision: None (human review required)
+
+### grk: κύριος
+
+Transliteration: kyrios; Strong’s: not supplied by source.
+
+Source lemma spelling: κύριος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.20 — lemma token: κύριος
+
+### heb: אדון
+
+Transliteration: adon; Strong’s: H113.
+
+Manual Hebrew headword label; not source-verified. Source identity: H113 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.24.12 — lemma token: 113
+
+Grammatical forms:
+
+- plural: lords
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-30; no approval implied.
+- Critical open question: the NT frequently uses κύριος where the Hebrew had the divine name \(OT quotations, e.g. Matt.3.3 / Isa.40.3; 'the angel of the Lord', Matt.1.20\). Charis renders H3068 as 'Yahweh' \(decided\). Rendering κύριος 'lord' in these passages hides that link; rendering it 'Yahweh' would be a contextual synonym, which P1 forbids. Needs human adjudication, possibly via an alternate under PR2.
+- Open question: H136 \(adonai, 445 verses\), the divine title, is a separate identity with no entry. If it also renders as 'lord', P1 would require it to be merged into this entry or given a different English term. Not entered here.
+- Open question: vocative/address uses \('sir', John 4:11\) are rendered 'lord' under one-term-default; humans should confirm that this reads acceptably.
+- Neighbor lemmas: κυριεύω \(to rule over\) and δεσπότης \(master\) need coordinated renderings; 'master' is currently unowned.
+- Transliteration labels and the Hebrew headword are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers.
+
 ## layil
 
 - Rendering: **night** (translation; decided)

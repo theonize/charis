@@ -4046,6 +4046,60 @@
         "OSHB lemma attribute variants observed: 4438 (58), l/4438 (15), b/4438 (8), d/4438 (5), c/4438 (3), c/b/4438 (2)."
       ],
       "decision": null
+    },
+    {
+      "id": "kyrios",
+      "rendering": "lord",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "lords"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אדון",
+          "strongs": "H113",
+          "translit": "adon",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.24.12",
+              "token": "113"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "κύριος",
+          "strongs": null,
+          "translit": "kyrios",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.20",
+              "token": "κύριος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "Proposed research pairing of adon (H113) with κύριος: both denote one holding authority over persons or property (master, owner, sovereign) and both are used as respectful address. 1 Pet 3:6 cites Sarah calling Abraham 'lord' (Gen.18.12, OSHB c/113) with κύριος, which is internal NT evidence only. No LXX corpus is vendored, so LXX support is unverified.",
+        "decision": null
+      },
+      "rationale": "Both lemmas cover the range master/owner/sovereign and polite address ('sir'), and κύριος carries the NT confession of Jesus as Lord. 'lord' is the one English word that covers the human and divine uses without changing the term, so the reader can see Christological uses connect to ordinary ones. 'master' was considered; it narrows toward slave-ownership and loses the sovereign sense. Transliteration (kyrios) was considered and rejected for now because the ordinary human uses read naturally in English. Source distribution from data/lemmas.json (OSHB H113: 329 verses; MorphGNT κύριος: 713 verses). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-30; no approval implied.",
+        "Critical open question: the NT frequently uses κύριος where the Hebrew had the divine name (OT quotations, e.g. Matt.3.3 / Isa.40.3; 'the angel of the Lord', Matt.1.20). Charis renders H3068 as 'Yahweh' (decided). Rendering κύριος 'lord' in these passages hides that link; rendering it 'Yahweh' would be a contextual synonym, which P1 forbids. Needs human adjudication, possibly via an alternate under PR2.",
+        "Open question: H136 (adonai, 445 verses), the divine title, is a separate identity with no entry. If it also renders as 'lord', P1 would require it to be merged into this entry or given a different English term. Not entered here.",
+        "Open question: vocative/address uses ('sir', John 4:11) are rendered 'lord' under one-term-default; humans should confirm that this reads acceptably.",
+        "Neighbor lemmas: κυριεύω (to rule over) and δεσπότης (master) need coordinated renderings; 'master' is currently unowned.",
+        "Transliteration labels and the Hebrew headword are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers."
+      ],
+      "decision": null
     }
   ]
 }
