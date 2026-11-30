@@ -161,20 +161,40 @@ class SurveyTests(unittest.TestCase):
         m = self.m
         genesis = m.show_verse('Gen.1.1')
         self.assertEqual((genesis['source'], len(genesis['tokens']), genesis['tokens'][0]['lemma']), ('oshb', 7, 'b/7225'))
-        self.assertEqual(genesis['reference']['coordinate'], 'GEN/1:1')
-        self.assertTrue(genesis['reference']['text'].startswith('In the beginning'))
+        self.assertEqual([r['coordinate'] for r in genesis['reference']], ['GEN/1:1'])
+        self.assertTrue(genesis['reference'][0]['text'].startswith('In the beginning'))
         # WLC Ps 51:6 is English Ps 51:4, and the coordinate is the one the reference tools print.
-        psalm = m.show_verse('Ps.51.6')
-        self.assertEqual((psalm['reference']['coordinate'], psalm['reference']['mapping']), ('PSLM/51:4', 'renumbered by VerseMap, full'))
-        self.assertIn('Against Thee', psalm['reference']['text'])
+        psalm = m.show_verse('Ps.51.6')['reference']
+        self.assertEqual([(r['coordinate'], r['mapping']) for r in psalm], [('PSLM/51:4', 'renumbered by VerseMap, full')])
+        self.assertIn('Against Thee', psalm[0]['text'])
         matthew = m.show_verse('MATT.3.3')
-        self.assertEqual((matthew['source'], matthew['reference']['coordinate']), ('morphgnt', 'MATT/3:3'))
+        self.assertEqual((matthew['source'], matthew['reference'][0]['coordinate']), ('morphgnt', 'MATT/3:3'))
         self.assertIn('κύριος', [t['lemma'] for t in matthew['tokens']])
-        self.assertEqual(m.show_verse('Exod.20.3')['reference']['coordinate'], 'EX/20:3')
+        self.assertEqual(m.show_verse('Exod.20.3')['reference'][0]['coordinate'], 'EX/20:3')
         self.assertIn('reference English', '\n'.join(m.render(matthew)))
         self.assertFalse(m.show_verse('Gen.99.1')['found'])
         self.assertIn('npm run lxx', m.show_verse('Nope.1.1')['hint'])
         self.assertEqual(self.run_main(['--verse', 'Gen.99.1'])[0], 1)
+
+    def test_a_verse_divided_by_the_verse_map_shows_every_english_verse_it_answers(self):
+        m = self.m
+        # VerseMap writes a divided verse with a part suffix: wlc 1Kgs.22.44 is kjv 1Kgs.22.43!b.
+        self.assertEqual(m.base_reference('1Kgs.22.43!b'), '1Kgs.22.43')
+        whole = m.show_verse('1Kgs.22.44')['reference']
+        self.assertEqual([(r['coordinate'], r['mapping']) for r in whole], [('1KGS/22:43', 'renumbered by VerseMap, partial')])
+        self.assertTrue(whole[0]['text'])
+        # Both parts of WLC Ps 13:6 are listed, so it answers to two English verses.
+        self.assertEqual([r['coordinate'] for r in m.show_verse('Ps.13.6')['reference']], ['PSLM/13:5', 'PSLM/13:6'])
+        # Only the first part of WLC 1 Kgs 18:34 is listed; the rest keeps its own number.
+        self.assertEqual([r['coordinate'] for r in m.show_verse('1Kgs.18.34')['reference']], ['1KGS/18:33', '1KGS/18:34'])
+        status, out = self.run_main(['--verse', '1Kgs.22.44', '--xref', '1Kgs.22.44'])
+        self.assertEqual(status, 0)
+        self.assertIn('English reference used by the table: 1Kgs.22.43', out)
+        # English 1 Kgs 18:33 is fed by two WLC verses: its own number and the part moved into it.
+        mark = m.cross_references('MARK.9.2')['otherTestament']
+        self.assertEqual(sorted(i['native'] for i in mark if i['xref'] == '1Kgs.18.33'), ['1Kgs.18.33', '1Kgs.18.34'])
+        # English Isa 64:1 is only the second part of WLC Isa 63:19, because WLC 64:1 is English 64:2.
+        self.assertEqual([i['native'] for i in m.cross_references('MARK.1.10')['otherTestament'] if i['xref'] == 'Isa.64.1'], ['Isa.63.19'])
 
     def test_cross_references_cross_the_testaments_in_native_coordinates(self):
         m = self.m
@@ -204,8 +224,25 @@ class SurveyTests(unittest.TestCase):
         self.assertLess(len(narrowed['otherTestament']), len(everything['otherTestament']))
         self.assertEqual(narrowed['dropped'], len(everything['otherTestament']) - len(narrowed['otherTestament']))
         self.assertTrue(all(item['has'] == ['ῥῆμα'] for item in narrowed['otherTestament']))
-        self.assertIn('PETE/1.1.25', [v for item in narrowed['otherTestament'] for v in m.span(item['native'], item['through'])])
-        self.assertEqual(m.span('ACTS.2.27', 'ACTS.2.29'), ['ACTS.2.27', 'ACTS.2.28', 'ACTS.2.29'])
+        self.assertTrue(any(m.within('PETE/1.1.25', item['native'], item['through']) for item in narrowed['otherTestament']))
+
+    def test_ranges_may_cross_chapters(self):
+        m = self.m
+        self.assertTrue(m.within('ACTS.2.28', 'ACTS.2.27', 'ACTS.2.29'))
+        self.assertTrue(m.within('ACTS.2.27', 'ACTS.2.27'))
+        self.assertFalse(m.within('ACTS.2.30', 'ACTS.2.27', 'ACTS.2.29'))
+        # Heb 6:20-7:3: the last verse of one chapter and the first of the next are inside, others are not.
+        for inside in ['HEB.6.20', 'HEB.7.1', 'HEB.7.3']:
+            self.assertTrue(m.within(inside, 'HEB.6.20', 'HEB.7.3'), inside)
+        for outside in ['HEB.6.19', 'HEB.7.4', 'HEB.6.3', 'ROM.7.1']:
+            self.assertFalse(m.within(outside, 'HEB.6.20', 'HEB.7.3'), outside)
+        lemmas_at = {}
+        for row in self.greek:
+            lemmas_at.setdefault(row['ref'], set()).add(row['lemma'])
+        priest = m.cross_references('Gen.14.18', has={'ἀρχιερεύς'}, lemmas_at=lemmas_at)
+        self.assertIn({'xref': 'Heb.6.20-Heb.7.3', 'native': 'HEB.6.20', 'through': 'HEB.7.3', 'has': ['ἀρχιερεύς']}, priest['otherTestament'])
+        # A verse that a cross-chapter range points at finds that range from the other side too.
+        self.assertIn('Gen.14.18', [i['native'] for i in m.cross_references('HEB.7.1')['otherTestament']])
 
     def test_term_ownership_follows_the_glossary_key_and_reports_every_owner(self):
         m = self.m
@@ -214,11 +251,13 @@ class SurveyTests(unittest.TestCase):
                        alternates=[{'rendering': 'Steadfast  Reign', 'status': 'candidate', 'forms': {'plural': 'reigns'}}])
         charis = entry('charis', None, [{'lang': 'grk', 'lemma': 'χάρις'}])
         rival = entry('mamlakah', 'realm', [{'lang': 'heb', 'strongs': 'H4467'}], forms={'plural': 'Kingdoms'})
+        amar = entry('amar', 'say', [{'lang': 'heb', 'strongs': 'H559'}], forms={'past': 'said', 'pastParticiple': 'said'})
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            (root / 'dict.json').write_text(json.dumps({'entries': [malkut, charis]}), encoding='utf-8')
+            (root / 'dict.json').write_text(json.dumps({'entries': [malkut, charis, amar]}), encoding='utf-8')
             identities, terms, _ = m.load_glossary(root)
             clean_status, clean_out = self.run_main(['--json', '--term', 'KINGDOM', '--term', 'nothing'], root)
+            same_status, same_out = self.run_main(['--term', 'said'], root)
             (root / 'dict.json').write_text(json.dumps({'entries': [malkut, charis, rival]}), encoding='utf-8')
             clash_status, clash_out = self.run_main(['--term', 'kingdoms'], root)
         self.assertEqual(identities['H4438']['entry'], 'malkut')
@@ -228,7 +267,12 @@ class SurveyTests(unittest.TestCase):
         self.assertEqual([o['role'] for o in terms['kingdoms']], ['form (plural)'])
         self.assertEqual([o['role'] for o in terms[m.term_key(' steadfast reign ')]], ['alternate (candidate)'])
         self.assertEqual([o['role'] for o in terms['reigns']], ['form (plural) of alternate Steadfast  Reign'])
-        self.assertEqual(len(terms), 4)
+        self.assertEqual(len(terms), 6)
+        # One entry listing a spelling in two slots is one owner, not a collision.
+        self.assertEqual([o['role'] for o in terms['said']], ['form (past)', 'form (pastParticiple)'])
+        self.assertEqual(same_status, 0)
+        self.assertIn("'said': owned by amar as form (past) and form (pastParticiple)", same_out)
+        self.assertNotIn('COLLISION', same_out)
         owners = [r['owners'] for r in json.loads(clean_out)['results']]
         self.assertEqual((clean_status, [o['entry'] for o in owners[0]], owners[1]), (0, ['malkut'], []))
         # Two entries claiming one spelling is the collision I2 forbids: both owners are named and the run fails.

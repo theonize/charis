@@ -185,15 +185,45 @@ def load_glossary(root=ROOT):
     return identities, terms, suggested_by
 
 
+def base_reference(ref):
+    """A reference without the part suffix VerseMap gives a divided verse: '1Kgs.22.43!b' -> '1Kgs.22.43'."""
+    return ref.split('!')[0]
+
+
+def coordinates(ref):
+    """Book, chapter and verse of a native or OSIS reference."""
+    book, chapter, verse = ref.rsplit('.', 2)
+    return book, int(chapter), int(verse)
+
+
+def within(ref, first, last=None):
+    """Whether a verse lies in the range first..last, whose ends share a book and may be in different chapters."""
+    book, chapter, verse = coordinates(ref)
+    start, end = coordinates(first), coordinates(last or first)
+    return book == start[0] == end[0] and start[1:] <= (chapter, verse) <= end[1:]
+
+
 @functools.lru_cache(maxsize=None)
 def load_verse_map(root=ROOT):
-    """Native WLC reference -> English reference, the reverse, and whether each mapping is full or partial."""
-    to_english, to_native, kinds = {}, {}, {}
+    """Native WLC verse -> the English verses it answers to, the reverse, and full or partial for each.
+
+    VerseMap writes a divided verse with a part suffix (`!a`, `!b`). Where only one part of a WLC verse is
+    listed, its other part keeps its own number, so that number is added as well.
+    """
+    to_english, to_native, kinds, parts = {}, {}, {}, {}
     text = (root / 'data/sources/oshb/wlc/VerseMap.xml').read_text(encoding='utf-8')
     for wlc, kjv, kind in re.findall(r'<verse wlc="([^"]+)" kjv="([^"]+)" type="([^"]+)"', text):
-        to_english[wlc] = kjv
-        to_native.setdefault(kjv, []).append(wlc)
-        kinds[wlc] = kind
+        native, english = base_reference(wlc), base_reference(kjv)
+        if english not in to_english.setdefault(native, []):
+            to_english[native].append(english)
+        if native not in to_native.setdefault(english, []):
+            to_native[english].append(native)
+        kinds[native] = 'partial' if 'partial' in (kind, kinds.get(native)) else 'full'
+        if '!' in wlc:
+            parts.setdefault(native, set()).add(wlc.split('!')[1])
+    for native, listed_parts in parts.items():
+        if listed_parts != {'a', 'b'} and native not in to_english[native]:
+            to_english[native].append(native)
     return to_english, to_native, kinds
 
 
@@ -211,30 +241,35 @@ def load_cross_reference_table(root=ROOT):
 
 
 def reference_english(ref, root=ROOT):
-    """The YLT verse answering a native reference: its coordinate, its text, and how the verse was mapped."""
+    """The YLT verses answering a native reference: coordinate, text, and how each was found.
+
+    Usually one verse. A WLC verse that VerseMap divides between two English verses returns both.
+    """
     match = NATIVE_REF.fullmatch(ref)
     research = _passage_research()
     if not match:
-        return None
-    book, chapter, verse = match.group(1), int(match.group(2)), int(match.group(3))
-    mapping = 'same numbering'
+        return []
+    book = match.group(1)
     if book in research.BOOKS:
         to_english, _, kinds = load_verse_map(root)
-        if ref in to_english:
-            book, chapter, verse = to_english[ref].rsplit('.', 2)
-            chapter, verse = int(chapter), int(verse)
-            mapping = f'renumbered by VerseMap, {kinds[ref]}'
+        targets = to_english.get(ref, [ref])
+        mapping = 'same numbering' if targets == [ref] else f'renumbered by VerseMap, {kinds[ref]}'
         number = research.BOOKS.index(book) + 1
     elif book in MORPHGNT_BOOKS:
-        number = 40 + MORPHGNT_BOOKS.index(book)
+        targets, mapping, number = [ref], 'same numbering', 40 + MORPHGNT_BOOKS.index(book)
     else:
-        return None
+        return []
     codes, verses = load_reference(root)
     code = codes.get(str(number), book)
-    coordinate = f"{'EX' if code == 'EXO' else code}/{chapter}:{verse}"
-    if verse == 0:
-        return dict(coordinate=coordinate, text=None, mapping='a title with no English verse of its own')
-    return dict(coordinate=coordinate, text=verses.get((number, chapter, verse)), mapping=mapping)
+    found = []
+    for target in targets:
+        _, chapter, verse = coordinates(target)
+        coordinate = f"{'EX' if code == 'EXO' else code}/{chapter}:{verse}"
+        if verse == 0:
+            found.append(dict(coordinate=coordinate, text=None, mapping='a title with no English verse of its own'))
+        else:
+            found.append(dict(coordinate=coordinate, text=verses.get((number, chapter, verse)), mapping=mapping))
+    return found
 
 
 def hebrew_hits(identity, rows):
@@ -338,7 +373,7 @@ def show_verse(ref, root=ROOT):
     match = NATIVE_REF.fullmatch(ref)
     research = _passage_research()
     identities, _, _ = load_glossary(root)
-    result = dict(kind='verse', ref=ref, source=None, found=False, tokens=[], noteReadings=[], reference=None)
+    result = dict(kind='verse', ref=ref, source=None, found=False, tokens=[], noteReadings=[], reference=[])
     if match and match.group(1) in research.BOOKS:
         rows, notes = load_hebrew(root, [match.group(1)])
         result.update(source='oshb', noteReadings=[lemma for where, lemma in notes if where == ref], tokens=[
@@ -360,14 +395,6 @@ def show_verse(ref, root=ROOT):
     return result
 
 
-def span(native, through):
-    """Every verse reference from `native` through `through`, which share a book and chapter."""
-    if not through:
-        return [native]
-    head, first = native.rsplit('.', 1)
-    return [f'{head}.{verse}' for verse in range(int(first), int(through.rsplit('.', 1)[1]) + 1)]
-
-
 def cross_references(ref, root=ROOT, has=None, lemmas_at=None):
     """Verses of the other testament that asset/xref.csv links to a native verse, as native references.
 
@@ -381,51 +408,58 @@ def cross_references(ref, root=ROOT, has=None, lemmas_at=None):
                   otherTestament=[], dropped=0, sameTestament=0)
     if book in research.BOOKS:
         to_english, to_native, _ = load_verse_map(root)
-        result.update(source='oshb', english=to_english.get(ref, ref))
+        keys = to_english.get(ref, [ref])
+        result.update(source='oshb', english=', '.join(keys))
     elif book in MORPHGNT_BOOKS:
         to_english, to_native, _ = load_verse_map(root)
-        result.update(source='morphgnt', english=f"{OSIS_NT[MORPHGNT_BOOKS.index(book)]}.{match.group(2)}.{match.group(3)}")
+        keys = [f"{OSIS_NT[MORPHGNT_BOOKS.index(book)]}.{match.group(2)}.{match.group(3)}"]
+        result.update(source='morphgnt', english=keys[0])
     else:
         return result
     result['found'] = True
-    key = result['english']
-    if key.endswith('.0'):  # a WLC verse (psalm title) with no English verse of its own
-        return result
+    keys = [key for key in keys if not key.endswith('.0')]  # a psalm title has no English verse of its own
+    prefixes = tuple({coordinates(key)[0] + '.' for key in keys})
 
     def native(english):
         name, chapter, verse = english.rsplit('.', 2)
         if name in OSIS_NT:
             return [f'{MORPHGNT_BOOKS[OSIS_NT.index(name)]}.{chapter}.{verse}']
-        return to_native.get(english, [] if english in to_english else [english])
-
-    def contains(target, verse):
-        start, _, end = target.partition('-')
-        if not end:
-            return start == verse
-        a, b, v = start.rsplit('.', 1), end.rsplit('.', 1), verse.rsplit('.', 1)
-        return a[0] == b[0] == v[0] and int(a[1]) <= int(v[1]) <= int(b[1])
+        natives = list(to_native.get(english, []))
+        # The verse keeps its own number unless VerseMap moves all of it elsewhere.
+        if (english not in to_english or english in to_english[english]) and english not in natives:
+            natives.append(english)
+        return natives
 
     links, seen = [], set()
     for line in load_cross_reference_table(root):
         source, _, target = line.partition(',')
-        partner = target if source == key else source if contains(target, key) else None
-        if not partner or partner in seen:
+        if source in keys:
+            partner = target
+        elif target.startswith(prefixes) and any(within(key, *target.split('-')) for key in keys):
+            partner = source
+        else:
+            continue
+        if partner in seen:
             continue
         seen.add(partner)
         start, _, end = partner.partition('-')
         if (start.split('.')[0] in OSIS_NT) == (result['source'] == 'morphgnt'):
             result['sameTestament'] += 1
             continue
-        for first in native(start):
-            through = native(end)[-1] if end and native(end) else None
-            links.append(dict(xref=partner, native=first, through=through))
+        last = native(end)[-1:] if end else []
+        links += [dict(xref=partner, native=first, through=last[0] if last else None) for first in native(start)]
     # A single verse already inside a listed range is the same lead twice.
-    covered = {verse for link in links if link['through'] for verse in span(link['native'], link['through'])}
-    links = [link for link in links if link['through'] or link['native'] not in covered]
+    ranges = [link for link in links if link['through']]
+    links = [link for link in links
+             if link['through'] or not any(within(link['native'], r['native'], r['through']) for r in ranges)]
     if has:
+        by_book = {}
+        for where, identities in (lemmas_at or {}).items():
+            by_book.setdefault(where.rsplit('.', 2)[0], []).append((where, identities))
         kept = []
         for link in links:
-            found = sorted({i for verse in span(link['native'], link['through']) for i in (lemmas_at or {}).get(verse, ()) if i in has})
+            found = sorted({identity for where, identities in by_book.get(coordinates(link['native'])[0], ())
+                            if within(where, link['native'], link['through']) for identity in identities if identity in has})
             if found:
                 kept.append(dict(link, has=found))
         result['dropped'] = len(links) - len(kept)
@@ -496,8 +530,12 @@ def render(result):
     if kind == 'identity':
         return render_identity(result)
     if kind == 'term':
-        owners = [f"{o['entry']} as {o['role']} (entry {o['status']}, primary rendering {json.dumps(o['rendering'], ensure_ascii=False)})"
-                  for o in result['owners']]
+        # One entry may list a spelling in several slots (said: past and past participle). That is one owner.
+        by_entry = {}
+        for owner in result['owners']:
+            by_entry.setdefault(owner['entry'], []).append(owner)
+        owners = [f"{name} as {' and '.join(o['role'] for o in owned)} (entry {owned[0]['status']}, "
+                  f"primary rendering {json.dumps(owned[0]['rendering'], ensure_ascii=False)})" for name, owned in by_entry.items()]
         if len(owners) > 1:
             return [f"{result['term']!r}: COLLISION, claimed by {'; and by '.join(owners)}"]
         return [f"{result['term']!r}: " + (f'owned by {owners[0]}' if owners else 'unowned in dict.json')]
@@ -531,8 +569,7 @@ def render(result):
         lines.append(f"  {token['position']:>2}  {token['surface']}\t{token['lemma']}\t{token['morphology']}{entries}")
     if result['noteReadings']:
         lines.append(f"  note readings, not counted: {', '.join(result['noteReadings'])}")
-    reference = result['reference']
-    if reference:
+    for reference in result['reference']:
         lines.append(f"  {reference['coordinate']} ({YLT_LABEL}; {reference['mapping']}): {reference['text'] or 'no such verse in the YLT asset'}")
     return lines
 
@@ -604,8 +641,8 @@ def main(argv=None, root=ROOT):
         if args.identities:
             print('\n' + POLICY)
     # An identity that does not occur is a result. A reference that cannot be found, or a term with two owners, is not.
-    failed = any((r['kind'] in ('verse', 'xref') and not r['found']) or (r['kind'] == 'term' and len(r['owners']) > 1)
-                 for r in results)
+    failed = any((r['kind'] in ('verse', 'xref') and not r['found'])
+                 or (r['kind'] == 'term' and len({owner['entry'] for owner in r['owners']}) > 1) for r in results)
     return 1 if failed else 0
 
 
