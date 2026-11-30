@@ -21,8 +21,9 @@ Charis is in its glossary/research phase. There is no active translated corpus, 
 | Inspect a vendored LXX verse (native reference) | `npm run lxx -- Gen.1.1` |
 | LXX occurrences of an exact lexeme, by book | `npm run lxx -- --lemma <lemma>` |
 | Source survey of lemma identities: counts, morphology, sample attestations | `npm run survey -- <H-number\|Greek lemma> ...` |
-| Source tokens of one native verse (OSHB or MorphGNT) | `npm run survey -- --verse Gen.2.4` |
-| Other-testament verses cross-referenced to a native verse | `npm run survey -- --xref Ps.16.10` |
+| Every occurrence of an identity, optionally in one book | `npm run survey -- --refs H1697 [--book Deut]` |
+| Source tokens of one native verse (OSHB or MorphGNT), with its YLT verse | `npm run survey -- --verse Gen.2.4` |
+| Other-testament verses cross-referenced to a native verse | `npm run survey -- --xref Ps.16.10 [--has <identity>]` |
 | Which glossary entry owns an English term | `npm run survey -- --term <word>` |
 | Mechanical transliteration | `npm run translit -- <heb\|grk> <word>` |
 | Glossary progress | `npm run stats` |
@@ -40,7 +41,7 @@ Charis is in its glossary/research phase. There is no active translated corpus, 
 - `data/lemmas.json`: derived occurrence index, regenerated from source texts. Not a replacement for inspecting source morphology or a proof of translation equivalence.
 - `data/translit-heb.json` and `data/translit-grk.json`: retained mechanical mappings. Their output is a research spelling, not an automatic approval of a reader-facing loanword.
 
-Reference English helps locate and inspect passages. It must not be reported as the new Charis translation. `glean` and `concord` search English text, not Strong's identifiers; inspect the rebuilt lemma index and vendored source texts for source-lemma occurrences. MorphGNT uses Greek lemma strings rather than Strong's numbers; retain that identity instead of inventing identifiers. NT epistle coordinates can include an ordinal segment, such as `THES/1/1:1`.
+Reference English helps locate and inspect passages. It must not be reported as the new Charis translation. `glean` and `concord` search English text, not Strong's identifiers; for source-lemma occurrences use `npm run survey`, or inspect the rebuilt lemma index and the vendored source texts. MorphGNT uses Greek lemma strings rather than Strong's numbers; retain that identity instead of inventing identifiers. NT epistle coordinates can include an ordinal segment, such as `THES/1/1:1`.
 
 ## Review loop
 
@@ -58,11 +59,13 @@ Edit `docs/research/GENESIS-1-1-5-NOTES.md` for authored research discussion and
 
 ## Source survey
 
-`npm run survey` reads the vendored texts directly and changes nothing. For each identity it reports word tokens and distinct native verses, OSHB homograph components and morphology (including how many tokens are tagged as proper nouns), MorphGNT part of speech, whether the lemma is a hapax, the glossary entry that owns it, and sample occurrences already in the form glossary attestations require. For a Greek lemma it adds the count of the identical lexeme in the vendored LXX, which is occurrence evidence only. `--json` gives machine-readable output.
+`npm run survey` reads the vendored texts directly and changes nothing. For each identity it reports word tokens and distinct native verses, OSHB homograph components, morphology (how many tokens are tagged as proper nouns, and where a rarely used tag stands), the Hebrew or Aramaic split, the consonantal forms the lemma takes, MorphGNT part of speech, whether the lemma is a hapax, the glossary entry that owns it, and sample occurrences already in the form glossary attestations require. For a Greek lemma it adds the count of the identical lexeme in the vendored LXX, which is occurrence evidence only. `--refs` lists every occurrence instead, each one usable as an attestation. The text view shortens long lists and says so; `--json` is complete.
+
+An identity that does not occur is a result, not a failure, and exits 0: absence from the other testament is itself evidence. Exit 1 means that a `--verse` or `--xref` reference could not be found, or that `--term` found two owners for one term.
 
 Counting convention: word tokens in the main text, at native references. Readings inside notes (qere and other alternatives) are listed separately and never added in, the same policy as the Genesis pilot. `data/lemmas.json` is built differently: it also counts note readings and uses remapped reference coordinates, so totals taken from it can be higher (H2617: 251 there; 247 main-text tokens plus 4 note readings). Say which convention a cited count follows, and whether it counts tokens or verses. In a multi-word name OSHB tags each word and marks the first with `+`, so tokens outnumber occurrences.
 
-`--xref` lists the verses of the other testament that `asset/xref.csv` links to a native verse, converted to native references through the retained VerseMap. They are leads for finding where the NT takes up a Hebrew passage, not quotations: open both verses with `--verse` before citing either.
+`--verse` prints the YLT verse under the source tokens, found through the retained VerseMap and labelled as reference English. `--xref` lists the verses of the other testament that `asset/xref.csv` links to a native verse, converted to native references the same way; `--has` keeps only those that contain a given identity. They are leads for finding where the NT takes up a Hebrew passage, not quotations: open both verses with `--verse` before citing either.
 
 ## Validation limits
 

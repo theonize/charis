@@ -4,6 +4,7 @@ Counts are asserted against the vendored source texts, which are pinned and neve
 Glossary ownership is tested against a synthetic dictionary, because real entries change.
 """
 import contextlib
+import gc
 import importlib.util
 import io
 import json
@@ -22,6 +23,12 @@ def load_module():
     return module
 
 
+def entry(identifier, rendering, lemmas, forms=None, alternates=None):
+    return {'id': identifier, 'rendering': rendering, 'status': 'candidate', 'forms': forms or {},
+            'correspondence': {'status': 'candidate' if len(lemmas) == 2 else 'unresolved'},
+            'lemmas': lemmas, 'alternates': alternates or []}
+
+
 class SurveyTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -30,6 +37,18 @@ class SurveyTests(unittest.TestCase):
         cls.greek = cls.m.load_greek()
         cls.lxx = cls.m.load_lxx()
 
+    @classmethod
+    def tearDownClass(cls):
+        # Release the corpus so that later test modules are not slowed by a very large heap.
+        del cls.rows, cls.notes, cls.greek, cls.lxx
+        gc.collect()
+
+    def run_main(self, argv, root=None):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            status = self.m.main(argv, root) if root else self.m.main(argv)
+        return status, out.getvalue()
+
     def test_lexical_numbers_cover_prefixes_homographs_and_multiword_names(self):
         m = self.m
         self.assertEqual(m.lexical_numbers('c/b/4438'), ['4438'])
@@ -37,22 +56,26 @@ class SurveyTests(unittest.TestCase):
         self.assertEqual(m.lexical_numbers('1008+'), ['1008'])
         self.assertEqual(m.lexical_numbers('c'), [])
 
-    def test_note_readings_are_listed_and_never_counted(self):
+    def test_note_readings_are_listed_in_full_and_never_counted(self):
         m = self.m
         xml = ('<osis><verse osisID="Gen.1.1"><w lemma="113">a</w><note type="variant">'
                '<rdg type="x-qere"><w lemma="l/113">b</w></rdg></note></verse></osis>')
         self.assertEqual(m.note_readings(xml), [('Gen.1.1', 'l/113')])
-        result = m.survey_hebrew('H113', self.rows, self.notes, {})
-        self.assertEqual((result['tokens'], result['verses']), (328, 281))
-        self.assertEqual(result['noteReadings'], {'count': 1, 'refs': ['Prov.30.10']})
+        adon = m.survey_hebrew('H113', self.rows, self.notes, {})
+        self.assertEqual((adon['tokens'], adon['verses'], adon['noteReadings']), (328, 281, ['Prov.30.10']))
+        davar = m.survey_hebrew('H1697', self.rows, self.notes, {})
+        self.assertEqual(len(davar['noteReadings']), 13)
+        # The text view shortens the list, and says that it has.
+        self.assertIn('… and 5 more', '\n'.join(m.render(davar)))
 
     def test_hebrew_survey_reports_morphology_and_usable_attestations(self):
         m = self.m
         result = m.survey_hebrew('H3068', self.rows, self.notes, {'H3068': {'entry': 'x'}})
         self.assertTrue(result['found'])
         self.assertEqual((result['tokens'], result['properNounTokens'], result['hapax']), (6521, 6521, False))
-        self.assertEqual(result['language'], 'Hebrew')
+        self.assertEqual(result['languages'], {'Hebrew': 6521})
         self.assertEqual(result['morphology'], {'Np': 6521})
+        self.assertEqual(result['rareMorphology'], {})
         self.assertEqual(result['glossary'], {'entry': 'x'})
         self.assertEqual(len({s['ref'].split('.')[0] for s in result['samples']}), 3)
         attested = {(r['ref'], r['lemmaRaw']) for r in self.rows}
@@ -61,20 +84,43 @@ class SurveyTests(unittest.TestCase):
             self.assertIn((sample['attestation']['ref'], sample['attestation']['token']), attested)
             self.assertEqual(m.lexical_numbers(sample['attestation']['token'])[-1], '3068')
 
+    def test_rare_tagging_languages_and_spellings_are_located(self):
+        m = self.m
+        davar = m.survey_hebrew('H1697', self.rows, self.notes, {})
+        self.assertEqual(davar['morphology'], {'Nc': 1441, 'Np': 1})
+        self.assertEqual(davar['rareMorphology'], {'Np': ['Amos.6.13']})
+        self.assertEqual(sum(davar['lemmaAttributes'].values()), 1442)
+        self.assertEqual(len(davar['lemmaAttributes']), 12)
+        aramaic_name = m.survey_hebrew('H5020', self.rows, self.notes, {})
+        self.assertEqual(aramaic_name['languages'], {'Aramaic': 31, 'Hebrew': 1})
+        self.assertIn('language: Aramaic ×31, Hebrew ×1', '\n'.join(m.render(aramaic_name)))
+        name = m.survey_hebrew('H5019', self.rows, self.notes, {})
+        self.assertEqual(name['forms'], {'נבוכדראצר': 32, 'נבוכדנאצר': 14, 'נבכדנאצר': 7, 'נבכדנצר': 3,
+                                         'נבוכדנצר': 2, 'נבוכדראצור': 1})
+
     def test_homograph_letters_and_multiword_names_are_kept_visible(self):
         m = self.m
         chesed = m.survey_hebrew('H2617', self.rows, self.notes, {})
         self.assertEqual(chesed['components'], {'2617 a': 245, '2617 b': 2})
-        self.assertEqual(chesed['noteReadings']['count'], 4)
+        self.assertEqual(len(chesed['noteReadings']), 4)
         bethel = m.survey_hebrew('H1008', self.rows, self.notes, {})
         self.assertEqual(bethel['components'], {'1008+': 72, '1008': 72})
+        self.assertEqual(bethel['forms'], {'בית': 72, 'אל': 72})
         self.assertIn('multi-word lemma', '\n'.join(m.render(bethel)))
 
-    def test_unknown_hebrew_identity_is_not_found(self):
-        result = self.m.survey_hebrew('H99999', self.rows, self.notes, {})
-        self.assertFalse(result['found'])
-        self.assertEqual((result['tokens'], result['samples']), (0, []))
-        self.assertIn('not found', '\n'.join(self.m.render(result)))
+    def test_an_absent_identity_is_a_result_not_an_error(self):
+        m = self.m
+        hebrew = m.survey_hebrew('H99999', self.rows, self.notes, {})
+        self.assertFalse(hebrew['found'])
+        self.assertEqual((hebrew['tokens'], hebrew['samples']), (0, []))
+        self.assertIn('not in the OSHB main text', m.render(hebrew)[0])
+        greek = m.survey_greek('Ναβουχοδονοσόρ', self.greek, self.lxx, {})
+        self.assertFalse(greek['found'])
+        self.assertIn('not in MorphGNT', m.render(greek)[0])
+        if self.lxx is not None:
+            self.assertEqual(greek['lxx']['tokens'], 129)
+        status, _ = self.run_main(['Ναβουχοδονοσόρ'])
+        self.assertEqual(status, 0)
 
     def test_greek_survey_counts_tokens_and_verses_at_native_references(self):
         m = self.m
@@ -96,15 +142,37 @@ class SurveyTests(unittest.TestCase):
         self.assertFalse(missing['found'])
         self.assertEqual(missing['suggestions'], ['κύριος'])
 
-    def test_verse_view_keeps_source_order_and_native_references(self):
+    def test_occurrence_lists_are_complete_and_filter_by_book(self):
+        m = self.m
+        everything = m.list_occurrences('H1697', self.rows, self.greek)
+        self.assertEqual((everything['tokens'], len(everything['occurrences'])), (1442, 1442))
+        amos = m.list_occurrences('h1697', self.rows, self.greek, 'Amos')
+        self.assertEqual((amos['identity'], amos['tokens'], len(amos['occurrences'])), ('H1697', 1442, 10))
+        self.assertEqual(amos['occurrences'][5], {
+            'ref': 'Amos.6.13', 'surface': 'דָבָ֑ר', 'lemma': '1697', 'morphology': 'HNp',
+            'attestation': {'source': 'oshb', 'ref': 'Amos.6.13', 'token': '1697'}})
+        romans = m.list_occurrences('ῥῆμα', self.rows, self.greek, 'ROM')
+        self.assertEqual([o['ref'] for o in romans['occurrences']], ['ROM.10.8', 'ROM.10.8', 'ROM.10.17', 'ROM.10.18'])
+        self.assertEqual(romans['occurrences'][0]['attestation'], {'source': 'morphgnt', 'ref': 'ROM.10.8', 'token': 'ῥῆμα'})
+
+    def test_verse_view_keeps_source_order_and_shows_the_reference_english(self):
         m = self.m
         genesis = m.show_verse('Gen.1.1')
         self.assertEqual((genesis['source'], len(genesis['tokens']), genesis['tokens'][0]['lemma']), ('oshb', 7, 'b/7225'))
+        self.assertEqual(genesis['reference']['coordinate'], 'GEN/1:1')
+        self.assertTrue(genesis['reference']['text'].startswith('In the beginning'))
+        # WLC Ps 51:6 is English Ps 51:4, and the coordinate is the one the reference tools print.
+        psalm = m.show_verse('Ps.51.6')
+        self.assertEqual((psalm['reference']['coordinate'], psalm['reference']['mapping']), ('PSLM/51:4', 'renumbered by VerseMap, full'))
+        self.assertIn('Against Thee', psalm['reference']['text'])
         matthew = m.show_verse('MATT.3.3')
-        self.assertEqual(matthew['source'], 'morphgnt')
+        self.assertEqual((matthew['source'], matthew['reference']['coordinate']), ('morphgnt', 'MATT/3:3'))
         self.assertIn('κύριος', [t['lemma'] for t in matthew['tokens']])
+        self.assertEqual(m.show_verse('Exod.20.3')['reference']['coordinate'], 'EX/20:3')
+        self.assertIn('reference English', '\n'.join(m.render(matthew)))
         self.assertFalse(m.show_verse('Gen.99.1')['found'])
         self.assertIn('npm run lxx', m.show_verse('Nope.1.1')['hint'])
+        self.assertEqual(self.run_main(['--verse', 'Gen.99.1'])[0], 1)
 
     def test_cross_references_cross_the_testaments_in_native_coordinates(self):
         m = self.m
@@ -113,6 +181,9 @@ class SurveyTests(unittest.TestCase):
         self.assertIn({'xref': 'Acts.2.27-Acts.2.31', 'native': 'ACTS.2.27', 'through': 'ACTS.2.31'}, psalm['otherTestament'])
         self.assertTrue(all(item['native'].split('.')[0] in m.MORPHGNT_BOOKS for item in psalm['otherTestament']))
         self.assertGreater(psalm['sameTestament'], 0)
+        # A single verse inside a listed range is the same lead twice, so it is dropped.
+        natives = [item['native'] for item in psalm['otherTestament'] if not item['through']]
+        self.assertNotIn('ACTS.2.31', natives)
         # English Ps 51:4 is WLC Ps 51:6: the retained VerseMap converts it back to the native verse.
         romans = m.cross_references('ROM.3.4')
         self.assertEqual(romans['english'], 'Rom.3.4')
@@ -121,32 +192,48 @@ class SurveyTests(unittest.TestCase):
         self.assertFalse(m.cross_references('Nope.1.1')['found'])
         self.assertIn('leads', m.XREF_CAVEAT)
 
-    def test_term_ownership_follows_the_glossary_key_for_every_owned_term(self):
+    def test_cross_references_can_be_narrowed_to_verses_holding_a_lemma(self):
         m = self.m
-        entry = {'id': 'malkut', 'rendering': 'kingdom', 'status': 'candidate', 'forms': {'plural': 'kingdoms'},
-                 'correspondence': {'status': 'candidate'},
-                 'lemmas': [{'lang': 'heb', 'strongs': 'H4438'}, {'lang': 'grk', 'lemma': 'βασιλεία'}],
-                 'alternates': [{'rendering': 'Steadfast  Reign', 'status': 'candidate', 'forms': {'plural': 'reigns'}}]}
-        unresolved = {'id': 'charis', 'rendering': None, 'status': 'candidate', 'forms': {},
-                      'correspondence': {'status': 'unresolved'}, 'lemmas': [{'lang': 'grk', 'lemma': 'χάρις'}]}
+        lemmas_at = {}
+        for row in self.greek:
+            lemmas_at.setdefault(row['ref'], set()).add(row['lemma'])
+        everything = m.cross_references('Isa.40.8')
+        narrowed = m.cross_references('Isa.40.8', has={'ῥῆμα'}, lemmas_at=lemmas_at)
+        self.assertLess(len(narrowed['otherTestament']), len(everything['otherTestament']))
+        self.assertEqual(narrowed['dropped'], len(everything['otherTestament']) - len(narrowed['otherTestament']))
+        self.assertTrue(all(item['has'] == ['ῥῆμα'] for item in narrowed['otherTestament']))
+        self.assertIn('PETE/1.1.25', [v for item in narrowed['otherTestament'] for v in m.span(item['native'], item['through'])])
+        self.assertEqual(m.span('ACTS.2.27', 'ACTS.2.29'), ['ACTS.2.27', 'ACTS.2.28', 'ACTS.2.29'])
+
+    def test_term_ownership_follows_the_glossary_key_and_reports_every_owner(self):
+        m = self.m
+        malkut = entry('malkut', 'kingdom', [{'lang': 'heb', 'strongs': 'H4438'}, {'lang': 'grk', 'lemma': 'βασιλεία'}],
+                       forms={'plural': 'kingdoms'},
+                       alternates=[{'rendering': 'Steadfast  Reign', 'status': 'candidate', 'forms': {'plural': 'reigns'}}])
+        charis = entry('charis', None, [{'lang': 'grk', 'lemma': 'χάρις'}])
+        rival = entry('mamlakah', 'realm', [{'lang': 'heb', 'strongs': 'H4467'}], forms={'plural': 'Kingdoms'})
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            (root / 'dict.json').write_text(json.dumps({'entries': [entry, unresolved]}), encoding='utf-8')
+            (root / 'dict.json').write_text(json.dumps({'entries': [malkut, charis]}), encoding='utf-8')
             identities, terms = m.load_glossary(root)
-            out = io.StringIO()
-            with contextlib.redirect_stdout(out):
-                status = m.main(['--json', '--term', 'KINGDOM', '--term', 'nothing'], root)
+            clean_status, clean_out = self.run_main(['--json', '--term', 'KINGDOM', '--term', 'nothing'], root)
+            (root / 'dict.json').write_text(json.dumps({'entries': [malkut, charis, rival]}), encoding='utf-8')
+            clash_status, clash_out = self.run_main(['--term', 'kingdoms'], root)
         self.assertEqual(identities['H4438']['entry'], 'malkut')
         self.assertEqual(identities['grk:βασιλεία']['lemmas'], ['H4438', 'βασιλεία'])
         self.assertEqual(identities['grk:χάρις']['rendering'], None)
-        self.assertEqual(terms['kingdom']['role'], 'rendering')
-        self.assertEqual(terms['kingdoms']['role'], 'form (plural)')
-        self.assertEqual(terms[m.term_key(' steadfast reign ')]['role'], 'alternate (candidate)')
-        self.assertEqual(terms['reigns']['role'], 'form (plural) of alternate Steadfast  Reign')
+        self.assertEqual([o['role'] for o in terms['kingdom']], ['rendering'])
+        self.assertEqual([o['role'] for o in terms['kingdoms']], ['form (plural)'])
+        self.assertEqual([o['role'] for o in terms[m.term_key(' steadfast reign ')]], ['alternate (candidate)'])
+        self.assertEqual([o['role'] for o in terms['reigns']], ['form (plural) of alternate Steadfast  Reign'])
         self.assertEqual(len(terms), 4)
-        self.assertEqual(status, 0)
-        owners = [r['owner'] for r in json.loads(out.getvalue())['results']]
-        self.assertEqual((owners[0]['entry'], owners[1]), ('malkut', None))
+        owners = [r['owners'] for r in json.loads(clean_out)['results']]
+        self.assertEqual((clean_status, [o['entry'] for o in owners[0]], owners[1]), (0, ['malkut'], []))
+        # Two entries claiming one spelling is the collision I2 forbids: both owners are named and the run fails.
+        self.assertEqual(clash_status, 1)
+        self.assertIn('COLLISION', clash_out)
+        self.assertIn('malkut as form (plural)', clash_out)
+        self.assertIn('mamlakah as form (plural)', clash_out)
 
 
 if __name__ == '__main__':
