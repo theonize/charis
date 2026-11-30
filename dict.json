@@ -4100,6 +4100,47 @@
         "Transliteration labels and the Hebrew headword are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers."
       ],
       "decision": null
+    },
+    {
+      "id": "kyrieuo",
+      "rendering": "lord over",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "thirdPerson": "lords over",
+        "past": "lorded over",
+        "pastParticiple": "lorded over",
+        "presentParticiple": "lording over"
+      },
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "κυριεύω",
+          "strongs": null,
+          "translit": "kyrieuo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "ROM.6.9",
+              "token": "κυριεύω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart selected. Research lead: מָשַׁל (H4910, 'rule') is a plausible semantic neighbor, but no LXX corpus is vendored to check usage; not paired. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Denominative verb of κύριος: to exercise lordship over (Rom 6:9 death no longer lords over him; Luke 22:25 kings of the gentiles). 'lord over' keeps the visible link to 'lord' (kyrios) that 'rule' or 'dominate' would sever, and leaves 'rule' free for other lemmas. Distribution: MorphGNT 7 tokens. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-30 as a κύριος cognate (entry `kyrios`); no approval implied.",
+        "Open question: κατακυριεύω (intensified, 'lord it over', e.g. Matt 20:25, 1 Pet 5:3) is a separate lemma needing a distinct rendering; not entered.",
+        "Open question: phrasal verb forms are a human decision.",
+        "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
+      ],
+      "decision": null
     }
   ]
 }

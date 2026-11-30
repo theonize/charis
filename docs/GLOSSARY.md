@@ -1347,6 +1347,36 @@ Research notes:
 - Open questions: whether non-Israelite priests \(e.g. Gen.41.45 of On\) and the H3547 verb or ἱερατεύω/ἱεράτευμα/ἀρχιερεύς \(high priest\) need separate entries, and how priesthood/priestly would be owned; none are proposed here.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers.
 
+## kyrieuo
+
+- Rendering: **lord over** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Denominative verb of κύριος: to exercise lordship over \(Rom 6:9 death no longer lords over him; Luke 22:25 kings of the gentiles\). 'lord over' keeps the visible link to 'lord' \(kyrios\) that 'rule' or 'dominate' would sever, and leaves 'rule' free for other lemmas. Distribution: MorphGNT 7 tokens. Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. Research lead: מָשַׁל \(H4910, 'rule'\) is a plausible semantic neighbor, but no LXX corpus is vendored to check usage; not paired. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### grk: κυριεύω
+
+Transliteration: kyrieuo; Strong’s: not supplied by source.
+
+Source lemma spelling: κυριεύω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: ROM.6.9 — lemma token: κυριεύω
+
+Grammatical forms:
+
+- past: lorded over
+- pastParticiple: lorded over
+- presentParticiple: lording over
+- thirdPerson: lords over
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-30 as a κύριος cognate \(entry \`kyrios\`\); no approval implied.
+- Open question: κατακυριεύω \(intensified, 'lord it over', e.g. Matt 20:25, 1 Pet 5:3\) is a separate lemma needing a distinct rendering; not entered.
+- Open question: phrasal verb forms are a human decision.
+- MorphGNT supplies no Strong's numbers; transliteration is a manual research label.
+
 ## kyrios
 
 - Rendering: **lord** (translation; candidate)
