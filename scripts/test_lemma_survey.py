@@ -118,6 +118,13 @@ class SurveyTests(unittest.TestCase):
         self.assertEqual((other['tokens'], other['glossary']), (2, {'entry': 'own'}))
         self.assertEqual([o['ref'] for o in m.list_occurrences('H2617b', self.rows, self.greek)['occurrences']], ['Lev.20.17', 'Prov.14.34'])
         self.assertEqual(self.run_main(['H2617b'])[0], 0)
+        # Note readings and the cross-reference filter follow the letter as well.
+        self.assertEqual(m.lexical_identities('c/7760 a'), {'7760', '7760a'})
+        self.assertIn('Gen.24.33', m.survey_hebrew('H7760a', self.rows, self.notes, {})['noteReadings'])
+        self.assertNotIn('Gen.24.33', m.survey_hebrew('H7760b', self.rows, self.notes, {})['noteReadings'])
+        out = self.run_main(['--xref', 'JOHN.1.1', '--has', 'H1254a'])[1]
+        self.assertIn('Gen.1.1', out)
+        self.assertIn('has H1254a', out)
 
     def test_an_absent_identity_is_a_result_not_an_error(self):
         m = self.m

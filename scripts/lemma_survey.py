@@ -90,6 +90,16 @@ def component_numbers(lemma_raw):
     return [match.group(1) if match else None for match in matches]
 
 
+def lexical_identities(lemma_raw):
+    """Every identity a raw OSHB lemma attribute carries: its numbers, and each with its homograph letter."""
+    found = set()
+    for component in lemma_raw.split('/'):
+        match = COMPONENT.fullmatch(component)
+        if match:
+            found.update({match.group(1), match.group(1) + (match.group(2) or '')})
+    return found
+
+
 def lexical_numbers(lemma_raw):
     """Numeric identities in a raw OSHB lemma attribute: 'c/b/4438' -> ['4438'], '1008+' -> ['1008']."""
     return [number for number in component_numbers(lemma_raw) if number]
@@ -317,7 +327,7 @@ def survey_hebrew(identity, rows, notes, glossary, suggested_by=None):
         kind='identity', identity=identity, source='oshb', found=bool(hits),
         languages=dict(Counter(h['language'] for h in hits).most_common()),
         tokens=len(hits), verses=len({h['ref'] for h in hits}), hapax=len(hits) == 1,
-        noteReadings=[ref for ref, lemma in notes if number in lexical_numbers(lemma)],
+        noteReadings=[ref for ref, lemma in notes if identity[1:] in lexical_identities(lemma)],
         components=dict(Counter(h['component'] for h in hits).most_common()),
         lemmaAttributes=dict(Counter(h['lemmaRaw'] for h in hits).most_common()),
         forms=dict(Counter(h['form'] for h in hits).most_common()),
@@ -627,7 +637,7 @@ def main(argv=None, root=ROOT):
             for row in greek_rows:
                 lemmas_at.setdefault(row['ref'], set()).add(row['lemma'])
             for row in hebrew_rows:
-                lemmas_at.setdefault(row['ref'], set()).update('H' + n for n in lexical_numbers(row['lemmaRaw']))
+                lemmas_at.setdefault(row['ref'], set()).update('H' + n for n in lexical_identities(row['lemmaRaw']))
         results += [cross_references(ref, root, wanted, lemmas_at) for ref in args.xref]
     results += [dict(kind='term', term=word, found=True, owners=terms.get(term_key(word), [])) for word in args.term]
 
