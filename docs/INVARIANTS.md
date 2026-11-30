@@ -8,9 +8,9 @@ Each source lemma belongs to one glossary entry. Check source identities, includ
 
 ## I2 — English-term ownership (absolute) and singular correspondence
 
-Every English term claimed in the glossary — a primary rendering, an alternate, or any listed form of either; compared by spelling, case-insensitively — is owned by exactly one entry. There is no intentional-collision exception. An entry may own several terms; no term may have two owners. A shared rendering across languages belongs to one explicit correspondence entry, with at most one lemma per language. Pairing evidence and uncertainty must be recorded; duplicate entries are not a workaround. An entry with a single lemma carries an `unresolved` correspondence: an open gap to close (P2), unless its correspondence rationale records that the lemma is a hapax legomenon.
+Every English term claimed in the glossary — a primary rendering, an alternate, or any listed form of either; compared by spelling, case-insensitively — is owned by exactly one entry. There is no intentional-collision exception. An entry may own several terms; no term may have two owners. A shared rendering across languages belongs to one explicit correspondence entry, with at most one lemma per language. Pairing evidence and uncertainty must be recorded; duplicate entries are not a workaround. An entry with a single lemma carries an `unresolved` correspondence: an open gap to close (P2), unless its correspondence rationale records one of the P2 exceptions: a hapax legomenon, or a proper name with no counterpart name in the other testament.
 
-**Check:** `dict-lint` inverts every entry's owned terms; any term with two owners is an error. Each alternate carries its own candidate/decided gate and cannot be decided ahead of its entry. `npm run stats` reports how many correspondences are still unresolved; whether a lemma is truly a hapax legomenon is not checked mechanically.
+**Check:** `dict-lint` inverts every entry's owned terms; any term with two owners is an error. Each alternate carries its own candidate/decided gate and cannot be decided ahead of its entry. `npm run stats` reports how many correspondences are still unresolved; whether a P2 exception actually applies is not checked mechanically.
 
 ## I3 — Explicit grammatical forms
 
