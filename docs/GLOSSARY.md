@@ -1347,6 +1347,32 @@ Research notes:
 - Open questions: whether non-Israelite priests \(e.g. Gen.41.45 of On\) and the H3547 verb or ἱερατεύω/ἱεράτευμα/ἀρχιερεύς \(high priest\) need separate entries, and how priesthood/priestly would be owned; none are proposed here.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers.
 
+## kyriakos
+
+- Rendering: **dominical** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Adjective 'belonging to the Lord' \(1 Cor 11:20 the Lord's supper; Rev 1:10 the Lord's day\). The natural English 'Lord's' is an inflection of 'lord', which \`kyrios\` owns, so it cannot be a distinct rendering under P1. 'dominical' is the precise academic term for exactly this sense. Distribution: MorphGNT 2 tokens. Counts establish distribution, not semantic fit.
+- Correspondence: **unresolved** — No Hebrew counterpart: the adjective is a Greek derivational form with no evident Hebrew lexical counterpart. Not a hapax \(2 tokens\), so recorded as an open gap pending human ruling.
+- Correspondence decision: None (human review required)
+
+### grk: κυριακός
+
+Transliteration: kyriakos; Strong’s: not supplied by source.
+
+Source lemma spelling: κυριακός (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: 1COR.11.20 — lemma token: κυριακός
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Fresh research candidate proposed 2026-11-30 as a κύριος cognate \(entry \`kyrios\`\); no approval implied.
+- Open question: 'dominical' is technical; the alternative is to treat κυριακός as rendered by the inflection 'lord's' and merge it into \`kyrios\`, which would make one entry own two Greek lemmas, not permitted by I2. Human ruling needed.
+- MorphGNT supplies no Strong's numbers; transliteration is a manual research label.
+
 ## kyrieuo
 
 - Rendering: **lord over** (translation; candidate)

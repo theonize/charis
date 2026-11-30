@@ -4178,6 +4178,41 @@
         "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
       ],
       "decision": null
+    },
+    {
+      "id": "kyriakos",
+      "rendering": "dominical",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "κυριακός",
+          "strongs": null,
+          "translit": "kyriakos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "1COR.11.20",
+              "token": "κυριακός"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Hebrew counterpart: the adjective is a Greek derivational form with no evident Hebrew lexical counterpart. Not a hapax (2 tokens), so recorded as an open gap pending human ruling.",
+        "decision": null
+      },
+      "rationale": "Adjective 'belonging to the Lord' (1 Cor 11:20 the Lord's supper; Rev 1:10 the Lord's day). The natural English 'Lord's' is an inflection of 'lord', which `kyrios` owns, so it cannot be a distinct rendering under P1. 'dominical' is the precise academic term for exactly this sense. Distribution: MorphGNT 2 tokens. Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Fresh research candidate proposed 2026-11-30 as a κύριος cognate (entry `kyrios`); no approval implied.",
+        "Open question: 'dominical' is technical; the alternative is to treat κυριακός as rendered by the inflection 'lord's' and merge it into `kyrios`, which would make one entry own two Greek lemmas, not permitted by I2. Human ruling needed.",
+        "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
+      ],
+      "decision": null
     }
   ]
 }
