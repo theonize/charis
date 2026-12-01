@@ -29,6 +29,8 @@ Charis is in its glossary/research phase. There is no active translated corpus, 
 | Glossary progress | `npm run stats` |
 | Generate Genesis 1:1–5 inventory, occurrence index, evidence, and dossier | `npm run research:genesis` |
 | Check Genesis research artifacts are current | `npm run research:check` |
+| Regenerate the mechanical test translation of Genesis 1 | `npm run translate` |
+| Check the test translation is current | `npm run translate:check` |
 | Run source research regression tests (Python 3, standard library) | `npm run research:test` |
 | Refresh pinned source copies (explicit source-update task only) | `npm run fetch-sources [-- morphgnt\|oshb\|lxx]` |
 
@@ -66,6 +68,10 @@ An identity that does not occur is a result, not a failure, and exits 0: absence
 Counting convention: word tokens in the main text, at native references. Readings inside notes (qere and other alternatives) are listed separately and never added in, the same policy as the Genesis pilot. `data/lemmas.json` is built differently: it also counts note readings and uses remapped reference coordinates, so totals taken from it can be higher (H2617: 251 there; 247 main-text tokens plus 4 note readings). Say which convention a cited count follows, and whether it counts tokens or verses. In a multi-word name OSHB tags each word and marks the first with `+`, so tokens outnumber occurrences.
 
 `--verse` prints the YLT verse under the source tokens, found through the retained VerseMap and labelled as reference English. `--xref` lists the verses of the other testament that `asset/xref.csv` links to a native verse, converted to native references the same way; `--has` keeps only those that contain a given identity. They are leads for finding where the NT takes up a Hebrew passage, not quotations: open both verses with `--verse` before citing either.
+
+## Test translation
+
+`npm run translate` writes `docs/translation/GENESIS-1.md`, a mechanical test of the translation pipeline and not Charis text. It renders the source in order, one output per morpheme: a glossary rendering where one exists, and the original Hebrew where none does. No English is supplied for what the source lacks. Only one inflection is applied (a plural noun takes its entry's plural form); verb inflection, prefixes and suffixes have no rules yet, and per-occurrence selection between alternates is not recorded, so the primary rendering is used. Regenerate it after every change to `dict.json`; `npm run verify` fails when it is stale.
 
 ## Validation limits
 
