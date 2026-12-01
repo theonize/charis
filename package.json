@@ -23,11 +23,13 @@
     "survey": "python3 scripts/lemma_survey.py",
     "research:genesis": "python3 scripts/passage_research.py",
     "research:check": "python3 scripts/passage_research.py --check",
+    "translate": "python3 scripts/passage_translation.py",
+    "translate:check": "python3 scripts/passage_translation.py --check",
     "research:test": "python3 -m unittest discover -s scripts -p 'test_*.py'",
-    "check-all": "npm run dict-lint && npm run glossary -- --check && npm run research:check",
+    "check-all": "npm run dict-lint && npm run glossary -- --check && npm run research:check && npm run translate:check",
     "fetch-sources": "tsx scripts/fetch-sources.ts",
     "build-lemmas": "tsx scripts/build-lemmas.ts",
-    "rebuild": "npm run build-lemmas && npm run glossary && npm run research:genesis"
+    "rebuild": "npm run build-lemmas && npm run glossary && npm run research:genesis && npm run translate"
   },
   "dependencies": {
 

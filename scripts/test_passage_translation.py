@@ -1,0 +1,45 @@
+"""Regression tests for the mechanical passage translation (stdlib only)."""
+import importlib.util
+import unittest
+from pathlib import Path
+
+spec = importlib.util.spec_from_file_location('passage_translation', Path(__file__).with_name('passage_translation.py'))
+m = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(m)
+
+
+def entry(id, rendering, strongs, forms=None, status='decided', alternates=None):
+    return {'id': id, 'rendering': rendering, 'status': status, 'forms': forms or {}, 'alternates': alternates or [],
+            'lemmas': [{'lang': 'heb', 'strongs': strongs}]}
+
+
+class TranslationTests(unittest.TestCase):
+    def test_each_morpheme_is_english_or_original_and_nothing_is_supplied(self):
+        index = m.glossary_index({'entries': [entry('shamayim', 'heavens', 'H8064'), entry('mayim', 'water', 'H4325', {'plural': 'waters'})]})
+        row = {'lemmaRaw': 'd/8064', 'morphology': 'HTd/Ncmpa', 'surface': 'הַ/שָּׁמַ֖יִם'}
+        self.assertEqual([p['text'] for p in m.render_token(row, index)], ['הַ', 'heavens'])
+        plural = {'lemmaRaw': 'd/4325', 'morphology': 'HTd/Ncmpa', 'surface': 'הַ/מָּֽיִם'}
+        self.assertEqual([p['text'] for p in m.render_token(plural, index)], ['הַ', 'waters'])
+        # No entry: the word stays in Hebrew, without cantillation. A suffix with no lemma stays in Hebrew.
+        self.assertEqual([p['text'] for p in m.render_token({'lemmaRaw': '853', 'morphology': 'HTo', 'surface': 'אֵ֥ת'}, index)], ['אֵת'])
+        suffix = {'lemmaRaw': '5869 a', 'morphology': 'HNcbdc/Sp3ms', 'surface': 'עֵינֵי/ו'}
+        self.assertEqual([(p['text'], p['english']) for p in m.render_token(suffix, index)], [('עֵינֵי', False), ('ו', False)])
+
+    def test_homograph_letters_and_unresolved_entries(self):
+        index = m.glossary_index({'entries': [entry('bara', 'bara', 'H1254'), entry('chesed-b', 'reproach', 'H2617b'), entry('charis', None, 'H9999')]})
+        self.assertEqual(m.render_morpheme('1254 a', 'Vqp3ms', '', index)[0], 'bara')
+        self.assertEqual(m.render_morpheme('2617 b', 'Ncmsa', '', index)[0], 'reproach')
+        self.assertIsNone(m.render_morpheme('2617 a', 'Ncmsa', '', index)[0])
+        self.assertIsNone(m.render_morpheme('9999', 'Ncmsa', '', index)[0])
+
+    def test_genesis_1_draft_is_generated_and_current(self):
+        artifacts = m.build()
+        text = artifacts['docs/translation/GENESIS-1.md']
+        self.assertIn('**Not Charis text.**', text)
+        self.assertIn('reshith bara elohim', text.split('**1:1**')[1].split('\n')[0])
+        self.assertIn('**1:31**', text)
+        self.assertEqual(m.main(['--check']), 0)
+
+
+if __name__ == '__main__':
+    unittest.main()
