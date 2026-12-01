@@ -2613,7 +2613,7 @@ Research notes:
 - Rendering: **Yahweh** (transliteration; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "Yahweh" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Loanword for the divine name; the earlier project README cited Yahweh as its canonical example of transliteration. Source distribution by the repository parsers \(OSHB; H3068: 6521 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **unresolved** — No Greek counterpart: the entry rests unpaired under the P2 name exception \(a proper name with no counterpart name in the other testament\). OSHB tags every H3068 token as a proper noun, and no MorphGNT lemma writes the name. Where Matt.3.3 quotes Isa.40.3, κύριος stands in its place; κύριος is a title, so a substitution and not a counterpart, and is proposed with adon in the kyrios entry. ἁλληλουϊά \(Rev.19.1\) carries only the short form יה \(H3050\), a separate identity. Author's ruling 2026-11-30: there being no Greek counterpart, the entry falls under the exception.
+- Correspondence: **unresolved** — P2 exception \(proper name with no counterpart name in the other testament; PREMISES P2, adopted 2026-11-30 via theonize/charis\#10\): the Greek NT never writes יהוה, and κύριος, the title standing where the name would be, is a substitution, not a counterpart. No Greek pair is sought; the entry remains single-language by rule.
 - Correspondence decision: None (human review required)
 
 ### heb: יהוה
