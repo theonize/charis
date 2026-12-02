@@ -4,67 +4,67 @@
 
 **Not Charis text.** A test of the translation pipeline. Each source morpheme (prefix, word or suffix) is shown in English where the glossary has a rendering for it, and in Hebrew where it does not. No English is supplied for anything the source lacks, so the lines are not meant to read as English sentences. Renderings marked with * are candidates, not decided. Only one inflection is applied: a plural noun takes its entry's listed plural. Verb inflection, prefixes and suffixes have no rules yet.
 
-**1:1** in* reshith bara elohim the* heavens and* the* land
+**1:1** in* reshith bara elohim the* heavens and the* land
 
-**1:2** and* the* land be tohu and* bohu and* darkness עַל face abyss and* ruach elohim flutter עַל face the* waters
+**1:2** and the* land be tohu and bohu and darkness עַל face abyss and ruach elohim flutter עַל face the* waters
 
-**1:3** and* say elohim be light and* be light
+**1:3** and say elohim be light and be light
 
-**1:4** and* see elohim the* light כִּי good and* separate elohim between the* light and* between the* darkness
+**1:4** and see elohim the* light כִּי good and separate elohim between the* light and between the* darkness
 
-**1:5** and* call elohim to* the* light day and* to* the* darkness call night and* be evening and* be morning day one
+**1:5** and call elohim to* the* light day and to* the* darkness call night and be evening and be morning day one
 
-**1:6** and* say elohim be רָקִיעַ in* תוֹךְ the* waters and* be separate between waters to* waters
+**1:6** and say elohim be רָקִיעַ in* תוֹךְ the* waters and be separate between waters to* waters
 
-**1:7** and* יַּעַשׂ elohim the* רָקִיעַ and* separate between the* waters אֲשֶׁר from* תַּחַת to* the* רָקִיעַ and* between the* waters אֲשֶׁר from* עַל to* the* רָקִיעַ and* be כֵן
+**1:7** and יַּעַשׂ elohim the* רָקִיעַ and separate between the* waters אֲשֶׁר from* תַּחַת to* the* רָקִיעַ and between the* waters אֲשֶׁר from* עַל to* the* רָקִיעַ and be כֵן
 
-**1:8** and* call elohim to* the* רָקִיעַ heavens and* be evening and* be morning day שֵׁנִי
+**1:8** and call elohim to* the* רָקִיעַ heavens and be evening and be morning day שֵׁנִי
 
-**1:9** and* say elohim יִקָּווּ the* waters from* תַּחַת the* heavens אֶל מָקוֹם one and* see the* יַּבָּשָׁה and* be כֵן
+**1:9** and say elohim יִקָּווּ the* waters from* תַּחַת the* heavens אֶל מָקוֹם one and see the* יַּבָּשָׁה and be כֵן
 
-**1:10** and* call elohim to* the* יַּבָּשָׁה land and* to* מִקְוֵה the* waters call יַמִּים and* see elohim כִּי good
+**1:10** and call elohim to* the* יַּבָּשָׁה land and to* מִקְוֵה the* waters call יַמִּים and see elohim כִּי good
 
-**1:11** and* say elohim תַּדְשֵׁא the* land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי to* מִינ וֹ אֲשֶׁר זַרְע וֹ in* וֹ עַל the* land and* be כֵן
+**1:11** and say elohim תַּדְשֵׁא the* land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי to* מִינ וֹ אֲשֶׁר זַרְע וֹ in* וֹ עַל the* land and be כֵן
 
-**1:12** and* תּוֹצֵא the* land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to* מִינֵ הוּ and* עֵץ עֹשֶׂה פְּרִי אֲשֶׁר זַרְע וֹ in* וֹ to* מִינֵ הוּ and* see elohim כִּי good
+**1:12** and תּוֹצֵא the* land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to* מִינֵ הוּ and עֵץ עֹשֶׂה פְּרִי אֲשֶׁר זַרְע וֹ in* וֹ to* מִינֵ הוּ and see elohim כִּי good
 
-**1:13** and* be evening and* be morning day שְׁלִישִׁי
+**1:13** and be evening and be morning day שְׁלִישִׁי
 
-**1:14** and* say elohim be luminaries in* רְקִיעַ the* heavens to* separate between the* day and* between the* night and* be to* אֹתֹת and* to* מוֹעֲדִים and* to* days and* שָׁנִים
+**1:14** and say elohim be luminaries in* רְקִיעַ the* heavens to* separate between the* day and between the* night and be to* אֹתֹת and to* מוֹעֲדִים and to* days and שָׁנִים
 
-**1:15** and* be to* luminaries in* רְקִיעַ the* heavens to* הָאִיר עַל the* land and* be כֵן
+**1:15** and be to* luminaries in* רְקִיעַ the* heavens to* הָאִיר עַל the* land and be כֵן
 
-**1:16** and* יַּעַשׂ elohim שְׁנֵי the* luminaries the* גְּדֹלִים the* luminary the* גָּדֹל to* מֶמְשֶׁלֶת the* day and* the* luminary the* קָּטֹן to* מֶמְשֶׁלֶת the* night and* the* כּוֹכָבִים
+**1:16** and יַּעַשׂ elohim שְׁנֵי the* luminaries the* גְּדֹלִים the* luminary the* גָּדֹל to* מֶמְשֶׁלֶת the* day and the* luminary the* קָּטֹן to* מֶמְשֶׁלֶת the* night and the* כּוֹכָבִים
 
-**1:17** and* יִּתֵּן ם elohim in* רְקִיעַ the* heavens to* הָאִיר עַל the* land
+**1:17** and יִּתֵּן ם elohim in* רְקִיעַ the* heavens to* הָאִיר עַל the* land
 
-**1:18** and* to* מְשֹׁל in* the* day and* in* the* night and* to* separate between the* light and* between the* darkness and* see elohim כִּי good
+**1:18** and to* מְשֹׁל in* the* day and in* the* night and to* separate between the* light and between the* darkness and see elohim כִּי good
 
-**1:19** and* be evening and* be morning day רְבִיעִי
+**1:19** and be evening and be morning day רְבִיעִי
 
-**1:20** and* say elohim יִשְׁרְצוּ the* waters שֶׁרֶץ soul חַיָּה and* עוֹף יְעוֹפֵף עַל the* land עַל face רְקִיעַ the* heavens
+**1:20** and say elohim יִשְׁרְצוּ the* waters שֶׁרֶץ soul חַיָּה and עוֹף יְעוֹפֵף עַל the* land עַל face רְקִיעַ the* heavens
 
-**1:21** and* bara elohim the* תַּנִּינִם the* גְּדֹלִים and* כָּל soul the* חַיָּה the* רֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ the* waters to* מִינֵ הֶם and* כָּל עוֹף כָּנָף to* מִינֵ הוּ and* see elohim כִּי good
+**1:21** and bara elohim the* תַּנִּינִם the* גְּדֹלִים and כָּל soul the* חַיָּה the* רֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ the* waters to* מִינֵ הֶם and כָּל עוֹף כָּנָף to* מִינֵ הוּ and see elohim כִּי good
 
-**1:22** and* bless* ם elohim to* say פְּרוּ and* רְבוּ and* מִלְאוּ the* waters in* the* יַּמִּים and* the* עוֹף יִרֶב in* the* land
+**1:22** and bless* ם elohim to* say פְּרוּ and רְבוּ and מִלְאוּ the* waters in* the* יַּמִּים and the* עוֹף יִרֶב in* the* land
 
-**1:23** and* be evening and* be morning day חֲמִישִׁי
+**1:23** and be evening and be morning day חֲמִישִׁי
 
-**1:24** and* say elohim תּוֹצֵא the* land soul חַיָּה to* מִינָ הּ בְּהֵמָה and* רֶמֶשׂ and* חַיְתוֹ land to* מִינָ הּ and* be כֵן
+**1:24** and say elohim תּוֹצֵא the* land soul חַיָּה to* מִינָ הּ בְּהֵמָה and רֶמֶשׂ and חַיְתוֹ land to* מִינָ הּ and be כֵן
 
-**1:25** and* יַּעַשׂ elohim חַיַּת the* land to* מִינָ הּ and* the* בְּהֵמָה to* מִינָ הּ and* כָּל רֶמֶשׂ the* ground to* מִינֵ הוּ and* see elohim כִּי good
+**1:25** and יַּעַשׂ elohim חַיַּת the* land to* מִינָ הּ and the* בְּהֵמָה to* מִינָ הּ and כָּל רֶמֶשׂ the* ground to* מִינֵ הוּ and see elohim כִּי good
 
-**1:26** and* say elohim נַעֲשֶׂה man in* צַלְמֵ נוּ as* דְמוּתֵ נוּ and* יִרְדּוּ in* דְגַת the* יָּם and* in* עוֹף the* heavens and* in* the* בְּהֵמָה and* in* כָל the* land and* in* כָל the* רֶמֶשׂ the* רֹמֵשׂ עַל the* land
+**1:26** and say elohim נַעֲשֶׂה man in* צַלְמֵ נוּ as* דְמוּתֵ נוּ and יִרְדּוּ in* דְגַת the* יָּם and in* עוֹף the* heavens and in* the* בְּהֵמָה and in* כָל the* land and in* כָל the* רֶמֶשׂ the* רֹמֵשׂ עַל the* land
 
-**1:27** and* bara elohim the* man in* צַלְמ וֹ in* צֶלֶם elohim bara וֹ זָכָר and* נְקֵבָה bara ם
+**1:27** and bara elohim the* man in* צַלְמ וֹ in* צֶלֶם elohim bara וֹ זָכָר and נְקֵבָה bara ם
 
-**1:28** and* bless* ם elohim and* say to* הֶם elohim פְּרוּ and* רְבוּ and* מִלְאוּ the* land and* כִבְשֻׁ הָ and* רְדוּ in* דְגַת the* יָּם and* in* עוֹף the* heavens and* in* כָל חַיָּה the* רֹמֶשֶׂת עַל the* land
+**1:28** and bless* ם elohim and say to* הֶם elohim פְּרוּ and רְבוּ and מִלְאוּ the* land and כִבְשֻׁ הָ and רְדוּ in* דְגַת the* יָּם and in* עוֹף the* heavens and in* כָל חַיָּה the* רֹמֶשֶׂת עַל the* land
 
-**1:29** and* say elohim הִנֵּה נָתַתִּי to* כֶם כָּל עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל face כָל the* land and* כָּל the* עֵץ אֲשֶׁר in* וֹ פְרִי עֵץ זֹרֵעַ זָרַע to* כֶם be to* אָכְלָה
+**1:29** and say elohim הִנֵּה נָתַתִּי to* כֶם כָּל עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל face כָל the* land and כָּל the* עֵץ אֲשֶׁר in* וֹ פְרִי עֵץ זֹרֵעַ זָרַע to* כֶם be to* אָכְלָה
 
-**1:30** and* to* כָל חַיַּת the* land and* to* כָל עוֹף the* heavens and* to* כֹל רוֹמֵשׂ עַל the* land אֲשֶׁר in* וֹ soul חַיָּה כָּל יֶרֶק עֵשֶׂב to* אָכְלָה and* be כֵן
+**1:30** and to* כָל חַיַּת the* land and to* כָל עוֹף the* heavens and to* כֹל רוֹמֵשׂ עַל the* land אֲשֶׁר in* וֹ soul חַיָּה כָּל יֶרֶק עֵשֶׂב to* אָכְלָה and be כֵן
 
-**1:31** and* see elohim כָּל אֲשֶׁר עָשָׂה and* הִנֵּה good מְאֹד and* be evening and* be morning day the* שִּׁשִּׁי
+**1:31** and see elohim כָּל אֲשֶׁר עָשָׂה and הִנֵּה good מְאֹד and be evening and be morning day the* שִּׁשִּׁי
 
 ## Coverage
 
@@ -157,4 +157,3 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - ke: 1
 - le: 38
 - min: 3
-- waw: 101

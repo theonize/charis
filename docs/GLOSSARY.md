@@ -2756,8 +2756,8 @@ Research notes:
 
 ## waw
 
-- Rendering: **and** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **and** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "and" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Conjunction prefix ו \(50,992 tokens\). One term is the default \(P1\); its range also covers 'but' and 'then', which are not proposed. Waw-consecutive \(וַ \+ verb\) is verb grammar, not a second word. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. Greek καί is the evident lead; not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
