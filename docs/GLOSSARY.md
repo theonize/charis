@@ -377,6 +377,31 @@ Research notes:
 - Abyss is proposed for tehom and ἄβυσσος; depth must stay distinct from it.
 - The earlier dictionary recorded Strong's G899; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## be
+
+- Rendering: **in** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "in" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
+- Rationale: Preposition prefix ב \(15,782 tokens\), first at Gen.1.1 \(בְּרֵאשִׁית\). 'in' is the one term proposed; 'with' and 'by' are parts of its range it strains to carry. No free-standing form. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek ἐν is the evident lead; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: ב
+
+Transliteration: be; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker b (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.1 — lemma token: b/7225
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## bein
 
 - Rendering: **between** (translation; decided)
@@ -1026,6 +1051,31 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G2073; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## et
+
+- Rendering: **\(unresolved\)** (unrendered; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Unrendered: the marker produces no English \(P1\) approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
+- Rationale: Object marker אֵת \(H853, 10,978 tokens\): marks a definite direct object and has no English counterpart \(P1\), so it produces no English. A separate word from אֵת 'with' \(H854\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.
+- Correspondence decision: None (human review required)
+
+### heb: את
+
+Transliteration: et; Strong’s: H853.
+
+Manual Hebrew headword label; not source-verified. Source identity: H853 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.1 — lemma token: 853
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 marker rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## gaal
 
 - Rendering: **redeem** (translation; candidate)
@@ -1064,6 +1114,56 @@ Research notes:
 - Open: the participle גֹּאֵל \(kinsman-redeemer, avenger of blood\) may need its own noun entry \(redeemer?\) rather than the presentParticiple form.
 - Open: related Greek words ἀπολύτρωσις, λυτρωτής, λύτρον and ἀντίλυτρον, and the Hebrew neighbor פדה H6299, need their own entries; keep them distinct from this one.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated source headwords.
+
+## ha
+
+- Rendering: **the** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "the" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
+- Rationale: Definite article prefix ה \(23,974 tokens\), also rendered where only a preposition's vowel carries it \(OSHB Rd, 6,434 tokens\), as approved in P1. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek ὁ is the evident lead; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: ה
+
+Transliteration: ha; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker d (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.1 — lemma token: d/8064
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
+## ha-interrogative
+
+- Rendering: **\(unresolved\)** (unrendered; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Unrendered: the marker produces no English \(P1\) approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
+- Rationale: Interrogative particle ה \(661 tokens\), the question marker. P1: rendered by the sentence's question form, not by a word, so it has no rendering. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.
+- Correspondence decision: None (human review required)
+
+### heb: ה
+
+Transliteration: ha; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker i (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.3.11 — lemma token: i/4480 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 marker rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
 
 ## hayah
 
@@ -1312,6 +1412,31 @@ Research notes:
 - Open question: H3519 also covers honor, wealth and abundance senses \(e.g. Gen.31.1\); reviewers should decide whether one rendering suits the full distribution.
 - Transliteration labels are manual research aids, not ratified project spellings. The Hebrew headword is a manual label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers.
 
+## ke
+
+- Rendering: **as** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "as" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
+- Rationale: Preposition prefix כ \(2,958 tokens\), first at Gen.1.26 \(כִּדְמוּתֵנוּ\). 'as' is the one term proposed; 'like' and 'according to' are not. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek ὡς is the evident lead; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: כ
+
+Transliteration: ke; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker k (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.26 — lemma token: k/1823
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## kohen
 
 - Rendering: **priest** (translation; candidate)
@@ -1527,6 +1652,31 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3571; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## le
+
+- Rendering: **to** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "to" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
+- Rationale: Preposition prefix ל \(20,773 tokens\). 'to' is proposed as the one term; 'for' is the main part of its range it strains to carry. No free-standing form. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek εἰς and the dative are leads; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: ל
+
+Transliteration: le; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker l (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.5 — lemma token: l/216
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## malkut
 
 - Rendering: **kingdom** (translation; candidate)
@@ -1685,6 +1835,32 @@ Research notes:
 
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`mekos\`\) as a candidate.
 - The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+
+## min
+
+- Rendering: **from** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "from" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
+- Rationale: Preposition מִן as a free word \(H4480, 1,227 tokens\) and as the prefix מ \(6,389 tokens\); P1 makes them one lemma. 'from' is proposed; its comparative use \('more than'\) strains it. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek ἀπό and ἐκ are both leads; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: מן
+
+Transliteration: min; Strong’s: H4480.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4480; prefix marker m (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.7 — lemma token: m/8478
+- oshb: Gen.2.6 — lemma token: 4480 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
 
 ## navi
 
@@ -2577,6 +2753,31 @@ Research notes:
 - Open: if dikaios is later rendered just, consider whether justice belongs here instead so the word family stays together. Its relation to mishpat \(H4941\) and to the δικαιόω verb family also needs a decision.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma.
+
+## waw
+
+- Rendering: **and** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "and" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
+- Rationale: Conjunction prefix ו \(50,992 tokens\). One term is the default \(P1\); its range also covers 'but' and 'then', which are not proposed. Waw-consecutive \(וַ \+ verb\) is verb grammar, not a second word. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek καί is the evident lead; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: ו
+
+Transliteration: ve; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker c (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.1 — lemma token: c/853
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
 
 ## yada
 

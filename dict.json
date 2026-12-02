@@ -4250,6 +4250,322 @@
         "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
       ],
       "decision": null
+    },
+    {
+      "id": "waw",
+      "rendering": "and",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ו",
+          "strongs": null,
+          "prefix": "c",
+          "translit": "ve",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "c/853"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek καί is the evident lead; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Conjunction prefix ו (50,992 tokens). One term is the default (P1); its range also covers 'but' and 'then', which are not proposed. Waw-consecutive (וַ + verb) is verb grammar, not a second word. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-02",
+        "rationale": "Primary rendering \"and\" approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
+      }
+    },
+    {
+      "id": "ha",
+      "rendering": "the",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ה",
+          "strongs": null,
+          "prefix": "d",
+          "translit": "ha",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "d/8064"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek ὁ is the evident lead; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Definite article prefix ה (23,974 tokens), also rendered where only a preposition's vowel carries it (OSHB Rd, 6,434 tokens), as approved in P1. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-02",
+        "rationale": "Primary rendering \"the\" approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
+      }
+    },
+    {
+      "id": "le",
+      "rendering": "to",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ל",
+          "strongs": null,
+          "prefix": "l",
+          "translit": "le",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.5",
+              "token": "l/216"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek εἰς and the dative are leads; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Preposition prefix ל (20,773 tokens). 'to' is proposed as the one term; 'for' is the main part of its range it strains to carry. No free-standing form. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-02",
+        "rationale": "Primary rendering \"to\" approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
+      }
+    },
+    {
+      "id": "be",
+      "rendering": "in",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ב",
+          "strongs": null,
+          "prefix": "b",
+          "translit": "be",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "b/7225"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek ἐν is the evident lead; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Preposition prefix ב (15,782 tokens), first at Gen.1.1 (בְּרֵאשִׁית). 'in' is the one term proposed; 'with' and 'by' are parts of its range it strains to carry. No free-standing form. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-02",
+        "rationale": "Primary rendering \"in\" approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
+      }
+    },
+    {
+      "id": "min",
+      "rendering": "from",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מן",
+          "strongs": "H4480",
+          "prefix": "m",
+          "translit": "min",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.7",
+              "token": "m/8478"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.2.6",
+              "token": "4480 a"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek ἀπό and ἐκ are both leads; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Preposition מִן as a free word (H4480, 1,227 tokens) and as the prefix מ (6,389 tokens); P1 makes them one lemma. 'from' is proposed; its comparative use ('more than') strains it. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-02",
+        "rationale": "Primary rendering \"from\" approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
+      }
+    },
+    {
+      "id": "ke",
+      "rendering": "as",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "כ",
+          "strongs": null,
+          "prefix": "k",
+          "translit": "ke",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.26",
+              "token": "k/1823"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek ὡς is the evident lead; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Preposition prefix כ (2,958 tokens), first at Gen.1.26 (כִּדְמוּתֵנוּ). 'as' is the one term proposed; 'like' and 'according to' are not. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-02",
+        "rationale": "Primary rendering \"as\" approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
+      }
+    },
+    {
+      "id": "ha-interrogative",
+      "rendering": null,
+      "mode": "unrendered",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ה",
+          "strongs": null,
+          "translit": "ha",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.11",
+              "token": "i/4480 a"
+            }
+          ],
+          "prefix": "i"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.",
+        "decision": null
+      },
+      "rationale": "Interrogative particle ה (661 tokens), the question marker. P1: rendered by the sentence's question form, not by a word, so it has no rendering. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 marker rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-02",
+        "rationale": "Unrendered: the marker produces no English (P1) approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
+      }
+    },
+    {
+      "id": "et",
+      "rendering": null,
+      "mode": "unrendered",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "את",
+          "strongs": "H853",
+          "translit": "et",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "853"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.",
+        "decision": null
+      },
+      "rationale": "Object marker אֵת (H853, 10,978 tokens): marks a definite direct object and has no English counterpart (P1), so it produces no English. A separate word from אֵת 'with' (H854). Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 marker rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-02",
+        "rationale": "Unrendered: the marker produces no English (P1) approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

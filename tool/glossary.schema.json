@@ -49,8 +49,9 @@
     "lemma": {
       "type": "object", "additionalProperties": false,
       "required": ["lang", "lemmaKind", "lemma", "strongs", "translit", "attestations"],
-      "allOf": [{"if": {"properties": {"lang": {"const": "grk"}}}, "then": {"properties": {"strongs": {"type": "null"}, "lemmaKind": {"const": "source-lemma"}}}, "else": {"properties": {"lemmaKind": {"const": "manual-headword"}, "lemma": {"type": "string", "pattern": "^[א-ת][א-ת\\u0591-\\u05BD\\u05BF\\u05C1-\\u05C2\\u05C4-\\u05C5\\u05C7]*$"}, "strongs": {"type": "string", "pattern": "^H[1-9][0-9]{0,3}[a-z]?$"}}}}],
+      "allOf": [{"if": {"properties": {"lang": {"const": "grk"}}}, "then": {"properties": {"strongs": {"type": "null"}, "lemmaKind": {"const": "source-lemma"}}}, "else": {"properties": {"lemmaKind": {"const": "manual-headword"}, "lemma": {"type": "string", "pattern": "^[א-ת][א-ת\\u0591-\\u05BD\\u05BF\\u05C1-\\u05C2\\u05C4-\\u05C5\\u05C7]*$"}, "strongs": {"anyOf": [{"type": "null"}, {"type": "string", "pattern": "^H[1-9][0-9]{0,3}[a-z]?$"}]}}}}],
       "properties": {
+        "prefix": {"enum": ["b", "c", "d", "i", "k", "l", "m", "s"], "description": "OSHB prefix marker this lemma is written as when bound to a following word (P1). A lemma with no free-standing form has strongs null."},
         "lang": {"enum": ["heb", "arc", "grk"], "description": "heb and arc are the two languages of the Hebrew Bible, both identified by OSHB numbers; grk is the Greek New Testament."},
         "lemmaKind": {"enum": ["manual-headword", "source-lemma"], "description": "OSHB verifies numeric identity, not the manually supplied Hebrew headword label. MorphGNT verifies its lexical lemma spelling."},
         "lemma": {"$ref": "#/definitions/text"},
@@ -77,7 +78,7 @@
       "properties": {
         "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
         "rendering": {"anyOf": [{"type": "null"}, {"$ref": "#/definitions/text"}]},
-        "mode": {"enum": ["translation", "transliteration"]},
+        "mode": {"enum": ["translation", "transliteration", "unrendered"], "description": "unrendered: a marker with no English counterpart (P1); it has no rendering and produces no English."},
         "status": {"enum": ["candidate", "decided"]},
         "forms": {"$ref": "#/definitions/forms"},
         "alternates": {"type": "array", "description": "Additional English terms owned by this entry alone (P1). Optional; each is separately human-gated.", "items": {"$ref": "#/definitions/alternate"}},

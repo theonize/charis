@@ -7,7 +7,7 @@ export interface Attestation { source: 'oshb' | 'morphgnt'; ref: string; token: 
 // Hebrew and Aramaic spellings are manual labels, not headwords authenticated by OSHB.
 // MorphGNT supplies lexical spelling but no sourced Strong’s mapping.
 export type Lemma = { lemma: string; translit: string; attestations: Attestation[] } & (
-  { lang: 'heb' | 'arc'; lemmaKind: 'manual-headword'; strongs: string } |
+  { lang: 'heb' | 'arc'; lemmaKind: 'manual-headword'; strongs: string | null; prefix?: 'b' | 'c' | 'd' | 'i' | 'k' | 'l' | 'm' | 's' } |
   { lang: 'grk'; lemmaKind: 'source-lemma'; strongs: null }
 )
 /** A possible counterpart recorded without claiming it (P2): research below a candidate, with no gate. */
@@ -18,7 +18,7 @@ export type Suggestion = { lemma: string; rationale: string; attestations: Attes
 /** An additional English term owned by the same entry (P1): enumerated, human-gated, never shared. */
 export interface Alternate { rendering: string; status: 'candidate' | 'decided'; forms: Record<string, string>; rationale: string; decision: Decision | null }
 export interface Entry {
-  id: string; rendering: string | null; mode: 'translation' | 'transliteration'
+  id: string; rendering: string | null; mode: 'translation' | 'transliteration' | 'unrendered'
   status: 'candidate' | 'decided'; forms: Record<string, string>; lemmas: Lemma[]
   correspondence: { status: 'unresolved' | 'suggested' | 'candidate' | 'decided'; rationale: string; decision: Decision | null; suggestions?: Suggestion[] }
   rationale: string; notes: string[]; decision: Decision | null
@@ -46,7 +46,8 @@ export function validateGlossary(input: unknown): { errors: string[] } {
     ids.add(e.id)
     if (e.rendering === null && Object.keys(e.forms).length) errors.push(`${e.id}: grammatical forms require a rendering`)
     if (e.status === 'candidate' && e.decision !== null) errors.push(`${e.id}: candidate cannot carry approval`)
-    if (e.status === 'decided' && (!e.decision || !e.rendering)) errors.push(`${e.id}: decided requires rendering and human decision`)
+    if (e.status === 'decided' && (!e.decision || (!e.rendering && e.mode !== 'unrendered'))) errors.push(`${e.id}: decided requires rendering and human decision`)
+    if (e.mode === 'unrendered' && (e.rendering !== null || Object.keys(e.forms).length || e.alternates?.length)) errors.push(`${e.id}: an unrendered marker has no rendering, forms or alternates`)
     const c = e.correspondence
     if (c.status === 'decided' ? !c.decision : c.decision !== null) errors.push(`${e.id}: correspondence decision gate mismatch`)
     const suggestions = c.suggestions ?? []
@@ -59,9 +60,12 @@ export function validateGlossary(input: unknown): { errors: string[] } {
       // A Greek lemma is its MorphGNT spelling. A Hebrew or Aramaic lemma is its OSHB number, with the
       // homograph letter when OSHB splits the number into distinct words; its label is not an identity,
       // so words spelled alike may each have an entry.
-      const key = l.strongs ?? `${l.lang}:${l.lemma.normalize('NFC').trim().toLowerCase()}`
-      if (identities.has(key)) errors.push(`${e.id}: duplicate lemma ${key}`)
-      identities.add(key)
+      if (l.lang !== 'grk' && !l.strongs && !l.prefix) errors.push(`${e.id}: a Hebrew or Aramaic lemma needs an OSHB number or a prefix marker`)
+      const keys = l.lang === 'grk' ? [`grk:${l.lemma.normalize('NFC').trim().toLowerCase()}`] : [l.strongs, l.prefix && `prefix:${l.prefix}`].filter((k): k is string => !!k)
+      for (const key of keys) {
+        if (identities.has(key)) errors.push(`${e.id}: duplicate lemma ${key}`)
+        identities.add(key)
+      }
       if (l.strongs) {
         // A bare number covers every homograph of it, so it cannot stand beside a lettered one.
         const base = l.strongs.replace(/[a-z]$/, ''), lettered = base !== l.strongs

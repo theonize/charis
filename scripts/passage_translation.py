@@ -32,17 +32,26 @@ def _research():
 
 
 def glossary_index(dictionary):
-    """OSHB identity (H2617 or H2617a) -> entry."""
-    return {l['strongs']: e for e in dictionary['entries'] for l in e['lemmas'] if l['lang'] in ('heb', 'arc')}
+    """OSHB identity (H2617 or H2617a), or prefix:<marker>, -> entry."""
+    index = {}
+    for e in dictionary['entries']:
+        for l in e['lemmas']:
+            if l['lang'] in ('heb', 'arc'):
+                if l.get('strongs'):
+                    index[l['strongs']] = e
+                if l.get('prefix'):
+                    index['prefix:' + l['prefix']] = e
+    return index
 
 
 def render_morpheme(component, segment, surface, index):
     """English for one lexical component, or None when the glossary has nothing for it."""
     match = COMPONENT.fullmatch(component)
-    if not match:
-        return None, None
-    number, letter = match.group(1), match.group(2) or ''
-    entry = index.get(f'H{number}{letter}') or index.get(f'H{number}')
+    if match:
+        number, letter = match.group(1), match.group(2) or ''
+        entry = index.get(f'H{number}{letter}') or index.get(f'H{number}')
+    else:
+        entry = index.get('prefix:' + component)
     if not entry or not entry['rendering']:
         return None, entry
     word = entry['rendering']
@@ -61,11 +70,21 @@ def render_token(row, index):
     for position, surface in enumerate(surfaces):
         original = ACCENTS.sub('', surface)
         if position < len(components):
-            word, entry = render_morpheme(components[position], segments[position] if position < len(segments) else '', surface, index)
+            segment = segments[position] if position < len(segments) else ''
+            word, entry = render_morpheme(components[position], segment, surface, index)
+            if entry and entry.get('mode') == 'unrendered':  # a marker with no English counterpart produces nothing (P1)
+                pieces.append(dict(text='', english=False, component=components[position], entry=entry['id'],
+                                   status=None, alternates=False, silent=True))
+                continue
             pieces.append(dict(text=word or original, english=bool(word), component=components[position],
                                entry=entry['id'] if entry else None,
                                status=entry['status'] if entry and word else None,
                                alternates=bool(entry and word and entry.get('alternates'))))
+            # A preposition whose vowel carries the article (OSHB "Rd"): the article is in the source (P1).
+            article = index.get('prefix:d')
+            if segment == 'Rd' and word and article and article['rendering']:
+                pieces.append(dict(text=article['rendering'], english=True, component='d', entry=article['id'],
+                                   status=article['status'], alternates=False))
         else:  # a suffix: morphology without a lemma component
             pieces.append(dict(text=original, english=False, component=None, entry=None, status=None, alternates=False))
     return pieces
@@ -96,18 +115,18 @@ def build(root=ROOT):
             for row in verses[verse]:
                 pieces = render_token(row, index)
                 for piece in pieces:
-                    counts['english' if piece['english'] else 'original'] += 1
-                    if not piece['english']:
+                    counts['silent' if piece.get('silent') else 'english' if piece['english'] else 'original'] += 1
+                    if not piece['english'] and not piece.get('silent'):
                         missing[piece['component'] or 'suffix'] += 1
                     if piece['alternates']:
                         alternates[piece['entry']] += 1
                     if piece['status'] == 'candidate':
                         candidates[piece['entry']] += 1
-                out.append(' '.join(p['text'] + ('*' if p['status'] == 'candidate' else '') for p in pieces))
-            lines += [f'**{chapter}:{verse}** ' + ' '.join(out), '']
+                out.append(' '.join(p['text'] + ('*' if p['status'] == 'candidate' else '') for p in pieces if p['text']))
+            lines += [f'**{chapter}:{verse}** ' + ' '.join(w for w in out if w), '']
         total = sum(counts.values())
         lines += ['## Coverage', '',
-                  f"{total} morphemes: {counts['english']} in English, {counts['original']} in Hebrew.", '',
+                  f"{total} morphemes: {counts['english']} in English, {counts['original']} in Hebrew, {counts['silent']} markers with no English counterpart.", '',
                   '| Shown in Hebrew | Morphemes |', '|---|---:|']
         for component, n in missing.most_common():
             name = 'suffix (no lemma)' if component == 'suffix' else f'`{component}`' + (' (prefix)' if not COMPONENT.fullmatch(component) else '')

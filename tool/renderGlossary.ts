@@ -24,12 +24,12 @@ export function renderGlossary(d: Glossary): string {
     lines.push(`## ${esc(e.id)}`, '', `- Rendering: **${esc(e.rendering ?? '(unresolved)')}** (${e.mode}; ${e.status})`, `- Rendering decision: ${approval(e.decision)}`, `- Rationale: ${esc(e.rationale)}`, `- Correspondence: **${e.correspondence.status}** — ${esc(e.correspondence.rationale)}`, `- Correspondence decision: ${approval(e.correspondence.decision)}`,
       ...(e.correspondence.suggestions ?? []).map(s => `- Suggested counterpart, not claimed: **${esc(s.lemma)}** (${s.lang}${s.strongs ? `, ${esc(s.strongs)}` : ''}; attested ${s.attestations.map(a => esc(a.ref)).join(', ')}) — ${esc(s.rationale)}`), '')
     for (const l of [...e.lemmas].sort((a, b) => compare(a.lang, b.lang))) {
-      lines.push(`### ${l.lang}: ${esc(l.lemma)}`, '', `Transliteration: ${esc(l.translit)}; Strong’s: ${esc(l.strongs ?? 'not supplied by source')}.`, '')
+      lines.push(`### ${l.lang}: ${esc(l.lemma)}`, '', `Transliteration: ${esc(l.translit)}; Strong’s: ${esc(l.strongs ?? (l.lang === 'grk' ? 'not supplied by source' : 'none'))}.`, '')
       lines.push(l.lang === 'grk'
         ? `Source lemma spelling: ${esc(l.lemma)} (checked against MorphGNT). No sourced Strong’s mapping.`
         : l.lang === 'arc'
-          ? `Manual Aramaic headword label; not source-verified. Source identity: ${esc(l.strongs)} (checked against OSHB numeric lemma attributes, at a word OSHB tags as Aramaic). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`
-          : `Manual Hebrew headword label; not source-verified. Source identity: ${esc(l.strongs)} (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`, '')
+          ? `Manual Aramaic headword label; not source-verified. Source identity: ${esc(l.strongs ?? 'none (prefix only)')}${'prefix' in l && l.prefix ? `; prefix marker ${esc(l.prefix)}` : ''} (checked against OSHB numeric lemma attributes, at a word OSHB tags as Aramaic). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`
+          : `Manual Hebrew headword label; not source-verified. Source identity: ${esc(l.strongs ?? 'none (prefix only)')}${'prefix' in l && l.prefix ? `; prefix marker ${esc(l.prefix)}` : ''} (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`, '')
       for (const a of [...l.attestations].sort((a, b) => compare(`${a.source}:${a.ref}:${a.token}`, `${b.source}:${b.ref}:${b.token}`))) lines.push(`- ${a.source}: ${esc(a.ref)} — lemma token: ${esc(a.token)}`)
       lines.push('')
     }

@@ -16,6 +16,8 @@ export function validateAttestations(dict: Glossary, sourceRoot = SOURCES): { er
   const errors = validateGlossary(dict).errors
   if (errors.length) return { errors }
   const cache = new Map<string, SourceVerse[]>()
+  // Each identity a lemma claims (number, prefix marker) must be attested by at least one of its attestations.
+  const covered = new Map<object, Set<string>>()
   // A suggested counterpart is checked like a lemma: it must occur where it is said to.
   for (const e of dict.entries) for (const l of [...e.lemmas, ...(e.correspondence.suggestions ?? [])]) for (const a of l.attestations) {
     try {
@@ -38,10 +40,24 @@ export function validateAttestations(dict: Glossary, sourceRoot = SOURCES): { er
         cache.set(file, a.source === 'oshb' ? parseOshbXml(text, code) : parseMorphGnt(text, code))
       }
       const verse = cache.get(file)!.find(v => v.coord.chapter === Number(ch) && v.coord.verse === Number(vs))
-      const words = (verse?.words ?? []).filter(w => w.lemma === a.token && (l.lang === 'grk' ? w.lemma.normalize('NFC') === l.lemma.normalize('NFC') : w.strongs === l.strongs!.replace(/[a-z]$/, '') && (!/[a-z]$/.test(l.strongs!) || w.homograph === l.strongs!.slice(-1))))
+      const marker = 'prefix' in l ? l.prefix : undefined
+      const byNumber = (w: SourceVerse['words'][number]) => !!l.strongs && w.strongs === l.strongs.replace(/[a-z]$/, '') && (!/[a-z]$/.test(l.strongs) || w.homograph === l.strongs.slice(-1))
+      const byMarker = (w: SourceVerse['words'][number]) => !!marker && w.lemma.split('/').slice(0, -1).includes(marker)
+      const words = (verse?.words ?? []).filter(w => w.lemma === a.token && (l.lang === 'grk' ? w.lemma.normalize('NFC') === l.lemma.normalize('NFC') : byNumber(w) || byMarker(w)))
       if (!words.length) throw new Error('lemma token not attested at reference')
+      if (!covered.has(l)) covered.set(l, new Set())
+      if (words.some(byNumber)) covered.get(l)!.add('number')
+      if (words.some(byMarker)) covered.get(l)!.add('prefix')
       if (l.lang !== 'grk' && !words.some(w => w.language === l.lang)) throw new Error(`attested word is not tagged ${l.lang === 'arc' ? 'Aramaic' : 'Hebrew'} by OSHB`)
     } catch (error) { errors.push(`${e.id}: ${a.source} ${a.ref}: ${(error as Error).message}`) }
+  }
+  for (const e of dict.entries) for (const l of e.lemmas) {
+    if (l.lang === 'grk') continue
+    const got = covered.get(l) ?? new Set()
+    if (l.strongs && 'prefix' in l && l.prefix) {
+      if (!got.has('number')) errors.push(`${e.id}: ${l.strongs}: no attestation of the free-standing form`)
+      if (!got.has('prefix')) errors.push(`${e.id}: prefix ${l.prefix}: no attestation of the prefix`)
+    }
   }
   return { errors }
 }

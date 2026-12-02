@@ -128,6 +128,22 @@ test('homographs are distinct lemmas: by number, and by letter where OSHB splits
     expect(errors(entry('chesed', 'steadfast love', invalid)).length, invalid).toBeGreaterThan(0)
 })
 
+test('a prefix is a lemma; a marker with no English counterpart is unrendered (P1)', () => {
+  type E = Glossary['entries'][number]
+  const prefix = (id: string, marker: string, extra: object = {}) => { const e = structuredClone(d0(sample() as unknown as Glossary)) as E; Object.assign(e, { id, rendering: id }); Object.assign(e.lemmas[0]!, { strongs: null, prefix: marker, lemma: 'ו' }, extra); return e }
+  const errors = (...entries: E[]) => glossary.validateGlossary({ version: 2, entries }).errors
+  expect(errors(prefix('and', 'c'), prefix('the', 'd', { lemma: 'ה' }))).toEqual([])
+  // A prefix shares a lemma with its free-standing form: one entry, number and marker together.
+  expect(errors(prefix('from', 'm', { strongs: 'H4480', lemma: 'מן' }))).toEqual([])
+  expect(errors(prefix('and', 'c'), prefix('also', 'c', { lemma: 'וו' })).join(' ')).toMatch(/duplicate lemma prefix:c/)
+  expect(errors(prefix('x', 'q')).length).toBeGreaterThan(0)
+  expect(errors(prefix('none', 'c', { prefix: undefined })).join(' ')).toMatch(/needs an OSHB number or a prefix marker/)
+  const marker = Object.assign(prefix('et', 'c', { strongs: 'H853', prefix: undefined, lemma: 'את' }), { rendering: null, mode: 'unrendered' }) as E
+  expect(errors(marker)).toEqual([])
+  expect(errors(Object.assign(structuredClone(marker), { status: 'decided', decision: { by: 'A', date: '2026-12-02', rationale: 'r' } }))).toEqual([])
+  expect(errors(Object.assign(structuredClone(marker), { rendering: 'et' })).join(' ')).toMatch(/unrendered marker has no rendering/)
+})
+
 test('requires explicit human gates and rejects invalid language identities', () => {
   for (const mutate of [
     (d: Glossary) => { d.entries[0]!.status = 'decided' },
