@@ -4250,6 +4250,41 @@
         "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
       ],
       "decision": null
+    },
+    {
+      "id": "waw",
+      "rendering": "and",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ו",
+          "strongs": null,
+          "prefix": "c",
+          "translit": "ve",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "c/853"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek καί is the evident lead; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Conjunction prefix ו (50,992 tokens). One term is the default (P1); its range also covers 'but' and 'then', which are not proposed. Waw-consecutive (וַ + verb) is verb grammar, not a second word. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": null
     }
   ]
 }

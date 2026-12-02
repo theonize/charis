@@ -2578,6 +2578,31 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma.
 
+## waw
+
+- Rendering: **and** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Conjunction prefix ו \(50,992 tokens\). One term is the default \(P1\); its range also covers 'but' and 'then', which are not proposed. Waw-consecutive \(וַ \+ verb\) is verb grammar, not a second word. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek καί is the evident lead; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: ו
+
+Transliteration: ve; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker c (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.1 — lemma token: c/853
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## yada
 
 - Rendering: **know** (translation; decided)
