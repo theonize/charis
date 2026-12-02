@@ -1414,8 +1414,8 @@ Research notes:
 
 ## ke
 
-- Rendering: **as** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **as** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "as" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Preposition prefix כ \(2,958 tokens\), first at Gen.1.26 \(כִּדְמוּתֵנוּ\). 'as' is the one term proposed; 'like' and 'according to' are not. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. Greek ὡς is the evident lead; not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
