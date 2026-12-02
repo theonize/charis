@@ -243,6 +243,33 @@ Research notes:
 - Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
 - Research: docs/research/HEBREW-PRONOUNS.md
 
+## at
+
+- Rendering: **thou \(f\)** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Second person feminine singular: אַתְּ \(H859 c, 57 tokens\) and the 2fs suffix \(1,748\). Feminine marked '\(f\)', as approved for now. The variant אתי \(H859 b, 7 tokens\) is not entered. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: את
+
+Transliteration: at; Strong’s: H859c.
+
+Manual Hebrew headword label; not source-verified. Source identity: H859c; pronoun suffix 2fs (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.12.11 — lemma token: 859 c
+- oshb: Gen.3.16 — lemma token: 6093
+
+Grammatical forms:
+
+- object: thee \(f\)
+- possessive: thy \(f\)
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## attah
 
 - Rendering: **thou** (translation; candidate)

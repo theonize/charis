@@ -4729,6 +4729,49 @@
         "Research: docs/research/HEBREW-PRONOUNS.md"
       ],
       "decision": null
+    },
+    {
+      "id": "at",
+      "rendering": "thou (f)",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "thee (f)",
+        "possessive": "thy (f)"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "את",
+          "strongs": "H859c",
+          "translit": "at",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.12.11",
+              "token": "859 c"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.3.16",
+              "token": "6093"
+            }
+          ],
+          "suffix": "2fs"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Second person feminine singular: אַתְּ (H859 c, 57 tokens) and the 2fs suffix (1,748). Feminine marked '(f)', as approved for now. The variant אתי (H859 b, 7 tokens) is not entered. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
     }
   ]
 }
