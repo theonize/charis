@@ -1142,8 +1142,8 @@ Research notes:
 
 ## ha-interrogative
 
-- Rendering: **\(unresolved\)** (unrendered; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **\(unresolved\)** (unrendered; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Unrendered: the marker produces no English \(P1\) approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Interrogative particle ה \(661 tokens\), the question marker. P1: rendered by the sentence's question form, not by a word, so it has no rendering. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.
 - Correspondence decision: None (human review required)
