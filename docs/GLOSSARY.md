@@ -1115,6 +1115,31 @@ Research notes:
 - Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
 - Research: docs/research/HEBREW-PREFIXES.md
 
+## ha-interrogative
+
+- Rendering: **\(unresolved\)** (unrendered; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Interrogative particle ה \(661 tokens\), the question marker. P1: rendered by the sentence's question form, not by a word, so it has no rendering. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.
+- Correspondence decision: None (human review required)
+
+### heb: ה
+
+Transliteration: ha; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker i (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.3.11 — lemma token: i/4480 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 marker rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## hayah
 
 - Rendering: **be** (translation; decided)

@@ -4465,6 +4465,41 @@
         "Research: docs/research/HEBREW-PREFIXES.md"
       ],
       "decision": null
+    },
+    {
+      "id": "ha-interrogative",
+      "rendering": null,
+      "mode": "unrendered",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ה",
+          "strongs": null,
+          "translit": "ha",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.11",
+              "token": "i/4480 a"
+            }
+          ],
+          "prefix": "i"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.",
+        "decision": null
+      },
+      "rationale": "Interrogative particle ה (661 tokens), the question marker. P1: rendered by the sentence's question form, not by a word, so it has no rendering. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 marker rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": null
     }
   ]
 }
