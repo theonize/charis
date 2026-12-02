@@ -1654,8 +1654,8 @@ Research notes:
 
 ## le
 
-- Rendering: **to** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **to** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "to" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Preposition prefix ל \(20,773 tokens\). 'to' is proposed as the one term; 'for' is the main part of its range it strains to carry. No free-standing form. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. Greek εἰς and the dative are leads; not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
