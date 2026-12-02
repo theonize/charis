@@ -139,6 +139,33 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3004; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## anachnu
+
+- Rendering: **we** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: First person plural: אֲנַחְנוּ \(H587, 119 tokens\) and the 1cp suffix \(1,788\). The shorter נַחְנוּ \(H5168, 5 tokens\) is a separate lemma and is not entered here. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אנחנו
+
+Transliteration: anachnu; Strong’s: H587.
+
+Manual Hebrew headword label; not source-verified. Source identity: H587; pronoun suffix 1cp (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.26 — lemma token: b/6754
+- oshb: Gen.13.8 — lemma token: 587
+
+Grammatical forms:
+
+- object: us
+- possessive: our
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## angelos
 
 - Rendering: **\(unresolved\)** (translation; candidate)

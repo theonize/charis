@@ -4643,6 +4643,49 @@
         "Research: docs/research/HEBREW-PRONOUNS.md"
       ],
       "decision": null
+    },
+    {
+      "id": "anachnu",
+      "rendering": "we",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "us",
+        "possessive": "our"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אנחנו",
+          "strongs": "H587",
+          "translit": "anachnu",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.13.8",
+              "token": "587"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.26",
+              "token": "b/6754"
+            }
+          ],
+          "suffix": "1cp"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "First person plural: אֲנַחְנוּ (H587, 119 tokens) and the 1cp suffix (1,788). The shorter נַחְנוּ (H5168, 5 tokens) is a separate lemma and is not entered here. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
     }
   ]
 }

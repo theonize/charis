@@ -54,7 +54,7 @@
 
 **1:25** and יַּעַשׂ elohim חַיַּת the land to מִינָ הּ and the בְּהֵמָה to מִינָ הּ and כָּל רֶמֶשׂ the ground to מִינֵ הוּ and see elohim כִּי good
 
-**1:26** and say elohim נַעֲשֶׂה man in צַלְמֵ נוּ as דְמוּתֵ נוּ and יִרְדּוּ in דְגַת the יָּם and in עוֹף the heavens and in the בְּהֵמָה and in כָל the land and in כָל the רֶמֶשׂ the רֹמֵשׂ עַל the land
+**1:26** and say elohim נַעֲשֶׂה man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the יָּם and in עוֹף the heavens and in the בְּהֵמָה and in כָל the land and in כָל the רֶמֶשׂ the רֹמֵשׂ עַל the land
 
 **1:27** and bara elohim the man in צַלְמ וֹ in צֶלֶם elohim bara וֹ זָכָר and נְקֵבָה bara ם
 
@@ -68,11 +68,11 @@
 
 ## Coverage
 
-701 morphemes: 459 in English, 216 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 461 in English, 214 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
-| suffix (no lemma) | 28 |
+| suffix (no lemma) | 26 |
 | `3605` | 14 |
 | `5921 a` | 12 |
 | `4327` | 10 |
@@ -151,4 +151,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 
 ## Candidate renderings used
 
+- anachnu: 2
 - barak: 2
