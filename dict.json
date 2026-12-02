@@ -4815,6 +4815,49 @@
         "Research: docs/research/HEBREW-PRONOUNS.md"
       ],
       "decision": null
+    },
+    {
+      "id": "atten",
+      "rendering": "you (f)",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "you (f)",
+        "possessive": "your (f)"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אתן",
+          "strongs": "H859e",
+          "translit": "atten",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.31.6",
+              "token": "c/859 e"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.31.5",
+              "token": "1"
+            }
+          ],
+          "suffix": "2fp"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Second person feminine plural: אַתֵּנָה / אַתֵּן (H859 e, 5 tokens) and the 2fp suffix (19). Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
     }
   ]
 }
