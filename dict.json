@@ -4977,6 +4977,49 @@
         "Research: docs/research/HEBREW-PRONOUNS.md"
       ],
       "decision": null
+    },
+    {
+      "id": "hen",
+      "rendering": "they (f)",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "them (f)",
+        "possessive": "their (f)"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "הן",
+          "strongs": "H2004",
+          "translit": "hen",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.19.29",
+              "token": "b/2004"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.4.4",
+              "token": "c/m/2459"
+            }
+          ],
+          "suffix": "3fp"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Third person feminine plural: הֵן (H2004, 13 tokens) and the 3fp suffix (232). Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
     }
   ]
 }

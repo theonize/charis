@@ -1413,6 +1413,33 @@ Research notes:
 - Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
 - Research: docs/research/HEBREW-PRONOUNS.md
 
+## hen
+
+- Rendering: **they \(f\)** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Third person feminine plural: הֵן \(H2004, 13 tokens\) and the 3fp suffix \(232\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: הן
+
+Transliteration: hen; Strong’s: H2004.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2004; pronoun suffix 3fp (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.19.29 — lemma token: b/2004
+- oshb: Gen.4.4 — lemma token: c/m/2459
+
+Grammatical forms:
+
+- object: them \(f\)
+- possessive: their \(f\)
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## hi
 
 - Rendering: **she** (translation; candidate)
