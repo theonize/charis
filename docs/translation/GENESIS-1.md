@@ -60,7 +60,7 @@
 
 **1:28** and bless* ם elohim and say to הֶם elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ הָ and רְדוּ in דְגַת the יָּם and in עוֹף the heavens and in כָל חַיָּה the רֹמֶשֶׂת עַל the land
 
-**1:29** and say elohim הִנֵּה נָתַתִּי to כֶם כָּל עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל face כָל the land and כָּל the עֵץ אֲשֶׁר in וֹ פְרִי עֵץ זֹרֵעַ זָרַע to כֶם be to אָכְלָה
+**1:29** and say elohim הִנֵּה נָתַתִּי to you* כָּל עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל face כָל the land and כָּל the עֵץ אֲשֶׁר in וֹ פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
 **1:30** and to כָל חַיַּת the land and to כָל עוֹף the heavens and to כֹל רוֹמֵשׂ עַל the land אֲשֶׁר in וֹ soul חַיָּה כָּל יֶרֶק עֵשֶׂב to אָכְלָה and be כֵן
 
@@ -68,11 +68,11 @@
 
 ## Coverage
 
-701 morphemes: 461 in English, 214 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 463 in English, 212 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
-| suffix (no lemma) | 26 |
+| suffix (no lemma) | 24 |
 | `3605` | 14 |
 | `5921 a` | 12 |
 | `4327` | 10 |
@@ -152,4 +152,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 ## Candidate renderings used
 
 - anachnu: 2
+- attem: 2
 - barak: 2

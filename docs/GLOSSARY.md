@@ -297,6 +297,33 @@ Research notes:
 - Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
 - Research: docs/research/HEBREW-PRONOUNS.md
 
+## attem
+
+- Rendering: **you** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Second person masculine plural: אַתֶּם \(H859 d, 283 tokens\) and the 2mp suffix \(2,662\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אתם
+
+Transliteration: attem; Strong’s: H859d.
+
+Manual Hebrew headword label; not source-verified. Source identity: H859d; pronoun suffix 2mp (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.3.5 — lemma token: 398
+- oshb: Gen.9.7 — lemma token: c/859 d
+
+Grammatical forms:
+
+- object: you
+- possessive: your
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## avon
 
 - Rendering: **crooked** (translation; decided)
