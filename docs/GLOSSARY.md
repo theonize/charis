@@ -1053,8 +1053,8 @@ Research notes:
 
 ## et
 
-- Rendering: **\(unresolved\)** (unrendered; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **\(unresolved\)** (unrendered; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Unrendered: the marker produces no English \(P1\) approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Object marker אֵת \(H853, 10,978 tokens\): marks a definite direct object and has no English counterpart \(P1\), so it produces no English. A separate word from אֵת 'with' \(H854\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.
 - Correspondence decision: None (human review required)
