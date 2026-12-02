@@ -4566,6 +4566,49 @@
         "date": "2026-12-02",
         "rationale": "Unrendered: the marker produces no English (P1) approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "ani",
+      "rendering": "I",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "me",
+        "possessive": "my"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אני",
+          "strongs": "H589",
+          "translit": "ani",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.6.17",
+              "token": "c/589"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.2.23",
+              "token": "m/6106"
+            }
+          ],
+          "suffix": "1cs"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "First person singular: the free pronoun אֲנִי (H589, 874 tokens) and the 1cs suffix (8,299), which P1 makes one lemma. 'I', with 'me' and 'my' as its case forms. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
     }
   ]
 }
