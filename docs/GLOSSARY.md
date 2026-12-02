@@ -191,6 +191,31 @@ Research notes:
 - Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
 - Research: docs/research/HEBREW-PRONOUNS.md
 
+## anokhi
+
+- Rendering: **I myself** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The longer first person singular pronoun אָנֹכִי \(H595, 359 tokens\), a distinct lemma from אֲנִי. 'I myself', following the author's preference for 'I' with a myself-form; as a two-word term it keeps 'myself' free for reflexives. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אנכי
+
+Transliteration: anokhi; Strong’s: H595.
+
+Manual Hebrew headword label; not source-verified. Source identity: H595 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.3.10 — lemma token: 595
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## avon
 
 - Rendering: **crooked** (translation; decided)
