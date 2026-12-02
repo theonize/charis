@@ -32,6 +32,19 @@ class TranslationTests(unittest.TestCase):
         self.assertIsNone(m.render_morpheme('2617 a', 'Ncmsa', '', index)[0])
         self.assertIsNone(m.render_morpheme('9999', 'Ncmsa', '', index)[0])
 
+    def test_prefixes_render_and_markers_without_english_produce_nothing(self):
+        prefixes = [dict(entry('and', 'and', None), mode='translation'), dict(entry('the', 'the', None), mode='translation'),
+                    dict(entry('in', 'in', None), mode='translation'), dict(entry('et', None, 'H853'), mode='unrendered')]
+        for e, marker in zip(prefixes, ['c', 'd', 'b', None]):
+            if marker:
+                e['lemmas'][0]['prefix'] = marker
+        index = m.glossary_index({'entries': prefixes + [entry('reshith', 'reshith', 'H7225')]})
+        texts = lambda row: [p['text'] for p in m.render_token(row, index) if p['text']]
+        self.assertEqual(texts({'lemmaRaw': 'b/7225', 'morphology': 'HR/Ncfsa', 'surface': 'בְּ/רֵאשִׁית'}), ['in', 'reshith'])
+        self.assertEqual(texts({'lemmaRaw': 'c/853', 'morphology': 'HC/To', 'surface': 'וְ/אֵת'}), ['and'])
+        # The article heard in the preposition's vowel is rendered (OSHB morphology Rd).
+        self.assertEqual(texts({'lemmaRaw': 'b/7225', 'morphology': 'HRd/Ncfsa', 'surface': 'בָּ/רֵאשִׁית'}), ['in', 'the', 'reshith'])
+
     def test_genesis_1_draft_is_generated_and_current(self):
         artifacts = m.build()
         text = artifacts['docs/translation/GENESIS-1.md']

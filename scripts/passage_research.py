@@ -47,7 +47,7 @@ def index_targets(rows, targets):
 
 def token_gloss(row, dictionary):
     entries = {l['strongs']: e for e in dictionary['entries'] for l in e['lemmas']
-               if l['lang'] in ('heb', 'arc')}
+               if l['lang'] in ('heb', 'arc') and l.get('strongs')}
     chunks = []
     for component in row['lemmaRaw'].split('/'):
         if component in row['lexicalComponents']:

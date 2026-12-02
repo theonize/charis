@@ -74,6 +74,17 @@ test('a lettered identity is attested only at a word carrying that homograph let
   expect(validateAttestations(lettered('H2617a', 'Lev.20.17', '2617 b')).errors.join(' ')).toMatch(/not attested/)
 })
 
+test('a prefix lemma is attested at a word carrying its marker', () => {
+  const prefix = (marker: string, ref: string, token: string, strongs: string | null = null): Glossary => {
+    const d = fixture(); d.entries[0]!.lemmas.pop(); d.entries[0]!.correspondence.status = 'unresolved'
+    Object.assign(d.entries[0]!.lemmas[0]!, { strongs, prefix: marker, lemma: 'ב', attestations: [{ source: 'oshb', ref, token }] }); return d
+  }
+  expect(validateAttestations(prefix('b', 'Gen.1.1', 'b/7225')).errors).toEqual([])
+  expect(validateAttestations(prefix('c', 'Gen.1.1', 'b/7225')).errors.join(' ')).toMatch(/not attested/)
+  // The free form is still attested by its number.
+  expect(validateAttestations(prefix('m', 'Gen.2.17', '4480 a', 'H4480')).errors).toEqual([])
+})
+
 test('checks attestations against actual vendored verse lemma tokens, not English or LXX', () => {
   expect(validateAttestations(fixture()).errors).toEqual([])
   for (const mutate of [

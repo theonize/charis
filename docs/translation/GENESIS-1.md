@@ -68,7 +68,7 @@
 
 ## Coverage
 
-690 morphemes: 213 in English, 477 in Hebrew.
+690 morphemes: 213 in English, 477 in Hebrew, 0 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|

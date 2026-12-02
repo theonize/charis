@@ -20,7 +20,7 @@ def find_dictionary(start=None):
 
 
 def identity(lemma):
-    return lemma['lemma'] if lemma['lang'] == 'grk' else lemma['strongs']
+    return lemma['lemma'] if lemma['lang'] == 'grk' else lemma.get('strongs') or 'prefix:' + lemma['prefix']
 
 
 def forms(mapping):
@@ -79,7 +79,7 @@ def card(entry):
              f"rationale: {entry['rationale']}"]
     for lemma in entry['lemmas']:
         refs = ', '.join(a['ref'] for a in lemma['attestations'])
-        number = '' if lemma['lang'] == 'grk' else f"  {lemma['strongs']}"
+        number = '' if lemma['lang'] == 'grk' else f"  {identity(lemma)}"
         lines.append(f"lemma ({lemma['lang']}): {lemma['lemma']}{number}  translit {lemma['translit']}  attested {refs}")
     lines += [f"correspondence: {entry['correspondence']['status']} — {entry['correspondence']['rationale']}",
               f"correspondence decision: {decision(entry['correspondence']['decision'])}"]
