@@ -1386,6 +1386,33 @@ Research notes:
 - Hebrew verbless clauses have no verb; an English copula supplied there is a supplied word \(P1\) and is not a rendering of hayah.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## hem
+
+- Rendering: **they** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Third person masculine plural: הֵם / הֵמָּה \(H1992, 563 tokens\) and the 3mp suffix \(7,159\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: הם
+
+Transliteration: hem; Strong’s: H1992.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1992; pronoun suffix 3mp (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.17 — lemma token: 853
+- oshb: Gen.3.7 — lemma token: 1992
+
+Grammatical forms:
+
+- object: them
+- possessive: their
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## hi
 
 - Rendering: **she** (translation; candidate)

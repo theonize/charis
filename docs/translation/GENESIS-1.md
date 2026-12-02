@@ -36,7 +36,7 @@
 
 **1:16** and יַּעַשׂ elohim שְׁנֵי the luminaries the גְּדֹלִים the luminary the גָּדֹל to מֶמְשֶׁלֶת the day and the luminary the קָּטֹן to מֶמְשֶׁלֶת the night and the כּוֹכָבִים
 
-**1:17** and יִּתֵּן ם elohim in רְקִיעַ the heavens to הָאִיר עַל the land
+**1:17** and יִּתֵּן them* elohim in רְקִיעַ the heavens to הָאִיר עַל the land
 
 **1:18** and to מְשֹׁל in the day and in the night and to separate between the light and between the darkness and see elohim כִּי good
 
@@ -44,9 +44,9 @@
 
 **1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul חַיָּה and עוֹף יְעוֹפֵף עַל the land עַל face רְקִיעַ the heavens
 
-**1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and כָּל soul the חַיָּה the רֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ the waters to מִינֵ הֶם and כָּל עוֹף כָּנָף to מִינֵ his* and see elohim כִּי good
+**1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and כָּל soul the חַיָּה the רֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ the waters to מִינֵ their* and כָּל עוֹף כָּנָף to מִינֵ his* and see elohim כִּי good
 
-**1:22** and bless* ם elohim to say פְּרוּ and רְבוּ and מִלְאוּ the waters in the יַּמִּים and the עוֹף יִרֶב in the land
+**1:22** and bless* them* elohim to say פְּרוּ and רְבוּ and מִלְאוּ the waters in the יַּמִּים and the עוֹף יִרֶב in the land
 
 **1:23** and be evening and be morning day חֲמִישִׁי
 
@@ -56,9 +56,9 @@
 
 **1:26** and say elohim נַעֲשֶׂה man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the יָּם and in עוֹף the heavens and in the בְּהֵמָה and in כָל the land and in כָל the רֶמֶשׂ the רֹמֵשׂ עַל the land
 
-**1:27** and bara elohim the man in צַלְמ his* in צֶלֶם elohim bara him* זָכָר and נְקֵבָה bara ם
+**1:27** and bara elohim the man in צַלְמ his* in צֶלֶם elohim bara him* זָכָר and נְקֵבָה bara them*
 
-**1:28** and bless* ם elohim and say to הֶם elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the יָּם and in עוֹף the heavens and in כָל חַיָּה the רֹמֶשֶׂת עַל the land
+**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the יָּם and in עוֹף the heavens and in כָל חַיָּה the רֹמֶשֶׂת עַל the land
 
 **1:29** and say elohim הִנֵּה נָתַתִּי to you* כָּל עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל face כָל the land and כָּל the עֵץ אֲשֶׁר in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 481 in English, 194 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 487 in English, 188 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -81,7 +81,6 @@
 | `3588 a` | 6 |
 | `3651 c` | 6 |
 | `2233` | 6 |
-| suffix (no lemma) | 6 |
 | `5775` | 6 |
 | `2416 a` | 5 |
 | `3220` | 4 |
@@ -154,5 +153,6 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - anachnu: 2
 - attem: 2
 - barak: 2
+- hem: 6
 - hi: 5
 - hu: 13
