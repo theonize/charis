@@ -38,13 +38,13 @@ Three things can be decided, and approving one never approves another.
 
 | Gate | What changes | Precondition |
 |---|---|---|
-| Rendering, with its listed forms | the entry's `status` and `decision` | a rendering that is not null |
+| Rendering, with its listed forms | the entry's `status` and `decision` | a rendering that is not null, or mode `unrendered` |
 | Correspondence | `correspondence.status` and `correspondence.decision` | lemmas sharing the entry |
 | Alternate | that alternate's `status` and `decision` | its entry already decided |
 
 "Approve malkut" with nothing more is the rendering gate only, which is how every decision recorded so far has read. If the author may have meant the pairing as well, ask.
 
-Resolve a scope word such as "all" into an explicit list of ids and show that list in your report. An entry with a null rendering cannot be decided: report it as skipped.
+Resolve a scope word such as "all" into an explicit list of ids and show that list in your report. An entry with a null rendering cannot be decided, and is reported as skipped, unless its mode is `unrendered`: then the decision approves that the marker produces no English (P1).
 
 The correspondence gate covers the entry's whole set of lemmas. Adding or removing one (a Greek counterpart, or the Aramaic twin of the Hebrew lemma) changes what is claimed, so the status goes back to `candidate` with a null decision and a dated note of what was decided before.
 

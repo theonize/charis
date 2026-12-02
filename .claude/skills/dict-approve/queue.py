@@ -36,14 +36,14 @@ def queue(entries):
     decided = sum(e['status'] == 'decided' for e in entries)
     lines.append(f'dict.json: {len(entries)} entries; {decided} renderings decided, {len(entries) - decided} not')
 
-    renderings = [e for e in entries if e['status'] == 'candidate' and e['rendering'] is not None]
+    renderings = [e for e in entries if e['status'] == 'candidate' and (e['rendering'] is not None or e['mode'] == 'unrendered')]
     lines += ['', f'RENDERINGS awaiting a decision ({len(renderings)})']
     for e in renderings:
         asked = open_questions(e)
-        lines.append(f"  {e['id']:<14} {e['rendering']}{forms(e['forms'])}  —  {' + '.join(identity(l) for l in e['lemmas'])}"
+        lines.append(f"  {e['id']:<14} {e['rendering'] or '(unrendered: produces no English)'}{forms(e['forms'])}  —  {' + '.join(identity(l) for l in e['lemmas'])}"
                      + (f"  —  {asked} note{'s' if asked != 1 else ''} with an open question" if asked else ''))
 
-    empty = [e for e in entries if e['rendering'] is None]
+    empty = [e for e in entries if e['rendering'] is None and e['mode'] != 'unrendered']
     lines += ['', f'NO RENDERING proposed yet, so nothing to decide ({len(empty)})']
     if empty:
         lines.append('  ' + ', '.join(f"{e['id']} ({' + '.join(identity(l) for l in e['lemmas'])})" for e in empty))

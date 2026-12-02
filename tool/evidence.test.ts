@@ -82,7 +82,11 @@ test('a prefix lemma is attested at a word carrying its marker', () => {
   expect(validateAttestations(prefix('b', 'Gen.1.1', 'b/7225')).errors).toEqual([])
   expect(validateAttestations(prefix('c', 'Gen.1.1', 'b/7225')).errors.join(' ')).toMatch(/not attested/)
   // The free form is still attested by its number.
-  expect(validateAttestations(prefix('m', 'Gen.2.17', '4480 a', 'H4480')).errors).toEqual([])
+  // A lemma claiming a number and a marker needs an attestation of each.
+  expect(validateAttestations(prefix('m', 'Gen.2.17', '4480 a', 'H4480')).errors.join(' ')).toMatch(/no attestation of the prefix/)
+  expect(validateAttestations(prefix('b', 'Gen.1.1', 'b/7225', 'H9999')).errors.join(' ')).toMatch(/no attestation of the free-standing form/)
+  const both = prefix('m', 'Gen.2.17', '4480 a', 'H4480'); both.entries[0]!.lemmas[0]!.attestations.push({ source: 'oshb', ref: 'Gen.1.7', token: 'm/8478' })
+  expect(validateAttestations(both).errors).toEqual([])
 })
 
 test('checks attestations against actual vendored verse lemma tokens, not English or LXX', () => {
