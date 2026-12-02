@@ -4430,6 +4430,41 @@
         "Research: docs/research/HEBREW-PREFIXES.md"
       ],
       "decision": null
+    },
+    {
+      "id": "ke",
+      "rendering": "as",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "כ",
+          "strongs": null,
+          "prefix": "k",
+          "translit": "ke",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.26",
+              "token": "k/1823"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek ὡς is the evident lead; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Preposition prefix כ (2,958 tokens), first at Gen.1.26 (כִּדְמוּתֵנוּ). 'as' is the one term proposed; 'like' and 'according to' are not. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": null
     }
   ]
 }

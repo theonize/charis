@@ -54,7 +54,7 @@
 
 **1:25** and* יַּעַשׂ elohim אֶת חַיַּת the* land to* מִינָ הּ and* אֶת the* בְּהֵמָה to* מִינָ הּ and* אֵת כָּל רֶמֶשׂ the* ground to* מִינֵ הוּ and* see elohim כִּי good
 
-**1:26** and* say elohim נַעֲשֶׂה man in* צַלְמֵ נוּ כִּ דְמוּתֵ נוּ and* יִרְדּוּ in* דְגַת the* יָּם and* in* עוֹף the* heavens and* in* the* בְּהֵמָה and* in* כָל the* land and* in* כָל the* רֶמֶשׂ the* רֹמֵשׂ עַל the* land
+**1:26** and* say elohim נַעֲשֶׂה man in* צַלְמֵ נוּ as* דְמוּתֵ נוּ and* יִרְדּוּ in* דְגַת the* יָּם and* in* עוֹף the* heavens and* in* the* בְּהֵמָה and* in* כָל the* land and* in* כָל the* רֶמֶשׂ the* רֹמֵשׂ עַל the* land
 
 **1:27** and* bara elohim אֶת the* man in* צַלְמ וֹ in* צֶלֶם elohim bara אֹת וֹ זָכָר and* נְקֵבָה bara אֹתָ ם
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 458 in English, 243 in Hebrew, 0 markers with no English counterpart.
+701 morphemes: 459 in English, 242 in Hebrew, 0 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -132,7 +132,6 @@
 | `8577 b` | 1 |
 | `3671` | 1 |
 | `2549` | 1 |
-| `k` (prefix) | 1 |
 | `1823` | 1 |
 | `2145` | 1 |
 | `5347` | 1 |
@@ -156,6 +155,7 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - barak: 2
 - be: 24
 - ha: 79
+- ke: 1
 - le: 38
 - min: 3
 - waw: 101

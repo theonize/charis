@@ -1362,6 +1362,31 @@ Research notes:
 - Open question: H3519 also covers honor, wealth and abundance senses \(e.g. Gen.31.1\); reviewers should decide whether one rendering suits the full distribution.
 - Transliteration labels are manual research aids, not ratified project spellings. The Hebrew headword is a manual label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers.
 
+## ke
+
+- Rendering: **as** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Preposition prefix כ \(2,958 tokens\), first at Gen.1.26 \(כִּדְמוּתֵנוּ\). 'as' is the one term proposed; 'like' and 'according to' are not. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek ὡς is the evident lead; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: כ
+
+Transliteration: ke; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker k (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.26 — lemma token: k/1823
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## kohen
 
 - Rendering: **priest** (translation; candidate)
