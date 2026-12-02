@@ -139,6 +139,33 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3004; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## anachnu
+
+- Rendering: **we** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: First person plural: אֲנַחְנוּ \(H587, 119 tokens\) and the 1cp suffix \(1,788\). The shorter נַחְנוּ \(H5168, 5 tokens\) is a separate lemma and is not entered here. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אנחנו
+
+Transliteration: anachnu; Strong’s: H587.
+
+Manual Hebrew headword label; not source-verified. Source identity: H587; pronoun suffix 1cp (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.26 — lemma token: b/6754
+- oshb: Gen.13.8 — lemma token: 587
+
+Grammatical forms:
+
+- object: us
+- possessive: our
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## angelos
 
 - Rendering: **\(unresolved\)** (translation; candidate)
@@ -163,6 +190,166 @@ Research notes:
 
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`angelos\`\) as a candidate.
 - A loanword \(angelos or angel\) and messenger are research comparators, not renderings.
+
+## ani
+
+- Rendering: **I** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: First person singular: the free pronoun אֲנִי \(H589, 874 tokens\) and the 1cs suffix \(8,299\), which P1 makes one lemma. 'I', with 'me' and 'my' as its case forms. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אני
+
+Transliteration: ani; Strong’s: H589.
+
+Manual Hebrew headword label; not source-verified. Source identity: H589; pronoun suffix 1cs (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.2.23 — lemma token: m/6106
+- oshb: Gen.6.17 — lemma token: c/589
+
+Grammatical forms:
+
+- object: me
+- possessive: my
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
+## anokhi
+
+- Rendering: **I myself** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: The longer first person singular pronoun אָנֹכִי \(H595, 359 tokens\), a distinct lemma from אֲנִי. 'I myself', following the author's preference for 'I' with a myself-form; as a two-word term it keeps 'myself' free for reflexives. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אנכי
+
+Transliteration: anokhi; Strong’s: H595.
+
+Manual Hebrew headword label; not source-verified. Source identity: H595 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.3.10 — lemma token: 595
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
+## at
+
+- Rendering: **thou \(f\)** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Second person feminine singular: אַתְּ \(H859 c, 57 tokens\) and the 2fs suffix \(1,748\). Feminine marked '\(f\)', as approved for now. The variant אתי \(H859 b, 7 tokens\) is not entered. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: את
+
+Transliteration: at; Strong’s: H859c.
+
+Manual Hebrew headword label; not source-verified. Source identity: H859c; pronoun suffix 2fs (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.12.11 — lemma token: 859 c
+- oshb: Gen.3.16 — lemma token: 6093
+
+Grammatical forms:
+
+- object: thee \(f\)
+- possessive: thy \(f\)
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
+## attah
+
+- Rendering: **thou** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Second person masculine singular: אַתָּה \(H859 a, 740 tokens\) and the 2ms suffix \(6,683\). 'thou, thee, thy' keep singular apart from plural, as approved for now. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אתה
+
+Transliteration: attah; Strong’s: H859a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H859a; pronoun suffix 2ms (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.2.17 — lemma token: 398
+- oshb: Gen.3.11 — lemma token: 859 a
+
+Grammatical forms:
+
+- object: thee
+- possessive: thy
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
+## attem
+
+- Rendering: **you** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Second person masculine plural: אַתֶּם \(H859 d, 283 tokens\) and the 2mp suffix \(2,662\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אתם
+
+Transliteration: attem; Strong’s: H859d.
+
+Manual Hebrew headword label; not source-verified. Source identity: H859d; pronoun suffix 2mp (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.3.5 — lemma token: 398
+- oshb: Gen.9.7 — lemma token: c/859 d
+
+Grammatical forms:
+
+- object: you
+- possessive: your
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
+## atten
+
+- Rendering: **you \(f\)** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Second person feminine plural: אַתֵּנָה / אַתֵּן \(H859 e, 5 tokens\) and the 2fp suffix \(19\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אתן
+
+Transliteration: atten; Strong’s: H859e.
+
+Manual Hebrew headword label; not source-verified. Source identity: H859e; pronoun suffix 2fp (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.31.5 — lemma token: 1
+- oshb: Gen.31.6 — lemma token: c/859 e
+
+Grammatical forms:
+
+- object: you \(f\)
+- possessive: your \(f\)
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
 
 ## avon
 
@@ -389,7 +576,7 @@ Research notes:
 
 Transliteration: be; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker b (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker b (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.1 — lemma token: b/7225
 
@@ -1127,7 +1314,7 @@ Research notes:
 
 Transliteration: ha; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker d (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker d (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.1 — lemma token: d/8064
 
@@ -1152,7 +1339,7 @@ Research notes:
 
 Transliteration: ha; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker i (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker i (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.3.11 — lemma token: i/4480 a
 
@@ -1199,6 +1386,86 @@ Research notes:
 - Hebrew verbless clauses have no verb; an English copula supplied there is a supplied word \(P1\) and is not a rendering of hayah.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## hem
+
+- Rendering: **they** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Third person masculine plural: הֵם / הֵמָּה \(H1992, 563 tokens\) and the 3mp suffix \(7,159\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: הם
+
+Transliteration: hem; Strong’s: H1992.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1992; pronoun suffix 3mp (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.17 — lemma token: 853
+- oshb: Gen.3.7 — lemma token: 1992
+
+Grammatical forms:
+
+- object: them
+- possessive: their
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
+## hen
+
+- Rendering: **they \(f\)** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Third person feminine plural: הֵן \(H2004, 13 tokens\) and the 3fp suffix \(232\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: הן
+
+Transliteration: hen; Strong’s: H2004.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2004; pronoun suffix 3fp (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.19.29 — lemma token: b/2004
+- oshb: Gen.4.4 — lemma token: c/m/2459
+
+Grammatical forms:
+
+- object: them \(f\)
+- possessive: their \(f\)
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
+## hi
+
+- Rendering: **she** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Third person feminine singular suffix \(3,364\). The free pronoun הִיא shares H1931 with הוּא and is not entered. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: היא
+
+Transliteration: hi; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); pronoun suffix 3fs (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.24 — lemma token: l/4327
+
+Grammatical forms:
+
+- object: her
+- possessive: her
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## holy
 
 - Rendering: **holy** (translation; decided)
@@ -1233,6 +1500,32 @@ Research notes:
 - The plural substantive form holy ones is proposed grammar, not a separate sense or alternative rendering.
 - Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.
 - Review the complete distribution and contrast with the distinct H6944 noun before deciding.
+
+## hu
+
+- Rendering: **he** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Third person masculine singular suffix \(13,625\). The free pronoun הוּא shares one OSHB number with הִיא \(H1931\), so it is not entered: one number cannot belong to two entries. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: הוא
+
+Transliteration: hu; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); pronoun suffix 3ms (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.11 — lemma token: l/4327
+
+Grammatical forms:
+
+- object: him
+- possessive: his
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
 
 ## hypomone
 
@@ -1424,7 +1717,7 @@ Research notes:
 
 Transliteration: ke; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker k (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker k (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.26 — lemma token: k/1823
 
@@ -1664,7 +1957,7 @@ Research notes:
 
 Transliteration: le; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker l (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker l (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.5 — lemma token: l/216
 
@@ -2766,7 +3059,7 @@ Research notes:
 
 Transliteration: ve; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker c (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker c (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.1 — lemma token: c/853
 

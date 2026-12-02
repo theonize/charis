@@ -89,6 +89,17 @@ test('a prefix lemma is attested at a word carrying its marker', () => {
   expect(validateAttestations(both).errors).toEqual([])
 })
 
+test('a pronoun is attested by its suffix as well as by its free form', () => {
+  const pronoun = (suffix: string, attestations: { ref: string; token: string }[], strongs: string | null = null): Glossary => {
+    const d = fixture(); d.entries[0]!.lemmas.pop(); d.entries[0]!.correspondence.status = 'unresolved'
+    Object.assign(d.entries[0]!.lemmas[0]!, { strongs, suffix, lemma: 'הוא', attestations: attestations.map(a => ({ source: 'oshb', ...a })) }); return d
+  }
+  expect(validateAttestations(pronoun('3ms', [{ ref: 'Gen.1.11', token: 'l/4327' }])).errors).toEqual([])
+  expect(validateAttestations(pronoun('3fs', [{ ref: 'Gen.1.11', token: 'l/4327' }])).errors.join(' ')).toMatch(/not attested/)
+  expect(validateAttestations(pronoun('3mp', [{ ref: 'Gen.3.7', token: '1992' }], 'H1992')).errors.join(' ')).toMatch(/no attestation of the suffix/)
+  expect(validateAttestations(pronoun('3mp', [{ ref: 'Gen.3.7', token: '1992' }, { ref: 'Gen.1.17', token: '853' }], 'H1992')).errors).toEqual([])
+})
+
 test('checks attestations against actual vendored verse lemma tokens, not English or LXX', () => {
   expect(validateAttestations(fixture()).errors).toEqual([])
   for (const mutate of [

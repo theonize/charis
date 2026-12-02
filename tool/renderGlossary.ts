@@ -28,8 +28,8 @@ export function renderGlossary(d: Glossary): string {
       lines.push(l.lang === 'grk'
         ? `Source lemma spelling: ${esc(l.lemma)} (checked against MorphGNT). No sourced Strong’s mapping.`
         : l.lang === 'arc'
-          ? `Manual Aramaic headword label; not source-verified. Source identity: ${esc(l.strongs ?? 'none (prefix only)')}${'prefix' in l && l.prefix ? `; prefix marker ${esc(l.prefix)}` : ''} (checked against OSHB numeric lemma attributes, at a word OSHB tags as Aramaic). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`
-          : `Manual Hebrew headword label; not source-verified. Source identity: ${esc(l.strongs ?? 'none (prefix only)')}${'prefix' in l && l.prefix ? `; prefix marker ${esc(l.prefix)}` : ''} (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`, '')
+          ? `Manual Aramaic headword label; not source-verified. Source identity: ${esc(l.strongs ?? 'none (bound form only)')}${'prefix' in l && l.prefix ? `; prefix marker ${esc(l.prefix)}` : ''}${'suffix' in l && l.suffix ? `; pronoun suffix ${esc(l.suffix)}` : ''} (checked against OSHB numeric lemma attributes, at a word OSHB tags as Aramaic). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`
+          : `Manual Hebrew headword label; not source-verified. Source identity: ${esc(l.strongs ?? 'none (bound form only)')}${'prefix' in l && l.prefix ? `; prefix marker ${esc(l.prefix)}` : ''}${'suffix' in l && l.suffix ? `; pronoun suffix ${esc(l.suffix)}` : ''} (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.`, '')
       for (const a of [...l.attestations].sort((a, b) => compare(`${a.source}:${a.ref}:${a.token}`, `${b.source}:${b.ref}:${b.token}`))) lines.push(`- ${a.source}: ${esc(a.ref)} — lemma token: ${esc(a.token)}`)
       lines.push('')
     }

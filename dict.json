@@ -4566,6 +4566,460 @@
         "date": "2026-12-02",
         "rationale": "Unrendered: the marker produces no English (P1) approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "ani",
+      "rendering": "I",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "me",
+        "possessive": "my"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אני",
+          "strongs": "H589",
+          "translit": "ani",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.6.17",
+              "token": "c/589"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.2.23",
+              "token": "m/6106"
+            }
+          ],
+          "suffix": "1cs"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "First person singular: the free pronoun אֲנִי (H589, 874 tokens) and the 1cs suffix (8,299), which P1 makes one lemma. 'I', with 'me' and 'my' as its case forms. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "anokhi",
+      "rendering": "I myself",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אנכי",
+          "strongs": "H595",
+          "translit": "anokhi",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.10",
+              "token": "595"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "The longer first person singular pronoun אָנֹכִי (H595, 359 tokens), a distinct lemma from אֲנִי. 'I myself', following the author's preference for 'I' with a myself-form; as a two-word term it keeps 'myself' free for reflexives. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "anachnu",
+      "rendering": "we",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "us",
+        "possessive": "our"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אנחנו",
+          "strongs": "H587",
+          "translit": "anachnu",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.13.8",
+              "token": "587"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.26",
+              "token": "b/6754"
+            }
+          ],
+          "suffix": "1cp"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "First person plural: אֲנַחְנוּ (H587, 119 tokens) and the 1cp suffix (1,788). The shorter נַחְנוּ (H5168, 5 tokens) is a separate lemma and is not entered here. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "attah",
+      "rendering": "thou",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "thee",
+        "possessive": "thy"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אתה",
+          "strongs": "H859a",
+          "translit": "attah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.11",
+              "token": "859 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.2.17",
+              "token": "398"
+            }
+          ],
+          "suffix": "2ms"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Second person masculine singular: אַתָּה (H859 a, 740 tokens) and the 2ms suffix (6,683). 'thou, thee, thy' keep singular apart from plural, as approved for now. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "at",
+      "rendering": "thou (f)",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "thee (f)",
+        "possessive": "thy (f)"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "את",
+          "strongs": "H859c",
+          "translit": "at",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.12.11",
+              "token": "859 c"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.3.16",
+              "token": "6093"
+            }
+          ],
+          "suffix": "2fs"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Second person feminine singular: אַתְּ (H859 c, 57 tokens) and the 2fs suffix (1,748). Feminine marked '(f)', as approved for now. The variant אתי (H859 b, 7 tokens) is not entered. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "attem",
+      "rendering": "you",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "you",
+        "possessive": "your"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אתם",
+          "strongs": "H859d",
+          "translit": "attem",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.9.7",
+              "token": "c/859 d"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.3.5",
+              "token": "398"
+            }
+          ],
+          "suffix": "2mp"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Second person masculine plural: אַתֶּם (H859 d, 283 tokens) and the 2mp suffix (2,662). Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "atten",
+      "rendering": "you (f)",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "you (f)",
+        "possessive": "your (f)"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אתן",
+          "strongs": "H859e",
+          "translit": "atten",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.31.6",
+              "token": "c/859 e"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.31.5",
+              "token": "1"
+            }
+          ],
+          "suffix": "2fp"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Second person feminine plural: אַתֵּנָה / אַתֵּן (H859 e, 5 tokens) and the 2fp suffix (19). Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "hu",
+      "rendering": "he",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "him",
+        "possessive": "his"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "הוא",
+          "strongs": null,
+          "translit": "hu",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "l/4327"
+            }
+          ],
+          "suffix": "3ms"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Third person masculine singular suffix (13,625). The free pronoun הוּא shares one OSHB number with הִיא (H1931), so it is not entered: one number cannot belong to two entries. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "hi",
+      "rendering": "she",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "her",
+        "possessive": "her"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "היא",
+          "strongs": null,
+          "translit": "hi",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.24",
+              "token": "l/4327"
+            }
+          ],
+          "suffix": "3fs"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Third person feminine singular suffix (3,364). The free pronoun הִיא shares H1931 with הוּא and is not entered. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "hem",
+      "rendering": "they",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "them",
+        "possessive": "their"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "הם",
+          "strongs": "H1992",
+          "translit": "hem",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.7",
+              "token": "1992"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.17",
+              "token": "853"
+            }
+          ],
+          "suffix": "3mp"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Third person masculine plural: הֵם / הֵמָּה (H1992, 563 tokens) and the 3mp suffix (7,159). Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
+    },
+    {
+      "id": "hen",
+      "rendering": "they (f)",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "them (f)",
+        "possessive": "their (f)"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "הן",
+          "strongs": "H2004",
+          "translit": "hen",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.19.29",
+              "token": "b/2004"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.4.4",
+              "token": "c/m/2459"
+            }
+          ],
+          "suffix": "3fp"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Third person feminine plural: הֵן (H2004, 13 tokens) and the 3fp suffix (232). Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
     }
   ]
 }

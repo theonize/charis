@@ -7,7 +7,7 @@ export interface Attestation { source: 'oshb' | 'morphgnt'; ref: string; token: 
 // Hebrew and Aramaic spellings are manual labels, not headwords authenticated by OSHB.
 // MorphGNT supplies lexical spelling but no sourced Strong’s mapping.
 export type Lemma = { lemma: string; translit: string; attestations: Attestation[] } & (
-  { lang: 'heb' | 'arc'; lemmaKind: 'manual-headword'; strongs: string | null; prefix?: 'b' | 'c' | 'd' | 'i' | 'k' | 'l' | 'm' | 's' } |
+  { lang: 'heb' | 'arc'; lemmaKind: 'manual-headword'; strongs: string | null; prefix?: 'b' | 'c' | 'd' | 'i' | 'k' | 'l' | 'm' | 's'; suffix?: string } |
   { lang: 'grk'; lemmaKind: 'source-lemma'; strongs: null }
 )
 /** A possible counterpart recorded without claiming it (P2): research below a candidate, with no gate. */
@@ -60,8 +60,8 @@ export function validateGlossary(input: unknown): { errors: string[] } {
       // A Greek lemma is its MorphGNT spelling. A Hebrew or Aramaic lemma is its OSHB number, with the
       // homograph letter when OSHB splits the number into distinct words; its label is not an identity,
       // so words spelled alike may each have an entry.
-      if (l.lang !== 'grk' && !l.strongs && !l.prefix) errors.push(`${e.id}: a Hebrew or Aramaic lemma needs an OSHB number or a prefix marker`)
-      const keys = l.lang === 'grk' ? [`grk:${l.lemma.normalize('NFC').trim().toLowerCase()}`] : [l.strongs, l.prefix && `prefix:${l.prefix}`].filter((k): k is string => !!k)
+      if (l.lang !== 'grk' && !l.strongs && !l.prefix && !l.suffix) errors.push(`${e.id}: a Hebrew or Aramaic lemma needs an OSHB number, a prefix marker or a suffix`)
+      const keys = l.lang === 'grk' ? [`grk:${l.lemma.normalize('NFC').trim().toLowerCase()}`] : [l.strongs, l.prefix && `prefix:${l.prefix}`, l.suffix && `suffix:${l.suffix}`].filter((k): k is string => !!k)
       for (const key of keys) {
         if (identities.has(key)) errors.push(`${e.id}: duplicate lemma ${key}`)
         identities.add(key)

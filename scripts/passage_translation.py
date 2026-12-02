@@ -41,6 +41,8 @@ def glossary_index(dictionary):
                     index[l['strongs']] = e
                 if l.get('prefix'):
                     index['prefix:' + l['prefix']] = e
+                if l.get('suffix'):
+                    index['suffix:' + l['suffix']] = e
     return index
 
 
@@ -86,7 +88,15 @@ def render_token(row, index):
                 pieces.append(dict(text=article['rendering'], english=True, component='d', entry=article['id'],
                                    status=article['status'], alternates=False))
         else:  # a suffix: morphology without a lemma component
-            pieces.append(dict(text=original, english=False, component=None, entry=None, status=None, alternates=False))
+            segment = segments[position] if position < len(segments) else ''
+            entry = index.get('suffix:' + segment[2:]) if segment.startswith('Sp') else None
+            word = None
+            if entry and entry['rendering']:
+                # P1: the case is read from the host: possessive on a noun, object on anything else.
+                host = segments[position - 1][:1] if position else ''
+                word = entry['forms'].get('possessive' if host == 'N' else 'object') or entry['rendering']
+            pieces.append(dict(text=word or original, english=bool(word), component=None, entry=entry['id'] if entry else None,
+                               status=entry['status'] if word else None, alternates=False))
     return pieces
 
 
