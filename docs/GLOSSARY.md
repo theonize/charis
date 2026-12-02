@@ -379,8 +379,8 @@ Research notes:
 
 ## be
 
-- Rendering: **in** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **in** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "in" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Preposition prefix ב \(15,782 tokens\), first at Gen.1.1 \(בְּרֵאשִׁית\). 'in' is the one term proposed; 'with' and 'by' are parts of its range it strains to carry. No free-standing form. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. Greek ἐν is the evident lead; not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)

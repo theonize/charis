@@ -4372,7 +4372,7 @@
       "id": "be",
       "rendering": "in",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -4401,7 +4401,11 @@
         "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
         "Research: docs/research/HEBREW-PREFIXES.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-02",
+        "rationale": "Primary rendering \"in\" approved by explicit human instruction (\"approved\", in reply to the eight proposed prefix and marker entries). Correspondence remains separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "min",
