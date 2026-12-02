@@ -50,15 +50,15 @@
 
 **1:23** and be evening and be morning day חֲמִישִׁי
 
-**1:24** and say elohim תּוֹצֵא the land soul חַיָּה to מִינָ הּ בְּהֵמָה and רֶמֶשׂ and חַיְתוֹ land to מִינָ הּ and be כֵן
+**1:24** and say elohim תּוֹצֵא the land soul חַיָּה to מִינָ her* בְּהֵמָה and רֶמֶשׂ and חַיְתוֹ land to מִינָ her* and be כֵן
 
-**1:25** and יַּעַשׂ elohim חַיַּת the land to מִינָ הּ and the בְּהֵמָה to מִינָ הּ and כָּל רֶמֶשׂ the ground to מִינֵ his* and see elohim כִּי good
+**1:25** and יַּעַשׂ elohim חַיַּת the land to מִינָ her* and the בְּהֵמָה to מִינָ her* and כָּל רֶמֶשׂ the ground to מִינֵ his* and see elohim כִּי good
 
 **1:26** and say elohim נַעֲשֶׂה man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the יָּם and in עוֹף the heavens and in the בְּהֵמָה and in כָל the land and in כָל the רֶמֶשׂ the רֹמֵשׂ עַל the land
 
 **1:27** and bara elohim the man in צַלְמ his* in צֶלֶם elohim bara him* זָכָר and נְקֵבָה bara ם
 
-**1:28** and bless* ם elohim and say to הֶם elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ הָ and רְדוּ in דְגַת the יָּם and in עוֹף the heavens and in כָל חַיָּה the רֹמֶשֶׂת עַל the land
+**1:28** and bless* ם elohim and say to הֶם elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the יָּם and in עוֹף the heavens and in כָל חַיָּה the רֹמֶשֶׂת עַל the land
 
 **1:29** and say elohim הִנֵּה נָתַתִּי to you* כָּל עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל face כָל the land and כָּל the עֵץ אֲשֶׁר in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
@@ -68,13 +68,12 @@
 
 ## Coverage
 
-701 morphemes: 476 in English, 199 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 481 in English, 194 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
 | `3605` | 14 |
 | `5921 a` | 12 |
-| suffix (no lemma) | 11 |
 | `4327` | 10 |
 | `7549` | 9 |
 | `834 a` | 9 |
@@ -82,6 +81,7 @@
 | `3588 a` | 6 |
 | `3651 c` | 6 |
 | `2233` | 6 |
+| suffix (no lemma) | 6 |
 | `5775` | 6 |
 | `2416 a` | 5 |
 | `3220` | 4 |
@@ -154,4 +154,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - anachnu: 2
 - attem: 2
 - barak: 2
+- hi: 5
 - hu: 13

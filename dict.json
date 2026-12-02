@@ -4896,6 +4896,44 @@
         "Research: docs/research/HEBREW-PRONOUNS.md"
       ],
       "decision": null
+    },
+    {
+      "id": "hi",
+      "rendering": "she",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "her",
+        "possessive": "her"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "היא",
+          "strongs": null,
+          "translit": "hi",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.24",
+              "token": "l/4327"
+            }
+          ],
+          "suffix": "3fs"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Third person feminine singular suffix (3,364). The free pronoun הִיא shares H1931 with הוּא and is not entered. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
     }
   ]
 }
