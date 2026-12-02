@@ -4858,6 +4858,44 @@
         "Research: docs/research/HEBREW-PRONOUNS.md"
       ],
       "decision": null
+    },
+    {
+      "id": "hu",
+      "rendering": "he",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "him",
+        "possessive": "his"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "הוא",
+          "strongs": null,
+          "translit": "hu",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "l/4327"
+            }
+          ],
+          "suffix": "3ms"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Third person masculine singular suffix (13,625). The free pronoun הוּא shares one OSHB number with הִיא (H1931), so it is not entered: one number cannot belong to two entries. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
     }
   ]
 }

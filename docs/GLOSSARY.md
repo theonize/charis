@@ -1421,6 +1421,32 @@ Research notes:
 - Transliteration labels are conventional research aids, not ratified project-table spellings. MorphGNT does not supply Strong’s numbers.
 - Review the complete distribution and contrast with the distinct H6944 noun before deciding.
 
+## hu
+
+- Rendering: **he** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Third person masculine singular suffix \(13,625\). The free pronoun הוּא shares one OSHB number with הִיא \(H1931\), so it is not entered: one number cannot belong to two entries. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: הוא
+
+Transliteration: hu; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); pronoun suffix 3ms (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.11 — lemma token: l/4327
+
+Grammatical forms:
+
+- object: him
+- possessive: his
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## hypomone
 
 - Rendering: **\(unresolved\)** (translation; candidate)

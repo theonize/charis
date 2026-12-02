@@ -24,9 +24,9 @@
 
 **1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call יַמִּים and see elohim כִּי good
 
-**1:11** and say elohim תַּדְשֵׁא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי to מִינ וֹ אֲשֶׁר זַרְע וֹ in וֹ עַל the land and be כֵן
+**1:11** and say elohim תַּדְשֵׁא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי to מִינ his* אֲשֶׁר זַרְע his* in him* עַל the land and be כֵן
 
-**1:12** and תּוֹצֵא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to מִינֵ הוּ and עֵץ עֹשֶׂה פְּרִי אֲשֶׁר זַרְע וֹ in וֹ to מִינֵ הוּ and see elohim כִּי good
+**1:12** and תּוֹצֵא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to מִינֵ his* and עֵץ עֹשֶׂה פְּרִי אֲשֶׁר זַרְע his* in him* to מִינֵ his* and see elohim כִּי good
 
 **1:13** and be evening and be morning day שְׁלִישִׁי
 
@@ -44,7 +44,7 @@
 
 **1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul חַיָּה and עוֹף יְעוֹפֵף עַל the land עַל face רְקִיעַ the heavens
 
-**1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and כָּל soul the חַיָּה the רֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ the waters to מִינֵ הֶם and כָּל עוֹף כָּנָף to מִינֵ הוּ and see elohim כִּי good
+**1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and כָּל soul the חַיָּה the רֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ the waters to מִינֵ הֶם and כָּל עוֹף כָּנָף to מִינֵ his* and see elohim כִּי good
 
 **1:22** and bless* ם elohim to say פְּרוּ and רְבוּ and מִלְאוּ the waters in the יַּמִּים and the עוֹף יִרֶב in the land
 
@@ -52,29 +52,29 @@
 
 **1:24** and say elohim תּוֹצֵא the land soul חַיָּה to מִינָ הּ בְּהֵמָה and רֶמֶשׂ and חַיְתוֹ land to מִינָ הּ and be כֵן
 
-**1:25** and יַּעַשׂ elohim חַיַּת the land to מִינָ הּ and the בְּהֵמָה to מִינָ הּ and כָּל רֶמֶשׂ the ground to מִינֵ הוּ and see elohim כִּי good
+**1:25** and יַּעַשׂ elohim חַיַּת the land to מִינָ הּ and the בְּהֵמָה to מִינָ הּ and כָּל רֶמֶשׂ the ground to מִינֵ his* and see elohim כִּי good
 
 **1:26** and say elohim נַעֲשֶׂה man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the יָּם and in עוֹף the heavens and in the בְּהֵמָה and in כָל the land and in כָל the רֶמֶשׂ the רֹמֵשׂ עַל the land
 
-**1:27** and bara elohim the man in צַלְמ וֹ in צֶלֶם elohim bara וֹ זָכָר and נְקֵבָה bara ם
+**1:27** and bara elohim the man in צַלְמ his* in צֶלֶם elohim bara him* זָכָר and נְקֵבָה bara ם
 
 **1:28** and bless* ם elohim and say to הֶם elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ הָ and רְדוּ in דְגַת the יָּם and in עוֹף the heavens and in כָל חַיָּה the רֹמֶשֶׂת עַל the land
 
-**1:29** and say elohim הִנֵּה נָתַתִּי to you* כָּל עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל face כָל the land and כָּל the עֵץ אֲשֶׁר in וֹ פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
+**1:29** and say elohim הִנֵּה נָתַתִּי to you* כָּל עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל face כָל the land and כָּל the עֵץ אֲשֶׁר in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
-**1:30** and to כָל חַיַּת the land and to כָל עוֹף the heavens and to כֹל רוֹמֵשׂ עַל the land אֲשֶׁר in וֹ soul חַיָּה כָּל יֶרֶק עֵשֶׂב to אָכְלָה and be כֵן
+**1:30** and to כָל חַיַּת the land and to כָל עוֹף the heavens and to כֹל רוֹמֵשׂ עַל the land אֲשֶׁר in him* soul חַיָּה כָּל יֶרֶק עֵשֶׂב to אָכְלָה and be כֵן
 
 **1:31** and see elohim כָּל אֲשֶׁר עָשָׂה and הִנֵּה good מְאֹד and be evening and be morning day the שִּׁשִּׁי
 
 ## Coverage
 
-701 morphemes: 463 in English, 212 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 476 in English, 199 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
-| suffix (no lemma) | 24 |
 | `3605` | 14 |
 | `5921 a` | 12 |
+| suffix (no lemma) | 11 |
 | `4327` | 10 |
 | `7549` | 9 |
 | `834 a` | 9 |
@@ -154,3 +154,4 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - anachnu: 2
 - attem: 2
 - barak: 2
+- hu: 13
