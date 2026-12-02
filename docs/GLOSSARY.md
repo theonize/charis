@@ -1051,6 +1051,31 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G2073; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## et
+
+- Rendering: **\(unresolved\)** (unrendered; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Object marker אֵת \(H853, 10,978 tokens\): marks a definite direct object and has no English counterpart \(P1\), so it produces no English. A separate word from אֵת 'with' \(H854\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.
+- Correspondence decision: None (human review required)
+
+### heb: את
+
+Transliteration: et; Strong’s: H853.
+
+Manual Hebrew headword label; not source-verified. Source identity: H853 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.1 — lemma token: 853
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 marker rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## gaal
 
 - Rendering: **redeem** (translation; candidate)

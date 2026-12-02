@@ -4500,6 +4500,40 @@
         "Research: docs/research/HEBREW-PREFIXES.md"
       ],
       "decision": null
+    },
+    {
+      "id": "et",
+      "rendering": null,
+      "mode": "unrendered",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "את",
+          "strongs": "H853",
+          "translit": "et",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "853"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; as a marker with no English counterpart, whether P2 pairing applies to it at all is open.",
+        "decision": null
+      },
+      "rationale": "Object marker אֵת (H853, 10,978 tokens): marks a definite direct object and has no English counterpart (P1), so it produces no English. A separate word from אֵת 'with' (H854). Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 marker rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": null
     }
   ]
 }
