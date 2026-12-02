@@ -1117,8 +1117,8 @@ Research notes:
 
 ## ha
 
-- Rendering: **the** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **the** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "the" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Definite article prefix ה \(23,974 tokens\), also rendered where only a preposition's vowel carries it \(OSHB Rd, 6,434 tokens\), as approved in P1. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. Greek ὁ is the evident lead; not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
