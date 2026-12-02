@@ -123,7 +123,7 @@ def build(root=ROOT):
                     if piece['status'] == 'candidate':
                         candidates[piece['entry']] += 1
                 out.append(' '.join(p['text'] + ('*' if p['status'] == 'candidate' else '') for p in pieces if p['text']))
-            lines += [f'**{chapter}:{verse}** ' + ' '.join(out), '']
+            lines += [f'**{chapter}:{verse}** ' + ' '.join(w for w in out if w), '']
         total = sum(counts.values())
         lines += ['## Coverage', '',
                   f"{total} morphemes: {counts['english']} in English, {counts['original']} in Hebrew, {counts['silent']} markers with no English counterpart.", '',

@@ -51,6 +51,7 @@ class TranslationTests(unittest.TestCase):
         self.assertIn('**Not Charis text.**', text)
         self.assertIn('reshith bara elohim', text.split('**1:1**')[1].split('\n')[0])
         self.assertIn('**1:31**', text)
+        self.assertNotIn('  ', ''.join(l for l in text.splitlines() if l.startswith('**1:')))
         self.assertEqual(m.main(['--check']), 0)
 
 
