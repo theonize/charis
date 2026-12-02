@@ -1761,6 +1761,32 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`mekos\`\) as a candidate.
 - The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## min
+
+- Rendering: **from** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Preposition מִן as a free word \(H4480, 1,227 tokens\) and as the prefix מ \(6,389 tokens\); P1 makes them one lemma. 'from' is proposed; its comparative use \('more than'\) strains it. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek ἀπό and ἐκ are both leads; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: מן
+
+Transliteration: min; Strong’s: H4480.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4480; prefix marker m (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.7 — lemma token: m/8478
+- oshb: Gen.2.6 — lemma token: 4480 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## navi
 
 - Rendering: **prophet** (translation; candidate)

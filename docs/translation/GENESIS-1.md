@@ -16,11 +16,11 @@
 
 **1:6** and* say elohim be רָקִיעַ in* תוֹךְ the* waters and* be separate between waters to* waters
 
-**1:7** and* יַּעַשׂ elohim אֶת the* רָקִיעַ and* separate between the* waters אֲשֶׁר מִ תַּחַת to* the* רָקִיעַ and* between the* waters אֲשֶׁר מֵ עַל to* the* רָקִיעַ and* be כֵן
+**1:7** and* יַּעַשׂ elohim אֶת the* רָקִיעַ and* separate between the* waters אֲשֶׁר from* תַּחַת to* the* רָקִיעַ and* between the* waters אֲשֶׁר from* עַל to* the* רָקִיעַ and* be כֵן
 
 **1:8** and* call elohim to* the* רָקִיעַ heavens and* be evening and* be morning day שֵׁנִי
 
-**1:9** and* say elohim יִקָּווּ the* waters מִ תַּחַת the* heavens אֶל מָקוֹם one and* see the* יַּבָּשָׁה and* be כֵן
+**1:9** and* say elohim יִקָּווּ the* waters from* תַּחַת the* heavens אֶל מָקוֹם one and* see the* יַּבָּשָׁה and* be כֵן
 
 **1:10** and* call elohim to* the* יַּבָּשָׁה land and* to* מִקְוֵה the* waters call יַמִּים and* see elohim כִּי good
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 455 in English, 246 in Hebrew, 0 markers with no English counterpart.
+701 morphemes: 458 in English, 243 in Hebrew, 0 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -91,7 +91,6 @@
 | `6086` | 4 |
 | `6529` | 4 |
 | `7430` | 4 |
-| `m` (prefix) | 3 |
 | `1419 a` | 3 |
 | `7235 a` | 3 |
 | `929` | 3 |
@@ -158,4 +157,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - be: 24
 - ha: 79
 - le: 38
+- min: 3
 - waw: 101
