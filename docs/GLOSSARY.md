@@ -1552,6 +1552,31 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G3571; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## le
+
+- Rendering: **to** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Preposition prefix ל \(20,773 tokens\). 'to' is proposed as the one term; 'for' is the main part of its range it strains to carry. No free-standing form. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek εἰς and the dative are leads; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: ל
+
+Transliteration: le; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker l (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.5 — lemma token: l/216
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## malkut
 
 - Rendering: **kingdom** (translation; candidate)

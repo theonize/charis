@@ -4320,6 +4320,41 @@
         "Research: docs/research/HEBREW-PREFIXES.md"
       ],
       "decision": null
+    },
+    {
+      "id": "le",
+      "rendering": "to",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ל",
+          "strongs": null,
+          "prefix": "l",
+          "translit": "le",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.5",
+              "token": "l/216"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek εἰς and the dative are leads; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Preposition prefix ל (20,773 tokens). 'to' is proposed as the one term; 'for' is the main part of its range it strains to carry. No free-standing form. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": null
     }
   ]
 }
