@@ -389,7 +389,7 @@ Research notes:
 
 Transliteration: be; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker b (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker b (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.1 — lemma token: b/7225
 
@@ -1127,7 +1127,7 @@ Research notes:
 
 Transliteration: ha; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker d (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker d (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.1 — lemma token: d/8064
 
@@ -1152,7 +1152,7 @@ Research notes:
 
 Transliteration: ha; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker i (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker i (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.3.11 — lemma token: i/4480 a
 
@@ -1424,7 +1424,7 @@ Research notes:
 
 Transliteration: ke; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker k (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker k (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.26 — lemma token: k/1823
 
@@ -1664,7 +1664,7 @@ Research notes:
 
 Transliteration: le; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker l (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker l (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.5 — lemma token: l/216
 
@@ -2766,7 +2766,7 @@ Research notes:
 
 Transliteration: ve; Strong’s: none.
 
-Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker c (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+Manual Hebrew headword label; not source-verified. Source identity: none \(bound form only\); prefix marker c (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
 
 - oshb: Gen.1.1 — lemma token: c/853
 
