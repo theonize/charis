@@ -4355,6 +4355,41 @@
         "Research: docs/research/HEBREW-PREFIXES.md"
       ],
       "decision": null
+    },
+    {
+      "id": "be",
+      "rendering": "in",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ב",
+          "strongs": null,
+          "prefix": "b",
+          "translit": "be",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "b/7225"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek ἐν is the evident lead; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Preposition prefix ב (15,782 tokens), first at Gen.1.1 (בְּרֵאשִׁית). 'in' is the one term proposed; 'with' and 'by' are parts of its range it strains to carry. No free-standing form. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": null
     }
   ]
 }

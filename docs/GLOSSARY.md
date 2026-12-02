@@ -377,6 +377,31 @@ Research notes:
 - Abyss is proposed for tehom and ἄβυσσος; depth must stay distinct from it.
 - The earlier dictionary recorded Strong's G899; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## be
+
+- Rendering: **in** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Preposition prefix ב \(15,782 tokens\), first at Gen.1.1 \(בְּרֵאשִׁית\). 'in' is the one term proposed; 'with' and 'by' are parts of its range it strains to carry. No free-standing form. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek ἐν is the evident lead; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: ב
+
+Transliteration: be; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker b (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.1 — lemma token: b/7225
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## bein
 
 - Rendering: **between** (translation; decided)
