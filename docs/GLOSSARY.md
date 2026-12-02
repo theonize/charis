@@ -243,6 +243,33 @@ Research notes:
 - Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
 - Research: docs/research/HEBREW-PRONOUNS.md
 
+## attah
+
+- Rendering: **thou** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Second person masculine singular: אַתָּה \(H859 a, 740 tokens\) and the 2ms suffix \(6,683\). 'thou, thee, thy' keep singular apart from plural, as approved for now. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: אתה
+
+Transliteration: attah; Strong’s: H859a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H859a; pronoun suffix 2ms (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.2.17 — lemma token: 398
+- oshb: Gen.3.11 — lemma token: 859 a
+
+Grammatical forms:
+
+- object: thee
+- possessive: thy
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
+- Research: docs/research/HEBREW-PRONOUNS.md
+
 ## avon
 
 - Rendering: **crooked** (translation; decided)

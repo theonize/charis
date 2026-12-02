@@ -4686,6 +4686,49 @@
         "Research: docs/research/HEBREW-PRONOUNS.md"
       ],
       "decision": null
+    },
+    {
+      "id": "attah",
+      "rendering": "thou",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "object": "thee",
+        "possessive": "thy"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אתה",
+          "strongs": "H859a",
+          "translit": "attah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.11",
+              "token": "859 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.2.17",
+              "token": "398"
+            }
+          ],
+          "suffix": "2ms"
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Second person masculine singular: אַתָּה (H859 a, 740 tokens) and the 2ms suffix (6,683). 'thou, thee, thy' keep singular apart from plural, as approved for now. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
+        "Research: docs/research/HEBREW-PRONOUNS.md"
+      ],
+      "decision": null
     }
   ]
 }
