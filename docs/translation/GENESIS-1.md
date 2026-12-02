@@ -16,11 +16,11 @@
 
 **1:6** and say elohim be רָקִיעַ in תוֹךְ the waters and be separate between waters to waters
 
-**1:7** and יַּעַשׂ elohim the רָקִיעַ and separate between the waters אֲשֶׁר from* תַּחַת to the רָקִיעַ and between the waters אֲשֶׁר from* עַל to the רָקִיעַ and be כֵן
+**1:7** and יַּעַשׂ elohim the רָקִיעַ and separate between the waters אֲשֶׁר from תַּחַת to the רָקִיעַ and between the waters אֲשֶׁר from עַל to the רָקִיעַ and be כֵן
 
 **1:8** and call elohim to the רָקִיעַ heavens and be evening and be morning day שֵׁנִי
 
-**1:9** and say elohim יִקָּווּ the waters from* תַּחַת the heavens אֶל מָקוֹם one and see the יַּבָּשָׁה and be כֵן
+**1:9** and say elohim יִקָּווּ the waters from תַּחַת the heavens אֶל מָקוֹם one and see the יַּבָּשָׁה and be כֵן
 
 **1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call יַמִּים and see elohim כִּי good
 
@@ -153,4 +153,3 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 
 - barak: 2
 - ke: 1
-- min: 3

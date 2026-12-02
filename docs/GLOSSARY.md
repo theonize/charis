@@ -1838,8 +1838,8 @@ Research notes:
 
 ## min
 
-- Rendering: **from** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **from** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-02: Primary rendering "from" approved by explicit human instruction \("approved", in reply to the eight proposed prefix and marker entries\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Preposition מִן as a free word \(H4480, 1,227 tokens\) and as the prefix מ \(6,389 tokens\); P1 makes them one lemma. 'from' is proposed; its comparative use \('more than'\) strains it. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected. Greek ἀπό and ἐκ are both leads; not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
