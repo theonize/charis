@@ -1065,6 +1065,31 @@ Research notes:
 - Open: related Greek words ἀπολύτρωσις, λυτρωτής, λύτρον and ἀντίλυτρον, and the Hebrew neighbor פדה H6299, need their own entries; keep them distinct from this one.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated source headwords.
 
+## ha
+
+- Rendering: **the** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Definite article prefix ה \(23,974 tokens\), also rendered where only a preposition's vowel carries it \(OSHB Rd, 6,434 tokens\), as approved in P1. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
+- Correspondence: **unresolved** — No Greek counterpart selected. Greek ὁ is the evident lead; not yet researched. Gap to close under P2.
+- Correspondence decision: None (human review required)
+
+### heb: ה
+
+Transliteration: ha; Strong’s: none.
+
+Manual Hebrew headword label; not source-verified. Source identity: none \(prefix only\); prefix marker d (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.1 — lemma token: d/8064
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
+- Research: docs/research/HEBREW-PREFIXES.md
+
 ## hayah
 
 - Rendering: **be** (translation; decided)

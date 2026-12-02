@@ -4285,6 +4285,41 @@
         "Research: docs/research/HEBREW-PREFIXES.md"
       ],
       "decision": null
+    },
+    {
+      "id": "ha",
+      "rendering": "the",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ה",
+          "strongs": null,
+          "prefix": "d",
+          "translit": "ha",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.1",
+              "token": "d/8064"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No Greek counterpart selected. Greek ὁ is the evident lead; not yet researched. Gap to close under P2.",
+        "decision": null
+      },
+      "rationale": "Definite article prefix ה (23,974 tokens), also rendered where only a preposition's vowel carries it (OSHB Rd, 6,434 tokens), as approved in P1. Counts are main-text tokens (npm run survey loader); they show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-02 under the P1 prefix rule; no approval implied.",
+        "Research: docs/research/HEBREW-PREFIXES.md"
+      ],
+      "decision": null
     }
   ]
 }
