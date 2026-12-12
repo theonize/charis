@@ -2505,8 +2505,8 @@ Research notes:
 
 ## kyria
 
-- Rendering: **lady** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **lady** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "lady" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Feminine of κύριος, used in 2 John 1, 5 \('the elect lady'\), whether of a woman or a congregation. 'lady' is the conventional feminine of 'lord' and keeps the pairing visible. Distribution: MorphGNT 2 tokens. Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. Research lead: גְּבִירָה \(H1404, 'mistress, queen-mother'\) is a plausible feminine counterpart, but no LXX corpus is vendored to check usage; not paired.
 - Correspondence decision: None (human review required)
