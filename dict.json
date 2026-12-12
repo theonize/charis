@@ -3455,7 +3455,7 @@
       "id": "gaal",
       "rendering": "redeem",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "redeemed",
         "pastParticiple": "redeemed",
@@ -3505,7 +3505,11 @@
         "Open: related Greek words ἀπολύτρωσις, λυτρωτής, λύτρον and ἀντίλυτρον, and the Hebrew neighbor פדה H6299, need their own entries; keep them distinct from this one.",
         "Hebrew headword and transliteration labels are manual research aids, not authenticated source headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"redeem\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "yasha",

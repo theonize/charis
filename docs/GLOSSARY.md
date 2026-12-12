@@ -1717,8 +1717,8 @@ Research notes:
 
 ## gaal
 
-- Rendering: **redeem** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **redeem** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "redeem" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Proposed "redeem" as the verb for buying back or reclaiming a person or property. The repository's OSHB data has 105 H1350 tokens: 104 tagged 1350 a \(bare, or with c/, d/, l/ and m/ prefixes\) and 1 tagged 1350 b. MorphGNT lists the Greek lemma as λυτρόομαι \(not λυτρόω\) with 3 tokens: Luke 24:21, Titus 2:14 and 1 Pet 1:18. No existing entry owns redeem or its inflections. The word ransom appears only in an open note on the atone/kopher entry, so it stays free for a possible separate kopher or λύτρον entry. Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed research pairing of H1350 with λυτρόομαι; both are attested independently in the vendored corpora, but those independent attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
 - Correspondence decision: None (human review required)
