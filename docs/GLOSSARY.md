@@ -3969,6 +3969,45 @@ Research notes:
 - Open questions: 'expanse' vs 'firmament' vs loanword 'raqia' \(P4\); whether στερέωμα stays unpaired as an NT hapax.
 - Research: docs/research/lemma/raqia.md
 
+## ravah
+
+- Rendering: **multiply** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "multiply" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H7235a \(229 tokens in 213 verses, main text; 5 note reading\(s\) not counted\). Verb H7235a 'multiply' \(multiplied, multiplying, multiplies\), unowned; entered with homograph letter H7235a. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — πληθύνω \(12 tokens in 11 NT verses\). LXX Gen.1.22 and 1.28 \(inspected\) read πληθύνεσθε / πληθυνέσθωσαν.
+- Correspondence decision: None (human review required)
+
+### grk: πληθύνω
+
+Transliteration: plethuno; Strong’s: not supplied by source.
+
+Source lemma spelling: πληθύνω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: ACTS.6.1 — lemma token: πληθύνω
+- morphgnt: MATT.24.12 — lemma token: πληθύνω
+
+### heb: רבה
+
+Transliteration: ravah; Strong’s: H7235a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7235a (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.1.10 — lemma token: 7235 a
+- oshb: Gen.1.22 — lemma token: 7235 a
+
+Grammatical forms:
+
+- past: multiplied
+- pastParticiple: multiplied
+- presentParticiple: multiplying
+- thirdPerson: multiplies
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'multiply' \(including adverbial infinitive הַרְבֵּה\) and H7235a–πληθύνω correspondence.
+- Research: docs/research/lemma/ravah.md
+
 ## remes
 
 - Rendering: **creeper** (translation; decided)

@@ -9126,6 +9126,74 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"fish\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "ravah",
+      "rendering": "multiply",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "multiplied",
+        "pastParticiple": "multiplied",
+        "presentParticiple": "multiplying",
+        "thirdPerson": "multiplies"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "רבה",
+          "strongs": "H7235a",
+          "translit": "ravah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.22",
+              "token": "7235 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.1.10",
+              "token": "7235 a"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "πληθύνω",
+          "strongs": null,
+          "translit": "plethuno",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.24.12",
+              "token": "πληθύνω"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "ACTS.6.1",
+              "token": "πληθύνω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "πληθύνω (12 tokens in 11 NT verses). LXX Gen.1.22 and 1.28 (inspected) read πληθύνεσθε / πληθυνέσθωσαν.",
+        "decision": null
+      },
+      "rationale": "H7235a (229 tokens in 213 verses, main text; 5 note reading(s) not counted). Verb H7235a 'multiply' (multiplied, multiplying, multiplies), unowned; entered with homograph letter H7235a. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'multiply' (including adverbial infinitive הַרְבֵּה) and H7235a–πληθύνω correspondence.",
+        "Research: docs/research/lemma/ravah.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"multiply\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
