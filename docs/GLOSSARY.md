@@ -3266,6 +3266,42 @@ Research notes:
 - Contrast with ruach/πνεῦμα \(spirit\) and leb/καρδία \(heart\) entries if present; the line between soul and spirit must stay one-to-one.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT does not supply Strong's numbers.
 
+## neqevah
+
+- Rendering: **female** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "female" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H5347 \(22 tokens in 22 verses, main text\). Noun 'female' \(females\), unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — θῆλυς \(5 tokens in 5 NT verses\). LXX Gen.1.27 \(inspected\) reads ἄρσεν καὶ θῆλυ.
+- Correspondence decision: None (human review required)
+
+### grk: θῆλυς
+
+Transliteration: thelus; Strong’s: not supplied by source.
+
+Source lemma spelling: θῆλυς (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.10.6 — lemma token: θῆλυς
+- morphgnt: MATT.19.4 — lemma token: θῆλυς
+
+### heb: נקבה
+
+Transliteration: neqevah; Strong’s: H5347.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5347 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Lev.3.1 — lemma token: 5347
+- oshb: Num.5.3 — lemma token: 5347
+
+Grammatical forms:
+
+- plural: females
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'female' and H5347–θῆλυς correspondence.
+- Research: docs/research/lemma/neqevah.md
+
 ## ner
 
 - Rendering: **lamp** (translation; decided)

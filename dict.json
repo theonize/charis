@@ -9259,6 +9259,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"male\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "neqevah",
+      "rendering": "female",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "females"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "נקבה",
+          "strongs": "H5347",
+          "translit": "neqevah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Lev.3.1",
+              "token": "5347"
+            },
+            {
+              "source": "oshb",
+              "ref": "Num.5.3",
+              "token": "5347"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "θῆλυς",
+          "strongs": null,
+          "translit": "thelus",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.19.4",
+              "token": "θῆλυς"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.10.6",
+              "token": "θῆλυς"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "θῆλυς (5 tokens in 5 NT verses). LXX Gen.1.27 (inspected) reads ἄρσεν καὶ θῆλυ.",
+        "decision": null
+      },
+      "rationale": "H5347 (22 tokens in 22 verses, main text). Noun 'female' (females), unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'female' and H5347–θῆλυς correspondence.",
+        "Research: docs/research/lemma/neqevah.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"female\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
