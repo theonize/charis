@@ -16,7 +16,7 @@
 
 **1:6** and say elohim be expanse* in midst the waters and be separate between waters to waters
 
-**1:7** and make* elohim the expanse* and separate between the waters which from under to the expanse* and between the waters which from upon to the expanse* and be so
+**1:7** and make elohim the expanse* and separate between the waters which from under to the expanse* and between the waters which from upon to the expanse* and be so
 
 **1:8** and call elohim to the expanse* heavens and be evening and be morning day second
 
@@ -24,9 +24,9 @@
 
 **1:10** and call elohim to the dry land land and to collection the waters call seas* and see elohim for good
 
-**1:11** and say elohim sprout the land grass herb sow seed tree fruit make* fruit to kind* his which seed his in him upon the land and be so
+**1:11** and say elohim sprout the land grass herb sow seed tree fruit make fruit to kind* his which seed his in him upon the land and be so
 
-**1:12** and go out the land grass herb sow seed to kind* his and tree make* fruit which seed his in him to kind* his and see elohim for good
+**1:12** and go out the land grass herb sow seed to kind* his and tree make fruit which seed his in him to kind* his and see elohim for good
 
 **1:13** and be evening and be morning day third
 
@@ -34,7 +34,7 @@
 
 **1:15** and be to luminaries in expanse* the heavens to shine upon the land and be so
 
-**1:16** and make* elohim two the luminaries the great the luminary the great to dominion the day and the luminary the small to dominion the night and the stars
+**1:16** and make elohim two the luminaries the great the luminary the great to dominion the day and the luminary the small to dominion the night and the stars
 
 **1:17** and give* them elohim in expanse* the heavens to shine upon the land
 
@@ -52,9 +52,9 @@
 
 **1:24** and say elohim go out the land soul living* to kind* her livestock and creeper and beast* land to kind* her and be so
 
-**1:25** and make* elohim beast* the land to kind* her and the livestock to kind* her and all creeper the ground to kind* his and see elohim for good
+**1:25** and make elohim beast* the land to kind* her and the livestock to kind* her and all creeper the ground to kind* his and see elohim for good
 
-**1:26** and say elohim make* man in image* our as likeness* our and dominate in fish the sea* and in fowl the heavens and in the livestock and in all the land and in all the creeper the creep upon the land
+**1:26** and say elohim make man in image* our as likeness* our and dominate in fish the sea* and in fowl the heavens and in the livestock and in all the land and in all the creeper the creep upon the land
 
 **1:27** and bara elohim the man in image* his in image* elohim bara him male and female bara them
 
@@ -64,7 +64,7 @@
 
 **1:30** and to all beast* the land and to all fowl the heavens and to all creep upon the land which in him soul living* all green herb to food and be so
 
-**1:31** and see elohim all which make* and behold good exceedingly and be evening and be morning day the sixth
+**1:31** and see elohim all which make and behold good exceedingly and be evening and be morning day the sixth
 
 ## Coverage
 
@@ -85,7 +85,6 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 
 ## Candidate renderings used
 
-- asah: 7
 - chay: 5
 - chayyah: 3
 - demut: 1

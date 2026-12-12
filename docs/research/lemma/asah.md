@@ -2,7 +2,7 @@
 
 - **Identities**: `H6213a` (heb), `ποιέω` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H6213a` (OSHB): 2,626 tokens in 2,282 verses (main text); 10 note readings not counted. Consonantal forms include `עשה` (630), `עשות` (262), `יעש` (252), `עשו` (203), `עשית` (175). Occurs in every OT book; 7 tokens in Genesis 1 (`Gen.1.7`, `1.11`, `1.12`, `1.16`, `1.25`, `1.26`, `1.31`).

@@ -5698,7 +5698,7 @@
       "id": "asah",
       "rendering": "make",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "made",
         "pastParticiple": "made",
@@ -5756,7 +5756,11 @@
         "Open questions: whether 'do' stays unowned for a neighbor (e.g. πράσσω or פָּעַל) rather than an alternate.",
         "Research: docs/research/lemma/asah.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"make\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "natan",
