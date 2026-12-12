@@ -6490,6 +6490,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"sixth\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "shenayim",
+      "rendering": "two",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שנים",
+          "strongs": "H8147",
+          "translit": "shenayim",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.16",
+              "token": "8147"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.2.13",
+              "token": "8147"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "δύο",
+          "strongs": null,
+          "translit": "duo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.4.18",
+              "token": "δύο"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.6.7",
+              "token": "δύο"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "δύο (135 tokens in 122 NT verses). LXX Gen.1.16 (inspected) reads τοὺς δύο φωστῆρας.",
+        "decision": null
+      },
+      "rationale": "H8147 (768 tokens in 646 verses, main text; 1 note reading(s) not counted). Cardinal numeral 'two', unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'two' and H8147–δύο correspondence.",
+        "Research: docs/research/lemma/shenayim.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"two\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

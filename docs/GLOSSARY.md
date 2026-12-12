@@ -3300,6 +3300,42 @@ Research notes:
 - Open questions: Confirm 'third' and H7992–τρίτος correspondence.
 - Research: docs/research/lemma/shelishi.md
 
+## shenayim
+
+- Rendering: **two** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "two" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H8147 \(768 tokens in 646 verses, main text; 1 note reading\(s\) not counted\). Cardinal numeral 'two', unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — δύο \(135 tokens in 122 NT verses\). LXX Gen.1.16 \(inspected\) reads τοὺς δύο φωστῆρας.
+- Correspondence decision: None (human review required)
+
+### grk: δύο
+
+Transliteration: duo; Strong’s: not supplied by source.
+
+Source lemma spelling: δύο (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.6.7 — lemma token: δύο
+- morphgnt: MATT.4.18 — lemma token: δύο
+
+### heb: שנים
+
+Transliteration: shenayim; Strong’s: H8147.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8147 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.2.13 — lemma token: 8147
+- oshb: Gen.1.16 — lemma token: 8147
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'two' and H8147–δύο correspondence.
+- Research: docs/research/lemma/shenayim.md
+
 ## sheni
 
 - Rendering: **second** (translation; decided)
