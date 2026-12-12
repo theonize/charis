@@ -6049,6 +6049,82 @@
         "Research: docs/research/lemma/chayyah.md"
       ],
       "decision": null
+    },
+    {
+      "id": "tselem",
+      "rendering": "image",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "images"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "צלם",
+          "strongs": "H6754",
+          "translit": "tselem",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.26",
+              "token": "b/6754"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.27",
+              "token": "b/6754"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "εἰκών",
+          "strongs": null,
+          "translit": "eikon",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.22.20",
+              "token": "εἰκών"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.12.16",
+              "token": "εἰκών"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "εἰκών is the standard Greek counterpart of צֶלֶם in LXX Gen.1.26 and 1.27 (inspected; 55 LXX words in 12 books) and occurs 23 times in 20 NT verses. Aramaic twin H6755 צְלֵם (17 tokens in Daniel) is listed as a suggestion.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "arc",
+            "lemma": "צלם",
+            "strongs": "H6755",
+            "rationale": "Aramaic twin noun: 17 tokens in 15 verses (main text; all in Daniel).",
+            "attestations": [
+              {
+                "source": "oshb",
+                "ref": "Dan.2.31",
+                "token": "6755"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Noun H6754 (17 tokens in 15 verses, main text; 3 tokens in Genesis 1:26–27) paired with εἰκών (23 tokens in 20 verses). 'image' (images) is unowned and stays distinct from demut ('likeness'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 2); no approval implied.",
+        "Open questions: whether Aramaic H6755 joins this entry as its arc lemma.",
+        "Research: docs/research/lemma/tselem.md"
+      ],
+      "decision": null
     }
   ]
 }

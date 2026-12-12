@@ -54,9 +54,9 @@
 
 **1:25** and make* elohim beast* the land to kind* her* and the בְּהֵמָה to kind* her* and all* רֶמֶשׂ the ground to kind* his* and see elohim for* good
 
-**1:26** and say elohim make* man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the sea* and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
+**1:26** and say elohim make* man in image* our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the sea* and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
 
-**1:27** and bara elohim the man in צַלְמ his* in צֶלֶם elohim bara him* זָכָר and נְקֵבָה bara them*
+**1:27** and bara elohim the man in image* his* in image* elohim bara him* זָכָר and נְקֵבָה bara them*
 
 **1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 577 in English, 98 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 580 in English, 95 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -83,7 +83,6 @@
 | `7235 a` | 3 |
 | `929` | 3 |
 | `7431` | 3 |
-| `6754` | 3 |
 | `3004` | 2 |
 | `1877` | 2 |
 | `3318` | 2 |
@@ -155,4 +154,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - natan: 2
 - raqia: 9
 - tachat: 2
+- tselem: 3
 - yam: 4

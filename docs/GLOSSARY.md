@@ -3477,6 +3477,43 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma.
 
+## tselem
+
+- Rendering: **image** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Noun H6754 \(17 tokens in 15 verses, main text; 3 tokens in Genesis 1:26–27\) paired with εἰκών \(23 tokens in 20 verses\). 'image' \(images\) is unowned and stays distinct from demut \('likeness'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — εἰκών is the standard Greek counterpart of צֶלֶם in LXX Gen.1.26 and 1.27 \(inspected; 55 LXX words in 12 books\) and occurs 23 times in 20 NT verses. Aramaic twin H6755 צְלֵם \(17 tokens in Daniel\) is listed as a suggestion.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **צלם** (arc, H6755; attested Dan.2.31) — Aramaic twin noun: 17 tokens in 15 verses \(main text; all in Daniel\).
+
+### grk: εἰκών
+
+Transliteration: eikon; Strong’s: not supplied by source.
+
+Source lemma spelling: εἰκών (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.12.16 — lemma token: εἰκών
+- morphgnt: MATT.22.20 — lemma token: εἰκών
+
+### heb: צלם
+
+Transliteration: tselem; Strong’s: H6754.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6754 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.26 — lemma token: b/6754
+- oshb: Gen.1.27 — lemma token: b/6754
+
+Grammatical forms:
+
+- plural: images
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
+- Open questions: whether Aramaic H6755 joins this entry as its arc lemma.
+- Research: docs/research/lemma/tselem.md
+
 ## waw
 
 - Rendering: **and** (translation; decided)
