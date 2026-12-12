@@ -1824,6 +1824,43 @@ Research notes:
 - Open questions: whether non-Israelite priests \(e.g. Gen.41.45 of On\) and the H3547 verb or ἱερατεύω/ἱεράτευμα/ἀρχιερεύς \(high priest\) need separate entries, and how priesthood/priestly would be owned; none are proposed here.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers.
 
+## kol
+
+- Rendering: **all** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Quantifier H3605 \(5,413 tokens in 4,241 verses, main text; 4 note readings not counted; 14 tokens in Genesis 1\) paired with πᾶς \(1,244 tokens in 1,083 verses\). 'all' is unowned and handles both collective and distributive constructions while leaving 'whole' free for ὅλος. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — πᾶς is the standard Greek counterpart of כֹּל across LXX Gen.1.21, 1.26, and 1.29 \(inspected; 6,827 LXX words in 59 books\) and the NT \(1,244 tokens in 1,083 verses\). Aramaic twin H3606 כֹּל is listed as a suggestion.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **כל** (arc, H3606; attested Ezra.5.7, Dan.2.10) — Aramaic twin: 103 tokens in 74 verses \(main text; Ezra and Daniel\).
+
+### grk: πᾶς
+
+Transliteration: pas; Strong’s: not supplied by source.
+
+Source lemma spelling: πᾶς (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.17 — lemma token: πᾶς
+- morphgnt: MATT.4.4 — lemma token: πᾶς
+
+### heb: כל
+
+Transliteration: kol; Strong’s: H3605.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3605 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.21 — lemma token: 3605
+- oshb: Gen.1.26 — lemma token: c/b/3605
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 1\); no approval implied.
+- Open questions: whether Aramaic H3606 joins this entry as its arc lemma.
+- Research: docs/research/lemma/kol.md
+
 ## kyria
 
 - Rendering: **lady** (translation; candidate)
