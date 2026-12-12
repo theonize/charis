@@ -8461,6 +8461,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"green\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "oklah",
+      "rendering": "food",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "foods"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אכלה",
+          "strongs": "H402",
+          "translit": "oklah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.29",
+              "token": "l/402"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.16.15",
+              "token": "l/402"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "βρῶσις",
+          "strongs": null,
+          "translit": "brosis",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.6.19",
+              "token": "βρῶσις"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "JOHN.4.32",
+              "token": "βρῶσις"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "βρῶσις (11 tokens in 10 NT verses). LXX Gen.1.29 and 1.30 (inspected) read εἰς βρῶσιν.",
+        "decision": null
+      },
+      "rationale": "H402 (18 tokens in 18 verses, main text). Noun 'food' (foods), unowned (18 tokens in 18 verses, always prefixed לְאָכְלָה). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'food' (leaving 'eating' for verb אָכַל) and H402–βρῶσις correspondence.",
+        "Research: docs/research/lemma/oklah.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"food\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

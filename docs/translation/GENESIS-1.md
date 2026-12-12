@@ -60,15 +60,15 @@
 
 **1:28** and bless* them* elohim and say to them* elohim bear fruit and רְבוּ and fill the land and subdue her* and dominate in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
 
-**1:29** and say elohim behold give* to you* all* herb sow seed which* upon* face all* the land and all* the tree which* in him* fruit tree sow seed to you* be to אָכְלָה
+**1:29** and say elohim behold give* to you* all* herb sow seed which* upon* face all* the land and all* the tree which* in him* fruit tree sow seed to you* be to food
 
-**1:30** and to all* beast* the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* green herb to אָכְלָה and be so*
+**1:30** and to all* beast* the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* green herb to food and be so*
 
 **1:31** and see elohim all* which* make* and behold good exceedingly and be evening and be morning day the sixth
 
 ## Coverage
 
-701 morphemes: 644 in English, 31 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 646 in English, 29 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -79,7 +79,6 @@
 | `7431` | 3 |
 | `8317` | 2 |
 | `1710` | 2 |
-| `402` | 2 |
 | `8318` | 1 |
 | `5774 a` | 1 |
 | `8577 b` | 1 |

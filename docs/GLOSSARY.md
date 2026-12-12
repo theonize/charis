@@ -3193,6 +3193,42 @@ Research notes:
 - The plural lamps is English inflection supplied at import.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## oklah
+
+- Rendering: **food** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "food" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H402 \(18 tokens in 18 verses, main text\). Noun 'food' \(foods\), unowned \(18 tokens in 18 verses, always prefixed לְאָכְלָה\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — βρῶσις \(11 tokens in 10 NT verses\). LXX Gen.1.29 and 1.30 \(inspected\) read εἰς βρῶσιν.
+- Correspondence decision: None (human review required)
+
+### grk: βρῶσις
+
+Transliteration: brosis; Strong’s: not supplied by source.
+
+Source lemma spelling: βρῶσις (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: JOHN.4.32 — lemma token: βρῶσις
+- morphgnt: MATT.6.19 — lemma token: βρῶσις
+
+### heb: אכלה
+
+Transliteration: oklah; Strong’s: H402.
+
+Manual Hebrew headword label; not source-verified. Source identity: H402 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.16.15 — lemma token: l/402
+- oshb: Gen.1.29 — lemma token: l/402
+
+Grammatical forms:
+
+- plural: foods
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'food' \(leaving 'eating' for verb אָכַל\) and H402–βρῶσις correspondence.
+- Research: docs/research/lemma/oklah.md
+
 ## oneidizo
 
 - Rendering: **upbraid** (translation; decided)
