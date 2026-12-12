@@ -6306,6 +6306,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"third\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "revii",
+      "rendering": "fourth",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "רביעי",
+          "strongs": "H7243",
+          "translit": "revii",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.19",
+              "token": "7243"
+            },
+            {
+              "source": "oshb",
+              "ref": "Lev.23.13",
+              "token": "7243"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "τέταρτος",
+          "strongs": null,
+          "translit": "tetartos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.14.25",
+              "token": "τέταρτος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.6.48",
+              "token": "τέταρτος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "τέταρτος (10 tokens in 9 NT verses). LXX Gen.1.19 (inspected) reads ἡμέρα τετάρτη.",
+        "decision": null
+      },
+      "rationale": "H7243 (55 tokens in 53 verses, main text). Ordinal adjective 'fourth', unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'fourth' and H7243–τέταρτος correspondence.",
+        "Research: docs/research/lemma/revii.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"fourth\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

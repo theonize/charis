@@ -3038,6 +3038,42 @@ Research notes:
 - The earlier research named ἀρχή as the likely Greek counterpart, not ἀπαρχή \(which the LXX is said to use only in the offering passages; unverified\). ἀρχή also carries a rule or authority sense that would need its own treatment before pairing.
 - reshith itself is used of first produce in offering passages \(Lev.2.12, Deut.18.4\), beside the separate lemma bikkurim \(H1061\); Exod.23.19 has both. The earlier decision dropped firstfruit as a rendering of this lemma rather than splitting it, leaving that English word to bikkurim.
 
+## revii
+
+- Rendering: **fourth** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fourth" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H7243 \(55 tokens in 53 verses, main text\). Ordinal adjective 'fourth', unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — τέταρτος \(10 tokens in 9 NT verses\). LXX Gen.1.19 \(inspected\) reads ἡμέρα τετάρτη.
+- Correspondence decision: None (human review required)
+
+### grk: τέταρτος
+
+Transliteration: tetartos; Strong’s: not supplied by source.
+
+Source lemma spelling: τέταρτος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.6.48 — lemma token: τέταρτος
+- morphgnt: MATT.14.25 — lemma token: τέταρτος
+
+### heb: רביעי
+
+Transliteration: revii; Strong’s: H7243.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7243 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.19 — lemma token: 7243
+- oshb: Lev.23.13 — lemma token: 7243
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'fourth' and H7243–τέταρτος correspondence.
+- Research: docs/research/lemma/revii.md
+
 ## ruach
 
 - Rendering: **ruach** (transliteration; decided)

@@ -40,7 +40,7 @@
 
 **1:18** and to מְשֹׁל in the day and in the night and to separate between the light and between the darkness and see elohim for* good
 
-**1:19** and be evening and be morning day רְבִיעִי
+**1:19** and be evening and be morning day fourth
 
 **1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul living* and עוֹף יְעוֹפֵף upon* the land upon* face expanse* the heavens
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 583 in English, 92 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 584 in English, 91 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -107,7 +107,6 @@
 | `6996 b` | 1 |
 | `3556` | 1 |
 | `4910` | 1 |
-| `7243` | 1 |
 | `8318` | 1 |
 | `5774 a` | 1 |
 | `8577 b` | 1 |
