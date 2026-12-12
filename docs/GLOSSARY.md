@@ -1622,6 +1622,35 @@ Research notes:
 - Proposed 2026-12-02 under the P1 marker rule; no approval implied.
 - Research: docs/research/HEBREW-PREFIXES.md
 
+## ets
+
+- Rendering: **tree** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "tree" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H6086 \(329 tokens in 288 verses, main text; 1 note reading\(s\) not counted\). Noun 'tree' \(trees\), unowned; note Hebrew עֵץ also means 'wood/timber' across the OT \(may need PR2 review if 'wood' is ever needed\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read ξύλον \(20 NT tokens, 'wood/tree'\); δένδρον \(25 NT tokens\) is also a major Greek noun for 'tree'.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **ξύλον** (grk; attested MATT.26.47) — 20 tokens in 18 NT verses. LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read ξύλον \(20 NT tokens, 'wood/tree'\); δένδρον \(25 NT tokens\) is also a major Greek noun for 'tree'.
+- Suggested counterpart, not claimed: **δένδρον** (grk; attested MATT.3.10) — 25 tokens in 18 NT verses. LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read ξύλον \(20 NT tokens, 'wood/tree'\); δένδρον \(25 NT tokens\) is also a major Greek noun for 'tree'.
+
+### heb: עץ
+
+Transliteration: ets; Strong’s: H6086.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6086 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.9.25 — lemma token: 6086
+- oshb: Gen.1.11 — lemma token: 6086
+
+Grammatical forms:
+
+- plural: trees
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'tree' \(and whether 'wood' is ever a PR2 alternate\) and ξύλον vs δένδρον.
+- Research: docs/research/lemma/ets.md
+
 ## gaal
 
 - Rendering: **redeem** (translation; candidate)
