@@ -3254,6 +3254,42 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`oneidizo\`\) as a candidate.
 - The earlier dictionary recorded Strong's G3679; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## oph
+
+- Rendering: **fowl** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fowl" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H5775 \(71 tokens in 70 verses, main text\). Noun 'fowl' \(fowls\), unowned; collective flying creature \(including winged insects in Lev.11\), distinct from צִפּוֹר \('bird'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — πετεινόν \(14 tokens in 14 NT verses\). LXX Gen.1.20, 1.21, 1.22, 1.26, 1.28, and 1.30 \(inspected\) read πετεινόν.
+- Correspondence decision: None (human review required)
+
+### grk: πετεινόν
+
+Transliteration: peteinon; Strong’s: not supplied by source.
+
+Source lemma spelling: πετεινόν (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.4.4 — lemma token: πετεινόν
+- morphgnt: MATT.6.26 — lemma token: πετεινόν
+
+### heb: עוף
+
+Transliteration: oph; Strong’s: H5775.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5775 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.21 — lemma token: 5775
+- oshb: Lev.17.13 — lemma token: 5775
+
+Grammatical forms:
+
+- plural: fowls
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'fowl' \(leaving 'bird' for צִפּוֹר\) and H5775–πετεινόν correspondence.
+- Research: docs/research/lemma/oph.md
+
 ## or
 
 - Rendering: **light** (translation; decided)

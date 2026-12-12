@@ -8526,6 +8526,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"food\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "oph",
+      "rendering": "fowl",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "fowls"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "עוף",
+          "strongs": "H5775",
+          "translit": "oph",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.21",
+              "token": "5775"
+            },
+            {
+              "source": "oshb",
+              "ref": "Lev.17.13",
+              "token": "5775"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "πετεινόν",
+          "strongs": null,
+          "translit": "peteinon",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.6.26",
+              "token": "πετεινόν"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.4.4",
+              "token": "πετεινόν"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "πετεινόν (14 tokens in 14 NT verses). LXX Gen.1.20, 1.21, 1.22, 1.26, 1.28, and 1.30 (inspected) read πετεινόν.",
+        "decision": null
+      },
+      "rationale": "H5775 (71 tokens in 70 verses, main text). Noun 'fowl' (fowls), unowned; collective flying creature (including winged insects in Lev.11), distinct from צִפּוֹר ('bird'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'fowl' (leaving 'bird' for צִפּוֹר) and H5775–πετεινόν correspondence.",
+        "Research: docs/research/lemma/oph.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"fowl\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
