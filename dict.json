@@ -4912,7 +4912,7 @@
       "id": "atten",
       "rendering": "you (f)",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "object": "you (f)",
         "possessive": "your (f)"
@@ -4949,7 +4949,11 @@
         "Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.",
         "Research: docs/research/HEBREW-PRONOUNS.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"you (f)\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "hu",
