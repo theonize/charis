@@ -64,11 +64,11 @@
 
 **1:30** and to all* beast* the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* יֶרֶק עֵשֶׂב to אָכְלָה and be so*
 
-**1:31** and see elohim all* which* make* and behold good מְאֹד and be evening and be morning day the sixth
+**1:31** and see elohim all* which* make* and behold good exceedingly and be evening and be morning day the sixth
 
 ## Coverage
 
-701 morphemes: 595 in English, 80 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 596 in English, 79 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -109,7 +109,6 @@
 | `5347` | 1 |
 | `3533` | 1 |
 | `3418` | 1 |
-| `3966` | 1 |
 
 ## Primary rendering used where an entry has alternates
 

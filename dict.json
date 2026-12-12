@@ -6876,6 +6876,65 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"small\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "meod",
+      "rendering": "exceedingly",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מאד",
+          "strongs": "H3966",
+          "translit": "meod",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.31",
+              "token": "3966"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.1.7",
+              "token": "3966"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.31 (inspected) reads καλὰ λίαν; σφόδρα (11 NT tokens) also answers מְאֹד widely in the LXX.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "σφόδρα",
+            "strongs": null,
+            "rationale": "11 tokens in 11 NT verses. LXX Gen.1.31 (inspected) reads καλὰ λίαν; σφόδρα (11 NT tokens) also answers מְאֹד widely in the LXX.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.2.10",
+                "token": "σφόδρα"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H3966 (300 tokens in 278 verses, main text). Adverb/noun 'exceedingly', unowned; leaves 'very' unowned. Note rare noun uses (Deut.6.5, 2Kgs.23.25) may need PR2 review. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'exceedingly' vs 'very', and σφόδρα vs λίαν.",
+        "Research: docs/research/lemma/meod.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"exceedingly\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

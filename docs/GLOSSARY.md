@@ -2602,6 +2602,34 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`mekos\`\) as a candidate.
 - The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## meod
+
+- Rendering: **exceedingly** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "exceedingly" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H3966 \(300 tokens in 278 verses, main text\). Adverb/noun 'exceedingly', unowned; leaves 'very' unowned. Note rare noun uses \(Deut.6.5, 2Kgs.23.25\) may need PR2 review. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.31 \(inspected\) reads καλὰ λίαν; σφόδρα \(11 NT tokens\) also answers מְאֹד widely in the LXX.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **σφόδρα** (grk; attested MATT.2.10) — 11 tokens in 11 NT verses. LXX Gen.1.31 \(inspected\) reads καλὰ λίαν; σφόδρα \(11 NT tokens\) also answers מְאֹד widely in the LXX.
+
+### heb: מאד
+
+Transliteration: meod; Strong’s: H3966.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3966 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.1.7 — lemma token: 3966
+- oshb: Gen.1.31 — lemma token: 3966
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'exceedingly' vs 'very', and σφόδρα vs λίαν.
+- Research: docs/research/lemma/meod.md
+
 ## min
 
 - Rendering: **from** (translation; decided)
