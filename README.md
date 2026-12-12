@@ -11,6 +11,7 @@ The earlier translated text and viewer have been retired into git history. This 
 - `dict.json` — canonical, machine-readable glossary; new choices are candidates.
 - [docs/GLOSSARY.md](docs/GLOSSARY.md) — generated readable review.
 - [docs/README.md](docs/README.md) — governing principles and workflows.
+- [docs/translation/](docs/translation/) — generated Genesis 1 test drafts (mechanical and hybrid), for review of the glossary; not Charis text.
 - [docs/TOOLING.md](docs/TOOLING.md) — research and validation commands.
 - [docs/RESET.md](docs/RESET.md) — reset scope and historical recovery.
 

@@ -1,6 +1,6 @@
 # Tooling
 
-Charis is in its glossary/research phase. There is no active translated corpus, viewer, imputation command, or deployment pipeline. The source texts and reference English are research inputs, not a new translation.
+Charis is in its glossary/research phase. There is no published translated corpus, viewer, imputation command, or deployment pipeline. The source texts and reference English are research inputs, not a new translation. The two Genesis 1 outputs under `docs/translation/` are test drafts of the glossary, not Charis text.
 
 ## Commands
 
@@ -31,15 +31,21 @@ Charis is in its glossary/research phase. There is no active translated corpus, 
 | Check Genesis research artifacts are current | `npm run research:check` |
 | Regenerate the mechanical test translation of Genesis 1 | `npm run translate` |
 | Check the test translation is current | `npm run translate:check` |
+| Verify the stored hybrid drafts and regenerate their readable form | `npm run translate:hybrid` |
+| Check the hybrid drafts verify and their readable form is current | `npm run translate:hybrid:check` |
+| Source morphemes and allowed terms of a chapter, for drafting | `python3 scripts/hybrid_translate.py --packet Gen 1` |
+| Verify one hybrid draft without writing anything | `python3 scripts/hybrid_translate.py --verify data/translation/gen-1.json` |
 | Run source research regression tests (Python 3, standard library) | `npm run research:test` |
 | Refresh pinned source copies (explicit source-update task only) | `npm run fetch-sources [-- morphgnt\|oshb\|lxx]` |
 
 ## Authority and derived artifacts
 
-- `dict.json`: hand-reviewed canonical glossary. Every starter entry is a candidate; no old approvals are inherited.
+- `dict.json`: hand-reviewed canonical glossary. No old approvals are inherited: every entry starts as a candidate, and each gate (rendering, correspondence, alternate) is decided separately by the author. `npm run stats` reports how many stand at each state; a decided rendering does not decide the entry's correspondence.
 - `tool/glossary.schema.json`: machine-readable structure. An entry's additional English terms are explicit `alternates` (`rendering`, `status`, `forms`, `rationale`, `decision`); the legacy `senses` field is rejected. A correspondence may list `suggestions`: lemmas of another language recorded as possible counterparts, each with its rationale and attestations, without being claimed.
 - `docs/GLOSSARY.md`: generated review of the canonical glossary. Regenerate after editing the dictionary; do not maintain it by hand.
 - `data/sources/`: retained vendored source evidence. Source documentation records upstream provenance and licenses; never edit source texts in place.
+- `data/translation/<passage>.json`: a hybrid draft, written by a model or a person against the source packet and kept as data. It is authored input to the verifier, not a generated file, and not glossary authority.
+- `docs/translation/`: generated readable drafts (`GENESIS-1.md` mechanical, `GENESIS-1-HYBRID.md` hybrid). Regenerate; do not edit by hand.
 - `data/lemmas.json`: derived occurrence index, regenerated from source texts. Not a replacement for inspecting source morphology or a proof of translation equivalence.
 - `data/translit-heb.json` and `data/translit-grk.json`: retained mechanical mappings. Their output is a research spelling, not an automatic approval of a reader-facing loanword.
 
@@ -57,7 +63,7 @@ Reference English helps locate and inspect passages. It must not be reported as 
 
 `npm run research:genesis` reads retained OSHB XML directly, preserving native coordinates, raw morphology, exact lemma components, and source word IDs. It indexes the eight first-batch numeric identities across all retained OT books, counting main-text words (not alternative note readings). See `docs/research/GENESIS-1-1-5.md` for the complete source inventory, dictionary-derived candidate review, mechanical base-token gloss, and inspected Hebrew/YLT contrast passages. The three JSON artifacts under `data/research/` retain raw occurrence evidence and SHA-256 input manifests.
 
-Edit `docs/research/GENESIS-1-1-5-NOTES.md` for authored research discussion and `dict.json` for proposals; regenerate the dossier, never hand-edit derived tables. After changing the dictionary, run both `npm run glossary` and `npm run research:genesis`, then `npm run verify`. The full gate runs the Python research tests and the stale-artifact check; `rebuild` regenerates the pilot as well. Python 3 is required; no extra Python packages are needed. Counts and passing tests are not semantic or human approval.
+Edit `docs/research/GENESIS-1-1-5-NOTES.md` for authored research discussion and `dict.json` for proposals; regenerate the dossier, never hand-edit derived tables. After changing the dictionary, run `npm run glossary`, `npm run research:genesis`, `npm run translate` and `npm run translate:hybrid`, then `npm run verify`. The full gate runs the Python research tests and the stale-artifact check; `rebuild` regenerates the pilot as well. Python 3 is required; no extra Python packages are needed. Counts and passing tests are not semantic or human approval.
 
 ## Source survey
 
@@ -72,6 +78,23 @@ Counting convention: word tokens in the main text, at native references. Reading
 ## Test translation
 
 `npm run translate` writes `docs/translation/GENESIS-1.md`, a mechanical test of the translation pipeline and not Charis text. It renders the source in order, one output per morpheme: a glossary rendering where one exists, and the original Hebrew where none does. No English is supplied for what the source lacks. Only one inflection is applied (a plural noun takes its entry's plural form); verb inflection, prefixes and suffixes have no rules yet, and per-occurrence selection between alternates is not recorded, so the primary rendering is used. Regenerate it after every change to `dict.json`; `npm run verify` fails when it is stale.
+
+## Hybrid translation draft
+
+`npm run translate:hybrid` covers what the mechanical test cannot: English word order, verb inflection, and the words English needs that the source lacks. The drafting is done by a model or a person; the script only supplies the source and checks the result (`scripts/hybrid_translate.py`).
+
+1. `--packet <Book> <Chapter>` prints, for each verse, the OSHB morphemes in source order with the owning entry, its status, and the terms that entry allows: the rendering, its listed forms, and each decided alternate with its forms. Unrendered markers (such as `et`, H853) are counted and left out.
+2. The draft is written to `data/translation/<passage>.json`: per verse, a list of tokens in English order. A source token names its morpheme (`source`, as `word:piece`), the owning `entry`, its `text`, and an `alternate` when one is chosen. A supplied token carries `supplied: true` and no source or entry. `lead` and `punct` hold punctuation.
+3. `--verify` fails unless every verse of the chapter is present in order; every rendered morpheme is used exactly once; each token names the entry that owns its morpheme; that entry's rendering is decided; and the text is one of the entry's allowed terms, compared without regard to case. A chosen alternate must be a decided alternate of that entry.
+4. With no arguments the script verifies each registered passage and writes its Markdown, with supplied words in `[brackets]` and a summary of counts and alternate selections. `--check` does the same without writing and fails if the Markdown is stale. A new passage is registered in `HYBRID_PASSAGES` in the script.
+
+Only Genesis 1 is registered. `check-all` (and so `npm run verify`) runs the check, and `rebuild` regenerates the draft. Because the verifier requires decided renderings and the exact listed forms, a change to `dict.json` can make a stored draft fail; fix the draft, not the check.
+
+What the verifier does not establish:
+
+- **Supplied words are not checked.** A bracketed word may be any text, including a term another entry owns. The Genesis 1 draft supplies `the`, `to`, `he`, `them`, `one`, `us`, `I`, `be` and `given`, each owned by an entry. Whether a supplied word may reuse an owned term is an open question for the author under P1; until it is ruled on, read brackets as outside the P1 guarantee.
+- **Form choice is not checked against morphology.** Any listed form of the owning entry passes, whether or not it suits the token's tense, number or person.
+- **Word order, sense and punctuation are the drafter's.** A passing draft is P1-consistent in its unbracketed words, and nothing more. It is a draft for the author's review, not approved text.
 
 ## Validation limits
 
