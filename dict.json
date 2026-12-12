@@ -4243,7 +4243,7 @@
       "id": "kyriakos",
       "rendering": "dominical",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -4272,7 +4272,11 @@
         "Open question: 'dominical' is technical; the alternative is to treat κυριακός as rendered by the inflection 'lord's' and merge it into `kyrios`, which would make one entry own two Greek lemmas, not permitted by I2. Human ruling needed.",
         "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"dominical\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "kyria",

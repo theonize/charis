@@ -2531,8 +2531,8 @@ Research notes:
 
 ## kyriakos
 
-- Rendering: **dominical** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **dominical** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "dominical" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Adjective 'belonging to the Lord' \(1 Cor 11:20 the Lord's supper; Rev 1:10 the Lord's day\). The natural English 'Lord's' is an inflection of 'lord', which \`kyrios\` owns, so it cannot be a distinct rendering under P1. 'dominical' is the precise academic term for exactly this sense. Distribution: MorphGNT 2 tokens. Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart: the adjective is a Greek derivational form with no evident Hebrew lexical counterpart. Not a hapax \(2 tokens\), so recorded as an open gap pending human ruling.
 - Correspondence decision: None (human review required)
