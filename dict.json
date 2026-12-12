@@ -8192,6 +8192,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"tree\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "peri",
+      "rendering": "fruit",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "fruits"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "פרי",
+          "strongs": "H6529",
+          "translit": "peri",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "6529"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.10.15",
+              "token": "6529"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "καρπός",
+          "strongs": null,
+          "translit": "karpos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.3.8",
+              "token": "καρπός"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.4.7",
+              "token": "καρπός"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "καρπός (66 tokens in 56 NT verses). LXX Gen.1.11, 1.12, and 1.29 (inspected) read καρπόν.",
+        "decision": null
+      },
+      "rationale": "H6529 (119 tokens in 107 verses, main text). Noun 'fruit' (fruits), unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'fruit' and H6529–καρπός correspondence.",
+        "Research: docs/research/lemma/peri.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"fruit\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

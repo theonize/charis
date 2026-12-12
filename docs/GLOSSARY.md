@@ -3382,6 +3382,42 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4383; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## peri
+
+- Rendering: **fruit** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fruit" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H6529 \(119 tokens in 107 verses, main text\). Noun 'fruit' \(fruits\), unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — καρπός \(66 tokens in 56 NT verses\). LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read καρπόν.
+- Correspondence decision: None (human review required)
+
+### grk: καρπός
+
+Transliteration: karpos; Strong’s: not supplied by source.
+
+Source lemma spelling: καρπός (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.4.7 — lemma token: καρπός
+- morphgnt: MATT.3.8 — lemma token: καρπός
+
+### heb: פרי
+
+Transliteration: peri; Strong’s: H6529.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6529 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.10.15 — lemma token: 6529
+- oshb: Gen.1.11 — lemma token: 6529
+
+Grammatical forms:
+
+- plural: fruits
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'fruit' and H6529–καρπός correspondence.
+- Research: docs/research/lemma/peri.md
+
 ## platos
 
 - Rendering: **breadth** (translation; decided)
