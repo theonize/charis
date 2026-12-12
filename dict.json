@@ -5253,6 +5253,65 @@
         "Research: docs/research/lemma/kol.md"
       ],
       "decision": null
+    },
+    {
+      "id": "asher",
+      "rendering": "which",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אשר",
+          "strongs": "H834a",
+          "translit": "asher",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.7",
+              "token": "834 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.21",
+              "token": "834 a"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ὅς",
+          "strongs": null,
+          "translit": "hos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.16",
+              "token": "ὅς"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "HEB.13.11",
+              "token": "ὅς"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ὅς is the primary Greek relative pronoun (1,408 tokens in 1,228 NT verses) and standard LXX counterpart of אֲשֶׁר in LXX Gen.1.7, 1.21, and 1.29 (inspected; 4,934 LXX words in 59 books).",
+        "decision": null
+      },
+      "rationale": "Relative particle H834a (4,954 tokens in 4,043 verses, main text; 1 note reading not counted; 9 tokens in Genesis 1) paired with ὅς (1,408 tokens in 1,228 verses). 'which' is unowned and avoids colliding with 'that' (left free for demonstratives or ki). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 1); no approval implied.",
+        "Open questions: 'which' across animate and inanimate antecedents; whether prefix שֶׁ- stays a separate entry.",
+        "Research: docs/research/lemma/asher.md"
+      ],
+      "decision": null
     }
   ]
 }

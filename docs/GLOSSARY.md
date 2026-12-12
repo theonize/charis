@@ -273,6 +273,42 @@ Research notes:
 - Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
 - Research: docs/research/HEBREW-PRONOUNS.md
 
+## asher
+
+- Rendering: **which** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Relative particle H834a \(4,954 tokens in 4,043 verses, main text; 1 note reading not counted; 9 tokens in Genesis 1\) paired with ὅς \(1,408 tokens in 1,228 verses\). 'which' is unowned and avoids colliding with 'that' \(left free for demonstratives or ki\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — ὅς is the primary Greek relative pronoun \(1,408 tokens in 1,228 NT verses\) and standard LXX counterpart of אֲשֶׁר in LXX Gen.1.7, 1.21, and 1.29 \(inspected; 4,934 LXX words in 59 books\).
+- Correspondence decision: None (human review required)
+
+### grk: ὅς
+
+Transliteration: hos; Strong’s: not supplied by source.
+
+Source lemma spelling: ὅς (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: HEB.13.11 — lemma token: ὅς
+- morphgnt: MATT.1.16 — lemma token: ὅς
+
+### heb: אשר
+
+Transliteration: asher; Strong’s: H834a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H834a (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.21 — lemma token: 834 a
+- oshb: Gen.1.7 — lemma token: 834 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 1\); no approval implied.
+- Open questions: 'which' across animate and inanimate antecedents; whether prefix שֶׁ- stays a separate entry.
+- Research: docs/research/lemma/asher.md
+
 ## at
 
 - Rendering: **thou \(f\)** (translation; candidate)
