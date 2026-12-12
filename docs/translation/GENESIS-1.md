@@ -46,7 +46,7 @@
 
 **1:21** and bara elohim the תַּנִּינִם the great and all* soul the living* the רֹמֶשֶׂת which* שָׁרְצוּ the waters to kind* their* and all* עוֹף כָּנָף to kind* his* and see elohim for* good
 
-**1:22** and bless* them* elohim to say פְּרוּ and רְבוּ and fill the waters in the seas* and the עוֹף יִרֶב in the land
+**1:22** and bless* them* elohim to say bear fruit and רְבוּ and fill the waters in the seas* and the עוֹף יִרֶב in the land
 
 **1:23** and be evening and be morning day fifth
 
@@ -58,7 +58,7 @@
 
 **1:27** and bara elohim the man in image* his* in image* elohim bara him* זָכָר and נְקֵבָה bara them*
 
-**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and fill the land and subdue her* and dominate in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
+**1:28** and bless* them* elohim and say to them* elohim bear fruit and רְבוּ and fill the land and subdue her* and dominate in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
 
 **1:29** and say elohim behold give* to you* all* herb sow seed which* upon* face all* the land and all* the tree which* in him* fruit tree sow seed to you* be to אָכְלָה
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 639 in English, 36 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 641 in English, 34 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -79,7 +79,6 @@
 | `7431` | 3 |
 | `3318` | 2 |
 | `8317` | 2 |
-| `6509` | 2 |
 | `1710` | 2 |
 | `402` | 2 |
 | `8318` | 1 |

@@ -8257,6 +8257,70 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"fruit\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "parah",
+      "rendering": "bear fruit",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "bore fruit",
+        "pastParticiple": "borne fruit",
+        "presentParticiple": "bearing fruit",
+        "thirdPerson": "bears fruit"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "פרה",
+          "strongs": "H6509",
+          "translit": "parah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.22",
+              "token": "6509"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.1.7",
+              "token": "6509"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.22 and 1.28 (inspected) render פְּרוּ וּרְבוּ as αὐξάνεσθε καὶ πληθύνεσθε.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "αὐξάνω",
+            "strongs": null,
+            "rationale": "21 tokens in 21 NT verses. LXX Gen.1.22 and 1.28 (inspected) render פְּרוּ וּרְבוּ as αὐξάνεσθε καὶ πληθύνεσθε.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.6.28",
+                "token": "αὐξάνω"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H6509 (29 tokens in 28 verses, main text). Verb 'bear fruit' (bore fruit, borne fruit, bearing fruit, bears fruit), unowned; transparent cognate of peri ('fruit'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'bear fruit' (vs 'be fruitful'/'fructify') and whether αὐξάνω pairs here.",
+        "Research: docs/research/lemma/parah.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"bear fruit\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

@@ -3382,6 +3382,37 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4383; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## parah
+
+- Rendering: **bear fruit** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "bear fruit" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H6509 \(29 tokens in 28 verses, main text\). Verb 'bear fruit' \(bore fruit, borne fruit, bearing fruit, bears fruit\), unowned; transparent cognate of peri \('fruit'\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.22 and 1.28 \(inspected\) render פְּרוּ וּרְבוּ as αὐξάνεσθε καὶ πληθύνεσθε.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **αὐξάνω** (grk; attested MATT.6.28) — 21 tokens in 21 NT verses. LXX Gen.1.22 and 1.28 \(inspected\) render פְּרוּ וּרְבוּ as αὐξάνεσθε καὶ πληθύνεσθε.
+
+### heb: פרה
+
+Transliteration: parah; Strong’s: H6509.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6509 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.1.7 — lemma token: 6509
+- oshb: Gen.1.22 — lemma token: 6509
+
+Grammatical forms:
+
+- past: bore fruit
+- pastParticiple: borne fruit
+- presentParticiple: bearing fruit
+- thirdPerson: bears fruit
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'bear fruit' \(vs 'be fruitful'/'fructify'\) and whether αὐξάνω pairs here.
+- Research: docs/research/lemma/parah.md
+
 ## peri
 
 - Rendering: **fruit** (translation; decided)
