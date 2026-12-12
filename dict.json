@@ -5517,7 +5517,7 @@
       "id": "ken",
       "rendering": "so",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -5585,7 +5585,11 @@
         "Open questions: whether Aramaic H3652 joins this entry.",
         "Research: docs/research/lemma/ken.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"so\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "tachat",

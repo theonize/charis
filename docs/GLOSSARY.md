@@ -2332,8 +2332,8 @@ Research notes:
 
 ## ken
 
-- Rendering: **so** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **so** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "so" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Adverb/particle H3651c \(738 tokens in 707 verses, main text; 6 tokens in Genesis 1\) paired with οὕτω\(ς\) \(207 tokens in 202 verses\). 'so' is unowned and leaves 'thus' free for כֹּה \(H3541\). Entered with homograph letter H3651c to keep distinct from H3651a/b. Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — οὕτω\(ς\) \(207 tokens in 202 NT verses; LXX headword οὕτως, 859 words in 51 books\) is the standard Greek counterpart in LXX Gen.1.9, 1.11, 1.20, and 1.24 \(inspected\). Aramaic twin H3652 כֵּן is listed as a suggestion.
 - Correspondence decision: None (human review required)

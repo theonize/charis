@@ -2,7 +2,7 @@
 
 - **Identities**: `H3651c` (heb), `οὕτω(ς)` (grk); considered: `H3652` (arc)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H3651c` (OSHB): 738 tokens in 707 verses (main text); 0 note readings. Consonantal form: `כן` (738). Occurs in 36 OT books; 6 tokens in Genesis 1 (`Gen.1.7`, `1.9`, `1.11`, `1.15`, `1.24`, `1.30`).
