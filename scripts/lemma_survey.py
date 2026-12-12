@@ -176,11 +176,11 @@ def load_glossary(root=ROOT):
     identity -> the entries that list it as a suggested counterpart, which claims nothing."""
     dictionary = json.loads((root / 'dict.json').read_text(encoding='utf-8'))
     identities, terms, suggested_by = {}, {}, {}
-    key = lambda item: 'grk:' + nfc(item['lemma']) if item['lang'] == 'grk' else item.get('strongs') or 'prefix:' + item['prefix']
+    key = lambda item: 'grk:' + nfc(item['lemma']) if item['lang'] == 'grk' else item.get('strongs') or ('prefix:' + item['prefix'] if item.get('prefix') else 'suffix:' + item['suffix'])
     for entry in dictionary['entries']:
         summary = dict(entry=entry['id'], rendering=entry['rendering'], status=entry['status'],
                        correspondence=entry['correspondence']['status'],
-                       lemmas=[l['lemma'] if l['lang'] == 'grk' else l.get('strongs') or 'prefix:' + l['prefix'] for l in entry['lemmas']])
+                       lemmas=[l['lemma'] if l['lang'] == 'grk' else l.get('strongs') or ('prefix:' + l['prefix'] if l.get('prefix') else 'suffix:' + l['suffix']) for l in entry['lemmas']])
         for lemma in entry['lemmas']:
             identities[key(lemma)] = summary
             if lemma.get('prefix'):

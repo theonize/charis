@@ -45,6 +45,17 @@ class TranslationTests(unittest.TestCase):
         # The article heard in the preposition's vowel is rendered (OSHB morphology Rd).
         self.assertEqual(texts({'lemmaRaw': 'b/7225', 'morphology': 'HRd/Ncfsa', 'surface': 'בָּ/רֵאשִׁית'}), ['in', 'the', 'reshith'])
 
+    def test_a_pronoun_suffix_takes_its_case_from_its_host(self):
+        he = dict(entry('hu', 'he', None, {'object': 'him', 'possessive': 'his'}), mode='translation')
+        he['lemmas'][0]['suffix'] = '3ms'
+        index = m.glossary_index({'entries': [he]})
+        on_noun = {'lemmaRaw': '4327', 'morphology': 'HNcmsc/Sp3ms', 'surface': 'מִינ/וֹ'}
+        on_verb = {'lemmaRaw': '1254 a', 'morphology': 'HVqp3ms/Sp3ms', 'surface': 'בָּרָא/וֹ'}
+        self.assertEqual([p['text'] for p in m.render_token(on_noun, index)][-1], 'his')
+        self.assertEqual([p['text'] for p in m.render_token(on_verb, index)][-1], 'him')
+        # A directional ה is not a pronoun and stays in Hebrew.
+        self.assertEqual([p['english'] for p in m.render_token({'lemmaRaw': '776', 'morphology': 'HNcbsa/Sd', 'surface': 'אַרְצ/ָה'}, index)], [False, False])
+
     def test_genesis_1_draft_is_generated_and_current(self):
         artifacts = m.build()
         text = artifacts['docs/translation/GENESIS-1.md']

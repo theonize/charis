@@ -20,7 +20,7 @@ def find_dictionary(start=None):
 
 
 def identity(lemma):
-    return lemma['lemma'] if lemma['lang'] == 'grk' else lemma.get('strongs') or 'prefix:' + lemma['prefix']
+    return lemma['lemma'] if lemma['lang'] == 'grk' else lemma.get('strongs') or ('prefix:' + lemma['prefix'] if lemma.get('prefix') else 'suffix:' + lemma['suffix'])
 
 
 def forms(mapping):

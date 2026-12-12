@@ -137,7 +137,7 @@ test('a prefix is a lemma; a marker with no English counterpart is unrendered (P
   expect(errors(prefix('from', 'm', { strongs: 'H4480', lemma: 'מן' }))).toEqual([])
   expect(errors(prefix('and', 'c'), prefix('also', 'c', { lemma: 'וו' })).join(' ')).toMatch(/duplicate lemma prefix:c/)
   expect(errors(prefix('x', 'q')).length).toBeGreaterThan(0)
-  expect(errors(prefix('none', 'c', { prefix: undefined })).join(' ')).toMatch(/needs an OSHB number or a prefix marker/)
+  expect(errors(prefix('none', 'c', { prefix: undefined })).join(' ')).toMatch(/needs an OSHB number, a prefix marker or a suffix/)
   const marker = Object.assign(prefix('et', 'c', { strongs: 'H853', prefix: undefined, lemma: 'את' }), { rendering: null, mode: 'unrendered' }) as E
   expect(errors(marker)).toEqual([])
   expect(errors(Object.assign(structuredClone(marker), { status: 'decided', decision: { by: 'A', date: '2026-12-02', rationale: 'r' } }))).toEqual([])

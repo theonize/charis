@@ -43,21 +43,22 @@ export function validateAttestations(dict: Glossary, sourceRoot = SOURCES): { er
       const marker = 'prefix' in l ? l.prefix : undefined
       const byNumber = (w: SourceVerse['words'][number]) => !!l.strongs && w.strongs === l.strongs.replace(/[a-z]$/, '') && (!/[a-z]$/.test(l.strongs) || w.homograph === l.strongs.slice(-1))
       const byMarker = (w: SourceVerse['words'][number]) => !!marker && w.lemma.split('/').slice(0, -1).includes(marker)
-      const words = (verse?.words ?? []).filter(w => w.lemma === a.token && (l.lang === 'grk' ? w.lemma.normalize('NFC') === l.lemma.normalize('NFC') : byNumber(w) || byMarker(w)))
+      const pgn = 'suffix' in l ? l.suffix : undefined
+      const bySuffix = (w: SourceVerse['words'][number]) => !!pgn && (w.morph ?? '').split('/').includes(`Sp${pgn}`)
+      const words = (verse?.words ?? []).filter(w => w.lemma === a.token && (l.lang === 'grk' ? w.lemma.normalize('NFC') === l.lemma.normalize('NFC') : byNumber(w) || byMarker(w) || bySuffix(w)))
       if (!words.length) throw new Error('lemma token not attested at reference')
       if (!covered.has(l)) covered.set(l, new Set())
       if (words.some(byNumber)) covered.get(l)!.add('number')
       if (words.some(byMarker)) covered.get(l)!.add('prefix')
+      if (words.some(bySuffix)) covered.get(l)!.add('suffix')
       if (l.lang !== 'grk' && !words.some(w => w.language === l.lang)) throw new Error(`attested word is not tagged ${l.lang === 'arc' ? 'Aramaic' : 'Hebrew'} by OSHB`)
     } catch (error) { errors.push(`${e.id}: ${a.source} ${a.ref}: ${(error as Error).message}`) }
   }
   for (const e of dict.entries) for (const l of e.lemmas) {
     if (l.lang === 'grk') continue
     const got = covered.get(l) ?? new Set()
-    if (l.strongs && 'prefix' in l && l.prefix) {
-      if (!got.has('number')) errors.push(`${e.id}: ${l.strongs}: no attestation of the free-standing form`)
-      if (!got.has('prefix')) errors.push(`${e.id}: prefix ${l.prefix}: no attestation of the prefix`)
-    }
+    const claims = [l.strongs && 'number', 'prefix' in l && l.prefix && 'prefix', 'suffix' in l && l.suffix && 'suffix'].filter(Boolean) as string[]
+    if (claims.length > 1) for (const claim of claims) if (!got.has(claim)) errors.push(`${e.id}: no attestation of the ${claim === 'number' ? 'free-standing form' : claim}`)
   }
   return { errors }
 }
