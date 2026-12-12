@@ -6369,6 +6369,64 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"fourth\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "chamishi",
+      "rendering": "fifth",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "חמישי",
+          "strongs": "H2549",
+          "translit": "chamishi",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.23",
+              "token": "2549"
+            },
+            {
+              "source": "oshb",
+              "ref": "Lev.5.16",
+              "token": "2549"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "πέμπτος",
+          "strongs": null,
+          "translit": "pemptos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "RVEL.6.9",
+              "token": "πέμπτος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "πέμπτος (4 tokens in 4 NT verses). LXX Gen.1.23 (inspected) reads ἡμέρα πέμπτη.",
+        "decision": null
+      },
+      "rationale": "H2549 (45 tokens in 44 verses, main text). Ordinal adjective 'fifth', unowned (also used fractionally as 'a fifth'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'fifth' and H2549–πέμπτος correspondence.",
+        "Research: docs/research/lemma/chamishi.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"fifth\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

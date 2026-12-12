@@ -48,7 +48,7 @@
 
 **1:22** and bless* them* elohim to say פְּרוּ and רְבוּ and מִלְאוּ the waters in the seas* and the עוֹף יִרֶב in the land
 
-**1:23** and be evening and be morning day חֲמִישִׁי
+**1:23** and be evening and be morning day fifth
 
 **1:24** and say elohim תּוֹצֵא the land soul living* to kind* her* בְּהֵמָה and רֶמֶשׂ and beast* land to kind* her* and be so*
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 584 in English, 91 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 585 in English, 90 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -111,7 +111,6 @@
 | `5774 a` | 1 |
 | `8577 b` | 1 |
 | `3671` | 1 |
-| `2549` | 1 |
 | `2145` | 1 |
 | `5347` | 1 |
 | `3533` | 1 |

@@ -832,6 +832,41 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4405; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## chamishi
+
+- Rendering: **fifth** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fifth" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H2549 \(45 tokens in 44 verses, main text\). Ordinal adjective 'fifth', unowned \(also used fractionally as 'a fifth'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — πέμπτος \(4 tokens in 4 NT verses\). LXX Gen.1.23 \(inspected\) reads ἡμέρα πέμπτη.
+- Correspondence decision: None (human review required)
+
+### grk: πέμπτος
+
+Transliteration: pemptos; Strong’s: not supplied by source.
+
+Source lemma spelling: πέμπτος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: RVEL.6.9 — lemma token: πέμπτος
+
+### heb: חמישי
+
+Transliteration: chamishi; Strong’s: H2549.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2549 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.23 — lemma token: 2549
+- oshb: Lev.5.16 — lemma token: 2549
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'fifth' and H2549–πέμπτος correspondence.
+- Research: docs/research/lemma/chamishi.md
+
 ## character
 
 - Rendering: **character** (translation; decided)
