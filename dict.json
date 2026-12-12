@@ -9002,6 +9002,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"tannin\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "behemah",
+      "rendering": "livestock",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "בהמה",
+          "strongs": "H929",
+          "translit": "behemah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.24",
+              "token": "929"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.9.25",
+              "token": "929"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "κτῆνος",
+          "strongs": null,
+          "translit": "ktenos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "LUKE.10.34",
+              "token": "κτῆνος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "ACTS.23.24",
+              "token": "κτῆνος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "κτῆνος (4 tokens in 4 NT verses). LXX Gen.1.25, 1.26, and 1.28 (inspected) read κτῆνος (4 NT tokens; LXX Gen.1.24 reads τετράποδα).",
+        "decision": null
+      },
+      "rationale": "H929 (190 tokens in 172 verses, main text). Noun 'livestock', unowned; distinguishes domesticated/large animals (בְּהֵמָה) from wild chayyah (H2416c, 'beast'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'livestock' (vs 'cattle') and H929–κτῆνος correspondence.",
+        "Research: docs/research/lemma/behemah.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"livestock\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

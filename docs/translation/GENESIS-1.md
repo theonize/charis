@@ -50,11 +50,11 @@
 
 **1:23** and be evening and be morning day fifth
 
-**1:24** and say elohim go out the land soul living* to kind* her* בְּהֵמָה and creeper and beast* land to kind* her* and be so*
+**1:24** and say elohim go out the land soul living* to kind* her* livestock and creeper and beast* land to kind* her* and be so*
 
-**1:25** and make* elohim beast* the land to kind* her* and the בְּהֵמָה to kind* her* and all* creeper the ground to kind* his* and see elohim for* good
+**1:25** and make* elohim beast* the land to kind* her* and the livestock to kind* her* and all* creeper the ground to kind* his* and see elohim for* good
 
-**1:26** and say elohim make* man in image* our* as likeness* our* and dominate in דְגַת the sea* and in fowl the heavens and in the בְּהֵמָה and in all* the land and in all* the creeper the creep upon* the land
+**1:26** and say elohim make* man in image* our* as likeness* our* and dominate in דְגַת the sea* and in fowl the heavens and in the livestock and in all* the land and in all* the creeper the creep upon* the land
 
 **1:27** and bara elohim the man in image* his* in image* elohim bara him* זָכָר and נְקֵבָה bara them*
 
@@ -68,12 +68,11 @@
 
 ## Coverage
 
-701 morphemes: 665 in English, 10 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 668 in English, 7 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
 | `7235 a` | 3 |
-| `929` | 3 |
 | `1710` | 2 |
 | `2145` | 1 |
 | `5347` | 1 |

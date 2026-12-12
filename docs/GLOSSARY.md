@@ -694,6 +694,42 @@ Research notes:
 - Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
 - Research: docs/research/HEBREW-PREFIXES.md
 
+## behemah
+
+- Rendering: **livestock** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "livestock" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H929 \(190 tokens in 172 verses, main text\). Noun 'livestock', unowned; distinguishes domesticated/large animals \(בְּהֵמָה\) from wild chayyah \(H2416c, 'beast'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — κτῆνος \(4 tokens in 4 NT verses\). LXX Gen.1.25, 1.26, and 1.28 \(inspected\) read κτῆνος \(4 NT tokens; LXX Gen.1.24 reads τετράποδα\).
+- Correspondence decision: None (human review required)
+
+### grk: κτῆνος
+
+Transliteration: ktenos; Strong’s: not supplied by source.
+
+Source lemma spelling: κτῆνος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: ACTS.23.24 — lemma token: κτῆνος
+- morphgnt: LUKE.10.34 — lemma token: κτῆνος
+
+### heb: בהמה
+
+Transliteration: behemah; Strong’s: H929.
+
+Manual Hebrew headword label; not source-verified. Source identity: H929 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.9.25 — lemma token: 929
+- oshb: Gen.1.24 — lemma token: 929
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'livestock' \(vs 'cattle'\) and H929–κτῆνος correspondence.
+- Research: docs/research/lemma/behemah.md
+
 ## bein
 
 - Rendering: **between** (translation; decided)
