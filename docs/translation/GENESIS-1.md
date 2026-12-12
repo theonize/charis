@@ -20,7 +20,7 @@
 
 **1:8** and call elohim to the expanse* heavens and be evening and be morning day second
 
-**1:9** and say elohim collect the waters from under* the heavens toward* place one and see the dry land and be so*
+**1:9** and say elohim collect the waters from under* the heavens toward place one and see the dry land and be so*
 
 **1:10** and call elohim to the dry land land and to collection the waters call seas* and see elohim for good
 
@@ -89,7 +89,6 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - chay: 5
 - chayyah: 3
 - demut: 1
-- el-prep: 1
 - ken: 6
 - min-kind: 10
 - natan: 2

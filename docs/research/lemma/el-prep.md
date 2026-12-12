@@ -2,7 +2,7 @@
 
 - **Identities**: `H413` (heb); considered: `εἰς` (grk), `πρός` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H413` (OSHB): 5,510 tokens in 4,203 verses (main text); 6 note readings not counted (`Ruth.3.5`, `Ruth.3.17`, `1Sam.20.24`, `1Sam.22.13`, `Isa.65.7`, `Ezek.9.4`). Consonantal forms: `אל` (4,464), `אלי` (1,046). Occurs in every OT book; 1 token in Genesis 1 (`Gen.1.9`).

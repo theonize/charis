@@ -1422,8 +1422,8 @@ Research notes:
 
 ## el-prep
 
-- Rendering: **toward** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **toward** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "toward" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Directional preposition H413 \(5,510 tokens in 4,203 verses, main text; 6 note readings not counted; 1 token in Genesis 1:9\). 'to' is already owned by decided prefix entry le \(לְ-\); 'toward' is unowned and preserves the distinction from לְ-. Entry id 'el-prep' avoids collision with 'el' \(H410\). Counts show distribution, not semantic fit.
 - Correspondence: **suggested** — LXX Gen.1.9 \(inspected\) reads εἰς, while both πρός \(696 NT tokens; 4,382 LXX words\) and εἰς \(1,754 NT tokens; 7,470 LXX words\) frequently answer אֶל. Both are recorded as suggestions rather than forcing a single counterpart.
 - Correspondence decision: None (human review required)

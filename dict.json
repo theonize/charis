@@ -5445,7 +5445,7 @@
       "id": "el-prep",
       "rendering": "toward",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -5507,7 +5507,11 @@
         "Open questions: 'toward' vs 'unto'; πρός vs εἰς.",
         "Research: docs/research/lemma/el-prep.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"toward\" and its listed forms approved by explicit human instruction (\"#2 is approved\", in reply to Group 2 of the candidate promotion triage, renderings only). Correspondence remains separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "ken",
