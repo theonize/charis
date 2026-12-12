@@ -1,0 +1,4196 @@
+{
+  "title": "Genesis 1",
+  "book": "Gen",
+  "chapter": 1,
+  "status": "draft",
+  "source": "oshb",
+  "verses": [
+    {
+      "ref": "Gen.1.1",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "be",
+          "text": "In"
+        },
+        {
+          "source": "1:1",
+          "entry": "reshith",
+          "text": "reshith",
+          "punct": ","
+        },
+        {
+          "source": "3:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "2:0",
+          "entry": "bara",
+          "text": "bara"
+        },
+        {
+          "source": "5:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "5:1",
+          "entry": "shamayim",
+          "text": "heavens"
+        },
+        {
+          "source": "6:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "7:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "7:1",
+          "entry": "erets",
+          "text": "land",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.2",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "1:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "1:2",
+          "entry": "erets",
+          "text": "land"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "2:0",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "3:0",
+          "entry": "tohu",
+          "text": "tohu"
+        },
+        {
+          "source": "4:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "4:1",
+          "entry": "bohu",
+          "text": "bohu",
+          "punct": ","
+        },
+        {
+          "source": "5:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "5:1",
+          "entry": "choshek",
+          "text": "darkness"
+        },
+        {
+          "supplied": true,
+          "text": "was"
+        },
+        {
+          "source": "6:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "7:0",
+          "entry": "panim",
+          "text": "face"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "8:0",
+          "entry": "tehom",
+          "text": "abyss",
+          "punct": ","
+        },
+        {
+          "source": "9:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "9:1",
+          "entry": "ruach",
+          "text": "ruach"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "10:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "supplied": true,
+          "text": "did"
+        },
+        {
+          "source": "11:0",
+          "entry": "rachaph",
+          "text": "flutter"
+        },
+        {
+          "source": "12:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "13:0",
+          "entry": "panim",
+          "text": "face"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "14:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "14:1",
+          "entry": "mayim",
+          "text": "waters",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.3",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "amar",
+          "text": "said",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "Let",
+          "lead": "\""
+        },
+        {
+          "source": "4:0",
+          "entry": "or",
+          "text": "light"
+        },
+        {
+          "source": "3:0",
+          "entry": "hayah",
+          "text": "be",
+          "punct": ",\""
+        },
+        {
+          "source": "5:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "6:0",
+          "entry": "or",
+          "text": "light"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "5:1",
+          "entry": "hayah",
+          "text": "be",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.4",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "raah",
+          "text": "saw"
+        },
+        {
+          "source": "4:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "or",
+          "text": "light",
+          "punct": ","
+        },
+        {
+          "source": "5:0",
+          "entry": "ki",
+          "text": "for"
+        },
+        {
+          "supplied": true,
+          "text": "it was"
+        },
+        {
+          "source": "6:0",
+          "entry": "tov",
+          "text": "good",
+          "punct": ";"
+        },
+        {
+          "source": "7:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "8:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "7:1",
+          "entry": "badal",
+          "text": "separated"
+        },
+        {
+          "source": "9:0",
+          "entry": "bein",
+          "text": "between"
+        },
+        {
+          "source": "10:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "10:1",
+          "entry": "or",
+          "text": "light"
+        },
+        {
+          "source": "11:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "11:1",
+          "entry": "bein",
+          "text": "between"
+        },
+        {
+          "source": "12:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "12:1",
+          "entry": "choshek",
+          "text": "darkness",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.5",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "qara",
+          "text": "called"
+        },
+        {
+          "source": "3:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "3:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "3:2",
+          "entry": "or",
+          "text": "light"
+        },
+        {
+          "source": "4:0",
+          "entry": "yom",
+          "text": "day",
+          "lead": "\"",
+          "punct": ",\""
+        },
+        {
+          "source": "5:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "5:1",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "5:2",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "5:3",
+          "entry": "choshek",
+          "text": "darkness"
+        },
+        {
+          "supplied": true,
+          "text": "he"
+        },
+        {
+          "source": "6:0",
+          "entry": "qara",
+          "text": "called"
+        },
+        {
+          "source": "7:0",
+          "entry": "layil",
+          "text": "night",
+          "lead": "\"",
+          "punct": ".\""
+        },
+        {
+          "source": "8:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "9:0",
+          "entry": "erev",
+          "text": "evening"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "8:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "10:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "11:0",
+          "entry": "boqer",
+          "text": "morning"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "10:1",
+          "entry": "hayah",
+          "text": "be",
+          "punct": ":"
+        },
+        {
+          "source": "12:0",
+          "entry": "yom",
+          "text": "day"
+        },
+        {
+          "source": "13:0",
+          "entry": "echad",
+          "text": "one",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.6",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "amar",
+          "text": "said",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "Let",
+          "lead": "\""
+        },
+        {
+          "supplied": true,
+          "text": "an"
+        },
+        {
+          "source": "4:0",
+          "entry": "raqia",
+          "text": "expanse"
+        },
+        {
+          "source": "3:0",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "5:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "5:1",
+          "entry": "tavek",
+          "text": "midst"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "6:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "6:1",
+          "entry": "mayim",
+          "text": "waters",
+          "punct": ","
+        },
+        {
+          "source": "7:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "supplied": true,
+          "text": "let"
+        },
+        {
+          "supplied": true,
+          "text": "it"
+        },
+        {
+          "source": "7:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "8:0",
+          "entry": "badal",
+          "text": "separating"
+        },
+        {
+          "source": "9:0",
+          "entry": "bein",
+          "text": "between"
+        },
+        {
+          "source": "10:0",
+          "entry": "mayim",
+          "text": "waters"
+        },
+        {
+          "source": "11:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "11:1",
+          "entry": "mayim",
+          "text": "waters",
+          "punct": ".\""
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.7",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "asah",
+          "text": "made"
+        },
+        {
+          "source": "4:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "raqia",
+          "text": "expanse",
+          "punct": ","
+        },
+        {
+          "source": "5:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "5:1",
+          "entry": "badal",
+          "text": "separated"
+        },
+        {
+          "source": "6:0",
+          "entry": "bein",
+          "text": "between"
+        },
+        {
+          "source": "7:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "7:1",
+          "entry": "mayim",
+          "text": "waters"
+        },
+        {
+          "source": "8:0",
+          "entry": "asher",
+          "text": "which"
+        },
+        {
+          "supplied": true,
+          "text": "were"
+        },
+        {
+          "source": "9:0",
+          "entry": "min",
+          "text": "from"
+        },
+        {
+          "source": "9:1",
+          "entry": "tachat",
+          "text": "under"
+        },
+        {
+          "source": "10:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "10:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "10:2",
+          "entry": "raqia",
+          "text": "expanse"
+        },
+        {
+          "source": "11:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "11:1",
+          "entry": "bein",
+          "text": "between"
+        },
+        {
+          "source": "12:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "12:1",
+          "entry": "mayim",
+          "text": "waters"
+        },
+        {
+          "source": "13:0",
+          "entry": "asher",
+          "text": "which"
+        },
+        {
+          "supplied": true,
+          "text": "were"
+        },
+        {
+          "source": "14:0",
+          "entry": "min",
+          "text": "from"
+        },
+        {
+          "source": "14:1",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "source": "15:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "15:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "15:2",
+          "entry": "raqia",
+          "text": "expanse",
+          "punct": ";"
+        },
+        {
+          "source": "16:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "supplied": true,
+          "text": "it"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "16:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "17:0",
+          "entry": "ken",
+          "text": "so",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.8",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "qara",
+          "text": "called"
+        },
+        {
+          "source": "3:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "3:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "3:2",
+          "entry": "raqia",
+          "text": "expanse"
+        },
+        {
+          "source": "4:0",
+          "entry": "shamayim",
+          "text": "heavens",
+          "lead": "\"",
+          "punct": ".\""
+        },
+        {
+          "source": "5:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "6:0",
+          "entry": "erev",
+          "text": "evening"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "5:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "7:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "8:0",
+          "entry": "boqer",
+          "text": "morning"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "7:1",
+          "entry": "hayah",
+          "text": "be",
+          "punct": ":"
+        },
+        {
+          "supplied": true,
+          "text": "a"
+        },
+        {
+          "source": "10:0",
+          "entry": "sheni",
+          "text": "second"
+        },
+        {
+          "source": "9:0",
+          "entry": "yom",
+          "text": "day",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.9",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "amar",
+          "text": "said",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "Let",
+          "lead": "\""
+        },
+        {
+          "source": "4:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "mayim",
+          "text": "waters"
+        },
+        {
+          "source": "5:0",
+          "entry": "min",
+          "text": "from"
+        },
+        {
+          "source": "5:1",
+          "entry": "tachat",
+          "text": "under"
+        },
+        {
+          "source": "6:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "6:1",
+          "entry": "shamayim",
+          "text": "heavens"
+        },
+        {
+          "supplied": true,
+          "text": "be"
+        },
+        {
+          "source": "3:0",
+          "entry": "qavah-gather",
+          "text": "collected"
+        },
+        {
+          "source": "7:0",
+          "entry": "el-prep",
+          "text": "toward"
+        },
+        {
+          "source": "9:0",
+          "entry": "echad",
+          "text": "one"
+        },
+        {
+          "source": "8:0",
+          "entry": "maqom",
+          "text": "place",
+          "punct": ","
+        },
+        {
+          "source": "10:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "supplied": true,
+          "text": "let"
+        },
+        {
+          "source": "11:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "11:1",
+          "entry": "yabbashah",
+          "text": "dry land"
+        },
+        {
+          "supplied": true,
+          "text": "be"
+        },
+        {
+          "source": "10:1",
+          "entry": "raah",
+          "text": "seen",
+          "punct": ".\""
+        },
+        {
+          "source": "12:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "supplied": true,
+          "text": "it"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "12:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "13:0",
+          "entry": "ken",
+          "text": "so",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.10",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "qara",
+          "text": "called"
+        },
+        {
+          "source": "3:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "3:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "3:2",
+          "entry": "yabbashah",
+          "text": "dry land"
+        },
+        {
+          "source": "4:0",
+          "entry": "erets",
+          "text": "land",
+          "lead": "\"",
+          "punct": ",\""
+        },
+        {
+          "source": "5:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "5:1",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "5:2",
+          "entry": "miqveh",
+          "text": "collection"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "6:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "6:1",
+          "entry": "mayim",
+          "text": "waters"
+        },
+        {
+          "supplied": true,
+          "text": "he"
+        },
+        {
+          "source": "7:0",
+          "entry": "qara",
+          "text": "called"
+        },
+        {
+          "source": "8:0",
+          "entry": "yam",
+          "text": "seas",
+          "lead": "\"",
+          "punct": ".\""
+        },
+        {
+          "source": "9:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "10:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "9:1",
+          "entry": "raah",
+          "text": "saw"
+        },
+        {
+          "source": "11:0",
+          "entry": "ki",
+          "text": "for"
+        },
+        {
+          "supplied": true,
+          "text": "it was"
+        },
+        {
+          "source": "12:0",
+          "entry": "tov",
+          "text": "good",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.11",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "amar",
+          "text": "said",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "Let",
+          "lead": "\""
+        },
+        {
+          "source": "4:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "erets",
+          "text": "land"
+        },
+        {
+          "source": "3:0",
+          "entry": "dasha",
+          "text": "sprout"
+        },
+        {
+          "source": "5:0",
+          "entry": "deshe",
+          "text": "grass",
+          "punct": ":"
+        },
+        {
+          "source": "6:0",
+          "entry": "esev",
+          "text": "herb"
+        },
+        {
+          "source": "7:0",
+          "entry": "zara",
+          "text": "sowing"
+        },
+        {
+          "source": "8:0",
+          "entry": "zera",
+          "text": "seed",
+          "punct": ","
+        },
+        {
+          "source": "10:0",
+          "entry": "peri",
+          "text": "fruit"
+        },
+        {
+          "source": "9:0",
+          "entry": "ets",
+          "text": "tree"
+        },
+        {
+          "source": "11:0",
+          "entry": "asah",
+          "text": "making"
+        },
+        {
+          "source": "12:0",
+          "entry": "peri",
+          "text": "fruit"
+        },
+        {
+          "source": "13:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "13:2",
+          "entry": "hu",
+          "text": "his"
+        },
+        {
+          "source": "13:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": ","
+        },
+        {
+          "source": "14:0",
+          "entry": "asher",
+          "text": "which"
+        },
+        {
+          "source": "15:1",
+          "entry": "hu",
+          "text": "his"
+        },
+        {
+          "source": "15:0",
+          "entry": "zera",
+          "text": "seed"
+        },
+        {
+          "supplied": true,
+          "text": "is"
+        },
+        {
+          "source": "16:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "16:1",
+          "entry": "hu",
+          "text": "him",
+          "punct": ","
+        },
+        {
+          "source": "17:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "source": "18:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "18:1",
+          "entry": "erets",
+          "text": "land",
+          "punct": ".\""
+        },
+        {
+          "source": "19:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "supplied": true,
+          "text": "it"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "19:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "20:0",
+          "entry": "ken",
+          "text": "so",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.12",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "2:1",
+          "entry": "erets",
+          "text": "land"
+        },
+        {
+          "supplied": true,
+          "text": "caused to"
+        },
+        {
+          "source": "1:1",
+          "entry": "yatsa",
+          "text": "go out"
+        },
+        {
+          "source": "3:0",
+          "entry": "deshe",
+          "text": "grass",
+          "punct": ":"
+        },
+        {
+          "source": "4:0",
+          "entry": "esev",
+          "text": "herb"
+        },
+        {
+          "source": "5:0",
+          "entry": "zara",
+          "text": "sowing"
+        },
+        {
+          "source": "6:0",
+          "entry": "zera",
+          "text": "seed"
+        },
+        {
+          "source": "7:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "7:2",
+          "entry": "hu",
+          "text": "his"
+        },
+        {
+          "source": "7:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": ","
+        },
+        {
+          "source": "8:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "8:1",
+          "entry": "ets",
+          "text": "tree"
+        },
+        {
+          "source": "9:0",
+          "entry": "asah",
+          "text": "making"
+        },
+        {
+          "source": "10:0",
+          "entry": "peri",
+          "text": "fruit"
+        },
+        {
+          "source": "11:0",
+          "entry": "asher",
+          "text": "which"
+        },
+        {
+          "source": "12:1",
+          "entry": "hu",
+          "text": "his"
+        },
+        {
+          "source": "12:0",
+          "entry": "zera",
+          "text": "seed"
+        },
+        {
+          "supplied": true,
+          "text": "is"
+        },
+        {
+          "source": "13:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "13:1",
+          "entry": "hu",
+          "text": "him",
+          "punct": ","
+        },
+        {
+          "source": "14:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "14:2",
+          "entry": "hu",
+          "text": "his"
+        },
+        {
+          "source": "14:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": "."
+        },
+        {
+          "source": "15:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "16:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "15:1",
+          "entry": "raah",
+          "text": "saw"
+        },
+        {
+          "source": "17:0",
+          "entry": "ki",
+          "text": "for"
+        },
+        {
+          "supplied": true,
+          "text": "it was"
+        },
+        {
+          "source": "18:0",
+          "entry": "tov",
+          "text": "good",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.13",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "erev",
+          "text": "evening"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "1:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "3:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "4:0",
+          "entry": "boqer",
+          "text": "morning"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "3:1",
+          "entry": "hayah",
+          "text": "be",
+          "punct": ":"
+        },
+        {
+          "supplied": true,
+          "text": "a"
+        },
+        {
+          "source": "6:0",
+          "entry": "shelishi",
+          "text": "third"
+        },
+        {
+          "source": "5:0",
+          "entry": "yom",
+          "text": "day",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.14",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "amar",
+          "text": "said",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "Let",
+          "lead": "\""
+        },
+        {
+          "source": "4:0",
+          "entry": "maor",
+          "text": "luminaries"
+        },
+        {
+          "source": "3:0",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "5:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "5:1",
+          "entry": "raqia",
+          "text": "expanse"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "6:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "6:1",
+          "entry": "shamayim",
+          "text": "heavens"
+        },
+        {
+          "source": "7:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "7:1",
+          "entry": "badal",
+          "text": "separate"
+        },
+        {
+          "source": "8:0",
+          "entry": "bein",
+          "text": "between"
+        },
+        {
+          "source": "9:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "9:1",
+          "entry": "yom",
+          "text": "day"
+        },
+        {
+          "source": "10:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "10:1",
+          "entry": "bein",
+          "text": "between"
+        },
+        {
+          "source": "11:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "11:1",
+          "entry": "layil",
+          "text": "night",
+          "punct": ","
+        },
+        {
+          "source": "12:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "supplied": true,
+          "text": "let"
+        },
+        {
+          "supplied": true,
+          "text": "them"
+        },
+        {
+          "source": "12:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "13:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "13:1",
+          "entry": "ot",
+          "text": "signs"
+        },
+        {
+          "source": "14:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "14:1",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "14:2",
+          "entry": "moed",
+          "text": "appointed times"
+        },
+        {
+          "source": "15:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "15:1",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "15:2",
+          "entry": "yom",
+          "text": "days"
+        },
+        {
+          "source": "16:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "16:1",
+          "entry": "shanah",
+          "text": "years",
+          "punct": ";"
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.15",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "supplied": true,
+          "text": "let"
+        },
+        {
+          "supplied": true,
+          "text": "them"
+        },
+        {
+          "source": "1:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "2:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "2:1",
+          "entry": "maor",
+          "text": "luminaries"
+        },
+        {
+          "source": "3:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "3:1",
+          "entry": "raqia",
+          "text": "expanse"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "4:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "shamayim",
+          "text": "heavens"
+        },
+        {
+          "source": "5:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "5:1",
+          "entry": "or-verb",
+          "text": "shine"
+        },
+        {
+          "source": "6:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "source": "7:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "7:1",
+          "entry": "erets",
+          "text": "land",
+          "punct": ".\""
+        },
+        {
+          "source": "8:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "supplied": true,
+          "text": "it"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "8:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "9:0",
+          "entry": "ken",
+          "text": "so",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.16",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "asah",
+          "text": "made"
+        },
+        {
+          "source": "5:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:0",
+          "entry": "shenayim",
+          "text": "two"
+        },
+        {
+          "source": "5:1",
+          "entry": "maor",
+          "text": "luminaries",
+          "punct": ","
+        },
+        {
+          "source": "6:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "6:1",
+          "entry": "gadol",
+          "text": "great"
+        },
+        {
+          "supplied": true,
+          "text": "ones",
+          "punct": ":"
+        },
+        {
+          "source": "8:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "8:1",
+          "entry": "maor",
+          "text": "luminary",
+          "punct": ","
+        },
+        {
+          "source": "9:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "9:1",
+          "entry": "gadol",
+          "text": "great"
+        },
+        {
+          "supplied": true,
+          "text": "one",
+          "punct": ","
+        },
+        {
+          "source": "10:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "10:1",
+          "entry": "memshalah",
+          "text": "dominion"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "11:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "11:1",
+          "entry": "yom",
+          "text": "day",
+          "punct": ","
+        },
+        {
+          "source": "12:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "13:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "13:1",
+          "entry": "maor",
+          "text": "luminary",
+          "punct": ","
+        },
+        {
+          "source": "14:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "14:1",
+          "entry": "qaton",
+          "text": "small"
+        },
+        {
+          "supplied": true,
+          "text": "one",
+          "punct": ","
+        },
+        {
+          "source": "15:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "15:1",
+          "entry": "memshalah",
+          "text": "dominion"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "16:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "16:1",
+          "entry": "layil",
+          "text": "night",
+          "punct": ","
+        },
+        {
+          "source": "17:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "18:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "18:1",
+          "entry": "kokav",
+          "text": "stars",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.17",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "3:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "natan",
+          "text": "gave"
+        },
+        {
+          "source": "2:0",
+          "entry": "hem",
+          "text": "them"
+        },
+        {
+          "source": "4:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "raqia",
+          "text": "expanse"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "5:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "5:1",
+          "entry": "shamayim",
+          "text": "heavens"
+        },
+        {
+          "source": "6:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "6:1",
+          "entry": "or-verb",
+          "text": "shine"
+        },
+        {
+          "source": "7:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "source": "8:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "8:1",
+          "entry": "erets",
+          "text": "land",
+          "punct": ","
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.18",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "1:1",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "1:2",
+          "entry": "mashal",
+          "text": "rule"
+        },
+        {
+          "source": "2:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "2:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "2:2",
+          "entry": "yom",
+          "text": "day"
+        },
+        {
+          "source": "3:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "3:1",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "3:2",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "3:3",
+          "entry": "layil",
+          "text": "night",
+          "punct": ","
+        },
+        {
+          "source": "4:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "4:1",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "4:2",
+          "entry": "badal",
+          "text": "separate"
+        },
+        {
+          "source": "5:0",
+          "entry": "bein",
+          "text": "between"
+        },
+        {
+          "source": "6:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "6:1",
+          "entry": "or",
+          "text": "light"
+        },
+        {
+          "source": "7:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "7:1",
+          "entry": "bein",
+          "text": "between"
+        },
+        {
+          "source": "8:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "8:1",
+          "entry": "choshek",
+          "text": "darkness",
+          "punct": "."
+        },
+        {
+          "source": "9:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "10:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "9:1",
+          "entry": "raah",
+          "text": "saw"
+        },
+        {
+          "source": "11:0",
+          "entry": "ki",
+          "text": "for"
+        },
+        {
+          "supplied": true,
+          "text": "it was"
+        },
+        {
+          "source": "12:0",
+          "entry": "tov",
+          "text": "good",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.19",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "erev",
+          "text": "evening"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "1:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "3:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "4:0",
+          "entry": "boqer",
+          "text": "morning"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "3:1",
+          "entry": "hayah",
+          "text": "be",
+          "punct": ":"
+        },
+        {
+          "supplied": true,
+          "text": "a"
+        },
+        {
+          "source": "6:0",
+          "entry": "revii",
+          "text": "fourth"
+        },
+        {
+          "source": "5:0",
+          "entry": "yom",
+          "text": "day",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.20",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "amar",
+          "text": "said",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "Let",
+          "lead": "\""
+        },
+        {
+          "source": "4:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "mayim",
+          "text": "waters"
+        },
+        {
+          "source": "3:0",
+          "entry": "sharats",
+          "text": "swarm"
+        },
+        {
+          "supplied": true,
+          "text": "with"
+        },
+        {
+          "source": "5:0",
+          "entry": "sherets",
+          "text": "swarmer"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "7:0",
+          "entry": "chay",
+          "text": "living"
+        },
+        {
+          "source": "6:0",
+          "entry": "nephesh",
+          "text": "soul",
+          "punct": ","
+        },
+        {
+          "source": "8:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "supplied": true,
+          "text": "let"
+        },
+        {
+          "source": "8:1",
+          "entry": "oph",
+          "text": "fowl"
+        },
+        {
+          "source": "9:0",
+          "entry": "uph",
+          "text": "fly"
+        },
+        {
+          "source": "10:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "source": "11:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "11:1",
+          "entry": "erets",
+          "text": "land"
+        },
+        {
+          "source": "12:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "13:0",
+          "entry": "panim",
+          "text": "face"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "14:0",
+          "entry": "raqia",
+          "text": "expanse"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "15:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "15:1",
+          "entry": "shamayim",
+          "text": "heavens",
+          "punct": ".\""
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.21",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "bara",
+          "text": "bara"
+        },
+        {
+          "source": "4:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "tannin",
+          "text": "tannins",
+          "punct": ","
+        },
+        {
+          "source": "5:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "5:1",
+          "entry": "gadol",
+          "text": "great"
+        },
+        {
+          "supplied": true,
+          "text": "ones",
+          "punct": ","
+        },
+        {
+          "source": "6:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "7:0",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "9:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "9:1",
+          "entry": "chay",
+          "text": "living"
+        },
+        {
+          "source": "8:0",
+          "entry": "nephesh",
+          "text": "soul",
+          "punct": ","
+        },
+        {
+          "source": "10:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "10:1",
+          "entry": "ramas",
+          "text": "creeping"
+        },
+        {
+          "supplied": true,
+          "text": "ones",
+          "punct": ","
+        },
+        {
+          "source": "11:0",
+          "entry": "asher",
+          "text": "which"
+        },
+        {
+          "source": "13:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "13:1",
+          "entry": "mayim",
+          "text": "waters"
+        },
+        {
+          "source": "12:0",
+          "entry": "sharats",
+          "text": "swarmed"
+        },
+        {
+          "supplied": true,
+          "text": "with",
+          "punct": ","
+        },
+        {
+          "source": "14:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "14:2",
+          "entry": "hem",
+          "text": "their"
+        },
+        {
+          "source": "14:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": ","
+        },
+        {
+          "source": "15:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "16:0",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "17:0",
+          "entry": "oph",
+          "text": "fowl"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "18:0",
+          "entry": "kanaph",
+          "text": "wing"
+        },
+        {
+          "source": "19:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "19:2",
+          "entry": "hu",
+          "text": "his"
+        },
+        {
+          "source": "19:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": "."
+        },
+        {
+          "source": "20:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "21:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "20:1",
+          "entry": "raah",
+          "text": "saw"
+        },
+        {
+          "source": "22:0",
+          "entry": "ki",
+          "text": "for"
+        },
+        {
+          "supplied": true,
+          "text": "it was"
+        },
+        {
+          "source": "23:0",
+          "entry": "tov",
+          "text": "good",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.22",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "3:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "barak",
+          "text": "blessed"
+        },
+        {
+          "source": "2:0",
+          "entry": "hem",
+          "text": "them",
+          "punct": ","
+        },
+        {
+          "source": "4:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "4:1",
+          "entry": "amar",
+          "text": "say",
+          "punct": ","
+        },
+        {
+          "source": "5:0",
+          "entry": "parah",
+          "text": "Bear fruit",
+          "lead": "\""
+        },
+        {
+          "source": "6:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "6:1",
+          "entry": "ravah",
+          "text": "multiply"
+        },
+        {
+          "source": "7:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "7:1",
+          "entry": "male",
+          "text": "fill"
+        },
+        {
+          "source": "9:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "9:1",
+          "entry": "mayim",
+          "text": "waters"
+        },
+        {
+          "source": "10:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "10:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "10:2",
+          "entry": "yam",
+          "text": "seas",
+          "punct": ","
+        },
+        {
+          "source": "11:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "supplied": true,
+          "text": "let"
+        },
+        {
+          "source": "11:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "11:2",
+          "entry": "oph",
+          "text": "fowl"
+        },
+        {
+          "source": "12:0",
+          "entry": "ravah",
+          "text": "multiply"
+        },
+        {
+          "source": "13:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "13:1",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "13:2",
+          "entry": "erets",
+          "text": "land",
+          "punct": ".\""
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.23",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "erev",
+          "text": "evening"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "1:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "3:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "4:0",
+          "entry": "boqer",
+          "text": "morning"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "3:1",
+          "entry": "hayah",
+          "text": "be",
+          "punct": ":"
+        },
+        {
+          "supplied": true,
+          "text": "a"
+        },
+        {
+          "source": "6:0",
+          "entry": "chamishi",
+          "text": "fifth"
+        },
+        {
+          "source": "5:0",
+          "entry": "yom",
+          "text": "day",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.24",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "amar",
+          "text": "said",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "Let",
+          "lead": "\""
+        },
+        {
+          "source": "4:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "erets",
+          "text": "land"
+        },
+        {
+          "supplied": true,
+          "text": "cause to"
+        },
+        {
+          "source": "3:0",
+          "entry": "yatsa",
+          "text": "go out"
+        },
+        {
+          "source": "6:0",
+          "entry": "chay",
+          "text": "living"
+        },
+        {
+          "source": "5:0",
+          "entry": "nephesh",
+          "text": "soul"
+        },
+        {
+          "source": "7:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "7:2",
+          "entry": "hi",
+          "text": "her"
+        },
+        {
+          "source": "7:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": ":"
+        },
+        {
+          "source": "8:0",
+          "entry": "behemah",
+          "text": "livestock"
+        },
+        {
+          "source": "9:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "9:1",
+          "entry": "remes",
+          "text": "creeper"
+        },
+        {
+          "source": "10:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "10:1",
+          "entry": "chayyah",
+          "text": "beast"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "11:0",
+          "entry": "erets",
+          "text": "land"
+        },
+        {
+          "source": "12:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "12:2",
+          "entry": "hi",
+          "text": "her"
+        },
+        {
+          "source": "12:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": ".\""
+        },
+        {
+          "source": "13:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "supplied": true,
+          "text": "it"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "13:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "14:0",
+          "entry": "ken",
+          "text": "so",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.25",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "asah",
+          "text": "made"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "4:0",
+          "entry": "chayyah",
+          "text": "beast"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "5:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "5:1",
+          "entry": "erets",
+          "text": "land"
+        },
+        {
+          "source": "6:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "6:2",
+          "entry": "hi",
+          "text": "her"
+        },
+        {
+          "source": "6:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": ","
+        },
+        {
+          "source": "7:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "8:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "8:1",
+          "entry": "behemah",
+          "text": "livestock"
+        },
+        {
+          "source": "9:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "9:2",
+          "entry": "hi",
+          "text": "her"
+        },
+        {
+          "source": "9:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": ","
+        },
+        {
+          "source": "10:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "11:0",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "12:0",
+          "entry": "remes",
+          "text": "creeper"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "13:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "13:1",
+          "entry": "adamah",
+          "text": "ground"
+        },
+        {
+          "source": "14:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "14:2",
+          "entry": "hu",
+          "text": "his"
+        },
+        {
+          "source": "14:1",
+          "entry": "min-kind",
+          "text": "kind",
+          "punct": "."
+        },
+        {
+          "source": "15:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "16:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "15:1",
+          "entry": "raah",
+          "text": "saw"
+        },
+        {
+          "source": "17:0",
+          "entry": "ki",
+          "text": "for"
+        },
+        {
+          "supplied": true,
+          "text": "it was"
+        },
+        {
+          "source": "18:0",
+          "entry": "tov",
+          "text": "good",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.26",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "amar",
+          "text": "said",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "Let us",
+          "lead": "\""
+        },
+        {
+          "source": "3:0",
+          "entry": "asah",
+          "text": "make"
+        },
+        {
+          "source": "4:0",
+          "entry": "adam",
+          "text": "man"
+        },
+        {
+          "source": "5:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "5:2",
+          "entry": "anachnu",
+          "text": "our"
+        },
+        {
+          "source": "5:1",
+          "entry": "tselem",
+          "text": "image",
+          "punct": ","
+        },
+        {
+          "source": "6:0",
+          "entry": "ke",
+          "text": "as"
+        },
+        {
+          "source": "6:2",
+          "entry": "anachnu",
+          "text": "our"
+        },
+        {
+          "source": "6:1",
+          "entry": "demut",
+          "text": "likeness",
+          "punct": ";"
+        },
+        {
+          "source": "7:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "supplied": true,
+          "text": "let them"
+        },
+        {
+          "source": "7:1",
+          "entry": "radah",
+          "text": "dominate"
+        },
+        {
+          "source": "8:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "8:1",
+          "entry": "dagah",
+          "text": "fish"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "9:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "9:1",
+          "entry": "yam",
+          "text": "sea",
+          "punct": ","
+        },
+        {
+          "source": "10:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "10:1",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "10:2",
+          "entry": "oph",
+          "text": "fowl"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "11:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "11:1",
+          "entry": "shamayim",
+          "text": "heavens",
+          "punct": ","
+        },
+        {
+          "source": "12:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "12:1",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "12:2",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "12:3",
+          "entry": "behemah",
+          "text": "livestock",
+          "punct": ","
+        },
+        {
+          "source": "13:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "13:1",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "13:2",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "14:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "14:1",
+          "entry": "erets",
+          "text": "land",
+          "punct": ","
+        },
+        {
+          "source": "15:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "15:1",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "15:2",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "16:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "16:1",
+          "entry": "remes",
+          "text": "creeper"
+        },
+        {
+          "source": "17:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "supplied": true,
+          "text": "one"
+        },
+        {
+          "source": "17:1",
+          "entry": "ramas",
+          "text": "creeping"
+        },
+        {
+          "source": "18:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "source": "19:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "19:1",
+          "entry": "erets",
+          "text": "land",
+          "punct": ".\""
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.27",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "bara",
+          "text": "bara"
+        },
+        {
+          "source": "4:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "4:1",
+          "entry": "adam",
+          "text": "man"
+        },
+        {
+          "source": "5:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "5:2",
+          "entry": "hu",
+          "text": "his"
+        },
+        {
+          "source": "5:1",
+          "entry": "tselem",
+          "text": "image",
+          "punct": ";"
+        },
+        {
+          "source": "6:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "6:1",
+          "entry": "tselem",
+          "text": "image"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "7:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "supplied": true,
+          "text": "he"
+        },
+        {
+          "source": "8:0",
+          "entry": "bara",
+          "text": "bara"
+        },
+        {
+          "source": "9:0",
+          "entry": "hu",
+          "text": "him",
+          "punct": ";"
+        },
+        {
+          "source": "10:0",
+          "entry": "zakar",
+          "text": "male"
+        },
+        {
+          "source": "11:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "11:1",
+          "entry": "neqevah",
+          "text": "female"
+        },
+        {
+          "supplied": true,
+          "text": "he"
+        },
+        {
+          "source": "12:0",
+          "entry": "bara",
+          "text": "bara"
+        },
+        {
+          "source": "13:0",
+          "entry": "hem",
+          "text": "them",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.28",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "3:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "barak",
+          "text": "blessed"
+        },
+        {
+          "source": "2:0",
+          "entry": "hem",
+          "text": "them",
+          "punct": ","
+        },
+        {
+          "source": "4:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "6:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "4:1",
+          "entry": "amar",
+          "text": "said"
+        },
+        {
+          "source": "5:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "5:1",
+          "entry": "hem",
+          "text": "them",
+          "punct": ","
+        },
+        {
+          "source": "7:0",
+          "entry": "parah",
+          "text": "Bear fruit",
+          "lead": "\""
+        },
+        {
+          "source": "8:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "8:1",
+          "entry": "ravah",
+          "text": "multiply"
+        },
+        {
+          "source": "9:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "9:1",
+          "entry": "male",
+          "text": "fill"
+        },
+        {
+          "source": "11:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "11:1",
+          "entry": "erets",
+          "text": "land"
+        },
+        {
+          "source": "12:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "12:1",
+          "entry": "kavash",
+          "text": "subdue"
+        },
+        {
+          "source": "12:2",
+          "entry": "hi",
+          "text": "her",
+          "punct": ","
+        },
+        {
+          "source": "13:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "13:1",
+          "entry": "radah",
+          "text": "dominate"
+        },
+        {
+          "source": "14:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "14:1",
+          "entry": "dagah",
+          "text": "fish"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "15:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "15:1",
+          "entry": "yam",
+          "text": "sea"
+        },
+        {
+          "source": "16:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "16:1",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "16:2",
+          "entry": "oph",
+          "text": "fowl"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "17:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "17:1",
+          "entry": "shamayim",
+          "text": "heavens"
+        },
+        {
+          "source": "18:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "18:1",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "18:2",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "19:0",
+          "entry": "chay",
+          "text": "living"
+        },
+        {
+          "supplied": true,
+          "text": "thing",
+          "punct": ","
+        },
+        {
+          "source": "20:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "supplied": true,
+          "text": "one"
+        },
+        {
+          "source": "20:1",
+          "entry": "ramas",
+          "text": "creeping"
+        },
+        {
+          "source": "21:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "source": "22:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "22:1",
+          "entry": "erets",
+          "text": "land",
+          "punct": ".\""
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.29",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "amar",
+          "text": "said",
+          "punct": ","
+        },
+        {
+          "source": "3:0",
+          "entry": "hinneh",
+          "text": "Behold",
+          "lead": "\"",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "I have"
+        },
+        {
+          "source": "4:0",
+          "entry": "natan",
+          "text": "given"
+        },
+        {
+          "source": "5:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "5:1",
+          "entry": "attem",
+          "text": "you"
+        },
+        {
+          "source": "7:0",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "8:0",
+          "entry": "esev",
+          "text": "herb"
+        },
+        {
+          "source": "9:0",
+          "entry": "zara",
+          "text": "sowing"
+        },
+        {
+          "source": "10:0",
+          "entry": "zera",
+          "text": "seed"
+        },
+        {
+          "source": "11:0",
+          "entry": "asher",
+          "text": "which"
+        },
+        {
+          "supplied": true,
+          "text": "is"
+        },
+        {
+          "source": "12:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "supplied": true,
+          "text": "the"
+        },
+        {
+          "source": "13:0",
+          "entry": "panim",
+          "text": "face"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "14:0",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "15:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "15:1",
+          "entry": "erets",
+          "text": "land",
+          "punct": ","
+        },
+        {
+          "source": "16:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "17:0",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "18:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "18:1",
+          "entry": "ets",
+          "text": "tree"
+        },
+        {
+          "source": "19:0",
+          "entry": "asher",
+          "text": "which"
+        },
+        {
+          "source": "20:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "20:1",
+          "entry": "hu",
+          "text": "him"
+        },
+        {
+          "supplied": true,
+          "text": "is"
+        },
+        {
+          "source": "21:0",
+          "entry": "peri",
+          "text": "fruit"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "supplied": true,
+          "text": "a"
+        },
+        {
+          "source": "22:0",
+          "entry": "ets",
+          "text": "tree"
+        },
+        {
+          "source": "23:0",
+          "entry": "zara",
+          "text": "sowing"
+        },
+        {
+          "source": "24:0",
+          "entry": "zera",
+          "text": "seed",
+          "punct": ":"
+        },
+        {
+          "source": "25:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "25:1",
+          "entry": "attem",
+          "text": "you"
+        },
+        {
+          "supplied": true,
+          "text": "it will"
+        },
+        {
+          "source": "26:0",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "27:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "27:1",
+          "entry": "oklah",
+          "text": "food",
+          "punct": ";"
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.30",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "1:1",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "1:2",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "2:0",
+          "entry": "chayyah",
+          "text": "beast"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "3:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "3:1",
+          "entry": "erets",
+          "text": "land",
+          "punct": ","
+        },
+        {
+          "source": "4:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "4:1",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "4:2",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "5:0",
+          "entry": "oph",
+          "text": "fowl"
+        },
+        {
+          "supplied": true,
+          "text": "of"
+        },
+        {
+          "source": "6:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "6:1",
+          "entry": "shamayim",
+          "text": "heavens",
+          "punct": ","
+        },
+        {
+          "source": "7:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "7:1",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "7:2",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "8:0",
+          "entry": "ramas",
+          "text": "creeping"
+        },
+        {
+          "source": "9:0",
+          "entry": "al",
+          "text": "upon"
+        },
+        {
+          "source": "10:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "10:1",
+          "entry": "erets",
+          "text": "land"
+        },
+        {
+          "source": "11:0",
+          "entry": "asher",
+          "text": "which"
+        },
+        {
+          "source": "12:0",
+          "entry": "be",
+          "text": "in"
+        },
+        {
+          "source": "12:1",
+          "entry": "hu",
+          "text": "him"
+        },
+        {
+          "supplied": true,
+          "text": "is"
+        },
+        {
+          "source": "14:0",
+          "entry": "chay",
+          "text": "living"
+        },
+        {
+          "source": "13:0",
+          "entry": "nephesh",
+          "text": "soul",
+          "punct": ","
+        },
+        {
+          "source": "16:0",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "17:0",
+          "entry": "yereq",
+          "text": "green"
+        },
+        {
+          "source": "18:0",
+          "entry": "esev",
+          "text": "herb"
+        },
+        {
+          "supplied": true,
+          "text": "I have given"
+        },
+        {
+          "source": "19:0",
+          "entry": "le",
+          "text": "to"
+        },
+        {
+          "source": "19:1",
+          "entry": "oklah",
+          "text": "food",
+          "punct": ".\""
+        },
+        {
+          "source": "20:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "supplied": true,
+          "text": "it"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "20:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "21:0",
+          "entry": "ken",
+          "text": "so",
+          "punct": "."
+        }
+      ]
+    },
+    {
+      "ref": "Gen.1.31",
+      "tokens": [
+        {
+          "source": "1:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "2:0",
+          "entry": "elohim",
+          "text": "elohim"
+        },
+        {
+          "source": "1:1",
+          "entry": "raah",
+          "text": "saw"
+        },
+        {
+          "source": "4:0",
+          "entry": "kol",
+          "text": "all"
+        },
+        {
+          "source": "5:0",
+          "entry": "asher",
+          "text": "which"
+        },
+        {
+          "supplied": true,
+          "text": "he"
+        },
+        {
+          "source": "6:0",
+          "entry": "asah",
+          "text": "made",
+          "punct": ","
+        },
+        {
+          "source": "7:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "7:1",
+          "entry": "hinneh",
+          "text": "behold",
+          "punct": ","
+        },
+        {
+          "supplied": true,
+          "text": "it was"
+        },
+        {
+          "source": "9:0",
+          "entry": "meod",
+          "text": "exceedingly"
+        },
+        {
+          "source": "8:0",
+          "entry": "tov",
+          "text": "good",
+          "punct": "."
+        },
+        {
+          "source": "10:0",
+          "entry": "waw",
+          "text": "And"
+        },
+        {
+          "source": "11:0",
+          "entry": "erev",
+          "text": "evening"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "10:1",
+          "entry": "hayah",
+          "text": "be"
+        },
+        {
+          "source": "12:0",
+          "entry": "waw",
+          "text": "and"
+        },
+        {
+          "source": "13:0",
+          "entry": "boqer",
+          "text": "morning"
+        },
+        {
+          "supplied": true,
+          "text": "came to"
+        },
+        {
+          "source": "12:1",
+          "entry": "hayah",
+          "text": "be",
+          "punct": ":"
+        },
+        {
+          "source": "15:0",
+          "entry": "ha",
+          "text": "the"
+        },
+        {
+          "source": "15:1",
+          "entry": "shishi",
+          "text": "sixth"
+        },
+        {
+          "source": "14:0",
+          "entry": "yom",
+          "text": "day",
+          "punct": "."
+        }
+      ]
+    }
+  ]
+}
