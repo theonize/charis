@@ -2638,6 +2638,34 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`mekos\`\) as a candidate.
 - The earlier dictionary recorded Strong's G3372; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## memshalah
+
+- Rendering: **dominion** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "dominion" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H4475 \(15 tokens in 14 verses, main text\). Noun 'dominion' \(dominions\), unowned; cognate of verb mashal \(H4910, 'rule'\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.16 \(inspected\) reads εἰς ἀρχὰς \(ἀρχή is already owned by reshith\); ἐξουσία is suggested as a possible counterpart.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **ἐξουσία** (grk; attested MATT.7.29) — 102 tokens in 93 NT verses. LXX Gen.1.16 \(inspected\) reads εἰς ἀρχὰς \(ἀρχή is already owned by reshith\); ἐξουσία is suggested as a possible counterpart.
+
+### heb: ממשלה
+
+Transliteration: memshalah; Strong’s: H4475.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4475 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: 1Kgs.9.19 — lemma token: 4475
+- oshb: 2Chr.32.9 — lemma token: 4475
+
+Grammatical forms:
+
+- plural: dominions
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'dominion' and Greek counterpart \(ἐξουσία vs κυριότης/κράτος\).
+- Research: docs/research/lemma/memshalah.md
+
 ## meod
 
 - Rendering: **exceedingly** (translation; decided)

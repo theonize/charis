@@ -34,7 +34,7 @@
 
 **1:15** and be to luminaries in expanse* the heavens to shine upon* the land and be so*
 
-**1:16** and make* elohim two the luminaries the great the luminary the great to מֶמְשֶׁלֶת the day and the luminary the small to מֶמְשֶׁלֶת the night and the stars
+**1:16** and make* elohim two the luminaries the great the luminary the great to dominion the day and the luminary the small to dominion the night and the stars
 
 **1:17** and give* them* elohim in expanse* the heavens to shine upon* the land
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 602 in English, 73 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 604 in English, 71 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -85,7 +85,6 @@
 | `3004` | 2 |
 | `1877` | 2 |
 | `3318` | 2 |
-| `4475` | 2 |
 | `8317` | 2 |
 | `6509` | 2 |
 | `4390` | 2 |

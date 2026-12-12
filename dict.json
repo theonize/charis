@@ -7267,6 +7267,67 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"star\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "memshalah",
+      "rendering": "dominion",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "dominions"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ממשלה",
+          "strongs": "H4475",
+          "translit": "memshalah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "1Kgs.9.19",
+              "token": "4475"
+            },
+            {
+              "source": "oshb",
+              "ref": "2Chr.32.9",
+              "token": "4475"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.16 (inspected) reads εἰς ἀρχὰς (ἀρχή is already owned by reshith); ἐξουσία is suggested as a possible counterpart.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "ἐξουσία",
+            "strongs": null,
+            "rationale": "102 tokens in 93 NT verses. LXX Gen.1.16 (inspected) reads εἰς ἀρχὰς (ἀρχή is already owned by reshith); ἐξουσία is suggested as a possible counterpart.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.7.29",
+                "token": "ἐξουσία"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H4475 (15 tokens in 14 verses, main text). Noun 'dominion' (dominions), unowned; cognate of verb mashal (H4910, 'rule'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'dominion' and Greek counterpart (ἐξουσία vs κυριότης/κράτος).",
+        "Research: docs/research/lemma/memshalah.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"dominion\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
