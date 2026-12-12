@@ -2368,8 +2368,8 @@ Research notes:
 
 ## ki
 
-- Rendering: **for** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **for** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "for" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Conjunction H3588a \(4,329 tokens in 3,792 verses, main text; 1 note reading not counted; 6 tokens in Genesis 1\). 'for' is unowned and carries causal/explicative range; declarative uses such as Gen.1.4 strain under 'for' and may require author review for 'that' or a PR2 alternate. Counts show distribution, not semantic fit.
 - Correspondence: **suggested** — LXX Gen.1.4, 1.10, and 1.21 \(inspected\) read ὅτι; in the NT both ὅτι \(1,294 tokens, declarative and causal\) and γάρ \(1,039 tokens, causal\) answer major uses of כִּי. Both are recorded as suggestions rather than forcing one counterpart.
 - Correspondence decision: None (human review required)

@@ -2,7 +2,7 @@
 
 - **Identities**: `H3588a` (heb); considered: `ὅτι` (grk), `γάρ` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H3588a` (OSHB): 4,329 tokens in 3,792 verses (main text); 1 note reading not counted (`2Sam.16.10`). Consonantal form: `כי` (4,329). Occurs in every OT book; 6 tokens in Genesis 1 (`Gen.1.4`, `1.10`, `1.12`, `1.18`, `1.21`, `1.25`).
