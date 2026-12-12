@@ -20,9 +20,9 @@
 
 **1:8** and call elohim to the expanse* heavens and be evening and be morning day second
 
-**1:9** and say elohim יִקָּווּ the waters from under* the heavens toward* place one and see the יַּבָּשָׁה and be so*
+**1:9** and say elohim יִקָּווּ the waters from under* the heavens toward* place one and see the dry land and be so*
 
-**1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call seas* and see elohim for* good
+**1:10** and call elohim to the dry land land and to מִקְוֵה the waters call seas* and see elohim for* good
 
 **1:11** and say elohim תַּדְשֵׁא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי make* פְּרִי to kind* his* which* זַרְע his* in him* upon* the land and be so*
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 605 in English, 70 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 607 in English, 68 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -82,7 +82,6 @@
 | `7235 a` | 3 |
 | `929` | 3 |
 | `7431` | 3 |
-| `3004` | 2 |
 | `1877` | 2 |
 | `3318` | 2 |
 | `8317` | 2 |

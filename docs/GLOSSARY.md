@@ -4232,6 +4232,42 @@ Research notes:
 - Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
 - Research: docs/research/HEBREW-PREFIXES.md
 
+## yabbashah
+
+- Rendering: **dry land** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "dry land" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H3004 \(14 tokens in 14 verses, main text\). Noun 'dry land', unowned; note 'dry' alone could be reserved for adjective יָבֵשׁ \(H3002\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — ξηρός \(8 tokens in 8 NT verses\). LXX Gen.1.9 and 1.10 \(inspected\) read ἡ ξηρά / τὴν ξηράν.
+- Correspondence decision: None (human review required)
+
+### grk: ξηρός
+
+Transliteration: xeros; Strong’s: not supplied by source.
+
+Source lemma spelling: ξηρός (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.3.3 — lemma token: ξηρός
+- morphgnt: MATT.12.10 — lemma token: ξηρός
+
+### heb: יבשה
+
+Transliteration: yabbashah; Strong’s: H3004.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3004 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.4.9 — lemma token: d/3004
+- oshb: Gen.1.9 — lemma token: d/3004
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'dry land' vs 'dry ground' and H3004–ξηρός correspondence.
+- Research: docs/research/lemma/yabbashah.md
+
 ## yada
 
 - Rendering: **know** (translation; decided)

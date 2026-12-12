@@ -7396,6 +7396,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"rule\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "yabbashah",
+      "rendering": "dry land",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "יבשה",
+          "strongs": "H3004",
+          "translit": "yabbashah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.9",
+              "token": "d/3004"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.4.9",
+              "token": "d/3004"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ξηρός",
+          "strongs": null,
+          "translit": "xeros",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.12.10",
+              "token": "ξηρός"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.3.3",
+              "token": "ξηρός"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ξηρός (8 tokens in 8 NT verses). LXX Gen.1.9 and 1.10 (inspected) read ἡ ξηρά / τὴν ξηράν.",
+        "decision": null
+      },
+      "rationale": "H3004 (14 tokens in 14 verses, main text). Noun 'dry land', unowned; note 'dry' alone could be reserved for adjective יָבֵשׁ (H3002). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'dry land' vs 'dry ground' and H3004–ξηρός correspondence.",
+        "Research: docs/research/lemma/yabbashah.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"dry land\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
