@@ -7000,6 +7000,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"year\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "ot",
+      "rendering": "sign",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "signs"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אות",
+          "strongs": "H226",
+          "translit": "ot",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.4.15",
+              "token": "226"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.7.3",
+              "token": "226"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "σημεῖον",
+          "strongs": null,
+          "translit": "semeion",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.12.38",
+              "token": "σημεῖον"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.8.11",
+              "token": "σημεῖον"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "σημεῖον (77 tokens in 69 NT verses). LXX Gen.1.14 (inspected) reads εἰς σημεῖα.",
+        "decision": null
+      },
+      "rationale": "H226 (79 tokens in 77 verses, main text). Noun 'sign' (signs), unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'sign' and H226–σημεῖον correspondence.",
+        "Research: docs/research/lemma/ot.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"sign\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

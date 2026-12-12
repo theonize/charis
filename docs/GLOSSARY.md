@@ -2891,6 +2891,42 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G5457; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## ot
+
+- Rendering: **sign** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "sign" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H226 \(79 tokens in 77 verses, main text\). Noun 'sign' \(signs\), unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — σημεῖον \(77 tokens in 69 NT verses\). LXX Gen.1.14 \(inspected\) reads εἰς σημεῖα.
+- Correspondence decision: None (human review required)
+
+### grk: σημεῖον
+
+Transliteration: semeion; Strong’s: not supplied by source.
+
+Source lemma spelling: σημεῖον (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.8.11 — lemma token: σημεῖον
+- morphgnt: MATT.12.38 — lemma token: σημεῖον
+
+### heb: אות
+
+Transliteration: ot; Strong’s: H226.
+
+Manual Hebrew headword label; not source-verified. Source identity: H226 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.7.3 — lemma token: 226
+- oshb: Gen.4.15 — lemma token: 226
+
+Grammatical forms:
+
+- plural: signs
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'sign' and H226–σημεῖον correspondence.
+- Research: docs/research/lemma/ot.md
+
 ## palas
 
 - Rendering: **ponder** (translation; decided)
