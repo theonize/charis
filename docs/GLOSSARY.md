@@ -2391,6 +2391,46 @@ Research notes:
 - Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
 - Research: docs/research/HEBREW-PREFIXES.md
 
+## natan
+
+- Rendering: **give** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Verb H5414 \(2,011 tokens in 1,816 verses, main text; 4 note readings not counted; 2 tokens in Genesis 1:17, 29\) paired with δίδωμι \(415 tokens in 378 verses\). 'give' \(gave, given, giving, gives\) is unowned and avoids colliding with 'set'/'put'/'place' \(left free for שִׂים/שִׁית/τίθημι\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — δίδωμι is the standard Greek counterpart of נָתַן: LXX Gen.1.29 \(inspected: δέδωκα\); 2,130 LXX words in 57 books; 415 tokens in 378 NT verses. Aramaic twin H5415 נְתַן is listed as a suggestion.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **נתן** (arc, H5415; attested Ezra.4.13, Dan.2.16) — Aramaic twin verb: 7 tokens in 6 verses \(main text; Ezra and Daniel\).
+
+### grk: δίδωμι
+
+Transliteration: didomi; Strong’s: not supplied by source.
+
+Source lemma spelling: δίδωμι (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.2.26 — lemma token: δίδωμι
+- morphgnt: MATT.4.9 — lemma token: δίδωμι
+
+### heb: נתן
+
+Transliteration: natan; Strong’s: H5414.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5414 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.17 — lemma token: c/5414
+- oshb: Gen.1.29 — lemma token: 5414
+
+Grammatical forms:
+
+- past: gave
+- pastParticiple: given
+- presentParticiple: giving
+- thirdPerson: gives
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
+- Open questions: whether Aramaic H5415 joins this entry as its arc lemma.
+- Research: docs/research/lemma/natan.md
+
 ## navi
 
 - Rendering: **prophet** (translation; candidate)

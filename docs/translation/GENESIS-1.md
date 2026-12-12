@@ -36,7 +36,7 @@
 
 **1:16** and make* elohim שְׁנֵי the luminaries the גְּדֹלִים the luminary the גָּדֹל to מֶמְשֶׁלֶת the day and the luminary the קָּטֹן to מֶמְשֶׁלֶת the night and the כּוֹכָבִים
 
-**1:17** and יִּתֵּן them* elohim in רְקִיעַ the heavens to הָאִיר upon* the land
+**1:17** and give* them* elohim in רְקִיעַ the heavens to הָאִיר upon* the land
 
 **1:18** and to מְשֹׁל in the day and in the night and to separate between the light and between the darkness and see elohim for* good
 
@@ -60,7 +60,7 @@
 
 **1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the יָּם and in עוֹף the heavens and in all* חַיָּה the רֹמֶשֶׂת upon* the land
 
-**1:29** and say elohim הִנֵּה נָתַתִּי to you* all* עֵשֶׂב זֹרֵעַ זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
+**1:29** and say elohim הִנֵּה give* to you* all* עֵשֶׂב זֹרֵעַ זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
 **1:30** and to all* חַיַּת the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul חַיָּה all* יֶרֶק עֵשֶׂב to אָכְלָה and be so*
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 544 in English, 131 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 546 in English, 129 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -94,7 +94,6 @@
 | `3318` | 2 |
 | `215` | 2 |
 | `4475` | 2 |
-| `5414` | 2 |
 | `8317` | 2 |
 | `6509` | 2 |
 | `4390` | 2 |
@@ -155,4 +154,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - ken: 6
 - ki: 6
 - kol: 14
+- natan: 2
 - tachat: 2

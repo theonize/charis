@@ -5617,6 +5617,90 @@
         "Research: docs/research/lemma/asah.md"
       ],
       "decision": null
+    },
+    {
+      "id": "natan",
+      "rendering": "give",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "gave",
+        "pastParticiple": "given",
+        "presentParticiple": "giving",
+        "thirdPerson": "gives"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "נתן",
+          "strongs": "H5414",
+          "translit": "natan",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.17",
+              "token": "c/5414"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.29",
+              "token": "5414"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "δίδωμι",
+          "strongs": null,
+          "translit": "didomi",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.4.9",
+              "token": "δίδωμι"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.2.26",
+              "token": "δίδωμι"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "δίδωμι is the standard Greek counterpart of נָתַן: LXX Gen.1.29 (inspected: δέδωκα); 2,130 LXX words in 57 books; 415 tokens in 378 NT verses. Aramaic twin H5415 נְתַן is listed as a suggestion.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "arc",
+            "lemma": "נתן",
+            "strongs": "H5415",
+            "rationale": "Aramaic twin verb: 7 tokens in 6 verses (main text; Ezra and Daniel).",
+            "attestations": [
+              {
+                "source": "oshb",
+                "ref": "Ezra.4.13",
+                "token": "5415"
+              },
+              {
+                "source": "oshb",
+                "ref": "Dan.2.16",
+                "token": "5415"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Verb H5414 (2,011 tokens in 1,816 verses, main text; 4 note readings not counted; 2 tokens in Genesis 1:17, 29) paired with δίδωμι (415 tokens in 378 verses). 'give' (gave, given, giving, gives) is unowned and avoids colliding with 'set'/'put'/'place' (left free for שִׂים/שִׁית/τίθημι). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 2); no approval implied.",
+        "Open questions: whether Aramaic H5415 joins this entry as its arc lemma.",
+        "Research: docs/research/lemma/natan.md"
+      ],
+      "decision": null
     }
   ]
 }
