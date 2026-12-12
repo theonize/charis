@@ -2,7 +2,7 @@
 
 - **Identities**: `H1823` (heb), `ὁμοίωσις` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H1823` (OSHB): 25 tokens in 22 verses (main text); 0 note readings. Consonantal form: `דמות` (25). Books: Ezekiel (16), Genesis (3: `1:26`, `5:1`, `5:3`), Isaiah (2), 2 Kings (1), 2 Chronicles (1), Psalms (1), Daniel (1).

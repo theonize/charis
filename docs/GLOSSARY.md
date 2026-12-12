@@ -1246,8 +1246,8 @@ Research notes:
 
 ## demut
 
-- Rendering: **likeness** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **likeness** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "likeness" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Noun H1823 \(25 tokens in 22 verses, main text; 1 token in Genesis 1:26\) paired with ὁμοίωσις \(1 token in 1 NT verse, JAM.3.9\). 'likeness' \(likenesses\) is unowned and stays distinct from tselem \('image'\). Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — LXX Gen.1.26 \(inspected\) renders כִּדְמוּתֵנוּ with καθ᾿ ὁμοίωσιν, and NT hapax ὁμοίωσις at JAM.3.9 \(opened\) directly echoes Gen.1.26 \(καθ’ ὁμοίωσιν θεοῦ; judgement as an allusion\).
 - Correspondence decision: None (human review required)

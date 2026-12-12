@@ -54,7 +54,7 @@
 
 **1:25** and make elohim beast the land to kind her and the livestock to kind her and all creeper the ground to kind his and see elohim for good
 
-**1:26** and say elohim make man in image our as likeness* our and dominate in fish the sea and in fowl the heavens and in the livestock and in all the land and in all the creeper the creep upon the land
+**1:26** and say elohim make man in image our as likeness our and dominate in fish the sea and in fowl the heavens and in the livestock and in all the land and in all the creeper the creep upon the land
 
 **1:27** and bara elohim the man in image his in image elohim bara him male and female bara them
 
@@ -85,4 +85,4 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 
 ## Candidate renderings used
 
-- demut: 1
+- None.
