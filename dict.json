@@ -5756,6 +5756,67 @@
         "Research: docs/research/lemma/raqia.md"
       ],
       "decision": null
+    },
+    {
+      "id": "min-kind",
+      "rendering": "kind",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "kinds"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מין",
+          "strongs": "H4327",
+          "translit": "min",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "l/4327"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.21",
+              "token": "l/4327"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "γένος",
+          "strongs": null,
+          "translit": "genos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.13.47",
+              "token": "γένος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.7.26",
+              "token": "γένος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "γένος is the direct LXX counterpart of מִין in LXX Gen.1.11, 1.21, and 1.24 (inspected; 119 LXX words in 23 books) and occurs 20 times in 20 NT verses (e.g. MATT.13.47).",
+        "decision": null
+      },
+      "rationale": "Noun H4327 (31 tokens in 18 verses, main text, always prefixed לְמִינ-; 10 tokens in Genesis 1) paired with γένος (20 tokens in 20 verses). 'kind' (kinds) is unowned and avoids modern biological 'species'. Entry id 'min-kind' avoids collision with 'min' (H4480). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 2); no approval implied.",
+        "Open questions: whether 'kind' holds for ethnic/lineage uses of γένος in Acts and 1 Peter.",
+        "Research: docs/research/lemma/min-kind.md"
+      ],
+      "decision": null
     }
   ]
 }

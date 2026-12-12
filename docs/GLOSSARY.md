@@ -2391,6 +2391,42 @@ Research notes:
 - Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
 - Research: docs/research/HEBREW-PREFIXES.md
 
+## min-kind
+
+- Rendering: **kind** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Noun H4327 \(31 tokens in 18 verses, main text, always prefixed לְמִינ-; 10 tokens in Genesis 1\) paired with γένος \(20 tokens in 20 verses\). 'kind' \(kinds\) is unowned and avoids modern biological 'species'. Entry id 'min-kind' avoids collision with 'min' \(H4480\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — γένος is the direct LXX counterpart of מִין in LXX Gen.1.11, 1.21, and 1.24 \(inspected; 119 LXX words in 23 books\) and occurs 20 times in 20 NT verses \(e.g. MATT.13.47\).
+- Correspondence decision: None (human review required)
+
+### grk: γένος
+
+Transliteration: genos; Strong’s: not supplied by source.
+
+Source lemma spelling: γένος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.7.26 — lemma token: γένος
+- morphgnt: MATT.13.47 — lemma token: γένος
+
+### heb: מין
+
+Transliteration: min; Strong’s: H4327.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4327 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.11 — lemma token: l/4327
+- oshb: Gen.1.21 — lemma token: l/4327
+
+Grammatical forms:
+
+- plural: kinds
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
+- Open questions: whether 'kind' holds for ethnic/lineage uses of γένος in Acts and 1 Peter.
+- Research: docs/research/lemma/min-kind.md
+
 ## natan
 
 - Rendering: **give** (translation; candidate)
