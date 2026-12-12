@@ -32,11 +32,11 @@
 
 **1:14** and say elohim be luminaries in expanse* the heavens to separate between the day and between the night and be to signs and to appointed times and to days and years
 
-**1:15** and be to luminaries in expanse* the heavens to הָאִיר upon* the land and be so*
+**1:15** and be to luminaries in expanse* the heavens to shine upon* the land and be so*
 
 **1:16** and make* elohim two the luminaries the great the luminary the great to מֶמְשֶׁלֶת the day and the luminary the small to מֶמְשֶׁלֶת the night and the כּוֹכָבִים
 
-**1:17** and give* them* elohim in expanse* the heavens to הָאִיר upon* the land
+**1:17** and give* them* elohim in expanse* the heavens to shine upon* the land
 
 **1:18** and to מְשֹׁל in the day and in the night and to separate between the light and between the darkness and see elohim for* good
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 599 in English, 76 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 601 in English, 74 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -85,7 +85,6 @@
 | `3004` | 2 |
 | `1877` | 2 |
 | `3318` | 2 |
-| `215` | 2 |
 | `4475` | 2 |
 | `8317` | 2 |
 | `6509` | 2 |

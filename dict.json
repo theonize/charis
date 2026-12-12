@@ -7126,6 +7126,82 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"appointed time\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "or-verb",
+      "rendering": "shine",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "shone",
+        "presentParticiple": "shining",
+        "thirdPerson": "shines"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אור",
+          "strongs": "H215",
+          "translit": "or",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.44.3",
+              "token": "215"
+            },
+            {
+              "source": "oshb",
+              "ref": "Num.6.25",
+              "token": "215"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.15 and 1.17 (inspected) read ὥστε φαίνειν; φωτίζω ('illuminate/give light') also answers Hiphil הֵאִיר.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "φαίνω",
+            "strongs": null,
+            "rationale": "31 tokens in 31 NT verses. LXX Gen.1.15 and 1.17 (inspected) read ὥστε φαίνειν; φωτίζω ('illuminate/give light') also answers Hiphil הֵאִיר.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.1.20",
+                "token": "φαίνω"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "φωτίζω",
+            "strongs": null,
+            "rationale": "11 tokens in 11 NT verses. LXX Gen.1.15 and 1.17 (inspected) read ὥστε φαίνειν; φωτίζω ('illuminate/give light') also answers Hiphil הֵאִיר.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "LUKE.11.36",
+                "token": "φωτίζω"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H215 (42 tokens in 42 verses, main text; 1 note reading(s) not counted). Verb H215 'shine' (shone, shining, shines), unowned; entry id 'or-verb' avoids collision with noun 'or' (H216, 'light'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'shine' and φαίνω vs φωτίζω.",
+        "Research: docs/research/lemma/or-verb.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"shine\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

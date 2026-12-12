@@ -2919,6 +2919,37 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G5457; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## or-verb
+
+- Rendering: **shine** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "shine" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H215 \(42 tokens in 42 verses, main text; 1 note reading\(s\) not counted\). Verb H215 'shine' \(shone, shining, shines\), unowned; entry id 'or-verb' avoids collision with noun 'or' \(H216, 'light'\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.15 and 1.17 \(inspected\) read ὥστε φαίνειν; φωτίζω \('illuminate/give light'\) also answers Hiphil הֵאִיר.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **φαίνω** (grk; attested MATT.1.20) — 31 tokens in 31 NT verses. LXX Gen.1.15 and 1.17 \(inspected\) read ὥστε φαίνειν; φωτίζω \('illuminate/give light'\) also answers Hiphil הֵאִיר.
+- Suggested counterpart, not claimed: **φωτίζω** (grk; attested LUKE.11.36) — 11 tokens in 11 NT verses. LXX Gen.1.15 and 1.17 \(inspected\) read ὥστε φαίνειν; φωτίζω \('illuminate/give light'\) also answers Hiphil הֵאִיר.
+
+### heb: אור
+
+Transliteration: or; Strong’s: H215.
+
+Manual Hebrew headword label; not source-verified. Source identity: H215 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.44.3 — lemma token: 215
+- oshb: Num.6.25 — lemma token: 215
+
+Grammatical forms:
+
+- past: shone
+- presentParticiple: shining
+- thirdPerson: shines
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'shine' and φαίνω vs φωτίζω.
+- Research: docs/research/lemma/or-verb.md
+
 ## ot
 
 - Rendering: **sign** (translation; decided)
