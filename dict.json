@@ -7985,6 +7985,74 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"herb\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "zara",
+      "rendering": "sow",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "sowed",
+        "pastParticiple": "sown",
+        "presentParticiple": "sowing",
+        "thirdPerson": "sows"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "זרע",
+          "strongs": "H2232",
+          "translit": "zara",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "2232"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.23.10",
+              "token": "2232"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "σπείρω",
+          "strongs": null,
+          "translit": "speiro",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.6.26",
+              "token": "σπείρω"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.4.3",
+              "token": "σπείρω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "σπείρω (52 tokens in 41 NT verses). LXX Gen.1.11, 1.12, and 1.29 (inspected) read σπεῖρον σπέρμα.",
+        "decision": null
+      },
+      "rationale": "H2232 (56 tokens in 54 verses, main text). Verb 'sow' (sowed, sown, sowing, sows), unowned; cognate of noun zera (H2233, 'seed'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'sow' and H2232–σπείρω correspondence.",
+        "Research: docs/research/lemma/zara.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"sow\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

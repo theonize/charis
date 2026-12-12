@@ -4724,6 +4724,45 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G2250; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## zara
+
+- Rendering: **sow** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "sow" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H2232 \(56 tokens in 54 verses, main text\). Verb 'sow' \(sowed, sown, sowing, sows\), unowned; cognate of noun zera \(H2233, 'seed'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — σπείρω \(52 tokens in 41 NT verses\). LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read σπεῖρον σπέρμα.
+- Correspondence decision: None (human review required)
+
+### grk: σπείρω
+
+Transliteration: speiro; Strong’s: not supplied by source.
+
+Source lemma spelling: σπείρω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.4.3 — lemma token: σπείρω
+- morphgnt: MATT.6.26 — lemma token: σπείρω
+
+### heb: זרע
+
+Transliteration: zara; Strong’s: H2232.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2232 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.23.10 — lemma token: 2232
+- oshb: Gen.1.11 — lemma token: 2232
+
+Grammatical forms:
+
+- past: sowed
+- pastParticiple: sown
+- presentParticiple: sowing
+- thirdPerson: sows
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'sow' and H2232–σπείρω correspondence.
+- Research: docs/research/lemma/zara.md
+
 ## zevach
 
 - Rendering: **sacrifice** (translation; candidate)
