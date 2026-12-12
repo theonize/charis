@@ -2165,6 +2165,42 @@ Research notes:
 - Open questions: whether non-Israelite priests \(e.g. Gen.41.45 of On\) and the H3547 verb or ἱερατεύω/ἱεράτευμα/ἀρχιερεύς \(high priest\) need separate entries, and how priesthood/priestly would be owned; none are proposed here.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers.
 
+## kokav
+
+- Rendering: **star** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "star" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H3556 \(37 tokens in 37 verses, main text\). Noun 'star' \(stars\), unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — ἀστήρ \(24 tokens in 21 NT verses\). LXX Gen.1.16 \(inspected\) reads τοὺς ἀστέρας.
+- Correspondence decision: None (human review required)
+
+### grk: ἀστήρ
+
+Transliteration: aster; Strong’s: not supplied by source.
+
+Source lemma spelling: ἀστήρ (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.13.25 — lemma token: ἀστήρ
+- morphgnt: MATT.2.2 — lemma token: ἀστήρ
+
+### heb: כוכב
+
+Transliteration: kokav; Strong’s: H3556.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3556 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.37.9 — lemma token: 3556
+- oshb: Num.24.17 — lemma token: 3556
+
+Grammatical forms:
+
+- plural: stars
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'star' and H3556–ἀστήρ correspondence.
+- Research: docs/research/lemma/kokav.md
+
 ## kol
 
 - Rendering: **all** (translation; candidate)

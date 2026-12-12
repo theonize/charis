@@ -7202,6 +7202,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"shine\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "kokav",
+      "rendering": "star",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "stars"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "כוכב",
+          "strongs": "H3556",
+          "translit": "kokav",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.37.9",
+              "token": "3556"
+            },
+            {
+              "source": "oshb",
+              "ref": "Num.24.17",
+              "token": "3556"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἀστήρ",
+          "strongs": null,
+          "translit": "aster",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.2.2",
+              "token": "ἀστήρ"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.13.25",
+              "token": "ἀστήρ"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ἀστήρ (24 tokens in 21 NT verses). LXX Gen.1.16 (inspected) reads τοὺς ἀστέρας.",
+        "decision": null
+      },
+      "rationale": "H3556 (37 tokens in 37 verses, main text). Noun 'star' (stars), unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'star' and H3556–ἀστήρ correspondence.",
+        "Research: docs/research/lemma/kokav.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"star\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
