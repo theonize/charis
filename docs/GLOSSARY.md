@@ -1564,6 +1564,43 @@ Research notes:
 - Open: related Greek words ἀπολύτρωσις, λυτρωτής, λύτρον and ἀντίλυτρον, and the Hebrew neighbor פדה H6299, need their own entries; keep them distinct from this one.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated source headwords.
 
+## gadol
+
+- Rendering: **great** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "great" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H1419a \(526 tokens in 496 verses, main text; 3 note reading\(s\) not counted\). Adjective 'great' \(greater, greatest\), unowned; leaves 'large'/'big' unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — μέγας \(240 tokens in 228 NT verses\). LXX Gen.1.16 and 1.21 \(inspected\) read τοὺς μεγάλους / τὸν μέγαν / τὰ μεγάλα.
+- Correspondence decision: None (human review required)
+
+### grk: μέγας
+
+Transliteration: megas; Strong’s: not supplied by source.
+
+Source lemma spelling: μέγας (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.1.26 — lemma token: μέγας
+- morphgnt: MATT.2.10 — lemma token: μέγας
+
+### heb: גדול
+
+Transliteration: gadol; Strong’s: H1419a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1419a (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.6.6 — lemma token: 1419 a
+- oshb: Gen.4.13 — lemma token: 1419 a
+
+Grammatical forms:
+
+- comparative: greater
+- superlative: greatest
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'great' and H1419a–μέγας correspondence.
+- Research: docs/research/lemma/gadol.md
+
 ## ha
 
 - Rendering: **the** (translation; decided)

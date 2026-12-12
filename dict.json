@@ -6744,6 +6744,72 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"behold\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "gadol",
+      "rendering": "great",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "comparative": "greater",
+        "superlative": "greatest"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "גדול",
+          "strongs": "H1419a",
+          "translit": "gadol",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.4.13",
+              "token": "1419 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.6.6",
+              "token": "1419 a"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "μέγας",
+          "strongs": null,
+          "translit": "megas",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.2.10",
+              "token": "μέγας"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.1.26",
+              "token": "μέγας"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "μέγας (240 tokens in 228 NT verses). LXX Gen.1.16 and 1.21 (inspected) read τοὺς μεγάλους / τὸν μέγαν / τὰ μεγάλα.",
+        "decision": null
+      },
+      "rationale": "H1419a (526 tokens in 496 verses, main text; 3 note reading(s) not counted). Adjective 'great' (greater, greatest), unowned; leaves 'large'/'big' unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'great' and H1419a–μέγας correspondence.",
+        "Research: docs/research/lemma/gadol.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"great\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

@@ -34,7 +34,7 @@
 
 **1:15** and be to luminaries in expanse* the heavens to הָאִיר upon* the land and be so*
 
-**1:16** and make* elohim two the luminaries the גְּדֹלִים the luminary the גָּדֹל to מֶמְשֶׁלֶת the day and the luminary the קָּטֹן to מֶמְשֶׁלֶת the night and the כּוֹכָבִים
+**1:16** and make* elohim two the luminaries the great the luminary the great to מֶמְשֶׁלֶת the day and the luminary the קָּטֹן to מֶמְשֶׁלֶת the night and the כּוֹכָבִים
 
 **1:17** and give* them* elohim in expanse* the heavens to הָאִיר upon* the land
 
@@ -44,7 +44,7 @@
 
 **1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul living* and עוֹף יְעוֹפֵף upon* the land upon* face expanse* the heavens
 
-**1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and all* soul the living* the רֹמֶשֶׂת which* שָׁרְצוּ the waters to kind* their* and all* עוֹף כָּנָף to kind* his* and see elohim for* good
+**1:21** and bara elohim the תַּנִּינִם the great and all* soul the living* the רֹמֶשֶׂת which* שָׁרְצוּ the waters to kind* their* and all* עוֹף כָּנָף to kind* his* and see elohim for* good
 
 **1:22** and bless* them* elohim to say פְּרוּ and רְבוּ and מִלְאוּ the waters in the seas* and the עוֹף יִרֶב in the land
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 591 in English, 84 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 594 in English, 81 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -79,7 +79,6 @@
 | `6086` | 4 |
 | `6529` | 4 |
 | `7430` | 4 |
-| `1419 a` | 3 |
 | `7235 a` | 3 |
 | `929` | 3 |
 | `7431` | 3 |
