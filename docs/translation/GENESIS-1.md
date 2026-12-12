@@ -14,7 +14,7 @@
 
 **1:5** and call elohim to the light day and to the darkness call night and be evening and be morning day one
 
-**1:6** and say elohim be expanse* in תוֹךְ the waters and be separate between waters to waters
+**1:6** and say elohim be expanse* in midst the waters and be separate between waters to waters
 
 **1:7** and make* elohim the expanse* and separate between the waters which* from under* to the expanse* and between the waters which* from upon* to the expanse* and be so*
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 587 in English, 88 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 588 in English, 87 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -95,7 +95,6 @@
 | `1710` | 2 |
 | `2009` | 2 |
 | `402` | 2 |
-| `8432` | 1 |
 | `6960 b` | 1 |
 | `4725` | 1 |
 | `4723 c` | 1 |

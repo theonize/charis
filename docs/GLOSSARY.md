@@ -3532,6 +3532,42 @@ Research notes:
 - ταπεινός is an adjective and humility is a noun; the abstract noun in Greek is ταπεινοφροσύνη. Review the part of speech before deciding.
 - The earlier dictionary recorded Strong's G5011; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## tavek
+
+- Rendering: **midst** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "midst" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H8432 \(418 tokens in 390 verses, main text; 2 note reading\(s\) not counted\). Noun 'midst', unowned; keeps distinct from קֶרֶב \(H7130, 'inward/interior'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — μέσος \(56 tokens in 54 NT verses\). LXX Gen.1.6 \(inspected\) reads ἐν μέσῳ τοῦ ὕδατος.
+- Correspondence decision: None (human review required)
+
+### grk: μέσος
+
+Transliteration: mesos; Strong’s: not supplied by source.
+
+Source lemma spelling: μέσος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.3.3 — lemma token: μέσος
+- morphgnt: MATT.10.16 — lemma token: μέσος
+
+### heb: תוך
+
+Transliteration: tavek; Strong’s: H8432.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8432 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.14.23 — lemma token: 8432
+- oshb: Lev.11.33 — lemma token: 8432
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'midst' and H8432–μέσος correspondence \(note μέσος also appears in ἀνὰ μέσον for בֵּין\).
+- Research: docs/research/lemma/tavek.md
+
 ## tehom
 
 - Rendering: **abyss** (translation; decided)

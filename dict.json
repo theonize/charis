@@ -6553,6 +6553,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"two\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "tavek",
+      "rendering": "midst",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "תוך",
+          "strongs": "H8432",
+          "translit": "tavek",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.14.23",
+              "token": "8432"
+            },
+            {
+              "source": "oshb",
+              "ref": "Lev.11.33",
+              "token": "8432"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "μέσος",
+          "strongs": null,
+          "translit": "mesos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.10.16",
+              "token": "μέσος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.3.3",
+              "token": "μέσος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "μέσος (56 tokens in 54 NT verses). LXX Gen.1.6 (inspected) reads ἐν μέσῳ τοῦ ὕδατος.",
+        "decision": null
+      },
+      "rationale": "H8432 (418 tokens in 390 verses, main text; 2 note reading(s) not counted). Noun 'midst', unowned; keeps distinct from קֶרֶב (H7130, 'inward/interior'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'midst' and H8432–μέσος correspondence (note μέσος also appears in ἀνὰ μέσον for בֵּין).",
+        "Research: docs/research/lemma/tavek.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"midst\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
