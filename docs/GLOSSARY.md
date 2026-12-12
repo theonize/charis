@@ -2749,8 +2749,8 @@ Research notes:
 
 ## malkut
 
-- Rendering: **kingdom** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **kingdom** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "kingdom" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Royal dominion: both the reign \(exercise of kingship\) and the realm ruled. Kingdom covers both senses in English and is the established rendering of the NT phrase kingdom of heaven/God \(Matt.3.2\). Source distribution by the repository parsers \(OSHB and MorphGNT; H4438: 91 tokens, concentrated in late books such as Esther, Daniel, Chronicles; βασιλεία: 162 tokens\). Kingdom is not owned by any existing entry; realm already appears only in prose, not as an owned term. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed malkut–βασιλεία pairing as a fresh research candidate: both denote royal rule and the domain ruled. Independent Hebrew and NT Greek attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support is unverified.
 - Correspondence decision: None (human review required)
