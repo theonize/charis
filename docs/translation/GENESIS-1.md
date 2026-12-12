@@ -30,7 +30,7 @@
 
 **1:13** and be evening and be morning day third
 
-**1:14** and say elohim be luminaries in expanse* the heavens to separate between the day and between the night and be to אֹתֹת and to מוֹעֲדִים and to days and שָׁנִים
+**1:14** and say elohim be luminaries in expanse* the heavens to separate between the day and between the night and be to אֹתֹת and to מוֹעֲדִים and to days and years
 
 **1:15** and be to luminaries in expanse* the heavens to הָאִיר upon* the land and be so*
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 596 in English, 79 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 597 in English, 78 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -98,7 +98,6 @@
 | `1876` | 1 |
 | `226` | 1 |
 | `4150` | 1 |
-| `8141` | 1 |
 | `3556` | 1 |
 | `4910` | 1 |
 | `8318` | 1 |

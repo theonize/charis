@@ -3438,6 +3438,42 @@ Research notes:
 - Firmament or expanse belongs to raqia \(H7549\), not here; sky is left unowned.
 - The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## shanah
+
+- Rendering: **year** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "year" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H8141 \(877 tokens in 647 verses, main text; 3 note reading\(s\) not counted\). Noun 'year' \(years\), unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — ἔτος \(49 tokens in 48 NT verses\). LXX Gen.1.14 \(inspected\) reads ἐνιαυτούς; ἔτος \(49 NT tokens\) is the primary NT noun for year.
+- Correspondence decision: None (human review required)
+
+### grk: ἔτος
+
+Transliteration: etos; Strong’s: not supplied by source.
+
+Source lemma spelling: ἔτος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.5.25 — lemma token: ἔτος
+- morphgnt: MATT.9.20 — lemma token: ἔτος
+
+### heb: שנה
+
+Transliteration: shanah; Strong’s: H8141.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8141 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.6.16 — lemma token: 8141
+- oshb: Gen.5.3 — lemma token: 8141
+
+Grammatical forms:
+
+- plural: years
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'year' and H8141–ἔτος \(vs ἐνιαυτός\) correspondence.
+- Research: docs/research/lemma/shanah.md
+
 ## shelishi
 
 - Rendering: **third** (translation; decided)

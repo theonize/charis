@@ -6935,6 +6935,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"exceedingly\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "shanah",
+      "rendering": "year",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "years"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שנה",
+          "strongs": "H8141",
+          "translit": "shanah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.5.3",
+              "token": "8141"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.6.16",
+              "token": "8141"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἔτος",
+          "strongs": null,
+          "translit": "etos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.9.20",
+              "token": "ἔτος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.5.25",
+              "token": "ἔτος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ἔτος (49 tokens in 48 NT verses). LXX Gen.1.14 (inspected) reads ἐνιαυτούς; ἔτος (49 NT tokens) is the primary NT noun for year.",
+        "decision": null
+      },
+      "rationale": "H8141 (877 tokens in 647 verses, main text; 3 note reading(s) not counted). Noun 'year' (years), unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'year' and H8141–ἔτος (vs ἐνιαυτός) correspondence.",
+        "Research: docs/research/lemma/shanah.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"year\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
