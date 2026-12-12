@@ -7837,6 +7837,80 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"sprout\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "deshe",
+      "rendering": "grass",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "grasses"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "דשא",
+          "strongs": "H1877",
+          "translit": "deshe",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "1877"
+            },
+            {
+              "source": "oshb",
+              "ref": "Deut.32.2",
+              "token": "1877"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.11 and 1.12 (inspected) render דֶּשֶׁא עֵשֶׂב as βοτάνην χόρτου (βοτάνη is an NT hapax; χόρτος has 15 NT tokens).",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "χόρτος",
+            "strongs": null,
+            "rationale": "15 tokens in 13 NT verses. LXX Gen.1.11 and 1.12 (inspected) render דֶּשֶׁא עֵשֶׂב as βοτάνην χόρτου (βοτάνη is an NT hapax; χόρτος has 15 NT tokens).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.6.30",
+                "token": "χόρτος"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "βοτάνη",
+            "strongs": null,
+            "rationale": "1 tokens in 1 NT verses. LXX Gen.1.11 and 1.12 (inspected) render דֶּשֶׁא עֵשֶׂב as βοτάνην χόρτου (βοτάνη is an NT hapax; χόρτος has 15 NT tokens).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "HEB.6.7",
+                "token": "βοτάνη"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H1877 (15 tokens in 15 verses, main text). Noun 'grass' (grasses), unowned; kept distinct from esev (H6212, 'herb') and yereq (H3418, 'green'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'grass' vs 'vegetation'/'tender grass' and χόρτος vs βοτάνη.",
+        "Research: docs/research/lemma/deshe.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"grass\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

@@ -1214,6 +1214,35 @@ Research notes:
 - Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
 - Research: docs/research/lemma/demut.md
 
+## deshe
+
+- Rendering: **grass** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "grass" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H1877 \(15 tokens in 15 verses, main text\). Noun 'grass' \(grasses\), unowned; kept distinct from esev \(H6212, 'herb'\) and yereq \(H3418, 'green'\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.11 and 1.12 \(inspected\) render דֶּשֶׁא עֵשֶׂב as βοτάνην χόρτου \(βοτάνη is an NT hapax; χόρτος has 15 NT tokens\).
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **χόρτος** (grk; attested MATT.6.30) — 15 tokens in 13 NT verses. LXX Gen.1.11 and 1.12 \(inspected\) render דֶּשֶׁא עֵשֶׂב as βοτάνην χόρτου \(βοτάνη is an NT hapax; χόρτος has 15 NT tokens\).
+- Suggested counterpart, not claimed: **βοτάνη** (grk; attested HEB.6.7) — 1 tokens in 1 NT verses. LXX Gen.1.11 and 1.12 \(inspected\) render דֶּשֶׁא עֵשֶׂב as βοτάνην χόρτου \(βοτάνη is an NT hapax; χόρτος has 15 NT tokens\).
+
+### heb: דשא
+
+Transliteration: deshe; Strong’s: H1877.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1877 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Deut.32.2 — lemma token: 1877
+- oshb: Gen.1.11 — lemma token: 1877
+
+Grammatical forms:
+
+- plural: grasses
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'grass' vs 'vegetation'/'tender grass' and χόρτος vs βοτάνη.
+- Research: docs/research/lemma/deshe.md
+
 ## diakonos
 
 - Rendering: **deacon** (translation; decided)

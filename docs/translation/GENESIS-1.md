@@ -24,9 +24,9 @@
 
 **1:10** and call elohim to the dry land land and to collection the waters call seas* and see elohim for* good
 
-**1:11** and say elohim sprout the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי make* פְּרִי to kind* his* which* זַרְע his* in him* upon* the land and be so*
+**1:11** and say elohim sprout the land grass עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי make* פְּרִי to kind* his* which* זַרְע his* in him* upon* the land and be so*
 
-**1:12** and תּוֹצֵא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to kind* his* and עֵץ make* פְּרִי which* זַרְע his* in him* to kind* his* and see elohim for* good
+**1:12** and תּוֹצֵא the land grass עֵשֶׂב מַזְרִיעַ זֶרַע to kind* his* and עֵץ make* פְּרִי which* זַרְע his* in him* to kind* his* and see elohim for* good
 
 **1:13** and be evening and be morning day third
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 615 in English, 60 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 617 in English, 58 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -82,7 +82,6 @@
 | `7235 a` | 3 |
 | `929` | 3 |
 | `7431` | 3 |
-| `1877` | 2 |
 | `3318` | 2 |
 | `8317` | 2 |
 | `6509` | 2 |
