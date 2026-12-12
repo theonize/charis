@@ -5817,6 +5817,82 @@
         "Research: docs/research/lemma/min-kind.md"
       ],
       "decision": null
+    },
+    {
+      "id": "yam",
+      "rendering": "sea",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "seas"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ים",
+          "strongs": "H3220",
+          "translit": "yam",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.10",
+              "token": "3220"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.26",
+              "token": "d/3220"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "θάλασσα",
+          "strongs": null,
+          "translit": "thalassa",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MARK.1.16",
+              "token": "θάλασσα"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MATT.13.47",
+              "token": "θάλασσα"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "θάλασσα is the standard Greek counterpart of יָם in LXX Gen.1.10 and 1.26 (inspected; 449 LXX words in 46 books) and occurs 90 times in 82 NT verses. Aramaic twin H3221 יָם is listed as a suggestion.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "arc",
+            "lemma": "ים",
+            "strongs": "H3221",
+            "rationale": "Aramaic twin noun: 2 tokens in 2 verses (main text; Dan.7.2, Dan.7.3).",
+            "attestations": [
+              {
+                "source": "oshb",
+                "ref": "Dan.7.3",
+                "token": "3221"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Noun H3220 (396 tokens in 339 verses, main text; 4 tokens in Genesis 1) paired with θάλασσα (90 tokens in 82 verses). 'sea' (seas) is unowned and distinct from mayim ('waters') and tehom ('abyss'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 2); no approval implied.",
+        "Open questions: whether Aramaic H3221 joins this entry as its arc lemma.",
+        "Research: docs/research/lemma/yam.md"
+      ],
+      "decision": null
     }
   ]
 }

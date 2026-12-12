@@ -3499,6 +3499,43 @@ Research notes:
 - The vocalized spelling Yahweh is a reader-facing convention that needs explicit approval \(P4\).
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## yam
+
+- Rendering: **sea** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Noun H3220 \(396 tokens in 339 verses, main text; 4 tokens in Genesis 1\) paired with θάλασσα \(90 tokens in 82 verses\). 'sea' \(seas\) is unowned and distinct from mayim \('waters'\) and tehom \('abyss'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — θάλασσα is the standard Greek counterpart of יָם in LXX Gen.1.10 and 1.26 \(inspected; 449 LXX words in 46 books\) and occurs 90 times in 82 NT verses. Aramaic twin H3221 יָם is listed as a suggestion.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **ים** (arc, H3221; attested Dan.7.3) — Aramaic twin noun: 2 tokens in 2 verses \(main text; Dan.7.2, Dan.7.3\).
+
+### grk: θάλασσα
+
+Transliteration: thalassa; Strong’s: not supplied by source.
+
+Source lemma spelling: θάλασσα (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.1.16 — lemma token: θάλασσα
+- morphgnt: MATT.13.47 — lemma token: θάλασσα
+
+### heb: ים
+
+Transliteration: yam; Strong’s: H3220.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3220 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.10 — lemma token: 3220
+- oshb: Gen.1.26 — lemma token: d/3220
+
+Grammatical forms:
+
+- plural: seas
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
+- Open questions: whether Aramaic H3221 joins this entry as its arc lemma.
+- Research: docs/research/lemma/yam.md
+
 ## yare
 
 - Rendering: **fear** (translation; decided)

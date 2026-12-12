@@ -22,7 +22,7 @@
 
 **1:9** and say elohim יִקָּווּ the waters from under* the heavens toward* מָקוֹם one and see the יַּבָּשָׁה and be so*
 
-**1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call יַמִּים and see elohim for* good
+**1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call seas* and see elohim for* good
 
 **1:11** and say elohim תַּדְשֵׁא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי make* פְּרִי to kind* his* which* זַרְע his* in him* upon* the land and be so*
 
@@ -46,7 +46,7 @@
 
 **1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and all* soul the חַיָּה the רֹמֶשֶׂת which* שָׁרְצוּ the waters to kind* their* and all* עוֹף כָּנָף to kind* his* and see elohim for* good
 
-**1:22** and bless* them* elohim to say פְּרוּ and רְבוּ and מִלְאוּ the waters in the יַּמִּים and the עוֹף יִרֶב in the land
+**1:22** and bless* them* elohim to say פְּרוּ and רְבוּ and מִלְאוּ the waters in the seas* and the עוֹף יִרֶב in the land
 
 **1:23** and be evening and be morning day חֲמִישִׁי
 
@@ -54,11 +54,11 @@
 
 **1:25** and make* elohim חַיַּת the land to kind* her* and the בְּהֵמָה to kind* her* and all* רֶמֶשׂ the ground to kind* his* and see elohim for* good
 
-**1:26** and say elohim make* man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the יָּם and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
+**1:26** and say elohim make* man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the sea* and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
 
 **1:27** and bara elohim the man in צַלְמ his* in צֶלֶם elohim bara him* זָכָר and נְקֵבָה bara them*
 
-**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the יָּם and in עוֹף the heavens and in all* חַיָּה the רֹמֶשֶׂת upon* the land
+**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the sea* and in עוֹף the heavens and in all* חַיָּה the רֹמֶשֶׂת upon* the land
 
 **1:29** and say elohim הִנֵּה give* to you* all* עֵשֶׂב זֹרֵעַ זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
@@ -68,14 +68,13 @@
 
 ## Coverage
 
-701 morphemes: 565 in English, 110 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 569 in English, 106 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
 | `2233` | 6 |
 | `5775` | 6 |
 | `2416 a` | 5 |
-| `3220` | 4 |
 | `6212` | 4 |
 | `2232` | 4 |
 | `6086` | 4 |
@@ -156,3 +155,4 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - natan: 2
 - raqia: 9
 - tachat: 2
+- yam: 4
