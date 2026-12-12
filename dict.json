@@ -8398,6 +8398,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"go out\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "yereq",
+      "rendering": "green",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ירק",
+          "strongs": "H3418",
+          "translit": "yereq",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.30",
+              "token": "3418"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.10.15",
+              "token": "3418"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "χλωρός",
+          "strongs": null,
+          "translit": "chloros",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MARK.6.39",
+              "token": "χλωρός"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "RVEL.6.8",
+              "token": "χλωρός"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "χλωρός (4 tokens in 4 NT verses). LXX Gen.1.30 (inspected) reads πάντα χόρτον χλωρόν.",
+        "decision": null
+      },
+      "rationale": "H3418 (6 tokens in 6 verses, main text). Noun 'green', unowned (6 tokens in 6 OT verses). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'green' (vs 'greenery') and H3418–χλωρός correspondence.",
+        "Research: docs/research/lemma/yereq.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"green\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

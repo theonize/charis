@@ -4818,6 +4818,42 @@ Research notes:
 - Open questions: Confirm 'go out' \(and how Hiphil causatives are handled\) and ἐξέρχομαι vs ἐξάγω.
 - Research: docs/research/lemma/yatsa.md
 
+## yereq
+
+- Rendering: **green** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "green" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H3418 \(6 tokens in 6 verses, main text\). Noun 'green', unowned \(6 tokens in 6 OT verses\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — χλωρός \(4 tokens in 4 NT verses\). LXX Gen.1.30 \(inspected\) reads πάντα χόρτον χλωρόν.
+- Correspondence decision: None (human review required)
+
+### grk: χλωρός
+
+Transliteration: chloros; Strong’s: not supplied by source.
+
+Source lemma spelling: χλωρός (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.6.39 — lemma token: χλωρός
+- morphgnt: RVEL.6.8 — lemma token: χλωρός
+
+### heb: ירק
+
+Transliteration: yereq; Strong’s: H3418.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3418 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.10.15 — lemma token: 3418
+- oshb: Gen.1.30 — lemma token: 3418
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'green' \(vs 'greenery'\) and H3418–χλωρός correspondence.
+- Research: docs/research/lemma/yereq.md
+
 ## yom
 
 - Rendering: **day** (translation; decided)

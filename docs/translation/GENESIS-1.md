@@ -62,13 +62,13 @@
 
 **1:29** and say elohim behold give* to you* all* herb sow seed which* upon* face all* the land and all* the tree which* in him* fruit tree sow seed to you* be to אָכְלָה
 
-**1:30** and to all* beast* the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* יֶרֶק herb to אָכְלָה and be so*
+**1:30** and to all* beast* the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* green herb to אָכְלָה and be so*
 
 **1:31** and see elohim all* which* make* and behold good exceedingly and be evening and be morning day the sixth
 
 ## Coverage
 
-701 morphemes: 643 in English, 32 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 644 in English, 31 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -86,7 +86,6 @@
 | `3671` | 1 |
 | `2145` | 1 |
 | `5347` | 1 |
-| `3418` | 1 |
 
 ## Primary rendering used where an entry has alternates
 
