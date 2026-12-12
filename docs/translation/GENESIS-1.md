@@ -50,15 +50,15 @@
 
 **1:23** and be evening and be morning day fifth
 
-**1:24** and say elohim go out the land soul living* to kind* her* livestock and creeper and beast* land to kind* her* and be so*
+**1:24** and say elohim go out the land soul living* to kind* her livestock and creeper and beast* land to kind* her and be so*
 
-**1:25** and make* elohim beast* the land to kind* her* and the livestock to kind* her* and all* creeper the ground to kind* his and see elohim for* good
+**1:25** and make* elohim beast* the land to kind* her and the livestock to kind* her and all* creeper the ground to kind* his and see elohim for* good
 
 **1:26** and say elohim make* man in image* our as likeness* our and dominate in fish the sea* and in fowl the heavens and in the livestock and in all* the land and in all* the creeper the creep upon* the land
 
 **1:27** and bara elohim the man in image* his in image* elohim bara him male and female bara them*
 
-**1:28** and bless them* elohim and say to them* elohim bear fruit and multiply and fill the land and subdue her* and dominate in fish the sea* and in fowl the heavens and in all* living* the creep upon* the land
+**1:28** and bless them* elohim and say to them* elohim bear fruit and multiply and fill the land and subdue her and dominate in fish the sea* and in fowl the heavens and in all* living* the creep upon* the land
 
 **1:29** and say elohim behold give* to you all* herb sow seed which* upon* face all* the land and all* the tree which* in him fruit tree sow seed to you be to food
 
@@ -93,7 +93,6 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - demut: 1
 - el-prep: 1
 - hem: 6
-- hi: 5
 - ken: 6
 - ki: 6
 - kol: 14
