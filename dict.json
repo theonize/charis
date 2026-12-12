@@ -7065,6 +7065,67 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"sign\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "moed",
+      "rendering": "appointed time",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "appointed times"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מועד",
+          "strongs": "H4150",
+          "translit": "moed",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Exod.9.5",
+              "token": "4150"
+            },
+            {
+              "source": "oshb",
+              "ref": "Lev.1.1",
+              "token": "4150"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.14 (inspected) reads εἰς καιρούς; also covers 'tent of meeting' (אֹהֶל מוֹעֵד) in Exodus–Numbers.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "καιρός",
+            "strongs": null,
+            "rationale": "85 tokens in 80 NT verses. LXX Gen.1.14 (inspected) reads εἰς καιρούς; also covers 'tent of meeting' (אֹהֶל מוֹעֵד) in Exodus–Numbers.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.8.29",
+                "token": "καιρός"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H4150 (223 tokens in 213 verses, main text). Noun 'appointed time' (appointed times), unowned; distinguishes מוֹעֵד from עֵת ('time') and חַג ('feast'). Note 'tent of meeting' uses may warrant PR2 review or loanword 'moed'. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'appointed time' vs loanword 'moed' (especially in אֹהֶל מוֹעֵד), and whether καιρός pairs with H4150 or עֵת.",
+        "Research: docs/research/lemma/moed.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"appointed time\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

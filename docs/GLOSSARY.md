@@ -2692,6 +2692,34 @@ Research notes:
 - Open questions: whether 'kind' holds for ethnic/lineage uses of γένος in Acts and 1 Peter.
 - Research: docs/research/lemma/min-kind.md
 
+## moed
+
+- Rendering: **appointed time** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "appointed time" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H4150 \(223 tokens in 213 verses, main text\). Noun 'appointed time' \(appointed times\), unowned; distinguishes מוֹעֵד from עֵת \('time'\) and חַג \('feast'\). Note 'tent of meeting' uses may warrant PR2 review or loanword 'moed'. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.14 \(inspected\) reads εἰς καιρούς; also covers 'tent of meeting' \(אֹהֶל מוֹעֵד\) in Exodus–Numbers.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **καιρός** (grk; attested MATT.8.29) — 85 tokens in 80 NT verses. LXX Gen.1.14 \(inspected\) reads εἰς καιρούς; also covers 'tent of meeting' \(אֹהֶל מוֹעֵד\) in Exodus–Numbers.
+
+### heb: מועד
+
+Transliteration: moed; Strong’s: H4150.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4150 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.9.5 — lemma token: 4150
+- oshb: Lev.1.1 — lemma token: 4150
+
+Grammatical forms:
+
+- plural: appointed times
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'appointed time' vs loanword 'moed' \(especially in אֹהֶל מוֹעֵד\), and whether καιρός pairs with H4150 or עֵת.
+- Research: docs/research/lemma/moed.md
+
 ## natan
 
 - Rendering: **give** (translation; candidate)
