@@ -2,7 +2,7 @@
 
 - **Identities**: `H2416a` (heb); considered: `H2417` (arc), `ζάω` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H2416a` (OSHB): 244 tokens in 221 verses (main text); 0 note readings. Consonantal forms: `חי` (153), `חיים` (66), `חיה` (24), `חיות` (1). Occurs in 27 OT books; 5 tokens in Genesis 1 (`Gen.1.20`, `1.21`, `1.24`, `1.28`, `1.30`).

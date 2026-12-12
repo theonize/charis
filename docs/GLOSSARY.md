@@ -1048,8 +1048,8 @@ Research notes:
 
 ## chay
 
-- Rendering: **living** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **living** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "living" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Adjective H2416a \(244 tokens in 221 verses, main text; 5 tokens in Genesis 1\). 'living' is unowned, keeps distinct from homograph H2416c chayyah \('beast'\), and leaves 'live' for verb H2421 and 'life' for H2416b. Counts show distribution, not semantic fit.
 - Correspondence: **suggested** — LXX Gen.1.20 and 1.24 \(inspected\) use participles of the verb ζάω \(140 NT tokens; 559 LXX words\), which may belong with Hebrew verb H2421 חָיָה instead. ζάω and Aramaic twin H2417 חַי are recorded as suggestions rather than blocking H2421.
 - Correspondence decision: None (human review required)
