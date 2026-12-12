@@ -24,9 +24,9 @@
 
 **1:10** and call elohim to the dry land land and to collection the waters call seas* and see elohim for* good
 
-**1:11** and say elohim sprout the land grass herb sow seed tree fruit make* fruit to kind* his* which* seed his* in him* upon* the land and be so*
+**1:11** and say elohim sprout the land grass herb sow seed tree fruit make* fruit to kind* his which* seed his in him upon* the land and be so*
 
-**1:12** and go out the land grass herb sow seed to kind* his* and tree make* fruit which* seed his* in him* to kind* his* and see elohim for* good
+**1:12** and go out the land grass herb sow seed to kind* his and tree make* fruit which* seed his in him to kind* his and see elohim for* good
 
 **1:13** and be evening and be morning day third
 
@@ -44,7 +44,7 @@
 
 **1:20** and say elohim swarm the waters swarmer soul living* and fowl fly upon* the land upon* face expanse* the heavens
 
-**1:21** and bara elohim the tannins the great and all* soul the living* the creep which* swarm the waters to kind* their* and all* fowl wing to kind* his* and see elohim for* good
+**1:21** and bara elohim the tannins the great and all* soul the living* the creep which* swarm the waters to kind* their* and all* fowl wing to kind* his and see elohim for* good
 
 **1:22** and bless them* elohim to say bear fruit and multiply and fill the waters in the seas* and the fowl multiply in the land
 
@@ -52,17 +52,17 @@
 
 **1:24** and say elohim go out the land soul living* to kind* her* livestock and creeper and beast* land to kind* her* and be so*
 
-**1:25** and make* elohim beast* the land to kind* her* and the livestock to kind* her* and all* creeper the ground to kind* his* and see elohim for* good
+**1:25** and make* elohim beast* the land to kind* her* and the livestock to kind* her* and all* creeper the ground to kind* his and see elohim for* good
 
 **1:26** and say elohim make* man in image* our as likeness* our and dominate in fish the sea* and in fowl the heavens and in the livestock and in all* the land and in all* the creeper the creep upon* the land
 
-**1:27** and bara elohim the man in image* his* in image* elohim bara him* male and female bara them*
+**1:27** and bara elohim the man in image* his in image* elohim bara him male and female bara them*
 
 **1:28** and bless them* elohim and say to them* elohim bear fruit and multiply and fill the land and subdue her* and dominate in fish the sea* and in fowl the heavens and in all* living* the creep upon* the land
 
-**1:29** and say elohim behold give* to you all* herb sow seed which* upon* face all* the land and all* the tree which* in him* fruit tree sow seed to you be to food
+**1:29** and say elohim behold give* to you all* herb sow seed which* upon* face all* the land and all* the tree which* in him fruit tree sow seed to you be to food
 
-**1:30** and to all* beast* the land and to all* fowl the heavens and to all* creep upon* the land which* in him* soul living* all* green herb to food and be so*
+**1:30** and to all* beast* the land and to all* fowl the heavens and to all* creep upon* the land which* in him soul living* all* green herb to food and be so*
 
 **1:31** and see elohim all* which* make* and behold good exceedingly and be evening and be morning day the sixth
 
@@ -94,7 +94,6 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - el-prep: 1
 - hem: 6
 - hi: 5
-- hu: 13
 - ken: 6
 - ki: 6
 - kol: 14
