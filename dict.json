@@ -3986,7 +3986,7 @@
       "id": "kohen",
       "rendering": "priest",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "priests"
       },
@@ -4032,7 +4032,11 @@
         "Open questions: whether non-Israelite priests (e.g. Gen.41.45 of On) and the H3547 verb or ἱερατεύω/ἱεράτευμα/ἀρχιερεύς (high priest) need separate entries, and how priesthood/priestly would be owned; none are proposed here.",
         "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords or ratified project-table spellings. MorphGNT does not supply Strong's numbers."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"priest\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "malkut",

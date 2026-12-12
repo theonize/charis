@@ -2397,8 +2397,8 @@ Research notes:
 
 ## kohen
 
-- Rendering: **priest** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **priest** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "priest" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional priest / priests proposal for human review. OSHB records the noun H3548 in 750 tokens \(96 bare 3548, the rest with prefixes such as d/3548, l/3548, c/d/3548\), first at Gen.14.18 \(Melchizedek\). MorphGNT records the noun lemma ἱερεύς in 31 tokens, e.g. MATT.8.4. Priest is the conventional single-word English noun for the cultic office in both lemmas and is not owned by any existing entry; it is kept distinct from holy \(H6918/ἅγιος\), which names a quality rather than an office. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed kohen–hiereus research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
