@@ -8768,6 +8768,52 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"swarm\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "sherets",
+      "rendering": "swarmer",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "swarmers"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שרץ",
+          "strongs": "H8318",
+          "translit": "sherets",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.20",
+              "token": "8318"
+            },
+            {
+              "source": "oshb",
+              "ref": "Lev.5.2",
+              "token": "8318"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No NT Greek counterpart selected yet; gap to close under P2. LXX Gen.1.20 (inspected) renders שֶׁרֶץ with ἑρπετά (which also renders remes H7431 in Gen.1.24–26).",
+        "decision": null
+      },
+      "rationale": "H8318 (15 tokens in 15 verses, main text). Noun 'swarmer' (swarmers), unowned; keeps H8318 distinct from remes (H7431, 'creeper'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'swarmer' (vs 'swarming thing') and Greek counterpart.",
+        "Research: docs/research/lemma/sherets.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"swarmer\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

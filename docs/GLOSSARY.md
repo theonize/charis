@@ -4306,6 +4306,33 @@ Research notes:
 - The original DICT.txt carried a progress marker here \(last = Isa.7.11\) for applying this rendering to the translated corpus. That corpus is retired, so the marker has no current meaning.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## sherets
+
+- Rendering: **swarmer** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "swarmer" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H8318 \(15 tokens in 15 verses, main text\). Noun 'swarmer' \(swarmers\), unowned; keeps H8318 distinct from remes \(H7431, 'creeper'\). Counts show distribution, not semantic fit.
+- Correspondence: **unresolved** — No NT Greek counterpart selected yet; gap to close under P2. LXX Gen.1.20 \(inspected\) renders שֶׁרֶץ with ἑρπετά \(which also renders remes H7431 in Gen.1.24–26\).
+- Correspondence decision: None (human review required)
+
+### heb: שרץ
+
+Transliteration: sherets; Strong’s: H8318.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8318 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.20 — lemma token: 8318
+- oshb: Lev.5.2 — lemma token: 8318
+
+Grammatical forms:
+
+- plural: swarmers
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'swarmer' \(vs 'swarming thing'\) and Greek counterpart.
+- Research: docs/research/lemma/sherets.md
+
 ## shishi
 
 - Rendering: **sixth** (translation; decided)
