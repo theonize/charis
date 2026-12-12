@@ -4505,6 +4505,35 @@ Research notes:
 - Open questions: whether substitution uses warrant a PR2 alternate; ὑποκάτω vs ὑπό vs ἀντί; whether Aramaic H8460 shares this entry.
 - Research: docs/research/lemma/tachat.md
 
+## tannin
+
+- Rendering: **tannin** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "tannin" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H8577b \(14 tokens in 14 verses, main text\). Transliterated loanword 'tannin' \(tannins\) under P4: Hebrew תַּנִּין spans sea-monsters \(Gen.1.21, Job.7.12\), chaos-dragon \(Isa.27.1, 51.9\), and serpents \(Exod.7.9–12, Deut.32.33\), which no single English word covers without losing the canonical link. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.21 \(inspected\) reads τὰ κήτη \(κῆτος is an NT hapax at MATT.12.40\); elsewhere LXX often uses δράκων \(13 NT tokens\).
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **κῆτος** (grk; attested MATT.12.40) — 1 tokens in 1 NT verses. LXX Gen.1.21 \(inspected\) reads τὰ κήτη \(κῆτος is an NT hapax at MATT.12.40\); elsewhere LXX often uses δράκων \(13 NT tokens\).
+- Suggested counterpart, not claimed: **δράκων** (grk; attested RVEL.12.3) — 13 tokens in 12 NT verses. LXX Gen.1.21 \(inspected\) reads τὰ κήτη \(κῆτος is an NT hapax at MATT.12.40\); elsewhere LXX often uses δράκων \(13 NT tokens\).
+
+### heb: תנין
+
+Transliteration: tannin; Strong’s: H8577b.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8577b (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Deut.32.33 — lemma token: 8577 b
+- oshb: Neh.2.13 — lemma token: 8577 b
+
+Grammatical forms:
+
+- plural: tannins
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm P4 loanword 'tannin' \(vs 'sea monster'/'dragon'/'serpent'\) and κῆτος vs δράκων.
+- Research: docs/research/lemma/tannin.md
+
 ## tapeinos
 
 - Rendering: **humility** (translation; decided)

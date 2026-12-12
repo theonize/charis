@@ -44,7 +44,7 @@
 
 **1:20** and say elohim swarm the waters swarmer soul living* and fowl fly upon* the land upon* face expanse* the heavens
 
-**1:21** and bara elohim the תַּנִּינִם the great and all* soul the living* the creep which* swarm the waters to kind* their* and all* fowl wing to kind* his* and see elohim for* good
+**1:21** and bara elohim the tannins the great and all* soul the living* the creep which* swarm the waters to kind* their* and all* fowl wing to kind* his* and see elohim for* good
 
 **1:22** and bless* them* elohim to say bear fruit and רְבוּ and fill the waters in the seas* and the fowl יִרֶב in the land
 
@@ -68,14 +68,13 @@
 
 ## Coverage
 
-701 morphemes: 664 in English, 11 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 665 in English, 10 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
 | `7235 a` | 3 |
 | `929` | 3 |
 | `1710` | 2 |
-| `8577 b` | 1 |
 | `2145` | 1 |
 | `5347` | 1 |
 

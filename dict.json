@@ -8928,6 +8928,80 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"creeper\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "tannin",
+      "rendering": "tannin",
+      "mode": "transliteration",
+      "status": "decided",
+      "forms": {
+        "plural": "tannins"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "תנין",
+          "strongs": "H8577b",
+          "translit": "tannin",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Deut.32.33",
+              "token": "8577 b"
+            },
+            {
+              "source": "oshb",
+              "ref": "Neh.2.13",
+              "token": "8577 b"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.21 (inspected) reads τὰ κήτη (κῆτος is an NT hapax at MATT.12.40); elsewhere LXX often uses δράκων (13 NT tokens).",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "κῆτος",
+            "strongs": null,
+            "rationale": "1 tokens in 1 NT verses. LXX Gen.1.21 (inspected) reads τὰ κήτη (κῆτος is an NT hapax at MATT.12.40); elsewhere LXX often uses δράκων (13 NT tokens).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.12.40",
+                "token": "κῆτος"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "δράκων",
+            "strongs": null,
+            "rationale": "13 tokens in 12 NT verses. LXX Gen.1.21 (inspected) reads τὰ κήτη (κῆτος is an NT hapax at MATT.12.40); elsewhere LXX often uses δράκων (13 NT tokens).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "RVEL.12.3",
+                "token": "δράκων"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H8577b (14 tokens in 14 verses, main text). Transliterated loanword 'tannin' (tannins) under P4: Hebrew תַּנִּין spans sea-monsters (Gen.1.21, Job.7.12), chaos-dragon (Isa.27.1, 51.9), and serpents (Exod.7.9–12, Deut.32.33), which no single English word covers without losing the canonical link. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm P4 loanword 'tannin' (vs 'sea monster'/'dragon'/'serpent') and κῆτος vs δράκων.",
+        "Research: docs/research/lemma/tannin.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"tannin\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
