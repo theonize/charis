@@ -5454,6 +5454,105 @@
         "Research: docs/research/lemma/ken.md"
       ],
       "decision": null
+    },
+    {
+      "id": "tachat",
+      "rendering": "under",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "תחת",
+          "strongs": "H8478",
+          "translit": "tachat",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.7",
+              "token": "m/8478"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.9",
+              "token": "m/8478"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "LXX Gen.1.7 and 1.9 (inspected) read ὑποκάτω; across the LXX ὑπό (495 words) and ἀντί (390 words, substitution uses) also answer תַּחַת. Aramaic twin H8460 תְּחוֹת occurs 4 times. All four are recorded as suggestions rather than forcing a single counterpart.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "ὑποκάτω",
+            "strongs": null,
+            "rationale": "11 tokens in 11 NT verses; 92 LXX words; stands in LXX Gen.1.7 and 1.9 (inspected).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.22.44",
+                "token": "ὑποκάτω"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "ὑπό",
+            "strongs": null,
+            "rationale": "220 tokens in 200 NT verses; 495 LXX words; broad spatial/subordinate preposition.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.1.22",
+                "token": "ὑπό"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "ἀντί",
+            "strongs": null,
+            "rationale": "22 tokens in 20 NT verses; 390 LXX words; answers substitution uses of תַּחַת ('instead of').",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.2.22",
+                "token": "ἀντί"
+              }
+            ]
+          },
+          {
+            "lang": "arc",
+            "lemma": "תחות",
+            "strongs": "H8460",
+            "rationale": "Aramaic twin preposition: 4 tokens in 4 verses (main text; Jer.10.11 and Daniel).",
+            "attestations": [
+              {
+                "source": "oshb",
+                "ref": "Jer.10.11",
+                "token": "8460"
+              },
+              {
+                "source": "oshb",
+                "ref": "Dan.4.9",
+                "token": "8460"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Preposition H8478 (505 tokens in 450 verses, main text; 6 note readings not counted; 2 tokens in Genesis 1:7, 9). 'under' is unowned and pairs cleanly with 'upon' (al); substitution uses ('instead of') may need later PR2 review. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 1); no approval implied.",
+        "Open questions: whether substitution uses warrant a PR2 alternate; ὑποκάτω vs ὑπό vs ἀντί; whether Aramaic H8460 shares this entry.",
+        "Research: docs/research/lemma/tachat.md"
+      ],
+      "decision": null
     }
   ]
 }

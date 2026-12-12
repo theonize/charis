@@ -3024,6 +3024,37 @@ Research notes:
 - OSHB records the Gen.3.19 token as lemma 7725; elsewhere it appears with prefixes \(c/7725, l/7725, b/7725, and so on\), and the numeric identity aggregates them.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## tachat
+
+- Rendering: **under** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Preposition H8478 \(505 tokens in 450 verses, main text; 6 note readings not counted; 2 tokens in Genesis 1:7, 9\). 'under' is unowned and pairs cleanly with 'upon' \(al\); substitution uses \('instead of'\) may need later PR2 review. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — LXX Gen.1.7 and 1.9 \(inspected\) read ὑποκάτω; across the LXX ὑπό \(495 words\) and ἀντί \(390 words, substitution uses\) also answer תַּחַת. Aramaic twin H8460 תְּחוֹת occurs 4 times. All four are recorded as suggestions rather than forcing a single counterpart.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **ὑποκάτω** (grk; attested MATT.22.44) — 11 tokens in 11 NT verses; 92 LXX words; stands in LXX Gen.1.7 and 1.9 \(inspected\).
+- Suggested counterpart, not claimed: **ὑπό** (grk; attested MATT.1.22) — 220 tokens in 200 NT verses; 495 LXX words; broad spatial/subordinate preposition.
+- Suggested counterpart, not claimed: **ἀντί** (grk; attested MATT.2.22) — 22 tokens in 20 NT verses; 390 LXX words; answers substitution uses of תַּחַת \('instead of'\).
+- Suggested counterpart, not claimed: **תחות** (arc, H8460; attested Jer.10.11, Dan.4.9) — Aramaic twin preposition: 4 tokens in 4 verses \(main text; Jer.10.11 and Daniel\).
+
+### heb: תחת
+
+Transliteration: tachat; Strong’s: H8478.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8478 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.7 — lemma token: m/8478
+- oshb: Gen.1.9 — lemma token: m/8478
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 1\); no approval implied.
+- Open questions: whether substitution uses warrant a PR2 alternate; ὑποκάτω vs ὑπό vs ἀντί; whether Aramaic H8460 shares this entry.
+- Research: docs/research/lemma/tachat.md
+
 ## tapeinos
 
 - Rendering: **humility** (translation; decided)

@@ -16,11 +16,11 @@
 
 **1:6** and say elohim be רָקִיעַ in תוֹךְ the waters and be separate between waters to waters
 
-**1:7** and יַּעַשׂ elohim the רָקִיעַ and separate between the waters which* from תַּחַת to the רָקִיעַ and between the waters which* from upon* to the רָקִיעַ and be so*
+**1:7** and יַּעַשׂ elohim the רָקִיעַ and separate between the waters which* from under* to the רָקִיעַ and between the waters which* from upon* to the רָקִיעַ and be so*
 
 **1:8** and call elohim to the רָקִיעַ heavens and be evening and be morning day שֵׁנִי
 
-**1:9** and say elohim יִקָּווּ the waters from תַּחַת the heavens toward* מָקוֹם one and see the יַּבָּשָׁה and be so*
+**1:9** and say elohim יִקָּווּ the waters from under* the heavens toward* מָקוֹם one and see the יַּבָּשָׁה and be so*
 
 **1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call יַמִּים and see elohim for* good
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 535 in English, 140 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 537 in English, 138 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -90,7 +90,6 @@
 | `7431` | 3 |
 | `2416 c` | 3 |
 | `6754` | 3 |
-| `8478` | 2 |
 | `3004` | 2 |
 | `1877` | 2 |
 | `3318` | 2 |
@@ -156,3 +155,4 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - ken: 6
 - ki: 6
 - kol: 14
+- tachat: 2
