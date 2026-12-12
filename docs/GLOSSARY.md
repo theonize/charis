@@ -4763,6 +4763,42 @@ Research notes:
 - Open questions: Confirm 'sow' and H2232–σπείρω correspondence.
 - Research: docs/research/lemma/zara.md
 
+## zera
+
+- Rendering: **seed** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "seed" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H2233 \(229 tokens in 205 verses, main text\). Noun 'seed' \(seeds\), unowned; carries both botanical seed and canonical offspring/lineage echoes. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — σπέρμα \(43 tokens in 40 NT verses\). LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read σπέρμα.
+- Correspondence decision: None (human review required)
+
+### grk: σπέρμα
+
+Transliteration: sperma; Strong’s: not supplied by source.
+
+Source lemma spelling: σπέρμα (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.4.31 — lemma token: σπέρμα
+- morphgnt: MATT.13.24 — lemma token: σπέρμα
+
+### heb: זרע
+
+Transliteration: zera; Strong’s: H2233.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2233 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.32.13 — lemma token: 2233
+- oshb: Gen.1.11 — lemma token: 2233
+
+Grammatical forms:
+
+- plural: seeds
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'seed' and H2233–σπέρμα correspondence.
+- Research: docs/research/lemma/zera.md
+
 ## zevach
 
 - Rendering: **sacrifice** (translation; candidate)

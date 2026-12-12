@@ -24,9 +24,9 @@
 
 **1:10** and call elohim to the dry land land and to collection the waters call seas* and see elohim for* good
 
-**1:11** and say elohim sprout the land grass herb sow זֶרַע עֵץ פְּרִי make* פְּרִי to kind* his* which* זַרְע his* in him* upon* the land and be so*
+**1:11** and say elohim sprout the land grass herb sow seed עֵץ פְּרִי make* פְּרִי to kind* his* which* seed his* in him* upon* the land and be so*
 
-**1:12** and תּוֹצֵא the land grass herb sow זֶרַע to kind* his* and עֵץ make* פְּרִי which* זַרְע his* in him* to kind* his* and see elohim for* good
+**1:12** and תּוֹצֵא the land grass herb sow seed to kind* his* and עֵץ make* פְּרִי which* seed his* in him* to kind* his* and see elohim for* good
 
 **1:13** and be evening and be morning day third
 
@@ -60,7 +60,7 @@
 
 **1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and fill the land and subdue her* and dominate in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
 
-**1:29** and say elohim behold give* to you* all* herb sow זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ sow זָרַע to you* be to אָכְלָה
+**1:29** and say elohim behold give* to you* all* herb sow seed which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ sow seed to you* be to אָכְלָה
 
 **1:30** and to all* beast* the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* יֶרֶק herb to אָכְלָה and be so*
 
@@ -68,11 +68,10 @@
 
 ## Coverage
 
-701 morphemes: 625 in English, 50 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 631 in English, 44 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
-| `2233` | 6 |
 | `5775` | 6 |
 | `6086` | 4 |
 | `6529` | 4 |

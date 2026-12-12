@@ -8053,6 +8053,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"sow\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "zera",
+      "rendering": "seed",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "seeds"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "זרע",
+          "strongs": "H2233",
+          "translit": "zera",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "2233"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.32.13",
+              "token": "2233"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "σπέρμα",
+          "strongs": null,
+          "translit": "sperma",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.13.24",
+              "token": "σπέρμα"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.4.31",
+              "token": "σπέρμα"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "σπέρμα (43 tokens in 40 NT verses). LXX Gen.1.11, 1.12, and 1.29 (inspected) read σπέρμα.",
+        "decision": null
+      },
+      "rationale": "H2233 (229 tokens in 205 verses, main text). Noun 'seed' (seeds), unowned; carries both botanical seed and canonical offspring/lineage echoes. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'seed' and H2233–σπέρμα correspondence.",
+        "Research: docs/research/lemma/zera.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"seed\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
