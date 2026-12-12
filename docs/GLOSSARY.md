@@ -171,8 +171,8 @@ Research notes:
 
 ## anachnu
 
-- Rendering: **we** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **we** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "we" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: First person plural: אֲנַחְנוּ \(H587, 119 tokens\) and the 1cp suffix \(1,788\). The shorter נַחְנוּ \(H5168, 5 tokens\) is a separate lemma and is not entered here. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
