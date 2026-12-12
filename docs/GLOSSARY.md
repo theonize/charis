@@ -4639,6 +4639,44 @@ Research notes:
 - Open questions: whether Aramaic H6755 joins this entry as its arc lemma.
 - Research: docs/research/lemma/tselem.md
 
+## uph
+
+- Rendering: **fly** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fly" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H5774a \(29 tokens in 28 verses, main text; 2 note reading\(s\) not counted\). Verb H5774a 'fly' \(flew, flown, flying, flies\), unowned; entered with homograph letter H5774a. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — πέτομαι \(5 tokens in 5 NT verses\). LXX Gen.1.20 \(inspected\) reads πετεινὰ πετόμενα.
+- Correspondence decision: None (human review required)
+
+### grk: πέτομαι
+
+Transliteration: petomai; Strong’s: not supplied by source.
+
+Source lemma spelling: πέτομαι (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: RVEL.4.7 — lemma token: πέτομαι
+
+### heb: עוף
+
+Transliteration: uph; Strong’s: H5774a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5774a (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Deut.4.17 — lemma token: 5774 a
+- oshb: Gen.1.20 — lemma token: 5774 a
+
+Grammatical forms:
+
+- past: flew
+- pastParticiple: flown
+- presentParticiple: flying
+- thirdPerson: flies
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'fly' and H5774a–πέτομαι correspondence.
+- Research: docs/research/lemma/uph.md
+
 ## waw
 
 - Rendering: **and** (translation; decided)

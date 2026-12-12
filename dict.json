@@ -8591,6 +8591,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"fowl\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "uph",
+      "rendering": "fly",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "flew",
+        "pastParticiple": "flown",
+        "presentParticiple": "flying",
+        "thirdPerson": "flies"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "עוף",
+          "strongs": "H5774a",
+          "translit": "uph",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.20",
+              "token": "5774 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Deut.4.17",
+              "token": "5774 a"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "πέτομαι",
+          "strongs": null,
+          "translit": "petomai",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "RVEL.4.7",
+              "token": "πέτομαι"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "πέτομαι (5 tokens in 5 NT verses). LXX Gen.1.20 (inspected) reads πετεινὰ πετόμενα.",
+        "decision": null
+      },
+      "rationale": "H5774a (29 tokens in 28 verses, main text; 2 note reading(s) not counted). Verb H5774a 'fly' (flew, flown, flying, flies), unowned; entered with homograph letter H5774a. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'fly' and H5774a–πέτομαι correspondence.",
+        "Research: docs/research/lemma/uph.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"fly\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
