@@ -377,8 +377,8 @@ Research notes:
 
 ## attah
 
-- Rendering: **thou** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **thou** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "thou" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Second person masculine singular: אַתָּה \(H859 a, 740 tokens\) and the 2ms suffix \(6,683\). 'thou, thee, thy' keep singular apart from plural, as approved for now. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
