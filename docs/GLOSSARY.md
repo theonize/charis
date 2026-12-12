@@ -2091,6 +2091,42 @@ Research notes:
 - The first OSHB occurrence is Lev.6.5 in native WLC versification.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## kanaph
+
+- Rendering: **wing** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "wing" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H3671 \(109 tokens in 85 verses, main text; 2 note reading\(s\) not counted\). Noun 'wing' \(wings\), unowned \(also used for garment edge/extremity of the land\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — πτέρυξ \(5 tokens in 5 NT verses\). LXX Gen.1.21 \(inspected\) uses adjective πτερωτόν; πτέρυξ \(5 NT tokens\) is the standard Greek noun for 'wing'.
+- Correspondence decision: None (human review required)
+
+### grk: πτέρυξ
+
+Transliteration: pterux; Strong’s: not supplied by source.
+
+Source lemma spelling: πτέρυξ (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: LUKE.13.34 — lemma token: πτέρυξ
+- morphgnt: MATT.23.37 — lemma token: πτέρυξ
+
+### heb: כנף
+
+Transliteration: kanaph; Strong’s: H3671.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3671 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.19.4 — lemma token: 3671
+- oshb: Gen.1.21 — lemma token: 3671
+
+Grammatical forms:
+
+- plural: wings
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'wing' and H3671–πτέρυξ correspondence.
+- Research: docs/research/lemma/kanaph.md
+
 ## kaphar
 
 - Rendering: **atone** (translation; decided)

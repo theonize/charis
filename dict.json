@@ -8654,6 +8654,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"fly\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "kanaph",
+      "rendering": "wing",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "wings"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "כנף",
+          "strongs": "H3671",
+          "translit": "kanaph",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.21",
+              "token": "3671"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.19.4",
+              "token": "3671"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "πτέρυξ",
+          "strongs": null,
+          "translit": "pterux",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.23.37",
+              "token": "πτέρυξ"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "LUKE.13.34",
+              "token": "πτέρυξ"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "πτέρυξ (5 tokens in 5 NT verses). LXX Gen.1.21 (inspected) uses adjective πτερωτόν; πτέρυξ (5 NT tokens) is the standard Greek noun for 'wing'.",
+        "decision": null
+      },
+      "rationale": "H3671 (109 tokens in 85 verses, main text; 2 note reading(s) not counted). Noun 'wing' (wings), unowned (also used for garment edge/extremity of the land). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'wing' and H3671–πτέρυξ correspondence.",
+        "Research: docs/research/lemma/kanaph.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"wing\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
