@@ -50,9 +50,9 @@
 
 **1:23** and be evening and be morning day fifth
 
-**1:24** and say elohim go out the land soul living to kind her livestock and creeper and beast* land to kind her and be so
+**1:24** and say elohim go out the land soul living to kind her livestock and creeper and beast land to kind her and be so
 
-**1:25** and make elohim beast* the land to kind her and the livestock to kind her and all creeper the ground to kind his and see elohim for good
+**1:25** and make elohim beast the land to kind her and the livestock to kind her and all creeper the ground to kind his and see elohim for good
 
 **1:26** and say elohim make man in image* our as likeness* our and dominate in fish the sea and in fowl the heavens and in the livestock and in all the land and in all the creeper the creep upon the land
 
@@ -62,7 +62,7 @@
 
 **1:29** and say elohim behold give to you all herb sow seed which upon face all the land and all the tree which in him fruit tree sow seed to you be to food
 
-**1:30** and to all beast* the land and to all fowl the heavens and to all creep upon the land which in him soul living all green herb to food and be so
+**1:30** and to all beast the land and to all fowl the heavens and to all creep upon the land which in him soul living all green herb to food and be so
 
 **1:31** and see elohim all which make and behold good exceedingly and be evening and be morning day the sixth
 
@@ -85,6 +85,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 
 ## Candidate renderings used
 
-- chayyah: 3
 - demut: 1
 - tselem: 3

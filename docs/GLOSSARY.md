@@ -1077,8 +1077,8 @@ Research notes:
 
 ## chayyah
 
-- Rendering: **beast** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **beast** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "beast" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Noun H2416c \(106 tokens in 98 verses, main text; 1 note reading not counted; 3 tokens in Genesis 1:24, 25, 30\). 'beast' \(beasts\) is unowned and keeps homograph H2416c distinct from H2416a chay \('living'\) and בְּהֵמָה \(H929\). Counts show distribution, not semantic fit.
 - Correspondence: **suggested** — LXX Gen.1.24 \(inspected\) renders חַיְתוֹ־אֶרֶץ with θηρία τῆς γῆς \(θηρίον, 46 NT tokens; 165 LXX words\), while ζῷον \(23 NT tokens; 38 LXX words\) also answers חַיָּה in Ezekiel/Revelation. Aramaic twin H2423 חֵיוָא occurs 20 times in Daniel. All three are recorded as suggestions.
 - Correspondence decision: None (human review required)

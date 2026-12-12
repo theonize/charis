@@ -2,7 +2,7 @@
 
 - **Identities**: `H2416c` (heb); considered: `H2423` (arc), `θηρίον` (grk), `ζῷον` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H2416c` (OSHB): 106 tokens in 98 verses (main text); 1 note reading not counted (`Job.33.28`). Consonantal forms: `חית` (59), `חיה` (32), `חיות` (12), `חיתו` (3). Occurs in 17 OT books (concentrated in Ezekiel ×33, Genesis ×18, Job ×11, Psalms ×10, Leviticus ×9); 3 tokens in Genesis 1 (`Gen.1.24`, `1.25`, `1.30`).
