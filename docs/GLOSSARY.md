@@ -250,8 +250,8 @@ Research notes:
 
 ## anokhi
 
-- Rendering: **I myself** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **I myself** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "I myself" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The longer first person singular pronoun אָנֹכִי \(H595, 359 tokens\), a distinct lemma from אֲנִי. 'I myself', following the author's preference for 'I' with a myself-form; as a two-word term it keeps 'myself' free for reflexives. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
