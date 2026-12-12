@@ -60,15 +60,15 @@
 
 **1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
 
-**1:29** and say elohim הִנֵּה give* to you* all* עֵשֶׂב זֹרֵעַ זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
+**1:29** and say elohim behold give* to you* all* עֵשֶׂב זֹרֵעַ זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
 **1:30** and to all* beast* the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* יֶרֶק עֵשֶׂב to אָכְלָה and be so*
 
-**1:31** and see elohim all* which* make* and הִנֵּה good מְאֹד and be evening and be morning day the sixth
+**1:31** and see elohim all* which* make* and behold good מְאֹד and be evening and be morning day the sixth
 
 ## Coverage
 
-701 morphemes: 589 in English, 86 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 591 in English, 84 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -93,7 +93,6 @@
 | `4390` | 2 |
 | `7287 a` | 2 |
 | `1710` | 2 |
-| `2009` | 2 |
 | `402` | 2 |
 | `6960 b` | 1 |
 | `4723 c` | 1 |

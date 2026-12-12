@@ -6681,6 +6681,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"place\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "hinneh",
+      "rendering": "behold",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "הנה",
+          "strongs": "H2009",
+          "translit": "hinneh",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.29",
+              "token": "2009"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.1.9",
+              "token": "2009"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἰδού",
+          "strongs": null,
+          "translit": "idou",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.20",
+              "token": "ἰδού"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.1.2",
+              "token": "ἰδού"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ἰδού (200 tokens in 193 NT verses). LXX Gen.1.29 and 1.31 (inspected) read ἰδού.",
+        "decision": null
+      },
+      "rationale": "H2009 (842 tokens in 799 verses, main text; 1 note reading(s) not counted). Presentative particle 'behold', unowned; leaves 'lo' free for הֵן (H2005). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'behold' (vs 'lo'/'look') and H2009–ἰδού correspondence.",
+        "Research: docs/research/lemma/hinneh.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"behold\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
