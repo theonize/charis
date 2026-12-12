@@ -2396,6 +2396,42 @@ Research notes:
 - The original list also gave illumined and illumination; they are derived words, not grammatical forms, and are not carried.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## maqom
+
+- Rendering: **place** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "place" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H4725 \(401 tokens in 379 verses, main text\). Noun 'place' \(places\), unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — τόπος \(94 tokens in 89 NT verses\). LXX Gen.1.9 \(inspected\) reads εἰς συναγωγὴν μίαν \(translating the gathering\), while τόπος is the standard LXX/NT counterpart of מָקוֹם.
+- Correspondence decision: None (human review required)
+
+### grk: τόπος
+
+Transliteration: topos; Strong’s: not supplied by source.
+
+Source lemma spelling: τόπος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.1.35 — lemma token: τόπος
+- morphgnt: MATT.12.43 — lemma token: τόπος
+
+### heb: מקום
+
+Transliteration: maqom; Strong’s: H4725.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4725 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.3.8 — lemma token: 4725
+- oshb: Gen.1.9 — lemma token: 4725
+
+Grammatical forms:
+
+- plural: places
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'place' and H4725–τόπος correspondence.
+- Research: docs/research/lemma/maqom.md
+
 ## mashiach
 
 - Rendering: **anointed** (translation; candidate)

@@ -6616,6 +6616,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"midst\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "maqom",
+      "rendering": "place",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "places"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מקום",
+          "strongs": "H4725",
+          "translit": "maqom",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.9",
+              "token": "4725"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.3.8",
+              "token": "4725"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "τόπος",
+          "strongs": null,
+          "translit": "topos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.12.43",
+              "token": "τόπος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.1.35",
+              "token": "τόπος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "τόπος (94 tokens in 89 NT verses). LXX Gen.1.9 (inspected) reads εἰς συναγωγὴν μίαν (translating the gathering), while τόπος is the standard LXX/NT counterpart of מָקוֹם.",
+        "decision": null
+      },
+      "rationale": "H4725 (401 tokens in 379 verses, main text). Noun 'place' (places), unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'place' and H4725–τόπος correspondence.",
+        "Research: docs/research/lemma/maqom.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"place\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
