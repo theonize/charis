@@ -4202,7 +4202,7 @@
       "id": "kyriotes",
       "rendering": "lordship",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "lordships"
       },
@@ -4233,7 +4233,11 @@
         "Open question: whether the angelic-rank use (Col 1:16) reads acceptably as 'lordships'.",
         "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"lordship\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "kyriakos",

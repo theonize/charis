@@ -2624,8 +2624,8 @@ Research notes:
 
 ## kyriotes
 
-- Rendering: **lordship** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **lordship** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "lordship" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Abstract noun of κύριος: dominion or a class of powers \(Eph 1:21, Col 1:16 alongside thrones, rulers, authorities; 2 Pet 2:10, Jude 8 'despise lordship'\). 'lordship' preserves the kyrios link and covers both the abstract and the angelic-rank uses. 'dominion' was considered and rejected: it severs the link and is likely needed elsewhere. Distribution: MorphGNT 4 tokens. Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected and none is evident from the retained sources. Gap to close under P2 unless research shows no Hebrew lexical counterpart exists.
 - Correspondence decision: None (human review required)
