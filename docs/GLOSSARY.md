@@ -4140,6 +4140,36 @@ Research notes:
 - Open questions: Confirm 'year' and H8141–ἔτος \(vs ἐνιαυτός\) correspondence.
 - Research: docs/research/lemma/shanah.md
 
+## sharats
+
+- Rendering: **swarm** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "swarm" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H8317 \(14 tokens in 14 verses, main text\). Verb 'swarm' \(swarmed, swarming, swarms\), unowned; cognate of sherets \(H8318, 'swarmer'\). Counts show distribution, not semantic fit.
+- Correspondence: **unresolved** — No NT Greek counterpart selected yet; gap to close under P2. LXX Gen.1.20 and 1.21 \(inspected\) render שָׁרַץ with ἐξάγω \('bring forth'\). No direct NT counterpart identified yet.
+- Correspondence decision: None (human review required)
+
+### heb: שרץ
+
+Transliteration: sharats; Strong’s: H8317.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8317 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.20 — lemma token: 8317
+- oshb: Ps.105.30 — lemma token: 8317
+
+Grammatical forms:
+
+- past: swarmed
+- pastParticiple: swarmed
+- presentParticiple: swarming
+- thirdPerson: swarms
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'swarm' \(vs 'teem'\) and research Greek counterpart.
+- Research: docs/research/lemma/sharats.md
+
 ## shelishi
 
 - Rendering: **third** (translation; decided)

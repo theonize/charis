@@ -8719,6 +8719,55 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"wing\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "sharats",
+      "rendering": "swarm",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "swarmed",
+        "pastParticiple": "swarmed",
+        "presentParticiple": "swarming",
+        "thirdPerson": "swarms"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שרץ",
+          "strongs": "H8317",
+          "translit": "sharats",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.20",
+              "token": "8317"
+            },
+            {
+              "source": "oshb",
+              "ref": "Ps.105.30",
+              "token": "8317"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No NT Greek counterpart selected yet; gap to close under P2. LXX Gen.1.20 and 1.21 (inspected) render שָׁרַץ with ἐξάγω ('bring forth'). No direct NT counterpart identified yet.",
+        "decision": null
+      },
+      "rationale": "H8317 (14 tokens in 14 verses, main text). Verb 'swarm' (swarmed, swarming, swarms), unowned; cognate of sherets (H8318, 'swarmer'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'swarm' (vs 'teem') and research Greek counterpart.",
+        "Research: docs/research/lemma/sharats.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"swarm\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

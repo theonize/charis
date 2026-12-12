@@ -42,9 +42,9 @@
 
 **1:19** and be evening and be morning day fourth
 
-**1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul living* and fowl fly upon* the land upon* face expanse* the heavens
+**1:20** and say elohim swarm the waters שֶׁרֶץ soul living* and fowl fly upon* the land upon* face expanse* the heavens
 
-**1:21** and bara elohim the תַּנִּינִם the great and all* soul the living* the רֹמֶשֶׂת which* שָׁרְצוּ the waters to kind* their* and all* fowl wing to kind* his* and see elohim for* good
+**1:21** and bara elohim the תַּנִּינִם the great and all* soul the living* the רֹמֶשֶׂת which* swarm the waters to kind* their* and all* fowl wing to kind* his* and see elohim for* good
 
 **1:22** and bless* them* elohim to say bear fruit and רְבוּ and fill the waters in the seas* and the fowl יִרֶב in the land
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 654 in English, 21 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 656 in English, 19 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -76,7 +76,6 @@
 | `7235 a` | 3 |
 | `929` | 3 |
 | `7431` | 3 |
-| `8317` | 2 |
 | `1710` | 2 |
 | `8318` | 1 |
 | `8577 b` | 1 |
