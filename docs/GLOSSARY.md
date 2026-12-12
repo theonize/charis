@@ -2482,6 +2482,45 @@ Research notes:
 - Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
 - Research: docs/research/HEBREW-PREFIXES.md
 
+## male
+
+- Rendering: **fill** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fill" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H4390 \(250 tokens in 242 verses, main text\). Verb 'fill' \(filled, filling, fills\), unowned; covers both Qal \('be full/fill'\) and Piel \('fill/fulfill'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — πληρόω \(86 tokens in 86 NT verses\). LXX Gen.1.22 and 1.28 \(inspected\) read πληρώσατε.
+- Correspondence decision: None (human review required)
+
+### grk: πληρόω
+
+Transliteration: pleroo; Strong’s: not supplied by source.
+
+Source lemma spelling: πληρόω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.1.15 — lemma token: πληρόω
+- morphgnt: MATT.1.22 — lemma token: πληρόω
+
+### heb: מלא
+
+Transliteration: male; Strong’s: H4390.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4390 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.15.9 — lemma token: 4390
+- oshb: Gen.6.13 — lemma token: 4390
+
+Grammatical forms:
+
+- past: filled
+- pastParticiple: filled
+- presentParticiple: filling
+- thirdPerson: fills
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'fill' and H4390–πληρόω correspondence.
+- Research: docs/research/lemma/male.md
+
 ## malkut
 
 - Rendering: **kingdom** (translation; candidate)

@@ -7701,6 +7701,74 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"subdue\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "male",
+      "rendering": "fill",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "filled",
+        "pastParticiple": "filled",
+        "presentParticiple": "filling",
+        "thirdPerson": "fills"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מלא",
+          "strongs": "H4390",
+          "translit": "male",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.6.13",
+              "token": "4390"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.15.9",
+              "token": "4390"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "πληρόω",
+          "strongs": null,
+          "translit": "pleroo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.22",
+              "token": "πληρόω"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.1.15",
+              "token": "πληρόω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "πληρόω (86 tokens in 86 NT verses). LXX Gen.1.22 and 1.28 (inspected) read πληρώσατε.",
+        "decision": null
+      },
+      "rationale": "H4390 (250 tokens in 242 verses, main text). Verb 'fill' (filled, filling, fills), unowned; covers both Qal ('be full/fill') and Piel ('fill/fulfill'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'fill' and H4390–πληρόω correspondence.",
+        "Research: docs/research/lemma/male.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"fill\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
