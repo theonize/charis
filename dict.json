@@ -5380,6 +5380,80 @@
         "Research: docs/research/lemma/el-prep.md"
       ],
       "decision": null
+    },
+    {
+      "id": "ken",
+      "rendering": "so",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "כן",
+          "strongs": "H3651c",
+          "translit": "ken",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.7",
+              "token": "3651 c"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.9",
+              "token": "3651 c"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "οὕτω(ς)",
+          "strongs": null,
+          "translit": "houtos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.18",
+              "token": "οὕτω(ς)"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "οὕτω(ς) (207 tokens in 202 NT verses; LXX headword οὕτως, 859 words in 51 books) is the standard Greek counterpart in LXX Gen.1.9, 1.11, 1.20, and 1.24 (inspected). Aramaic twin H3652 כֵּן is listed as a suggestion.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "arc",
+            "lemma": "כן",
+            "strongs": "H3652",
+            "rationale": "Aramaic twin adverb: 8 tokens in 8 verses (main text; Ezra and Daniel).",
+            "attestations": [
+              {
+                "source": "oshb",
+                "ref": "Ezra.5.3",
+                "token": "c/3652"
+              },
+              {
+                "source": "oshb",
+                "ref": "Dan.7.23",
+                "token": "3652"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Adverb/particle H3651c (738 tokens in 707 verses, main text; 6 tokens in Genesis 1) paired with οὕτω(ς) (207 tokens in 202 verses). 'so' is unowned and leaves 'thus' free for כֹּה (H3541). Entered with homograph letter H3651c to keep distinct from H3651a/b. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 1); no approval implied.",
+        "Open questions: whether Aramaic H3652 joins this entry.",
+        "Research: docs/research/lemma/ken.md"
+      ],
+      "decision": null
     }
   ]
 }

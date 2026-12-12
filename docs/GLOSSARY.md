@@ -1825,6 +1825,42 @@ Research notes:
 - Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
 - Research: docs/research/HEBREW-PREFIXES.md
 
+## ken
+
+- Rendering: **so** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Adverb/particle H3651c \(738 tokens in 707 verses, main text; 6 tokens in Genesis 1\) paired with οὕτω\(ς\) \(207 tokens in 202 verses\). 'so' is unowned and leaves 'thus' free for כֹּה \(H3541\). Entered with homograph letter H3651c to keep distinct from H3651a/b. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — οὕτω\(ς\) \(207 tokens in 202 NT verses; LXX headword οὕτως, 859 words in 51 books\) is the standard Greek counterpart in LXX Gen.1.9, 1.11, 1.20, and 1.24 \(inspected\). Aramaic twin H3652 כֵּן is listed as a suggestion.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **כן** (arc, H3652; attested Ezra.5.3, Dan.7.23) — Aramaic twin adverb: 8 tokens in 8 verses \(main text; Ezra and Daniel\).
+
+### grk: οὕτω\(ς\)
+
+Transliteration: houtos; Strong’s: not supplied by source.
+
+Source lemma spelling: οὕτω\(ς\) (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MATT.1.18 — lemma token: οὕτω\(ς\)
+
+### heb: כן
+
+Transliteration: ken; Strong’s: H3651c.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3651c (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.7 — lemma token: 3651 c
+- oshb: Gen.1.9 — lemma token: 3651 c
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 1\); no approval implied.
+- Open questions: whether Aramaic H3652 joins this entry.
+- Research: docs/research/lemma/ken.md
+
 ## ki
 
 - Rendering: **for** (translation; candidate)
