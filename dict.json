@@ -6427,6 +6427,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"fifth\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "shishi",
+      "rendering": "sixth",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "ששי",
+          "strongs": "H8345",
+          "translit": "shishi",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.30.19",
+              "token": "8345"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.16.5",
+              "token": "d/8345"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἕκτος",
+          "strongs": null,
+          "translit": "hektos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.20.5",
+              "token": "ἕκτος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.15.33",
+              "token": "ἕκτος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ἕκτος (14 tokens in 14 NT verses). LXX Gen.1.31 (inspected) reads ἡμέρα ἕκτη.",
+        "decision": null
+      },
+      "rationale": "H8345 (28 tokens in 26 verses, main text). Ordinal adjective 'sixth', unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'sixth' and H8345–ἕκτος correspondence.",
+        "Research: docs/research/lemma/shishi.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"sixth\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

@@ -3364,6 +3364,42 @@ Research notes:
 - The original DICT.txt carried a progress marker here \(last = Isa.7.11\) for applying this rendering to the translated corpus. That corpus is retired, so the marker has no current meaning.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## shishi
+
+- Rendering: **sixth** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "sixth" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H8345 \(28 tokens in 26 verses, main text\). Ordinal adjective 'sixth', unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — ἕκτος \(14 tokens in 14 NT verses\). LXX Gen.1.31 \(inspected\) reads ἡμέρα ἕκτη.
+- Correspondence decision: None (human review required)
+
+### grk: ἕκτος
+
+Transliteration: hektos; Strong’s: not supplied by source.
+
+Source lemma spelling: ἕκτος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.15.33 — lemma token: ἕκτος
+- morphgnt: MATT.20.5 — lemma token: ἕκτος
+
+### heb: ששי
+
+Transliteration: shishi; Strong’s: H8345.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8345 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.16.5 — lemma token: d/8345
+- oshb: Gen.30.19 — lemma token: 8345
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'sixth' and H8345–ἕκτος correspondence.
+- Research: docs/research/lemma/shishi.md
+
 ## shuv
 
 - Rendering: **return** (translation; candidate)
