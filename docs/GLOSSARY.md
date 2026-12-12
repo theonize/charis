@@ -2886,8 +2886,8 @@ Research notes:
 
 ## mashiach
 
-- Rendering: **anointed** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **anointed** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "anointed" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Both lemmas denote one who has been anointed \(king, priest, or the expected deliverer\). The translation 'anointed' exposes the shared meaning in both testaments and avoids splitting one concept between a Hebraism \(Messiah\) and a Hellenism \(Christ\); it also avoids the NT reader taking Christ as a surname. Transliteration \(mashiach/messiah or christos/christ\) was weighed: it preserves the titular use but hides the metaphor and would force a choice of which source language to privilege. Source distribution by direct count of the vendored files \(OSHB H4899: 39 tokens, incl. prefixed b/, d/, l/ forms; MorphGNT Χριστός: 528 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed research pairing of mashiach \(H4899\) with Χριστός: both are verbal-adjective/substantive forms meaning 'anointed'. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
 - Correspondence decision: None (human review required)

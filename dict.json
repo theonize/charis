@@ -3873,7 +3873,7 @@
       "id": "mashiach",
       "rendering": "anointed",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -3920,7 +3920,11 @@
         "Transliteration labels are manual research aids; the Hebrew headword is a manual label, not an authenticated OSHB headword.",
         "MorphGNT supplies no Strong's numbers, so none is recorded for the Greek lemma."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"anointed\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "navi",
