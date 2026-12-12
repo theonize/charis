@@ -2,7 +2,7 @@
 
 - **Identities**: `H5414` (heb), `δίδωμι` (grk); considered: `H5415` (arc)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H5414` (OSHB): 2,011 tokens in 1,816 verses (main text); 4 note readings not counted (`2Sam.21.6`, `1Kgs.17.14`, `2Kgs.22.5`, `Ezek.16.18`). Consonantal forms include `נתן` (373), `יתן` (323), `נתתי` (288), `תת` (156). Occurs in every OT book; 2 tokens in Genesis 1 (`Gen.1.17`, `1.29`).

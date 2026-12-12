@@ -36,7 +36,7 @@
 
 **1:16** and make elohim two the luminaries the great the luminary the great to dominion the day and the luminary the small to dominion the night and the stars
 
-**1:17** and give* them elohim in expanse* the heavens to shine upon the land
+**1:17** and give them elohim in expanse* the heavens to shine upon the land
 
 **1:18** and to rule in the day and in the night and to separate between the light and between the darkness and see elohim for good
 
@@ -60,7 +60,7 @@
 
 **1:28** and bless them elohim and say to them elohim bear fruit and multiply and fill the land and subdue her and dominate in fish the sea* and in fowl the heavens and in all living* the creep upon the land
 
-**1:29** and say elohim behold give* to you all herb sow seed which upon face all the land and all the tree which in him fruit tree sow seed to you be to food
+**1:29** and say elohim behold give to you all herb sow seed which upon face all the land and all the tree which in him fruit tree sow seed to you be to food
 
 **1:30** and to all beast* the land and to all fowl the heavens and to all creep upon the land which in him soul living* all green herb to food and be so
 
@@ -89,7 +89,6 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - chayyah: 3
 - demut: 1
 - min-kind: 10
-- natan: 2
 - raqia: 9
 - tselem: 3
 - yam: 4

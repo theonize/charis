@@ -3157,8 +3157,8 @@ Research notes:
 
 ## natan
 
-- Rendering: **give** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **give** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "give" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Verb H5414 \(2,011 tokens in 1,816 verses, main text; 4 note readings not counted; 2 tokens in Genesis 1:17, 29\) paired with δίδωμι \(415 tokens in 378 verses\). 'give' \(gave, given, giving, gives\) is unowned and avoids colliding with 'set'/'put'/'place' \(left free for שִׂים/שִׁית/τίθημι\). Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — δίδωμι is the standard Greek counterpart of נָתַן: LXX Gen.1.29 \(inspected: δέδωκα\); 2,130 LXX words in 57 books; 415 tokens in 378 NT verses. Aramaic twin H5415 נְתַן is listed as a suggestion.
 - Correspondence decision: None (human review required)
