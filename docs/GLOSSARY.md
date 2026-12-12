@@ -485,8 +485,8 @@ Research notes:
 
 ## bachar
 
-- Rendering: **choose** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **choose** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "choose" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Both lemmas denote selecting or choosing \(OSHB H977: 170 tokens, 138 bare 977 plus 31 c/977 and 1 d/977; MorphGNT ἐκλέγομαι: 22 tokens\). The plain English verb "choose" covers human and divine choice without the theological narrowing of "elect"; no existing entry owns choose, chose, chosen, elect, or select. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed research pairing of H977 with ἐκλέγομαι. The independent OSHB and MorphGNT attestations do not establish equivalence, and no LXX corpus is vendored, so LXX support for the pairing is unverified.
 - Correspondence decision: None (human review required)
