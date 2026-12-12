@@ -14,11 +14,11 @@
 
 **1:5** and call elohim to the light day and to the darkness call night and be evening and be morning day one
 
-**1:6** and say elohim be רָקִיעַ in תוֹךְ the waters and be separate between waters to waters
+**1:6** and say elohim be expanse* in תוֹךְ the waters and be separate between waters to waters
 
-**1:7** and make* elohim the רָקִיעַ and separate between the waters which* from under* to the רָקִיעַ and between the waters which* from upon* to the רָקִיעַ and be so*
+**1:7** and make* elohim the expanse* and separate between the waters which* from under* to the expanse* and between the waters which* from upon* to the expanse* and be so*
 
-**1:8** and call elohim to the רָקִיעַ heavens and be evening and be morning day שֵׁנִי
+**1:8** and call elohim to the expanse* heavens and be evening and be morning day שֵׁנִי
 
 **1:9** and say elohim יִקָּווּ the waters from under* the heavens toward* מָקוֹם one and see the יַּבָּשָׁה and be so*
 
@@ -30,19 +30,19 @@
 
 **1:13** and be evening and be morning day שְׁלִישִׁי
 
-**1:14** and say elohim be luminaries in רְקִיעַ the heavens to separate between the day and between the night and be to אֹתֹת and to מוֹעֲדִים and to days and שָׁנִים
+**1:14** and say elohim be luminaries in expanse* the heavens to separate between the day and between the night and be to אֹתֹת and to מוֹעֲדִים and to days and שָׁנִים
 
-**1:15** and be to luminaries in רְקִיעַ the heavens to הָאִיר upon* the land and be so*
+**1:15** and be to luminaries in expanse* the heavens to הָאִיר upon* the land and be so*
 
 **1:16** and make* elohim שְׁנֵי the luminaries the גְּדֹלִים the luminary the גָּדֹל to מֶמְשֶׁלֶת the day and the luminary the קָּטֹן to מֶמְשֶׁלֶת the night and the כּוֹכָבִים
 
-**1:17** and give* them* elohim in רְקִיעַ the heavens to הָאִיר upon* the land
+**1:17** and give* them* elohim in expanse* the heavens to הָאִיר upon* the land
 
 **1:18** and to מְשֹׁל in the day and in the night and to separate between the light and between the darkness and see elohim for* good
 
 **1:19** and be evening and be morning day רְבִיעִי
 
-**1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul חַיָּה and עוֹף יְעוֹפֵף upon* the land upon* face רְקִיעַ the heavens
+**1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul חַיָּה and עוֹף יְעוֹפֵף upon* the land upon* face expanse* the heavens
 
 **1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and all* soul the חַיָּה the רֹמֶשֶׂת which* שָׁרְצוּ the waters to מִינֵ their* and all* עוֹף כָּנָף to מִינֵ his* and see elohim for* good
 
@@ -68,12 +68,11 @@
 
 ## Coverage
 
-701 morphemes: 546 in English, 129 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 555 in English, 120 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
 | `4327` | 10 |
-| `7549` | 9 |
 | `2233` | 6 |
 | `5775` | 6 |
 | `2416 a` | 5 |
@@ -155,4 +154,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - ki: 6
 - kol: 14
 - natan: 2
+- raqia: 9
 - tachat: 2

@@ -5701,6 +5701,61 @@
         "Research: docs/research/lemma/natan.md"
       ],
       "decision": null
+    },
+    {
+      "id": "raqia",
+      "rendering": "expanse",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "רקיע",
+          "strongs": "H7549",
+          "translit": "raqia",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.6",
+              "token": "7549"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.7",
+              "token": "d/7549"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "LXX Gen.1.7 and 1.20 (inspected) translate רָקִיעַ with στερέωμα (30 LXX words in 12 books), but in the NT στερέωμα is a hapax at COL.2.5 meaning 'firmness/steadfastness of faith'. Recorded as a suggestion rather than forcing a pair that would strain COL.2.5.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "στερέωμα",
+            "strongs": null,
+            "rationale": "1 token in 1 NT verse (COL.2.5, hapax, metaphorical 'firmness of faith'); 30 LXX words; stands in LXX Gen.1.7 and 1.20 (inspected).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "COL.2.5",
+                "token": "στερέωμα"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Noun H7549 (17 tokens in 15 verses, main text, always singular; 9 tokens in Genesis 1). 'expanse' is unowned and reflects the Hebrew root sense without importing Latin 'firmament'; transliterated loanword 'raqia' is also weighed in the research note. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 2); no approval implied.",
+        "Open questions: 'expanse' vs 'firmament' vs loanword 'raqia' (P4); whether στερέωμα stays unpaired as an NT hapax.",
+        "Research: docs/research/lemma/raqia.md"
+      ],
+      "decision": null
     }
   ]
 }

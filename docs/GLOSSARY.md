@@ -2843,6 +2843,34 @@ Research notes:
 - Three tokens: rare, but not a hapax legomenon, so the P2 exception does not apply.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## raqia
+
+- Rendering: **expanse** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Noun H7549 \(17 tokens in 15 verses, main text, always singular; 9 tokens in Genesis 1\). 'expanse' is unowned and reflects the Hebrew root sense without importing Latin 'firmament'; transliterated loanword 'raqia' is also weighed in the research note. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — LXX Gen.1.7 and 1.20 \(inspected\) translate רָקִיעַ with στερέωμα \(30 LXX words in 12 books\), but in the NT στερέωμα is a hapax at COL.2.5 meaning 'firmness/steadfastness of faith'. Recorded as a suggestion rather than forcing a pair that would strain COL.2.5.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **στερέωμα** (grk; attested COL.2.5) — 1 token in 1 NT verse \(COL.2.5, hapax, metaphorical 'firmness of faith'\); 30 LXX words; stands in LXX Gen.1.7 and 1.20 \(inspected\).
+
+### heb: רקיע
+
+Transliteration: raqia; Strong’s: H7549.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7549 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.6 — lemma token: 7549
+- oshb: Gen.1.7 — lemma token: d/7549
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
+- Open questions: 'expanse' vs 'firmament' vs loanword 'raqia' \(P4\); whether στερέωμα stays unpaired as an NT hapax.
+- Research: docs/research/lemma/raqia.md
+
 ## reshith
 
 - Rendering: **reshith** (transliteration; decided)
