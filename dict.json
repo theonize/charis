@@ -4099,7 +4099,7 @@
       "id": "kyrios",
       "rendering": "lord",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "lords"
       },
@@ -4147,7 +4147,11 @@
         "Neighbor lemmas: κυριεύω, κυριότης, κυριακός and κυρία proposed as separate candidates (author request 2026-11-30); κατακυριεύω and δεσπότης not yet entered; 'master' is currently unowned.",
         "Transliteration labels and the Hebrew headword are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"lord\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "kyrieuo",

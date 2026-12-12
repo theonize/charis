@@ -2587,8 +2587,8 @@ Research notes:
 
 ## kyrios
 
-- Rendering: **lord** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **lord** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "lord" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Both lemmas cover the range master/owner/sovereign and polite address \('sir'\), and κύριος carries the NT confession of Jesus as Lord. 'lord' is the one English word that covers the human and divine uses without changing the term, so the reader can see Christological uses connect to ordinary ones. 'master' was considered; it narrows toward slave-ownership and loses the sovereign sense. Transliteration \(kyrios\) was considered and rejected for now because the ordinary human uses read naturally in English. Source distribution from data/lemmas.json \(OSHB H113: 329 tokens in 281 verses; MorphGNT κύριος: 713 tokens in 656 verses\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed research pairing of adon \(H113\) with κύριος: both denote one holding authority over persons or property \(master, owner, sovereign\) and both are used as respectful address. 1 Pet 3:6 cites Sarah calling Abraham 'lord' \(Gen.18.12, OSHB c/113\) with κύριος, which is internal NT evidence only. No LXX corpus is vendored, so LXX support is unverified.
 - Correspondence decision: None (human review required)
