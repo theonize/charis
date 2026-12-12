@@ -5312,6 +5312,74 @@
         "Research: docs/research/lemma/asher.md"
       ],
       "decision": null
+    },
+    {
+      "id": "el-prep",
+      "rendering": "toward",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "אל",
+          "strongs": "H413",
+          "translit": "el",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.9",
+              "token": "413"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.1.9",
+              "token": "413"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "LXX Gen.1.9 (inspected) reads εἰς, while both πρός (696 NT tokens; 4,382 LXX words) and εἰς (1,754 NT tokens; 7,470 LXX words) frequently answer אֶל. Both are recorded as suggestions rather than forcing a single counterpart.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "εἰς",
+            "strongs": null,
+            "rationale": "1,754 tokens in 1,500 NT verses; 7,470 LXX words; stands in LXX Gen.1.9 (inspected).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.2.1",
+                "token": "εἰς"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "πρός",
+            "strongs": null,
+            "rationale": "696 tokens in 643 NT verses; 4,382 LXX words; common directional and speech-addressee preposition.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.2.12",
+                "token": "πρός"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Directional preposition H413 (5,510 tokens in 4,203 verses, main text; 6 note readings not counted; 1 token in Genesis 1:9). 'to' is already owned by decided prefix entry le (לְ-); 'toward' is unowned and preserves the distinction from לְ-. Entry id 'el-prep' avoids collision with 'el' (H410). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 1); no approval implied.",
+        "Open questions: 'toward' vs 'unto'; πρός vs εἰς.",
+        "Research: docs/research/lemma/el-prep.md"
+      ],
+      "decision": null
     }
   ]
 }

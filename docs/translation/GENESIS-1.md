@@ -20,7 +20,7 @@
 
 **1:8** and call elohim to the רָקִיעַ heavens and be evening and be morning day שֵׁנִי
 
-**1:9** and say elohim יִקָּווּ the waters from תַּחַת the heavens אֶל מָקוֹם one and see the יַּבָּשָׁה and be כֵן
+**1:9** and say elohim יִקָּווּ the waters from תַּחַת the heavens toward* מָקוֹם one and see the יַּבָּשָׁה and be כֵן
 
 **1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call יַמִּים and see elohim for* good
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 528 in English, 147 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 529 in English, 146 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -108,7 +108,6 @@
 | `8432` | 1 |
 | `8145` | 1 |
 | `6960 b` | 1 |
-| `413` | 1 |
 | `4725` | 1 |
 | `4723 c` | 1 |
 | `1876` | 1 |
@@ -151,6 +150,7 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - asher: 9
 - attem: 2
 - barak: 2
+- el-prep: 1
 - hem: 6
 - hi: 5
 - hu: 13

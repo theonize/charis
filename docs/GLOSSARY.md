@@ -1121,6 +1121,35 @@ Research notes:
 - The NT flattens El, Eloah and Elohim to θεός: record quotation divergence rather than hiding it.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## el-prep
+
+- Rendering: **toward** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Directional preposition H413 \(5,510 tokens in 4,203 verses, main text; 6 note readings not counted; 1 token in Genesis 1:9\). 'to' is already owned by decided prefix entry le \(לְ-\); 'toward' is unowned and preserves the distinction from לְ-. Entry id 'el-prep' avoids collision with 'el' \(H410\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — LXX Gen.1.9 \(inspected\) reads εἰς, while both πρός \(696 NT tokens; 4,382 LXX words\) and εἰς \(1,754 NT tokens; 7,470 LXX words\) frequently answer אֶל. Both are recorded as suggestions rather than forcing a single counterpart.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **εἰς** (grk; attested MATT.2.1) — 1,754 tokens in 1,500 NT verses; 7,470 LXX words; stands in LXX Gen.1.9 \(inspected\).
+- Suggested counterpart, not claimed: **πρός** (grk; attested MATT.2.12) — 696 tokens in 643 NT verses; 4,382 LXX words; common directional and speech-addressee preposition.
+
+### heb: אל
+
+Transliteration: el; Strong’s: H413.
+
+Manual Hebrew headword label; not source-verified. Source identity: H413 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.1.9 — lemma token: 413
+- oshb: Gen.1.9 — lemma token: 413
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 1\); no approval implied.
+- Open questions: 'toward' vs 'unto'; πρός vs εἰς.
+- Research: docs/research/lemma/el-prep.md
+
 ## eloah
 
 - Rendering: **Eloah** (transliteration; decided)
