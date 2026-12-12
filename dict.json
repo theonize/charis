@@ -8814,6 +8814,55 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"swarmer\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "ramas",
+      "rendering": "creep",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "crept",
+        "pastParticiple": "crept",
+        "presentParticiple": "creeping",
+        "thirdPerson": "creeps"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "רמש",
+          "strongs": "H7430",
+          "translit": "ramas",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.30",
+              "token": "7430"
+            },
+            {
+              "source": "oshb",
+              "ref": "Lev.20.25",
+              "token": "7430"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "unresolved",
+        "rationale": "No NT Greek counterpart selected yet; gap to close under P2. LXX Gen.1.26, 1.28, and 1.30 (inspected) use ἕρπω, which does not occur in MorphGNT (0 NT tokens).",
+        "decision": null
+      },
+      "rationale": "H7430 (17 tokens in 17 verses, main text). Verb 'creep' (crept, creeping, creeps), unowned; cognate of remes (H7431, 'creeper'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'creep' and Greek counterpart (note ἕρπω is absent from the NT).",
+        "Research: docs/research/lemma/ramas.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"creep\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

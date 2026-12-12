@@ -3847,6 +3847,36 @@ Research notes:
 - Open questions: Confirm 'dominate' \(vs 'have dominion over'/'subjugate'\) and Greek counterpart.
 - Research: docs/research/lemma/radah.md
 
+## ramas
+
+- Rendering: **creep** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "creep" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H7430 \(17 tokens in 17 verses, main text\). Verb 'creep' \(crept, creeping, creeps\), unowned; cognate of remes \(H7431, 'creeper'\). Counts show distribution, not semantic fit.
+- Correspondence: **unresolved** — No NT Greek counterpart selected yet; gap to close under P2. LXX Gen.1.26, 1.28, and 1.30 \(inspected\) use ἕρπω, which does not occur in MorphGNT \(0 NT tokens\).
+- Correspondence decision: None (human review required)
+
+### heb: רמש
+
+Transliteration: ramas; Strong’s: H7430.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7430 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.30 — lemma token: 7430
+- oshb: Lev.20.25 — lemma token: 7430
+
+Grammatical forms:
+
+- past: crept
+- pastParticiple: crept
+- presentParticiple: creeping
+- thirdPerson: creeps
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'creep' and Greek counterpart \(note ἕρπω is absent from the NT\).
+- Research: docs/research/lemma/ramas.md
+
 ## raqia
 
 - Rendering: **expanse** (translation; candidate)
