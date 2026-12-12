@@ -1760,6 +1760,35 @@ Research notes:
 - Proposed 2026-12-02 under the P1 prefix rule; no approval implied.
 - Research: docs/research/HEBREW-PREFIXES.md
 
+## ki
+
+- Rendering: **for** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Conjunction H3588a \(4,329 tokens in 3,792 verses, main text; 1 note reading not counted; 6 tokens in Genesis 1\). 'for' is unowned and carries causal/explicative range; declarative uses such as Gen.1.4 strain under 'for' and may require author review for 'that' or a PR2 alternate. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — LXX Gen.1.4, 1.10, and 1.21 \(inspected\) read ὅτι; in the NT both ὅτι \(1,294 tokens, declarative and causal\) and γάρ \(1,039 tokens, causal\) answer major uses of כִּי. Both are recorded as suggestions rather than forcing one counterpart.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **ὅτι** (grk; attested MATT.2.16) — 1,294 tokens in 1,187 NT verses; 4,044 LXX words; stands in LXX Gen.1.4, 1.10, 1.21 \(inspected\).
+- Suggested counterpart, not claimed: **γάρ** (grk; attested MATT.1.20) — 1,039 tokens in 987 NT verses; 1,548 LXX words; major causal conjunction alongside ὅτι.
+
+### heb: כי
+
+Transliteration: ki; Strong’s: H3588a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3588a (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.10 — lemma token: 3588 a
+- oshb: Gen.1.4 — lemma token: 3588 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 1\); no approval implied.
+- Open questions: 'for' vs 'that'/'because', or a PR2 alternate separating causal and declarative clauses; ὅτι vs γάρ.
+- Research: docs/research/lemma/ki.md
+
 ## kohen
 
 - Rendering: **priest** (translation; candidate)

@@ -5106,6 +5106,74 @@
         "Research: docs/research/lemma/al.md"
       ],
       "decision": null
+    },
+    {
+      "id": "ki",
+      "rendering": "for",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "כי",
+          "strongs": "H3588a",
+          "translit": "ki",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.4",
+              "token": "3588 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.10",
+              "token": "3588 a"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "LXX Gen.1.4, 1.10, and 1.21 (inspected) read ὅτι; in the NT both ὅτι (1,294 tokens, declarative and causal) and γάρ (1,039 tokens, causal) answer major uses of כִּי. Both are recorded as suggestions rather than forcing one counterpart.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "ὅτι",
+            "strongs": null,
+            "rationale": "1,294 tokens in 1,187 NT verses; 4,044 LXX words; stands in LXX Gen.1.4, 1.10, 1.21 (inspected).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.2.16",
+                "token": "ὅτι"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "γάρ",
+            "strongs": null,
+            "rationale": "1,039 tokens in 987 NT verses; 1,548 LXX words; major causal conjunction alongside ὅτι.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.1.20",
+                "token": "γάρ"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Conjunction H3588a (4,329 tokens in 3,792 verses, main text; 1 note reading not counted; 6 tokens in Genesis 1). 'for' is unowned and carries causal/explicative range; declarative uses such as Gen.1.4 strain under 'for' and may require author review for 'that' or a PR2 alternate. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 1); no approval implied.",
+        "Open questions: 'for' vs 'that'/'because', or a PR2 alternate separating causal and declarative clauses; ὅτι vs γάρ.",
+        "Research: docs/research/lemma/ki.md"
+      ],
+      "decision": null
     }
   ]
 }

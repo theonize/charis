@@ -10,7 +10,7 @@
 
 **1:3** and say elohim be light and be light
 
-**1:4** and see elohim the light כִּי good and separate elohim between the light and between the darkness
+**1:4** and see elohim the light for* good and separate elohim between the light and between the darkness
 
 **1:5** and call elohim to the light day and to the darkness call night and be evening and be morning day one
 
@@ -22,11 +22,11 @@
 
 **1:9** and say elohim יִקָּווּ the waters from תַּחַת the heavens אֶל מָקוֹם one and see the יַּבָּשָׁה and be כֵן
 
-**1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call יַמִּים and see elohim כִּי good
+**1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call יַמִּים and see elohim for* good
 
 **1:11** and say elohim תַּדְשֵׁא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי to מִינ his* אֲשֶׁר זַרְע his* in him* upon* the land and be כֵן
 
-**1:12** and תּוֹצֵא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to מִינֵ his* and עֵץ עֹשֶׂה פְּרִי אֲשֶׁר זַרְע his* in him* to מִינֵ his* and see elohim כִּי good
+**1:12** and תּוֹצֵא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to מִינֵ his* and עֵץ עֹשֶׂה פְּרִי אֲשֶׁר זַרְע his* in him* to מִינֵ his* and see elohim for* good
 
 **1:13** and be evening and be morning day שְׁלִישִׁי
 
@@ -38,13 +38,13 @@
 
 **1:17** and יִּתֵּן them* elohim in רְקִיעַ the heavens to הָאִיר upon* the land
 
-**1:18** and to מְשֹׁל in the day and in the night and to separate between the light and between the darkness and see elohim כִּי good
+**1:18** and to מְשֹׁל in the day and in the night and to separate between the light and between the darkness and see elohim for* good
 
 **1:19** and be evening and be morning day רְבִיעִי
 
 **1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul חַיָּה and עוֹף יְעוֹפֵף upon* the land upon* face רְקִיעַ the heavens
 
-**1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and כָּל soul the חַיָּה the רֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ the waters to מִינֵ their* and כָּל עוֹף כָּנָף to מִינֵ his* and see elohim כִּי good
+**1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and כָּל soul the חַיָּה the רֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ the waters to מִינֵ their* and כָּל עוֹף כָּנָף to מִינֵ his* and see elohim for* good
 
 **1:22** and bless* them* elohim to say פְּרוּ and רְבוּ and מִלְאוּ the waters in the יַּמִּים and the עוֹף יִרֶב in the land
 
@@ -52,7 +52,7 @@
 
 **1:24** and say elohim תּוֹצֵא the land soul חַיָּה to מִינָ her* בְּהֵמָה and רֶמֶשׂ and חַיְתוֹ land to מִינָ her* and be כֵן
 
-**1:25** and יַּעַשׂ elohim חַיַּת the land to מִינָ her* and the בְּהֵמָה to מִינָ her* and כָּל רֶמֶשׂ the ground to מִינֵ his* and see elohim כִּי good
+**1:25** and יַּעַשׂ elohim חַיַּת the land to מִינָ her* and the בְּהֵמָה to מִינָ her* and כָּל רֶמֶשׂ the ground to מִינֵ his* and see elohim for* good
 
 **1:26** and say elohim נַעֲשֶׂה man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the יָּם and in עוֹף the heavens and in the בְּהֵמָה and in כָל the land and in כָל the רֶמֶשׂ the רֹמֵשׂ upon* the land
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 499 in English, 176 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 505 in English, 170 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -77,7 +77,6 @@
 | `7549` | 9 |
 | `834 a` | 9 |
 | `6213 a` | 7 |
-| `3588 a` | 6 |
 | `3651 c` | 6 |
 | `2233` | 6 |
 | `5775` | 6 |
@@ -156,3 +155,4 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - hem: 6
 - hi: 5
 - hu: 13
+- ki: 6
