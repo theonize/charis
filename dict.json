@@ -8321,6 +8321,83 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"bear fruit\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "yatsa",
+      "rendering": "go out",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "went out",
+        "pastParticiple": "gone out",
+        "presentParticiple": "going out",
+        "thirdPerson": "goes out"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "יצא",
+          "strongs": "H3318",
+          "translit": "yatsa",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.24",
+              "token": "3318"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.1.5",
+              "token": "3318"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.24 (inspected) renders Hiphil תּוֹצֵא as ἐξαγαγέτω (ἐξάγω, 12 NT tokens); Qal יָצָא widely answers ἐξέρχομαι (216 NT tokens).",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "ἐξέρχομαι",
+            "strongs": null,
+            "rationale": "216 tokens in 210 NT verses. LXX Gen.1.24 (inspected) renders Hiphil תּוֹצֵא as ἐξαγαγέτω (ἐξάγω, 12 NT tokens); Qal יָצָא widely answers ἐξέρχομαι (216 NT tokens).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.2.6",
+                "token": "ἐξέρχομαι"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "ἐξάγω",
+            "strongs": null,
+            "rationale": "12 tokens in 12 NT verses. LXX Gen.1.24 (inspected) renders Hiphil תּוֹצֵא as ἐξαγαγέτω (ἐξάγω, 12 NT tokens); Qal יָצָא widely answers ἐξέρχομαι (216 NT tokens).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MARK.15.20",
+                "token": "ἐξάγω"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H3318 (1068 tokens in 991 verses, main text; 8 note reading(s) not counted). Verb 'go out' (went out, gone out, going out, goes out), unowned; Qal is intransitive ('go out', 786 tokens) while Hiphil is causative ('bring out/forth', 277 tokens, as in Gen.1.12, 24). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'go out' (and how Hiphil causatives are handled) and ἐξέρχομαι vs ἐξάγω.",
+        "Research: docs/research/lemma/yatsa.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"go out\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

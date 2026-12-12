@@ -26,7 +26,7 @@
 
 **1:11** and say elohim sprout the land grass herb sow seed tree fruit make* fruit to kind* his* which* seed his* in him* upon* the land and be so*
 
-**1:12** and תּוֹצֵא the land grass herb sow seed to kind* his* and tree make* fruit which* seed his* in him* to kind* his* and see elohim for* good
+**1:12** and go out the land grass herb sow seed to kind* his* and tree make* fruit which* seed his* in him* to kind* his* and see elohim for* good
 
 **1:13** and be evening and be morning day third
 
@@ -50,7 +50,7 @@
 
 **1:23** and be evening and be morning day fifth
 
-**1:24** and say elohim תּוֹצֵא the land soul living* to kind* her* בְּהֵמָה and רֶמֶשׂ and beast* land to kind* her* and be so*
+**1:24** and say elohim go out the land soul living* to kind* her* בְּהֵמָה and רֶמֶשׂ and beast* land to kind* her* and be so*
 
 **1:25** and make* elohim beast* the land to kind* her* and the בְּהֵמָה to kind* her* and all* רֶמֶשׂ the ground to kind* his* and see elohim for* good
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 641 in English, 34 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 643 in English, 32 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -77,7 +77,6 @@
 | `7235 a` | 3 |
 | `929` | 3 |
 | `7431` | 3 |
-| `3318` | 2 |
 | `8317` | 2 |
 | `1710` | 2 |
 | `402` | 2 |

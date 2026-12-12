@@ -4786,6 +4786,38 @@ Research notes:
 - English forms are supplied English inflections pending human review.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## yatsa
+
+- Rendering: **go out** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "go out" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H3318 \(1068 tokens in 991 verses, main text; 8 note reading\(s\) not counted\). Verb 'go out' \(went out, gone out, going out, goes out\), unowned; Qal is intransitive \('go out', 786 tokens\) while Hiphil is causative \('bring out/forth', 277 tokens, as in Gen.1.12, 24\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.24 \(inspected\) renders Hiphil תּוֹצֵא as ἐξαγαγέτω \(ἐξάγω, 12 NT tokens\); Qal יָצָא widely answers ἐξέρχομαι \(216 NT tokens\).
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **ἐξέρχομαι** (grk; attested MATT.2.6) — 216 tokens in 210 NT verses. LXX Gen.1.24 \(inspected\) renders Hiphil תּוֹצֵא as ἐξαγαγέτω \(ἐξάγω, 12 NT tokens\); Qal יָצָא widely answers ἐξέρχομαι \(216 NT tokens\).
+- Suggested counterpart, not claimed: **ἐξάγω** (grk; attested MARK.15.20) — 12 tokens in 12 NT verses. LXX Gen.1.24 \(inspected\) renders Hiphil תּוֹצֵא as ἐξαγαγέτω \(ἐξάγω, 12 NT tokens\); Qal יָצָא widely answers ἐξέρχομαι \(216 NT tokens\).
+
+### heb: יצא
+
+Transliteration: yatsa; Strong’s: H3318.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3318 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.1.5 — lemma token: 3318
+- oshb: Gen.1.24 — lemma token: 3318
+
+Grammatical forms:
+
+- past: went out
+- pastParticiple: gone out
+- presentParticiple: going out
+- thirdPerson: goes out
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'go out' \(and how Hiphil causatives are handled\) and ἐξέρχομαι vs ἐξάγω.
+- Research: docs/research/lemma/yatsa.md
+
 ## yom
 
 - Rendering: **day** (translation; decided)
