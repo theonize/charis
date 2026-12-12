@@ -273,6 +273,45 @@ Research notes:
 - Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
 - Research: docs/research/HEBREW-PRONOUNS.md
 
+## asah
+
+- Rendering: **make** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Verb H6213a \(2,626 tokens in 2,282 verses, main text; 10 note readings not counted; 7 tokens in Genesis 1\) paired with ποιέω \(568 tokens in 514 verses\). 'make' \(made, making, makes\) is unowned, preserves the crucial distinction from bara \(H1254a\), and leaves 'do' unowned for a neighbor. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — ποιέω is the standard Greek counterpart of עָשָׂה across LXX Gen.1.7, 1.11, 1.21, 1.26, and 1.27 \(inspected; 3,386 LXX words in 58 books\) and the NT \(568 tokens in 514 verses\).
+- Correspondence decision: None (human review required)
+
+### grk: ποιέω
+
+Transliteration: poieo; Strong’s: not supplied by source.
+
+Source lemma spelling: ποιέω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.1.3 — lemma token: ποιέω
+- morphgnt: MATT.1.24 — lemma token: ποιέω
+
+### heb: עשה
+
+Transliteration: asah; Strong’s: H6213a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6213a (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.11 — lemma token: 6213 a
+- oshb: Gen.1.7 — lemma token: c/6213 a
+
+Grammatical forms:
+
+- past: made
+- pastParticiple: made
+- presentParticiple: making
+- thirdPerson: makes
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
+- Open questions: whether 'do' stays unowned for a neighbor \(e.g. πράσσω or פָּעַל\) rather than an alternate.
+- Research: docs/research/lemma/asah.md
+
 ## asher
 
 - Rendering: **which** (translation; candidate)

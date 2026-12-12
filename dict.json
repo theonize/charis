@@ -5553,6 +5553,70 @@
         "Research: docs/research/lemma/tachat.md"
       ],
       "decision": null
+    },
+    {
+      "id": "asah",
+      "rendering": "make",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "past": "made",
+        "pastParticiple": "made",
+        "presentParticiple": "making",
+        "thirdPerson": "makes"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "עשה",
+          "strongs": "H6213a",
+          "translit": "asah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.7",
+              "token": "c/6213 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "6213 a"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ποιέω",
+          "strongs": null,
+          "translit": "poieo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.1.24",
+              "token": "ποιέω"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.1.3",
+              "token": "ποιέω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ποιέω is the standard Greek counterpart of עָשָׂה across LXX Gen.1.7, 1.11, 1.21, 1.26, and 1.27 (inspected; 3,386 LXX words in 58 books) and the NT (568 tokens in 514 verses).",
+        "decision": null
+      },
+      "rationale": "Verb H6213a (2,626 tokens in 2,282 verses, main text; 10 note readings not counted; 7 tokens in Genesis 1) paired with ποιέω (568 tokens in 514 verses). 'make' (made, making, makes) is unowned, preserves the crucial distinction from bara (H1254a), and leaves 'do' unowned for a neighbor. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 2); no approval implied.",
+        "Open questions: whether 'do' stays unowned for a neighbor (e.g. πράσσω or פָּעַל) rather than an alternate.",
+        "Research: docs/research/lemma/asah.md"
+      ],
+      "decision": null
     }
   ]
 }

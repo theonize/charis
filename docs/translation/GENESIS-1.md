@@ -16,7 +16,7 @@
 
 **1:6** and say elohim be רָקִיעַ in תוֹךְ the waters and be separate between waters to waters
 
-**1:7** and יַּעַשׂ elohim the רָקִיעַ and separate between the waters which* from under* to the רָקִיעַ and between the waters which* from upon* to the רָקִיעַ and be so*
+**1:7** and make* elohim the רָקִיעַ and separate between the waters which* from under* to the רָקִיעַ and between the waters which* from upon* to the רָקִיעַ and be so*
 
 **1:8** and call elohim to the רָקִיעַ heavens and be evening and be morning day שֵׁנִי
 
@@ -24,9 +24,9 @@
 
 **1:10** and call elohim to the יַּבָּשָׁה land and to מִקְוֵה the waters call יַמִּים and see elohim for* good
 
-**1:11** and say elohim תַּדְשֵׁא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי to מִינ his* which* זַרְע his* in him* upon* the land and be so*
+**1:11** and say elohim תַּדְשֵׁא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי make* פְּרִי to מִינ his* which* זַרְע his* in him* upon* the land and be so*
 
-**1:12** and תּוֹצֵא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to מִינֵ his* and עֵץ עֹשֶׂה פְּרִי which* זַרְע his* in him* to מִינֵ his* and see elohim for* good
+**1:12** and תּוֹצֵא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to מִינֵ his* and עֵץ make* פְּרִי which* זַרְע his* in him* to מִינֵ his* and see elohim for* good
 
 **1:13** and be evening and be morning day שְׁלִישִׁי
 
@@ -34,7 +34,7 @@
 
 **1:15** and be to luminaries in רְקִיעַ the heavens to הָאִיר upon* the land and be so*
 
-**1:16** and יַּעַשׂ elohim שְׁנֵי the luminaries the גְּדֹלִים the luminary the גָּדֹל to מֶמְשֶׁלֶת the day and the luminary the קָּטֹן to מֶמְשֶׁלֶת the night and the כּוֹכָבִים
+**1:16** and make* elohim שְׁנֵי the luminaries the גְּדֹלִים the luminary the גָּדֹל to מֶמְשֶׁלֶת the day and the luminary the קָּטֹן to מֶמְשֶׁלֶת the night and the כּוֹכָבִים
 
 **1:17** and יִּתֵּן them* elohim in רְקִיעַ the heavens to הָאִיר upon* the land
 
@@ -52,9 +52,9 @@
 
 **1:24** and say elohim תּוֹצֵא the land soul חַיָּה to מִינָ her* בְּהֵמָה and רֶמֶשׂ and חַיְתוֹ land to מִינָ her* and be so*
 
-**1:25** and יַּעַשׂ elohim חַיַּת the land to מִינָ her* and the בְּהֵמָה to מִינָ her* and all* רֶמֶשׂ the ground to מִינֵ his* and see elohim for* good
+**1:25** and make* elohim חַיַּת the land to מִינָ her* and the בְּהֵמָה to מִינָ her* and all* רֶמֶשׂ the ground to מִינֵ his* and see elohim for* good
 
-**1:26** and say elohim נַעֲשֶׂה man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the יָּם and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
+**1:26** and say elohim make* man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the יָּם and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
 
 **1:27** and bara elohim the man in צַלְמ his* in צֶלֶם elohim bara him* זָכָר and נְקֵבָה bara them*
 
@@ -64,17 +64,16 @@
 
 **1:30** and to all* חַיַּת the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul חַיָּה all* יֶרֶק עֵשֶׂב to אָכְלָה and be so*
 
-**1:31** and see elohim all* which* עָשָׂה and הִנֵּה good מְאֹד and be evening and be morning day the שִּׁשִּׁי
+**1:31** and see elohim all* which* make* and הִנֵּה good מְאֹד and be evening and be morning day the שִּׁשִּׁי
 
 ## Coverage
 
-701 morphemes: 537 in English, 138 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 544 in English, 131 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
 | `4327` | 10 |
 | `7549` | 9 |
-| `6213 a` | 7 |
 | `2233` | 6 |
 | `5775` | 6 |
 | `2416 a` | 5 |
@@ -145,6 +144,7 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 
 - al: 12
 - anachnu: 2
+- asah: 7
 - asher: 9
 - attem: 2
 - barak: 2
