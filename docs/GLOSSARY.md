@@ -3684,8 +3684,8 @@ Research notes:
 
 ## qahal
 
-- Rendering: **assembly** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **assembly** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "assembly" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: "Assembly" names a gathered body of people without importing the institutional and architectural senses of "church" or the transliterated loanword, and it fits both civic and covenantal gatherings. Source distribution by direct OSHB/MorphGNT counts: H6951 123 tokens \(lemma attributes 6951, b/6951, d/6951, l/6951, m/6951, c/6951, c/b/6951, c/d/6951\); ἐκκλησία 114 tokens. No existing entry owns assembly/assemblies. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed qahal–ekklesia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
