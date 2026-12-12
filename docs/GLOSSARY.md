@@ -2005,6 +2005,45 @@ Research notes:
 - Forms are English verb inflections supplied for human review.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## kavash
+
+- Rendering: **subdue** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "subdue" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H3533 \(14 tokens in 13 verses, main text; 1 note reading\(s\) not counted\). Verb 'subdue' \(subdued, subduing, subdues\), unowned; distinct from radah \('dominate'\) and mashal \('rule'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — κατακυριεύω \(4 tokens in 4 NT verses\). LXX Gen.1.28 \(inspected\) reads κατακυριεύσατε αὐτῆς.
+- Correspondence decision: None (human review required)
+
+### grk: κατακυριεύω
+
+Transliteration: katakurieuo; Strong’s: not supplied by source.
+
+Source lemma spelling: κατακυριεύω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.10.42 — lemma token: κατακυριεύω
+- morphgnt: MATT.20.25 — lemma token: κατακυριεύω
+
+### heb: כבש
+
+Transliteration: kavash; Strong’s: H3533.
+
+Manual Hebrew headword label; not source-verified. Source identity: H3533 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: 2Sam.8.11 — lemma token: 3533
+- oshb: Josh.18.1 — lemma token: 3533
+
+Grammatical forms:
+
+- past: subdued
+- pastParticiple: subdued
+- presentParticiple: subduing
+- thirdPerson: subdues
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'subdue' and H3533–κατακυριεύω correspondence.
+- Research: docs/research/lemma/kavash.md
+
 ## kavod
 
 - Rendering: **glory** (translation; decided)

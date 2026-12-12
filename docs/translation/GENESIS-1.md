@@ -58,7 +58,7 @@
 
 **1:27** and bara elohim the man in image* his* in image* elohim bara him* זָכָר and נְקֵבָה bara them*
 
-**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and dominate in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
+**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and subdue her* and dominate in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
 
 **1:29** and say elohim behold give* to you* all* עֵשֶׂב זֹרֵעַ זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 611 in English, 64 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 612 in English, 63 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -96,7 +96,6 @@
 | `3671` | 1 |
 | `2145` | 1 |
 | `5347` | 1 |
-| `3533` | 1 |
 | `3418` | 1 |
 
 ## Primary rendering used where an entry has alternates

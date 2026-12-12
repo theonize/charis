@@ -7633,6 +7633,74 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"dominate\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "kavash",
+      "rendering": "subdue",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "subdued",
+        "pastParticiple": "subdued",
+        "presentParticiple": "subduing",
+        "thirdPerson": "subdues"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "כבש",
+          "strongs": "H3533",
+          "translit": "kavash",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Josh.18.1",
+              "token": "3533"
+            },
+            {
+              "source": "oshb",
+              "ref": "2Sam.8.11",
+              "token": "3533"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "κατακυριεύω",
+          "strongs": null,
+          "translit": "katakurieuo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.20.25",
+              "token": "κατακυριεύω"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.10.42",
+              "token": "κατακυριεύω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "κατακυριεύω (4 tokens in 4 NT verses). LXX Gen.1.28 (inspected) reads κατακυριεύσατε αὐτῆς.",
+        "decision": null
+      },
+      "rationale": "H3533 (14 tokens in 13 verses, main text; 1 note reading(s) not counted). Verb 'subdue' (subdued, subduing, subdues), unowned; distinct from radah ('dominate') and mashal ('rule'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'subdue' and H3533–κατακυριεύω correspondence.",
+        "Research: docs/research/lemma/kavash.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"subdue\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
