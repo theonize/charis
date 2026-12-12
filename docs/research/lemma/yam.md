@@ -2,7 +2,7 @@
 
 - **Identities**: `H3220` (heb), `θάλασσα` (grk); considered: `H3221` (arc)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H3220` (OSHB): 396 tokens in 339 verses (main text); 0 note readings. Consonantal forms: `ים` (301), `ימ` (65), `ימים` (30). Occurs in 37 OT books; 4 tokens in Genesis 1 (`Gen.1.10`, `1.22`, `1.26`, `1.28`).

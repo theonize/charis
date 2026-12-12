@@ -22,7 +22,7 @@
 
 **1:9** and say elohim collect the waters from under the heavens toward place one and see the dry land and be so
 
-**1:10** and call elohim to the dry land land and to collection the waters call seas* and see elohim for good
+**1:10** and call elohim to the dry land land and to collection the waters call seas and see elohim for good
 
 **1:11** and say elohim sprout the land grass herb sow seed tree fruit make fruit to kind his which seed his in him upon the land and be so
 
@@ -46,7 +46,7 @@
 
 **1:21** and bara elohim the tannins the great and all soul the living* the creep which swarm the waters to kind their and all fowl wing to kind his and see elohim for good
 
-**1:22** and bless them elohim to say bear fruit and multiply and fill the waters in the seas* and the fowl multiply in the land
+**1:22** and bless them elohim to say bear fruit and multiply and fill the waters in the seas and the fowl multiply in the land
 
 **1:23** and be evening and be morning day fifth
 
@@ -54,11 +54,11 @@
 
 **1:25** and make elohim beast* the land to kind her and the livestock to kind her and all creeper the ground to kind his and see elohim for good
 
-**1:26** and say elohim make man in image* our as likeness* our and dominate in fish the sea* and in fowl the heavens and in the livestock and in all the land and in all the creeper the creep upon the land
+**1:26** and say elohim make man in image* our as likeness* our and dominate in fish the sea and in fowl the heavens and in the livestock and in all the land and in all the creeper the creep upon the land
 
 **1:27** and bara elohim the man in image* his in image* elohim bara him male and female bara them
 
-**1:28** and bless them elohim and say to them elohim bear fruit and multiply and fill the land and subdue her and dominate in fish the sea* and in fowl the heavens and in all living* the creep upon the land
+**1:28** and bless them elohim and say to them elohim bear fruit and multiply and fill the land and subdue her and dominate in fish the sea and in fowl the heavens and in all living* the creep upon the land
 
 **1:29** and say elohim behold give to you all herb sow seed which upon face all the land and all the tree which in him fruit tree sow seed to you be to food
 
@@ -89,4 +89,3 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - chayyah: 3
 - demut: 1
 - tselem: 3
-- yam: 4

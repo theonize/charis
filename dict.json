@@ -5978,7 +5978,7 @@
       "id": "yam",
       "rendering": "sea",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "seas"
       },
@@ -6048,7 +6048,11 @@
         "Open questions: whether Aramaic H3221 joins this entry as its arc lemma.",
         "Research: docs/research/lemma/yam.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"sea\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "chay",

@@ -5123,8 +5123,8 @@ Research notes:
 
 ## yam
 
-- Rendering: **sea** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **sea** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "sea" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Noun H3220 \(396 tokens in 339 verses, main text; 4 tokens in Genesis 1\) paired with θάλασσα \(90 tokens in 82 verses\). 'sea' \(seas\) is unowned and distinct from mayim \('waters'\) and tehom \('abyss'\). Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — θάλασσα is the standard Greek counterpart of יָם in LXX Gen.1.10 and 1.26 \(inspected; 449 LXX words in 46 books\) and occurs 90 times in 82 NT verses. Aramaic twin H3221 יָם is listed as a suggestion.
 - Correspondence decision: None (human review required)
