@@ -3065,8 +3065,8 @@ Research notes:
 
 ## min-kind
 
-- Rendering: **kind** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **kind** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "kind" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Noun H4327 \(31 tokens in 18 verses, main text, always prefixed לְמִינ-; 10 tokens in Genesis 1\) paired with γένος \(20 tokens in 20 verses\). 'kind' \(kinds\) is unowned and avoids modern biological 'species'. Entry id 'min-kind' avoids collision with 'min' \(H4480\). Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — γένος is the direct LXX counterpart of מִין in LXX Gen.1.11, 1.21, and 1.24 \(inspected; 119 LXX words in 23 books\) and occurs 20 times in 20 NT verses \(e.g. MATT.13.47\).
 - Correspondence decision: None (human review required)

@@ -5913,7 +5913,7 @@
       "id": "min-kind",
       "rendering": "kind",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "kinds"
       },
@@ -5968,7 +5968,11 @@
         "Open questions: whether 'kind' holds for ethnic/lineage uses of γένος in Acts and 1 Peter.",
         "Research: docs/research/lemma/min-kind.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"kind\" and its listed forms approved by explicit human instruction (\"#2 is approved\", in reply to Group 2 of the candidate promotion triage, renderings only). Correspondence remains separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "yam",

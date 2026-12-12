@@ -2,7 +2,7 @@
 
 - **Identities**: `H4327` (heb), `γένος` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H4327` (OSHB): 31 tokens in 18 verses (main text); 0 note readings. Always prefixed `l/4327` (`לְמִינ-`). Consonantal form: `מינ` (31). Books: Genesis (17, including 10 in Gen 1), Leviticus (9), Deuteronomy (4), Ezekiel (1).
