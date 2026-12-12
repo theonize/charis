@@ -314,8 +314,8 @@ Research notes:
 
 ## asher
 
-- Rendering: **which** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **which** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "which" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Relative particle H834a \(4,954 tokens in 4,043 verses, main text; 1 note reading not counted; 9 tokens in Genesis 1\) paired with ὅς \(1,408 tokens in 1,228 verses\). 'which' is unowned and avoids colliding with 'that' \(left free for demonstratives or ki\). Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — ὅς is the primary Greek relative pronoun \(1,408 tokens in 1,228 NT verses\) and standard LXX counterpart of אֲשֶׁר in LXX Gen.1.7, 1.21, and 1.29 \(inspected; 4,934 LXX words in 59 books\).
 - Correspondence decision: None (human review required)

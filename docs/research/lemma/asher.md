@@ -2,7 +2,7 @@
 
 - **Identities**: `H834a` (heb), `ὅς` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H834a` (OSHB): 4,954 tokens in 4,043 verses (main text); 1 note reading not counted (`Ezek.9.11`). Consonantal form: `אשר` (4,954). Occurs in every OT book; 9 tokens in Genesis 1 (`Gen.1.7` ×2, `1.11`, `1.12`, `1.21`, `1.29` ×2, `1.30`, `1.31`).

@@ -5382,7 +5382,7 @@
       "id": "asher",
       "rendering": "which",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -5435,7 +5435,11 @@
         "Open questions: 'which' across animate and inanimate antecedents; whether prefix שֶׁ- stays a separate entry.",
         "Research: docs/research/lemma/asher.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"which\" and its listed forms approved by explicit human instruction (\"#2 is approved\", in reply to Group 2 of the candidate promotion triage, renderings only). Correspondence remains separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "el-prep",
