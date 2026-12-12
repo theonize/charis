@@ -42,15 +42,15 @@
 
 **1:19** and be evening and be morning day רְבִיעִי
 
-**1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul חַיָּה and עוֹף יְעוֹפֵף upon* the land upon* face expanse* the heavens
+**1:20** and say elohim יִשְׁרְצוּ the waters שֶׁרֶץ soul living* and עוֹף יְעוֹפֵף upon* the land upon* face expanse* the heavens
 
-**1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and all* soul the חַיָּה the רֹמֶשֶׂת which* שָׁרְצוּ the waters to kind* their* and all* עוֹף כָּנָף to kind* his* and see elohim for* good
+**1:21** and bara elohim the תַּנִּינִם the גְּדֹלִים and all* soul the living* the רֹמֶשֶׂת which* שָׁרְצוּ the waters to kind* their* and all* עוֹף כָּנָף to kind* his* and see elohim for* good
 
 **1:22** and bless* them* elohim to say פְּרוּ and רְבוּ and מִלְאוּ the waters in the seas* and the עוֹף יִרֶב in the land
 
 **1:23** and be evening and be morning day חֲמִישִׁי
 
-**1:24** and say elohim תּוֹצֵא the land soul חַיָּה to kind* her* בְּהֵמָה and רֶמֶשׂ and חַיְתוֹ land to kind* her* and be so*
+**1:24** and say elohim תּוֹצֵא the land soul living* to kind* her* בְּהֵמָה and רֶמֶשׂ and חַיְתוֹ land to kind* her* and be so*
 
 **1:25** and make* elohim חַיַּת the land to kind* her* and the בְּהֵמָה to kind* her* and all* רֶמֶשׂ the ground to kind* his* and see elohim for* good
 
@@ -58,23 +58,22 @@
 
 **1:27** and bara elohim the man in צַלְמ his* in צֶלֶם elohim bara him* זָכָר and נְקֵבָה bara them*
 
-**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the sea* and in עוֹף the heavens and in all* חַיָּה the רֹמֶשֶׂת upon* the land
+**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
 
 **1:29** and say elohim הִנֵּה give* to you* all* עֵשֶׂב זֹרֵעַ זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
-**1:30** and to all* חַיַּת the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul חַיָּה all* יֶרֶק עֵשֶׂב to אָכְלָה and be so*
+**1:30** and to all* חַיַּת the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* יֶרֶק עֵשֶׂב to אָכְלָה and be so*
 
 **1:31** and see elohim all* which* make* and הִנֵּה good מְאֹד and be evening and be morning day the שִּׁשִּׁי
 
 ## Coverage
 
-701 morphemes: 569 in English, 106 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 574 in English, 101 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
 | `2233` | 6 |
 | `5775` | 6 |
-| `2416 a` | 5 |
 | `6212` | 4 |
 | `2232` | 4 |
 | `6086` | 4 |
@@ -144,6 +143,7 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - asher: 9
 - attem: 2
 - barak: 2
+- chay: 5
 - el-prep: 1
 - hem: 6
 - hi: 5

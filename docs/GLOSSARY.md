@@ -975,6 +975,35 @@ Research notes:
 - The plural sins is English inflection, not a separate sense.
 - Transliteration labels are manual research aids, not ratified project-table spellings. The Hebrew headword is a manual research label, not an authenticated OSHB headword. MorphGNT does not supply Strong's numbers.
 
+## chay
+
+- Rendering: **living** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Adjective H2416a \(244 tokens in 221 verses, main text; 5 tokens in Genesis 1\). 'living' is unowned, keeps distinct from homograph H2416c chayyah \('beast'\), and leaves 'live' for verb H2421 and 'life' for H2416b. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — LXX Gen.1.20 and 1.24 \(inspected\) use participles of the verb ζάω \(140 NT tokens; 559 LXX words\), which may belong with Hebrew verb H2421 חָיָה instead. ζάω and Aramaic twin H2417 חַי are recorded as suggestions rather than blocking H2421.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **ζάω** (grk; attested MATT.4.4) — 140 tokens in 124 NT verses; 559 LXX words; participle renders חַיָּה in LXX Gen.1.20 and 1.24 \(inspected\), though as a verb it may pair with H2421 חָיָה.
+- Suggested counterpart, not claimed: **חי** (arc, H2417; attested Ezra.6.10, Dan.2.30) — Aramaic twin adjective/noun: 7 tokens in 7 verses \(main text; Ezra and Daniel\).
+
+### heb: חי
+
+Transliteration: chay; Strong’s: H2416a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2416a (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.20 — lemma token: 2416 a
+- oshb: Gen.1.21 — lemma token: d/2416 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
+- Open questions: whether ζάω belongs with verb H2421 חָיָה; whether Aramaic H2417 shares this entry.
+- Research: docs/research/lemma/chay.md
+
 ## chesed
 
 - Rendering: **steadfast love** (translation; decided)

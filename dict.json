@@ -5893,6 +5893,79 @@
         "Research: docs/research/lemma/yam.md"
       ],
       "decision": null
+    },
+    {
+      "id": "chay",
+      "rendering": "living",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "חי",
+          "strongs": "H2416a",
+          "translit": "chay",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.20",
+              "token": "2416 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.21",
+              "token": "d/2416 a"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "LXX Gen.1.20 and 1.24 (inspected) use participles of the verb ζάω (140 NT tokens; 559 LXX words), which may belong with Hebrew verb H2421 חָיָה instead. ζάω and Aramaic twin H2417 חַי are recorded as suggestions rather than blocking H2421.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "ζάω",
+            "strongs": null,
+            "rationale": "140 tokens in 124 NT verses; 559 LXX words; participle renders חַיָּה in LXX Gen.1.20 and 1.24 (inspected), though as a verb it may pair with H2421 חָיָה.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.4.4",
+                "token": "ζάω"
+              }
+            ]
+          },
+          {
+            "lang": "arc",
+            "lemma": "חי",
+            "strongs": "H2417",
+            "rationale": "Aramaic twin adjective/noun: 7 tokens in 7 verses (main text; Ezra and Daniel).",
+            "attestations": [
+              {
+                "source": "oshb",
+                "ref": "Ezra.6.10",
+                "token": "l/2417"
+              },
+              {
+                "source": "oshb",
+                "ref": "Dan.2.30",
+                "token": "2417"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Adjective H2416a (244 tokens in 221 verses, main text; 5 tokens in Genesis 1). 'living' is unowned, keeps distinct from homograph H2416c chayyah ('beast'), and leaves 'live' for verb H2421 and 'life' for H2416b. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 2); no approval implied.",
+        "Open questions: whether ζάω belongs with verb H2421 חָיָה; whether Aramaic H2417 shares this entry.",
+        "Research: docs/research/lemma/chay.md"
+      ],
+      "decision": null
     }
   ]
 }
