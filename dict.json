@@ -7523,6 +7523,67 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"collect\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "miqveh",
+      "rendering": "collection",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "collections"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "מקוה",
+          "strongs": "H4723c",
+          "translit": "miqveh",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.10",
+              "token": "c/l/4723 c"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.7.19",
+              "token": "4723 c"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.10 (inspected) reads τὰ συστήματα; LXX Gen.1.9 uses συναγωγήν (56 NT tokens, 'synagogue/gathering').",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "συναγωγή",
+            "strongs": null,
+            "rationale": "56 tokens in 56 NT verses. LXX Gen.1.10 (inspected) reads τὰ συστήματα; LXX Gen.1.9 uses συναγωγήν (56 NT tokens, 'synagogue/gathering').",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.4.23",
+                "token": "συναγωγή"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H4723c (3 tokens in 3 verses, main text). Noun H4723c 'collection' (collections), unowned; cognate of H6960b qavah-gather ('collect'); entered with homograph letter H4723c. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'collection' (or loanword 'miqveh') and whether συναγωγή belongs with another Hebrew noun.",
+        "Research: docs/research/lemma/miqveh.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"collection\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

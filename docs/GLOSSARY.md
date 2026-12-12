@@ -2795,6 +2795,34 @@ Research notes:
 - Open questions: whether 'kind' holds for ethnic/lineage uses of γένος in Acts and 1 Peter.
 - Research: docs/research/lemma/min-kind.md
 
+## miqveh
+
+- Rendering: **collection** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "collection" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H4723c \(3 tokens in 3 verses, main text\). Noun H4723c 'collection' \(collections\), unowned; cognate of H6960b qavah-gather \('collect'\); entered with homograph letter H4723c. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.10 \(inspected\) reads τὰ συστήματα; LXX Gen.1.9 uses συναγωγήν \(56 NT tokens, 'synagogue/gathering'\).
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **συναγωγή** (grk; attested MATT.4.23) — 56 tokens in 56 NT verses. LXX Gen.1.10 \(inspected\) reads τὰ συστήματα; LXX Gen.1.9 uses συναγωγήν \(56 NT tokens, 'synagogue/gathering'\).
+
+### heb: מקוה
+
+Transliteration: miqveh; Strong’s: H4723c.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4723c (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.7.19 — lemma token: 4723 c
+- oshb: Gen.1.10 — lemma token: c/l/4723 c
+
+Grammatical forms:
+
+- plural: collections
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'collection' \(or loanword 'miqveh'\) and whether συναγωγή belongs with another Hebrew noun.
+- Research: docs/research/lemma/miqveh.md
+
 ## moed
 
 - Rendering: **appointed time** (translation; decided)

@@ -22,7 +22,7 @@
 
 **1:9** and say elohim collect the waters from under* the heavens toward* place one and see the dry land and be so*
 
-**1:10** and call elohim to the dry land land and to מִקְוֵה the waters call seas* and see elohim for* good
+**1:10** and call elohim to the dry land land and to collection the waters call seas* and see elohim for* good
 
 **1:11** and say elohim תַּדְשֵׁא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי make* פְּרִי to kind* his* which* זַרְע his* in him* upon* the land and be so*
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 608 in English, 67 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 609 in English, 66 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -90,7 +90,6 @@
 | `7287 a` | 2 |
 | `1710` | 2 |
 | `402` | 2 |
-| `4723 c` | 1 |
 | `1876` | 1 |
 | `8318` | 1 |
 | `5774 a` | 1 |
