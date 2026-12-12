@@ -6222,7 +6222,7 @@
       "id": "tselem",
       "rendering": "image",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "images"
       },
@@ -6292,7 +6292,11 @@
         "Open questions: whether Aramaic H6755 joins this entry as its arc lemma.",
         "Research: docs/research/lemma/tselem.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"image\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "demut",

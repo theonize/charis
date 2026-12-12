@@ -2,7 +2,7 @@
 
 - **Identities**: `H6754` (heb), `εἰκών` (grk); considered: `H6755` (arc)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H6754` (OSHB): 17 tokens in 15 verses (main text); 0 note readings. Consonantal forms: `צלמי` (10), `צלמ` (4), `צלם` (3). Books: Genesis (5: `1:26`, `1:27` ×2, `5:3`, `9:6`), Numbers (1), 1 Samuel (3), 2 Kings (1), 2 Chronicles (1), Psalms (2), Ezekiel (3), Amos (1).

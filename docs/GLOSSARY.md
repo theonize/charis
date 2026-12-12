@@ -4931,8 +4931,8 @@ Research notes:
 
 ## tselem
 
-- Rendering: **image** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **image** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "image" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Noun H6754 \(17 tokens in 15 verses, main text; 3 tokens in Genesis 1:26–27\) paired with εἰκών \(23 tokens in 20 verses\). 'image' \(images\) is unowned and stays distinct from demut \('likeness'\). Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — εἰκών is the standard Greek counterpart of צֶלֶם in LXX Gen.1.26 and 1.27 \(inspected; 55 LXX words in 12 books\) and occurs 23 times in 20 NT verses. Aramaic twin H6755 צְלֵם \(17 tokens in Daniel\) is listed as a suggestion.
 - Correspondence decision: None (human review required)
