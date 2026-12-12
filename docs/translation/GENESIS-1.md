@@ -28,7 +28,7 @@
 
 **1:12** and תּוֹצֵא the land דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע to kind* his* and עֵץ make* פְּרִי which* זַרְע his* in him* to kind* his* and see elohim for* good
 
-**1:13** and be evening and be morning day שְׁלִישִׁי
+**1:13** and be evening and be morning day third
 
 **1:14** and say elohim be luminaries in expanse* the heavens to separate between the day and between the night and be to אֹתֹת and to מוֹעֲדִים and to days and שָׁנִים
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 582 in English, 93 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 583 in English, 92 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -100,7 +100,6 @@
 | `4725` | 1 |
 | `4723 c` | 1 |
 | `1876` | 1 |
-| `7992` | 1 |
 | `226` | 1 |
 | `4150` | 1 |
 | `8141` | 1 |

@@ -3193,6 +3193,42 @@ Research notes:
 - Firmament or expanse belongs to raqia \(H7549\), not here; sky is left unowned.
 - The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## shelishi
+
+- Rendering: **third** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "third" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H7992 \(108 tokens in 94 verses, main text\). Ordinal adjective 'third', unowned \(also used fractionally as 'a third'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — τρίτος \(55 tokens in 46 NT verses\). LXX Gen.1.13 \(inspected\) reads ἡμέρα τρίτη.
+- Correspondence decision: None (human review required)
+
+### grk: τρίτος
+
+Transliteration: tritos; Strong’s: not supplied by source.
+
+Source lemma spelling: τρίτος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.12.21 — lemma token: τρίτος
+- morphgnt: MATT.16.21 — lemma token: τρίτος
+
+### heb: שלישי
+
+Transliteration: shelishi; Strong’s: H7992.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7992 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.13 — lemma token: 7992
+- oshb: Num.15.6 — lemma token: 7992
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'third' and H7992–τρίτος correspondence.
+- Research: docs/research/lemma/shelishi.md
+
 ## sheni
 
 - Rendering: **second** (translation; decided)

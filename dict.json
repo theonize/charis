@@ -6243,6 +6243,69 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"second\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "shelishi",
+      "rendering": "third",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שלישי",
+          "strongs": "H7992",
+          "translit": "shelishi",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.13",
+              "token": "7992"
+            },
+            {
+              "source": "oshb",
+              "ref": "Num.15.6",
+              "token": "7992"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "τρίτος",
+          "strongs": null,
+          "translit": "tritos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.16.21",
+              "token": "τρίτος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.12.21",
+              "token": "τρίτος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "τρίτος (55 tokens in 46 NT verses). LXX Gen.1.13 (inspected) reads ἡμέρα τρίτη.",
+        "decision": null
+      },
+      "rationale": "H7992 (108 tokens in 94 verses, main text). Ordinal adjective 'third', unowned (also used fractionally as 'a third'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'third' and H7992–τρίτος correspondence.",
+        "Research: docs/research/lemma/shelishi.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"third\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
