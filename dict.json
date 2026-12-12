@@ -3755,7 +3755,7 @@
       "id": "barak",
       "rendering": "bless",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "thirdPerson": "blesses",
         "past": "blessed",
@@ -3806,7 +3806,11 @@
         "Hebrew also has a homonym barak, to kneel (also numbered under H1288 in some lexica); check the stem and sense before treating every H1288 token as bless.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"bless\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "zevach",

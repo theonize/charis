@@ -605,8 +605,8 @@ Research notes:
 
 ## barak
 
-- Rendering: **bless** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **bless** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "bless" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The verb of conferring or pronouncing blessing \(God blessing creatures, people blessing God or one another\). Bless is the established, unambiguous English verb and is not owned by any existing entry. Source distribution by direct inspection \(OSHB H1288: 330 tokens — 205 bare 1288, 107 c/1288, 10 l/1288, 6 c/l/1288, 1 d/1288, 1 b/1288; MorphGNT εὐλογέω: 41 tokens\). It contrasts with shalom \(peace\), whose rationale mentions the Aaronic blessing only descriptively. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed barak–εὐλογέω pairing as a research candidate. The independent Hebrew \(OSHB\) and NT Greek \(MorphGNT\) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
 - Correspondence decision: None (human review required)
