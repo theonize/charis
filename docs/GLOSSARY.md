@@ -1568,6 +1568,35 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G2073; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## esev
+
+- Rendering: **herb** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "herb" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H6212 \(33 tokens in 32 verses, main text\). Noun 'herb' \(herbs\), unowned; kept distinct from deshe \(H1877, 'grass'\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.11, 1.12, 1.29, and 1.30 \(inspected\) use χόρτος \(and βοτάνη in 1.11–12\).
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **χόρτος** (grk; attested MATT.6.30) — 15 tokens in 13 NT verses. LXX Gen.1.11, 1.12, 1.29, and 1.30 \(inspected\) use χόρτος \(and βοτάνη in 1.11–12\).
+- Suggested counterpart, not claimed: **βοτάνη** (grk; attested HEB.6.7) — 1 tokens in 1 NT verses. LXX Gen.1.11, 1.12, 1.29, and 1.30 \(inspected\) use χόρτος \(and βοτάνη in 1.11–12\).
+
+### heb: עשב
+
+Transliteration: esev; Strong’s: H6212.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6212 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.9.22 — lemma token: 6212
+- oshb: Gen.1.11 — lemma token: 6212
+
+Grammatical forms:
+
+- plural: herbs
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'herb' \(vs 'plant'\) and how χόρτος / βοτάνη split between deshe and esev.
+- Research: docs/research/lemma/esev.md
+
 ## et
 
 - Rendering: **\(unresolved\)** (unrendered; decided)

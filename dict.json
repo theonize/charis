@@ -7911,6 +7911,80 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"grass\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "esev",
+      "rendering": "herb",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "herbs"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "עשב",
+          "strongs": "H6212",
+          "translit": "esev",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "6212"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.9.22",
+              "token": "6212"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.11, 1.12, 1.29, and 1.30 (inspected) use χόρτος (and βοτάνη in 1.11–12).",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "χόρτος",
+            "strongs": null,
+            "rationale": "15 tokens in 13 NT verses. LXX Gen.1.11, 1.12, 1.29, and 1.30 (inspected) use χόρτος (and βοτάνη in 1.11–12).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.6.30",
+                "token": "χόρτος"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "βοτάνη",
+            "strongs": null,
+            "rationale": "1 tokens in 1 NT verses. LXX Gen.1.11, 1.12, 1.29, and 1.30 (inspected) use χόρτος (and βοτάνη in 1.11–12).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "HEB.6.7",
+                "token": "βοτάνη"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H6212 (33 tokens in 32 verses, main text). Noun 'herb' (herbs), unowned; kept distinct from deshe (H1877, 'grass'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'herb' (vs 'plant') and how χόρτος / βοτάνη split between deshe and esev.",
+        "Research: docs/research/lemma/esev.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"herb\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
