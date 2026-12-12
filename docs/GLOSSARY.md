@@ -3197,8 +3197,8 @@ Research notes:
 
 ## navi
 
-- Rendering: **prophet** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **prophet** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "prophet" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional prophet / prophets proposal for human review. OSHB records H5030 in 317 tokens \(bare 5030 at Deut.18.18 among prefixed variants such as d/5030\); MorphGNT records the noun lemma προφήτης in 144 tokens, first at MATT.1.22. The English loan 'prophet' derives from προφήτης and is the established term for the office; it is distinct from the cognate verb and abstract noun \(H5012, προφητεύω, προφητεία\) and from the separately lemmatized ψευδοπροφήτης, which need their own entries. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed navi–prophētēs research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
 - Correspondence decision: None (human review required)
