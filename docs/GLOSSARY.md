@@ -2541,6 +2541,45 @@ Research notes:
 - Open questions: Confirm 'place' and H4725–τόπος correspondence.
 - Research: docs/research/lemma/maqom.md
 
+## mashal
+
+- Rendering: **rule** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "rule" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H4910 \(81 tokens in 74 verses, main text; 1 note reading\(s\) not counted\). Verb 'rule' \(ruled, ruling, rules\), unowned; kept distinct from radah \(H7287a, 'dominate'\) and malak \('reign'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — ἄρχω \(86 tokens in 86 NT verses\). LXX Gen.1.18 \(inspected\) reads ἄρχειν τῆς ἡμέρας καὶ τῆς νυκτός.
+- Correspondence decision: None (human review required)
+
+### grk: ἄρχω
+
+Transliteration: archo; Strong’s: not supplied by source.
+
+Source lemma spelling: ἄρχω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.1.45 — lemma token: ἄρχω
+- morphgnt: MATT.4.17 — lemma token: ἄρχω
+
+### heb: משל
+
+Transliteration: mashal; Strong’s: H4910.
+
+Manual Hebrew headword label; not source-verified. Source identity: H4910 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.21.8 — lemma token: 4910
+- oshb: Gen.3.16 — lemma token: 4910
+
+Grammatical forms:
+
+- past: ruled
+- pastParticiple: ruled
+- presentParticiple: ruling
+- thirdPerson: rules
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'rule' and H4910–ἄρχω correspondence \(note ἄρχω also stands for radah in LXX Gen.1.26, 28\).
+- Research: docs/research/lemma/mashal.md
+
 ## mashiach
 
 - Rendering: **anointed** (translation; candidate)

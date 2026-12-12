@@ -7328,6 +7328,74 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"dominion\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "mashal",
+      "rendering": "rule",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "ruled",
+        "pastParticiple": "ruled",
+        "presentParticiple": "ruling",
+        "thirdPerson": "rules"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "משל",
+          "strongs": "H4910",
+          "translit": "mashal",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.3.16",
+              "token": "4910"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.21.8",
+              "token": "4910"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἄρχω",
+          "strongs": null,
+          "translit": "archo",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.4.17",
+              "token": "ἄρχω"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.1.45",
+              "token": "ἄρχω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ἄρχω (86 tokens in 86 NT verses). LXX Gen.1.18 (inspected) reads ἄρχειν τῆς ἡμέρας καὶ τῆς νυκτός.",
+        "decision": null
+      },
+      "rationale": "H4910 (81 tokens in 74 verses, main text; 1 note reading(s) not counted). Verb 'rule' (ruled, ruling, rules), unowned; kept distinct from radah (H7287a, 'dominate') and malak ('reign'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'rule' and H4910–ἄρχω correspondence (note ἄρχω also stands for radah in LXX Gen.1.26, 28).",
+        "Research: docs/research/lemma/mashal.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"rule\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

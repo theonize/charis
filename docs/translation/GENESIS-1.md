@@ -38,7 +38,7 @@
 
 **1:17** and give* them* elohim in expanse* the heavens to shine upon* the land
 
-**1:18** and to מְשֹׁל in the day and in the night and to separate between the light and between the darkness and see elohim for* good
+**1:18** and to rule in the day and in the night and to separate between the light and between the darkness and see elohim for* good
 
 **1:19** and be evening and be morning day fourth
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 604 in English, 71 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 605 in English, 70 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -94,7 +94,6 @@
 | `6960 b` | 1 |
 | `4723 c` | 1 |
 | `1876` | 1 |
-| `4910` | 1 |
 | `8318` | 1 |
 | `5774 a` | 1 |
 | `8577 b` | 1 |
