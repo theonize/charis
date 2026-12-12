@@ -350,8 +350,8 @@ Research notes:
 
 ## at
 
-- Rendering: **thou \(f\)** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **thou \(f\)** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "thou \(f\)" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Second person feminine singular: אַתְּ \(H859 c, 57 tokens\) and the 2fs suffix \(1,748\). Feminine marked '\(f\)', as approved for now. The variant אתי \(H859 b, 7 tokens\) is not entered. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
