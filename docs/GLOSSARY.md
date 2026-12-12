@@ -5438,8 +5438,8 @@ Research notes:
 
 ## zevach
 
-- Rendering: **sacrifice** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **sacrifice** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "sacrifice" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: "sacrifice" is the plain English noun for the slaughtered offering denoted by zevach and the cultic offering denoted by θυσία. Source distribution by the repository parsers: OSHB H2077 occurs in 162 tokens \(103 bare 2077, the rest with prefixes such as c/, l/, m/, d/, b/\); MorphGNT θυσία occurs in 28 tokens. The term is not used by any existing entry. It must stay distinct from future entries for the general offering vocabulary \(e.g. qorban, minchah, olah, δῶρον, προσφορά\), so "offering" is deliberately not claimed here. Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed research pairing of H2077 זֶבַח with θυσία. The independent OSHB and MorphGNT attestations do not establish equivalence; no LXX corpus is vendored, so LXX support for this correspondence is unverified.
 - Correspondence decision: None (human review required)

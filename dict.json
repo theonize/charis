@@ -3816,7 +3816,7 @@
       "id": "zevach",
       "rendering": "sacrifice",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "plural": "sacrifices"
       },
@@ -3863,7 +3863,11 @@
         "OSHB tags the Gen.31.54 occurrence as 2077; the numeric identity aggregates the prefixed tokens.",
         "Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"sacrifice\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "mashiach",
