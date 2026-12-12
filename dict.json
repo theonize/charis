@@ -3515,7 +3515,7 @@
       "id": "yasha",
       "rendering": "save",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "thirdPerson": "saves",
         "past": "saved",
@@ -3564,7 +3564,11 @@
         "English forms are supplied English inflections pending human review.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"save\" and its listed forms approved by explicit human instruction (\"#2 is approved\", in reply to Group 2 of the candidate promotion triage, renderings only). Correspondence remains separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "bachar",

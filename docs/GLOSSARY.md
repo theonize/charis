@@ -5187,8 +5187,8 @@ Research notes:
 
 ## yasha
 
-- Rendering: **save** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **save** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "save" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: "save" is the plain English verb covering both rescue from danger and deliverance in the Hebrew \(OSHB H3467: 206 tokens, including prefixed variants c/, l/, d/, m/, c/l/; stem distribution not verified here\) and the Greek \(MorphGNT σῴζω: 106 tokens\). No existing entry owns "deliver"; if one is later proposed for a neighboring family, the two should stay separable. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed research pairing of H3467 with σῴζω. The independent OSHB and MorphGNT attestations do not establish equivalence; no LXX corpus is vendored, so LXX support for this correspondence is unverified.
 - Correspondence decision: None (human review required)
