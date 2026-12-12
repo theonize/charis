@@ -3024,6 +3024,43 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G2564; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## qaton
+
+- Rendering: **small** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "small" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H6996b \(55 tokens in 54 verses, main text\). Adjective H6996b 'small' \(smaller, smallest\), unowned; entered with homograph letter H6996b \(check H6996a relation\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — μικρός \(46 tokens in 43 NT verses\). LXX Gen.1.16 \(inspected\) uses comparative ἐλάσσω; μικρός is the standard Greek positive adjective counterpart.
+- Correspondence decision: None (human review required)
+
+### grk: μικρός
+
+Transliteration: mikros; Strong’s: not supplied by source.
+
+Source lemma spelling: μικρός (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.4.31 — lemma token: μικρός
+- morphgnt: MATT.10.42 — lemma token: μικρός
+
+### heb: קטן
+
+Transliteration: qaton; Strong’s: H6996b.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6996b (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: 1Kgs.3.7 — lemma token: 6996 b
+- oshb: 1Sam.2.19 — lemma token: 6996 b
+
+Grammatical forms:
+
+- comparative: smaller
+- superlative: smallest
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'small' \(vs 'little'\) and whether H6996a/H6996b should stay split.
+- Research: docs/research/lemma/qaton.md
+
 ## qodesh
 
 - Rendering: **qodesh** (transliteration; decided)

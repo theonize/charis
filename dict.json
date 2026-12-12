@@ -6810,6 +6810,72 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"great\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "qaton",
+      "rendering": "small",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "comparative": "smaller",
+        "superlative": "smallest"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "קטן",
+          "strongs": "H6996b",
+          "translit": "qaton",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "1Sam.2.19",
+              "token": "6996 b"
+            },
+            {
+              "source": "oshb",
+              "ref": "1Kgs.3.7",
+              "token": "6996 b"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "μικρός",
+          "strongs": null,
+          "translit": "mikros",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.10.42",
+              "token": "μικρός"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.4.31",
+              "token": "μικρός"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "μικρός (46 tokens in 43 NT verses). LXX Gen.1.16 (inspected) uses comparative ἐλάσσω; μικρός is the standard Greek positive adjective counterpart.",
+        "decision": null
+      },
+      "rationale": "H6996b (55 tokens in 54 verses, main text). Adjective H6996b 'small' (smaller, smallest), unowned; entered with homograph letter H6996b (check H6996a relation). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'small' (vs 'little') and whether H6996a/H6996b should stay split.",
+        "Research: docs/research/lemma/qaton.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"small\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
