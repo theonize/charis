@@ -4615,8 +4615,8 @@ Research notes:
 
 ## tachat
 
-- Rendering: **under** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **under** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "under" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Preposition H8478 \(505 tokens in 450 verses, main text; 6 note readings not counted; 2 tokens in Genesis 1:7, 9\). 'under' is unowned and pairs cleanly with 'upon' \(al\); substitution uses \('instead of'\) may need later PR2 review. Counts show distribution, not semantic fit.
 - Correspondence: **suggested** — LXX Gen.1.7 and 1.9 \(inspected\) read ὑποκάτω; across the LXX ὑπό \(495 words\) and ἀντί \(390 words, substitution uses\) also answer תַּחַת. Aramaic twin H8460 תְּחוֹת occurs 4 times. All four are recorded as suggestions rather than forcing a single counterpart.
 - Correspondence decision: None (human review required)

@@ -2,7 +2,7 @@
 
 - **Identities**: `H8478` (heb); considered: `H8460` (arc), `ὑποκάτω` (grk), `ὑπό` (grk), `ἀντί` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H8478` (OSHB): 505 tokens in 450 verses (main text); 6 note readings not counted (`2Sam.2.23`, `2Sam.3.12`, `2Sam.16.8`, `Job.9.13`, `Isa.55.13`, `Ezek.42.9`). Consonantal forms: `תחת` (373), `תחתי` (132). Occurs in 36 OT books; 2 tokens in Genesis 1 (`Gen.1.7`, `1.9`).

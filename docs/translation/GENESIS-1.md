@@ -16,11 +16,11 @@
 
 **1:6** and say elohim be expanse* in midst the waters and be separate between waters to waters
 
-**1:7** and make* elohim the expanse* and separate between the waters which from under* to the expanse* and between the waters which from upon to the expanse* and be so
+**1:7** and make* elohim the expanse* and separate between the waters which from under to the expanse* and between the waters which from upon to the expanse* and be so
 
 **1:8** and call elohim to the expanse* heavens and be evening and be morning day second
 
-**1:9** and say elohim collect the waters from under* the heavens toward place one and see the dry land and be so
+**1:9** and say elohim collect the waters from under the heavens toward place one and see the dry land and be so
 
 **1:10** and call elohim to the dry land land and to collection the waters call seas* and see elohim for good
 
@@ -92,6 +92,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - min-kind: 10
 - natan: 2
 - raqia: 9
-- tachat: 2
 - tselem: 3
 - yam: 4
