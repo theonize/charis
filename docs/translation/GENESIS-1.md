@@ -54,7 +54,7 @@
 
 **1:25** and make* elohim beast* the land to kind* her* and the בְּהֵמָה to kind* her* and all* רֶמֶשׂ the ground to kind* his* and see elohim for* good
 
-**1:26** and say elohim make* man in image* our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the sea* and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
+**1:26** and say elohim make* man in image* our* as likeness* our* and יִרְדּוּ in דְגַת the sea* and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
 
 **1:27** and bara elohim the man in image* his* in image* elohim bara him* זָכָר and נְקֵבָה bara them*
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 580 in English, 95 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 581 in English, 94 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -115,7 +115,6 @@
 | `8577 b` | 1 |
 | `3671` | 1 |
 | `2549` | 1 |
-| `1823` | 1 |
 | `2145` | 1 |
 | `5347` | 1 |
 | `3533` | 1 |
@@ -143,6 +142,7 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - barak: 2
 - chay: 5
 - chayyah: 3
+- demut: 1
 - el-prep: 1
 - hem: 6
 - hi: 5

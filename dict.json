@@ -6125,6 +6125,61 @@
         "Research: docs/research/lemma/tselem.md"
       ],
       "decision": null
+    },
+    {
+      "id": "demut",
+      "rendering": "likeness",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "likenesses"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "דמות",
+          "strongs": "H1823",
+          "translit": "demut",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.26",
+              "token": "k/1823"
+            },
+            {
+              "source": "oshb",
+              "ref": "Ezek.1.5",
+              "token": "1823"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ὁμοίωσις",
+          "strongs": null,
+          "translit": "homoiosis",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "JAM.3.9",
+              "token": "ὁμοίωσις"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "LXX Gen.1.26 (inspected) renders כִּדְמוּתֵנוּ with καθ᾿ ὁμοίωσιν, and NT hapax ὁμοίωσις at JAM.3.9 (opened) directly echoes Gen.1.26 (καθ’ ὁμοίωσιν θεοῦ; judgement as an allusion).",
+        "decision": null
+      },
+      "rationale": "Noun H1823 (25 tokens in 22 verses, main text; 1 token in Genesis 1:26) paired with ὁμοίωσις (1 token in 1 NT verse, JAM.3.9). 'likeness' (likenesses) is unowned and stays distinct from tselem ('image'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 2); no approval implied.",
+        "Research: docs/research/lemma/demut.md"
+      ],
+      "decision": null
     }
   ]
 }

@@ -1106,6 +1106,40 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4655; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## demut
+
+- Rendering: **likeness** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Noun H1823 \(25 tokens in 22 verses, main text; 1 token in Genesis 1:26\) paired with ὁμοίωσις \(1 token in 1 NT verse, JAM.3.9\). 'likeness' \(likenesses\) is unowned and stays distinct from tselem \('image'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — LXX Gen.1.26 \(inspected\) renders כִּדְמוּתֵנוּ with καθ᾿ ὁμοίωσιν, and NT hapax ὁμοίωσις at JAM.3.9 \(opened\) directly echoes Gen.1.26 \(καθ’ ὁμοίωσιν θεοῦ; judgement as an allusion\).
+- Correspondence decision: None (human review required)
+
+### grk: ὁμοίωσις
+
+Transliteration: homoiosis; Strong’s: not supplied by source.
+
+Source lemma spelling: ὁμοίωσις (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: JAM.3.9 — lemma token: ὁμοίωσις
+
+### heb: דמות
+
+Transliteration: demut; Strong’s: H1823.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1823 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Ezek.1.5 — lemma token: 1823
+- oshb: Gen.1.26 — lemma token: k/1823
+
+Grammatical forms:
+
+- plural: likenesses
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
+- Research: docs/research/lemma/demut.md
+
 ## diakonos
 
 - Rendering: **deacon** (translation; decided)
