@@ -4157,7 +4157,7 @@
       "id": "kyrieuo",
       "rendering": "lord over",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "thirdPerson": "lords over",
         "past": "lorded over",
@@ -4192,7 +4192,11 @@
         "Open question: phrasal verb forms are a human decision.",
         "MorphGNT supplies no Strong's numbers; transliteration is a manual research label."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"lord over\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "kyriotes",

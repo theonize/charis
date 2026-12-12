@@ -2557,8 +2557,8 @@ Research notes:
 
 ## kyrieuo
 
-- Rendering: **lord over** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **lord over** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "lord over" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Denominative verb of κύριος: to exercise lordship over \(Rom 6:9 death no longer lords over him; Luke 22:25 kings of the gentiles\). 'lord over' keeps the visible link to 'lord' \(kyrios\) that 'rule' or 'dominate' would sever, and leaves 'rule' free for other lemmas. Distribution: MorphGNT 7 tokens. Counts establish distribution, not semantic fit.
 - Correspondence: **unresolved** — No Hebrew counterpart selected. Research lead: מָשַׁל \(H4910, 'rule'\) is a plausible semantic neighbor, but no LXX corpus is vendored to check usage; not paired. Gap to close under P2.
 - Correspondence decision: None (human review required)
