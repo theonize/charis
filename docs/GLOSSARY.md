@@ -3979,8 +3979,8 @@ Research notes:
 
 ## raqia
 
-- Rendering: **expanse** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **expanse** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "expanse" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Noun H7549 \(17 tokens in 15 verses, main text, always singular; 9 tokens in Genesis 1\). 'expanse' is unowned and reflects the Hebrew root sense without importing Latin 'firmament'; transliterated loanword 'raqia' is also weighed in the research note. Counts show distribution, not semantic fit.
 - Correspondence: **suggested** — LXX Gen.1.7 and 1.20 \(inspected\) translate רָקִיעַ with στερέωμα \(30 LXX words in 12 books\), but in the NT στερέωμα is a hapax at COL.2.5 meaning 'firmness/steadfastness of faith'. Recorded as a suggestion rather than forcing a pair that would strain COL.2.5.
 - Correspondence decision: None (human review required)

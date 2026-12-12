@@ -14,11 +14,11 @@
 
 **1:5** and call elohim to the light day and to the darkness call night and be evening and be morning day one
 
-**1:6** and say elohim be expanse* in midst the waters and be separate between waters to waters
+**1:6** and say elohim be expanse in midst the waters and be separate between waters to waters
 
-**1:7** and make elohim the expanse* and separate between the waters which from under to the expanse* and between the waters which from upon to the expanse* and be so
+**1:7** and make elohim the expanse and separate between the waters which from under to the expanse and between the waters which from upon to the expanse and be so
 
-**1:8** and call elohim to the expanse* heavens and be evening and be morning day second
+**1:8** and call elohim to the expanse heavens and be evening and be morning day second
 
 **1:9** and say elohim collect the waters from under the heavens toward place one and see the dry land and be so
 
@@ -30,19 +30,19 @@
 
 **1:13** and be evening and be morning day third
 
-**1:14** and say elohim be luminaries in expanse* the heavens to separate between the day and between the night and be to signs and to appointed times and to days and years
+**1:14** and say elohim be luminaries in expanse the heavens to separate between the day and between the night and be to signs and to appointed times and to days and years
 
-**1:15** and be to luminaries in expanse* the heavens to shine upon the land and be so
+**1:15** and be to luminaries in expanse the heavens to shine upon the land and be so
 
 **1:16** and make elohim two the luminaries the great the luminary the great to dominion the day and the luminary the small to dominion the night and the stars
 
-**1:17** and give them elohim in expanse* the heavens to shine upon the land
+**1:17** and give them elohim in expanse the heavens to shine upon the land
 
 **1:18** and to rule in the day and in the night and to separate between the light and between the darkness and see elohim for good
 
 **1:19** and be evening and be morning day fourth
 
-**1:20** and say elohim swarm the waters swarmer soul living* and fowl fly upon the land upon face expanse* the heavens
+**1:20** and say elohim swarm the waters swarmer soul living* and fowl fly upon the land upon face expanse the heavens
 
 **1:21** and bara elohim the tannins the great and all soul the living* the creep which swarm the waters to kind* their and all fowl wing to kind* his and see elohim for good
 
@@ -89,6 +89,5 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - chayyah: 3
 - demut: 1
 - min-kind: 10
-- raqia: 9
 - tselem: 3
 - yam: 4

@@ -2,7 +2,7 @@
 
 - **Identities**: `H7549` (heb); considered: `στερέωμα` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H7549` (OSHB): 17 tokens in 15 verses (main text); 0 note readings. Consonantal form: `רקיע` (17). Books: Genesis (9: `1:6`, `1:7` ×3, `1:8`, `1:14`, `1:15`, `1:17`, `1:20`), Psalms (2), Ezekiel (5), Daniel (1).

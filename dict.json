@@ -5854,7 +5854,7 @@
       "id": "raqia",
       "rendering": "expanse",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -5903,7 +5903,11 @@
         "Open questions: 'expanse' vs 'firmament' vs loanword 'raqia' (P4); whether στερέωμα stays unpaired as an NT hapax.",
         "Research: docs/research/lemma/raqia.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"expanse\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "min-kind",
