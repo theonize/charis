@@ -60,7 +60,7 @@
 
 **1:28** and bless them* elohim and say to them* elohim bear fruit and multiply and fill the land and subdue her* and dominate in fish the sea* and in fowl the heavens and in all* living* the creep upon* the land
 
-**1:29** and say elohim behold give* to you* all* herb sow seed which* upon* face all* the land and all* the tree which* in him* fruit tree sow seed to you* be to food
+**1:29** and say elohim behold give* to you all* herb sow seed which* upon* face all* the land and all* the tree which* in him* fruit tree sow seed to you be to food
 
 **1:30** and to all* beast* the land and to all* fowl the heavens and to all* creep upon* the land which* in him* soul living* all* green herb to food and be so*
 
@@ -88,7 +88,6 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - al: 12
 - asah: 7
 - asher: 9
-- attem: 2
 - chay: 5
 - chayyah: 3
 - demut: 1
