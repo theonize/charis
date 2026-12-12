@@ -62,8 +62,8 @@ Research notes:
 
 ## ahav
 
-- Rendering: **love** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **love** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "love" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Ahav is the general Hebrew verb of love \(Gen.22.2, whom you love\); ἀγαπάω is the principal NT verb of love \(Matt.5.43, you shall love your neighbor\). Plain love is the natural English verb and is not owned by any entry; chesed deliberately owns only the compound steadfast love and its notes reserve love for ahav/agape research. Source distribution by the repository parsers: OSHB numeric identity 157 occurs in 211 tokens \(143 unprefixed, 68 with prefixes such as c/157, l/157, s/157, d/157\); MorphGNT ἀγαπάω occurs in 143 tokens. Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed ahav \(H157\)–ἀγαπάω research pairing only. The independent OSHB and MorphGNT attestations do not establish translation equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
 - Correspondence decision: None (human review required)

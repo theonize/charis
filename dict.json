@@ -3694,7 +3694,7 @@
       "id": "ahav",
       "rendering": "love",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "thirdPerson": "loves",
         "past": "loved",
@@ -3745,7 +3745,11 @@
         "OSHB records prefixed forms such as c/157 and l/157; the attestation token is the unprefixed lemma attribute at Gen.22.2.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"love\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "barak",
