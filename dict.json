@@ -5299,7 +5299,7 @@
       "id": "kol",
       "rendering": "all",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -5372,7 +5372,11 @@
         "Open questions: whether Aramaic H3606 joins this entry as its arc lemma.",
         "Research: docs/research/lemma/kol.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"all\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "asher",

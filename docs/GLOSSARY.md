@@ -2468,8 +2468,8 @@ Research notes:
 
 ## kol
 
-- Rendering: **all** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **all** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "all" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Quantifier H3605 \(5,413 tokens in 4,241 verses, main text; 4 note readings not counted; 14 tokens in Genesis 1\) paired with πᾶς \(1,244 tokens in 1,083 verses\). 'all' is unowned and handles both collective and distributive constructions while leaving 'whole' free for ὅλος. Counts show distribution, not semantic fit.
 - Correspondence: **candidate** — πᾶς is the standard Greek counterpart of כֹּל across LXX Gen.1.21, 1.26, and 1.29 \(inspected; 6,827 LXX words in 59 books\) and the NT \(1,244 tokens in 1,083 verses\). Aramaic twin H3606 כֹּל is listed as a suggestion.
 - Correspondence decision: None (human review required)

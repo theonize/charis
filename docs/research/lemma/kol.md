@@ -2,7 +2,7 @@
 
 - **Identities**: `H3605` (heb), `πᾶς` (grk); considered: `H3606` (arc)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H3605` (OSHB): 5,413 tokens in 4,241 verses (main text; 5,412 Hebrew, 1 Aramaic tag); 4 note readings not counted (`Jer.33.8`, `Lam.4.12`, `Ezek.9.11`, `Dan.7.19`). Consonantal forms: `כל` (5,410), `כול` (2), `ל` (1). Occurs in every OT book; 14 tokens in Genesis 1.
