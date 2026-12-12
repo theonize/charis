@@ -7769,6 +7769,74 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"fill\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "dasha",
+      "rendering": "sprout",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "sprouted",
+        "pastParticiple": "sprouted",
+        "presentParticiple": "sprouting",
+        "thirdPerson": "sprouts"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "דשא",
+          "strongs": "H1876",
+          "translit": "dasha",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.11",
+              "token": "1876"
+            },
+            {
+              "source": "oshb",
+              "ref": "Joel.2.22",
+              "token": "1876"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "βλαστάνω",
+          "strongs": null,
+          "translit": "blastano",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.13.26",
+              "token": "βλαστάνω"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.4.27",
+              "token": "βλαστάνω"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "βλαστάνω (4 tokens in 4 NT verses). LXX Gen.1.11 (inspected) reads βλαστησάτω.",
+        "decision": null
+      },
+      "rationale": "H1876 (2 tokens in 2 verses, main text). Verb H1876 (2 tokens: Gen.1.11, Joel.2.22) 'sprout' (sprouted, sprouting, sprouts), unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 5); no approval implied.",
+        "Open questions: Confirm 'sprout' and H1876–βλαστάνω correspondence.",
+        "Research: docs/research/lemma/dasha.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"sprout\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

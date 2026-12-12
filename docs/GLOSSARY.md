@@ -1141,6 +1141,45 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4655; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## dasha
+
+- Rendering: **sprout** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "sprout" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H1876 \(2 tokens in 2 verses, main text\). Verb H1876 \(2 tokens: Gen.1.11, Joel.2.22\) 'sprout' \(sprouted, sprouting, sprouts\), unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — βλαστάνω \(4 tokens in 4 NT verses\). LXX Gen.1.11 \(inspected\) reads βλαστησάτω.
+- Correspondence decision: None (human review required)
+
+### grk: βλαστάνω
+
+Transliteration: blastano; Strong’s: not supplied by source.
+
+Source lemma spelling: βλαστάνω (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.4.27 — lemma token: βλαστάνω
+- morphgnt: MATT.13.26 — lemma token: βλαστάνω
+
+### heb: דשא
+
+Transliteration: dasha; Strong’s: H1876.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1876 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.11 — lemma token: 1876
+- oshb: Joel.2.22 — lemma token: 1876
+
+Grammatical forms:
+
+- past: sprouted
+- pastParticiple: sprouted
+- presentParticiple: sprouting
+- thirdPerson: sprouts
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 5\); no approval implied.
+- Open questions: Confirm 'sprout' and H1876–βλαστάνω correspondence.
+- Research: docs/research/lemma/dasha.md
+
 ## demut
 
 - Rendering: **likeness** (translation; candidate)
