@@ -5137,7 +5137,7 @@
       "id": "al",
       "rendering": "upon",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {},
       "lemmas": [
         {
@@ -5217,7 +5217,11 @@
         "Open questions: 'upon' vs 'on'/'over'; ἐπί vs ἐπάνω; whether Aramaic H5922 shares this entry.",
         "Research: docs/research/lemma/al.md"
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"upon\" and its listed forms approved by explicit human instruction (\"#2 is approved\", in reply to Group 2 of the candidate promotion triage, renderings only). Correspondence remains separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "ki",

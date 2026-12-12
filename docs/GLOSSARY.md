@@ -102,8 +102,8 @@ Research notes:
 
 ## al
 
-- Rendering: **upon** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **upon** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "upon" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Preposition H5921a \(5,764 tokens in 4,484 verses, main text; 6 note readings not counted; 12 tokens in Genesis 1\). 'upon' is unowned, covers spatial contact/position above and metaphorical charge/authority, and leaves 'on' and 'over' unowned. Counts show distribution, not semantic fit.
 - Correspondence: **suggested** — Checked LXX witnesses split between ἐπάνω \(LXX Gen.1.2, 1.7, 1.29, inspected\) and ἐπί \(LXX Gen.1.11, 1.20, 1.26, inspected; 7,313 LXX words\). Aramaic H5922 על is the same preposition in Ezra and Daniel. Both Greek prepositions and the Aramaic twin are recorded as suggestions pending author adjudication.
 - Correspondence decision: None (human review required)

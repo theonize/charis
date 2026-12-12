@@ -6,7 +6,7 @@
 
 **1:1** in reshith bara elohim the heavens and the land
 
-**1:2** and the land be tohu and bohu and darkness upon* face abyss and ruach elohim flutter upon* face the waters
+**1:2** and the land be tohu and bohu and darkness upon face abyss and ruach elohim flutter upon face the waters
 
 **1:3** and say elohim be light and be light
 
@@ -16,7 +16,7 @@
 
 **1:6** and say elohim be expanse* in midst the waters and be separate between waters to waters
 
-**1:7** and make* elohim the expanse* and separate between the waters which* from under* to the expanse* and between the waters which* from upon* to the expanse* and be so*
+**1:7** and make* elohim the expanse* and separate between the waters which* from under* to the expanse* and between the waters which* from upon to the expanse* and be so*
 
 **1:8** and call elohim to the expanse* heavens and be evening and be morning day second
 
@@ -24,7 +24,7 @@
 
 **1:10** and call elohim to the dry land land and to collection the waters call seas* and see elohim for* good
 
-**1:11** and say elohim sprout the land grass herb sow seed tree fruit make* fruit to kind* his which* seed his in him upon* the land and be so*
+**1:11** and say elohim sprout the land grass herb sow seed tree fruit make* fruit to kind* his which* seed his in him upon the land and be so*
 
 **1:12** and go out the land grass herb sow seed to kind* his and tree make* fruit which* seed his in him to kind* his and see elohim for* good
 
@@ -32,17 +32,17 @@
 
 **1:14** and say elohim be luminaries in expanse* the heavens to separate between the day and between the night and be to signs and to appointed times and to days and years
 
-**1:15** and be to luminaries in expanse* the heavens to shine upon* the land and be so*
+**1:15** and be to luminaries in expanse* the heavens to shine upon the land and be so*
 
 **1:16** and make* elohim two the luminaries the great the luminary the great to dominion the day and the luminary the small to dominion the night and the stars
 
-**1:17** and give* them elohim in expanse* the heavens to shine upon* the land
+**1:17** and give* them elohim in expanse* the heavens to shine upon the land
 
 **1:18** and to rule in the day and in the night and to separate between the light and between the darkness and see elohim for* good
 
 **1:19** and be evening and be morning day fourth
 
-**1:20** and say elohim swarm the waters swarmer soul living* and fowl fly upon* the land upon* face expanse* the heavens
+**1:20** and say elohim swarm the waters swarmer soul living* and fowl fly upon the land upon face expanse* the heavens
 
 **1:21** and bara elohim the tannins the great and all* soul the living* the creep which* swarm the waters to kind* their and all* fowl wing to kind* his and see elohim for* good
 
@@ -54,15 +54,15 @@
 
 **1:25** and make* elohim beast* the land to kind* her and the livestock to kind* her and all* creeper the ground to kind* his and see elohim for* good
 
-**1:26** and say elohim make* man in image* our as likeness* our and dominate in fish the sea* and in fowl the heavens and in the livestock and in all* the land and in all* the creeper the creep upon* the land
+**1:26** and say elohim make* man in image* our as likeness* our and dominate in fish the sea* and in fowl the heavens and in the livestock and in all* the land and in all* the creeper the creep upon the land
 
 **1:27** and bara elohim the man in image* his in image* elohim bara him male and female bara them
 
-**1:28** and bless them elohim and say to them elohim bear fruit and multiply and fill the land and subdue her and dominate in fish the sea* and in fowl the heavens and in all* living* the creep upon* the land
+**1:28** and bless them elohim and say to them elohim bear fruit and multiply and fill the land and subdue her and dominate in fish the sea* and in fowl the heavens and in all* living* the creep upon the land
 
-**1:29** and say elohim behold give* to you all* herb sow seed which* upon* face all* the land and all* the tree which* in him fruit tree sow seed to you be to food
+**1:29** and say elohim behold give* to you all* herb sow seed which* upon face all* the land and all* the tree which* in him fruit tree sow seed to you be to food
 
-**1:30** and to all* beast* the land and to all* fowl the heavens and to all* creep upon* the land which* in him soul living* all* green herb to food and be so*
+**1:30** and to all* beast* the land and to all* fowl the heavens and to all* creep upon the land which* in him soul living* all* green herb to food and be so*
 
 **1:31** and see elohim all* which* make* and behold good exceedingly and be evening and be morning day the sixth
 
@@ -85,7 +85,6 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 
 ## Candidate renderings used
 
-- al: 12
 - asah: 7
 - asher: 9
 - chay: 5

@@ -2,7 +2,7 @@
 
 - **Identities**: `H5921a` (heb); considered: `H5922` (arc), `ἐπί` (grk), `ἐπάνω` (grk)
 - **Checked**: 2026-12-11, by Antigravity
-- **State**: entry proposed
+- **State**: entry decided
 
 ## Distribution
 - `H5921a` (OSHB): 5,764 tokens in 4,484 verses (main text; 5,763 Hebrew, 1 Aramaic tag); 6 note readings not counted (`1Sam.2.10`, `2Sam.20.8`, `1Kgs.20.41`, `Ezra.7.18`, `Job.7.1`, `Jer.49.30`). Consonantal forms: `על` (4,426), `עלי` (1,338). Occurs in every OT book; 12 tokens in Genesis 1.
