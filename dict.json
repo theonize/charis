@@ -6180,6 +6180,69 @@
         "Research: docs/research/lemma/demut.md"
       ],
       "decision": null
+    },
+    {
+      "id": "sheni",
+      "rendering": "second",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "שני",
+          "strongs": "H8145",
+          "translit": "sheni",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.8",
+              "token": "8145"
+            },
+            {
+              "source": "oshb",
+              "ref": "Lev.13.5",
+              "token": "8145"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "δεύτερος",
+          "strongs": null,
+          "translit": "deuteros",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.21.30",
+              "token": "δεύτερος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.12.21",
+              "token": "δεύτερος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "δεύτερος (44 tokens in 43 NT verses). LXX Gen.1.8 (inspected) reads ἡμέρα δευτέρα.",
+        "decision": null
+      },
+      "rationale": "H8145 (157 tokens in 152 verses, main text). Ordinal adjective 'second', unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 3); no approval implied.",
+        "Open questions: Confirm 'second' and H8145–δεύτερος correspondence.",
+        "Research: docs/research/lemma/sheni.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"second\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

@@ -3193,6 +3193,42 @@ Research notes:
 - Firmament or expanse belongs to raqia \(H7549\), not here; sky is left unowned.
 - The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## sheni
+
+- Rendering: **second** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "second" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H8145 \(157 tokens in 152 verses, main text\). Ordinal adjective 'second', unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — δεύτερος \(44 tokens in 43 NT verses\). LXX Gen.1.8 \(inspected\) reads ἡμέρα δευτέρα.
+- Correspondence decision: None (human review required)
+
+### grk: δεύτερος
+
+Transliteration: deuteros; Strong’s: not supplied by source.
+
+Source lemma spelling: δεύτερος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.12.21 — lemma token: δεύτερος
+- morphgnt: MATT.21.30 — lemma token: δεύτερος
+
+### heb: שני
+
+Transliteration: sheni; Strong’s: H8145.
+
+Manual Hebrew headword label; not source-verified. Source identity: H8145 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.8 — lemma token: 8145
+- oshb: Lev.13.5 — lemma token: 8145
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 3\); no approval implied.
+- Open questions: Confirm 'second' and H8145–δεύτερος correspondence.
+- Research: docs/research/lemma/sheni.md
+
 ## sheol
 
 - Rendering: **sheol** (transliteration; decided)

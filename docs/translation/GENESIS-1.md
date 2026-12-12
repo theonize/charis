@@ -18,7 +18,7 @@
 
 **1:7** and make* elohim the expanse* and separate between the waters which* from under* to the expanse* and between the waters which* from upon* to the expanse* and be so*
 
-**1:8** and call elohim to the expanse* heavens and be evening and be morning day שֵׁנִי
+**1:8** and call elohim to the expanse* heavens and be evening and be morning day second
 
 **1:9** and say elohim יִקָּווּ the waters from under* the heavens toward* מָקוֹם one and see the יַּבָּשָׁה and be so*
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 581 in English, 94 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 582 in English, 93 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -96,7 +96,6 @@
 | `2009` | 2 |
 | `402` | 2 |
 | `8432` | 1 |
-| `8145` | 1 |
 | `6960 b` | 1 |
 | `4725` | 1 |
 | `4723 c` | 1 |
