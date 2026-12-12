@@ -3905,6 +3905,42 @@ Research notes:
 - Open questions: 'expanse' vs 'firmament' vs loanword 'raqia' \(P4\); whether στερέωμα stays unpaired as an NT hapax.
 - Research: docs/research/lemma/raqia.md
 
+## remes
+
+- Rendering: **creeper** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "creeper" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H7431 \(17 tokens in 17 verses, main text\). Noun 'creeper' \(creepers\), unowned; keeps H7431 distinct from sherets \(H8318, 'swarmer'\). Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — ἑρπετόν \(4 tokens in 4 NT verses\). LXX Gen.1.24, 1.25, 1.26 \(inspected\) read ἑρπετόν \(4 NT tokens\).
+- Correspondence decision: None (human review required)
+
+### grk: ἑρπετόν
+
+Transliteration: herpeton; Strong’s: not supplied by source.
+
+Source lemma spelling: ἑρπετόν (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: ACTS.10.12 — lemma token: ἑρπετόν
+- morphgnt: ROM.1.23 — lemma token: ἑρπετόν
+
+### heb: רמש
+
+Transliteration: remes; Strong’s: H7431.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7431 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.25 — lemma token: 7431
+- oshb: Ps.104.25 — lemma token: 7431
+
+Grammatical forms:
+
+- plural: creepers
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'creeper' \(vs 'creeping thing'\) and H7431–ἑρπετόν correspondence.
+- Research: docs/research/lemma/remes.md
+
 ## reshith
 
 - Rendering: **reshith** (transliteration; decided)

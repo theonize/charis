@@ -8863,6 +8863,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"creep\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "remes",
+      "rendering": "creeper",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "creepers"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "רמש",
+          "strongs": "H7431",
+          "translit": "remes",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.25",
+              "token": "7431"
+            },
+            {
+              "source": "oshb",
+              "ref": "Ps.104.25",
+              "token": "7431"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἑρπετόν",
+          "strongs": null,
+          "translit": "herpeton",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "ACTS.10.12",
+              "token": "ἑρπετόν"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "ROM.1.23",
+              "token": "ἑρπετόν"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ἑρπετόν (4 tokens in 4 NT verses). LXX Gen.1.24, 1.25, 1.26 (inspected) read ἑρπετόν (4 NT tokens).",
+        "decision": null
+      },
+      "rationale": "H7431 (17 tokens in 17 verses, main text). Noun 'creeper' (creepers), unowned; keeps H7431 distinct from sherets (H8318, 'swarmer'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'creeper' (vs 'creeping thing') and H7431–ἑρπετόν correspondence.",
+        "Research: docs/research/lemma/remes.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"creeper\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
