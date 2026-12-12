@@ -1177,6 +1177,34 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G4655; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## dagah
+
+- Rendering: **fish** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fish" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H1710 \(15 tokens in 13 verses, main text\). Collective noun 'fish' \(fishes\), unowned; note masculine neighbor דָּג \(H1709\) will need its own distinct term or ruling. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.26 and 1.28 \(inspected\) read τῶν ἰχθύων \(ἰχθύς, 20 NT tokens\); note Hebrew also has masculine דָּג \(H1709\), so ἰχθύς is left suggested.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **ἰχθύς** (grk; attested MATT.7.10) — 20 tokens in 18 NT verses. LXX Gen.1.26 and 1.28 \(inspected\) read τῶν ἰχθύων \(ἰχθύς, 20 NT tokens\); note Hebrew also has masculine דָּג \(H1709\), so ἰχθύς is left suggested.
+
+### heb: דגה
+
+Transliteration: dagah; Strong’s: H1710.
+
+Manual Hebrew headword label; not source-verified. Source identity: H1710 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Deut.4.18 — lemma token: 1710
+- oshb: Ps.105.29 — lemma token: 1710
+
+Grammatical forms:
+
+- plural: fishes
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'fish' for H1710 \(vs H1709 דָּג\) and whether ἰχθύς pairs with H1710 or H1709.
+- Research: docs/research/lemma/dagah.md
+
 ## dasha
 
 - Rendering: **sprout** (translation; decided)

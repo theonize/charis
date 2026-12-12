@@ -54,11 +54,11 @@
 
 **1:25** and make* elohim beast* the land to kind* her* and the livestock to kind* her* and all* creeper the ground to kind* his* and see elohim for* good
 
-**1:26** and say elohim make* man in image* our* as likeness* our* and dominate in דְגַת the sea* and in fowl the heavens and in the livestock and in all* the land and in all* the creeper the creep upon* the land
+**1:26** and say elohim make* man in image* our* as likeness* our* and dominate in fish the sea* and in fowl the heavens and in the livestock and in all* the land and in all* the creeper the creep upon* the land
 
 **1:27** and bara elohim the man in image* his* in image* elohim bara him* זָכָר and נְקֵבָה bara them*
 
-**1:28** and bless* them* elohim and say to them* elohim bear fruit and רְבוּ and fill the land and subdue her* and dominate in דְגַת the sea* and in fowl the heavens and in all* living* the creep upon* the land
+**1:28** and bless* them* elohim and say to them* elohim bear fruit and רְבוּ and fill the land and subdue her* and dominate in fish the sea* and in fowl the heavens and in all* living* the creep upon* the land
 
 **1:29** and say elohim behold give* to you* all* herb sow seed which* upon* face all* the land and all* the tree which* in him* fruit tree sow seed to you* be to food
 
@@ -68,12 +68,11 @@
 
 ## Coverage
 
-701 morphemes: 668 in English, 7 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 670 in English, 5 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
 | `7235 a` | 3 |
-| `1710` | 2 |
 | `2145` | 1 |
 | `5347` | 1 |
 

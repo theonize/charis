@@ -9065,6 +9065,67 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"livestock\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "dagah",
+      "rendering": "fish",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "fishes"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "דגה",
+          "strongs": "H1710",
+          "translit": "dagah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Deut.4.18",
+              "token": "1710"
+            },
+            {
+              "source": "oshb",
+              "ref": "Ps.105.29",
+              "token": "1710"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.26 and 1.28 (inspected) read τῶν ἰχθύων (ἰχθύς, 20 NT tokens); note Hebrew also has masculine דָּג (H1709), so ἰχθύς is left suggested.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "ἰχθύς",
+            "strongs": null,
+            "rationale": "20 tokens in 18 NT verses. LXX Gen.1.26 and 1.28 (inspected) read τῶν ἰχθύων (ἰχθύς, 20 NT tokens); note Hebrew also has masculine דָּג (H1709), so ἰχθύς is left suggested.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.7.10",
+                "token": "ἰχθύς"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H1710 (15 tokens in 13 verses, main text). Collective noun 'fish' (fishes), unowned; note masculine neighbor דָּג (H1709) will need its own distinct term or ruling. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'fish' for H1710 (vs H1709 דָּג) and whether ἰχθύς pairs with H1710 or H1709.",
+        "Research: docs/research/lemma/dagah.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"fish\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }
