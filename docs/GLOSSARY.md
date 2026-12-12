@@ -223,8 +223,8 @@ Research notes:
 
 ## ani
 
-- Rendering: **I** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **I** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "I" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: First person singular: the free pronoun אֲנִי \(H589, 874 tokens\) and the 1cs suffix \(8,299\), which P1 makes one lemma. 'I', with 'me' and 'my' as its case forms. Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
