@@ -5966,6 +5966,89 @@
         "Research: docs/research/lemma/chay.md"
       ],
       "decision": null
+    },
+    {
+      "id": "chayyah",
+      "rendering": "beast",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {
+        "plural": "beasts"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "חיה",
+          "strongs": "H2416c",
+          "translit": "chayyah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.24",
+              "token": "c/2416 c"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.25",
+              "token": "2416 c"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "LXX Gen.1.24 (inspected) renders חַיְתוֹ־אֶרֶץ with θηρία τῆς γῆς (θηρίον, 46 NT tokens; 165 LXX words), while ζῷον (23 NT tokens; 38 LXX words) also answers חַיָּה in Ezekiel/Revelation. Aramaic twin H2423 חֵיוָא occurs 20 times in Daniel. All three are recorded as suggestions.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "θηρίον",
+            "strongs": null,
+            "rationale": "46 tokens in 38 NT verses; 165 LXX words; stands in LXX Gen.1.24 (inspected).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MARK.1.13",
+                "token": "θηρίον"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "ζῷον",
+            "strongs": null,
+            "rationale": "23 tokens in 20 NT verses; 38 LXX words; major counterpart alongside θηρίον (e.g. living creatures/beasts).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "HEB.13.11",
+                "token": "ζῷον"
+              }
+            ]
+          },
+          {
+            "lang": "arc",
+            "lemma": "חיוה",
+            "strongs": "H2423",
+            "rationale": "Aramaic twin noun: 20 tokens in 19 verses (main text; all in Daniel).",
+            "attestations": [
+              {
+                "source": "oshb",
+                "ref": "Dan.2.38",
+                "token": "2423"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Noun H2416c (106 tokens in 98 verses, main text; 1 note reading not counted; 3 tokens in Genesis 1:24, 25, 30). 'beast' (beasts) is unowned and keeps homograph H2416c distinct from H2416a chay ('living') and בְּהֵמָה (H929). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 2); no approval implied.",
+        "Open questions: θηρίον vs ζῷον; whether Aramaic H2423 joins this entry.",
+        "Research: docs/research/lemma/chayyah.md"
+      ],
+      "decision": null
     }
   ]
 }

@@ -50,9 +50,9 @@
 
 **1:23** and be evening and be morning day חֲמִישִׁי
 
-**1:24** and say elohim תּוֹצֵא the land soul living* to kind* her* בְּהֵמָה and רֶמֶשׂ and חַיְתוֹ land to kind* her* and be so*
+**1:24** and say elohim תּוֹצֵא the land soul living* to kind* her* בְּהֵמָה and רֶמֶשׂ and beast* land to kind* her* and be so*
 
-**1:25** and make* elohim חַיַּת the land to kind* her* and the בְּהֵמָה to kind* her* and all* רֶמֶשׂ the ground to kind* his* and see elohim for* good
+**1:25** and make* elohim beast* the land to kind* her* and the בְּהֵמָה to kind* her* and all* רֶמֶשׂ the ground to kind* his* and see elohim for* good
 
 **1:26** and say elohim make* man in צַלְמֵ our* as דְמוּתֵ our* and יִרְדּוּ in דְגַת the sea* and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
 
@@ -62,13 +62,13 @@
 
 **1:29** and say elohim הִנֵּה give* to you* all* עֵשֶׂב זֹרֵעַ זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
-**1:30** and to all* חַיַּת the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* יֶרֶק עֵשֶׂב to אָכְלָה and be so*
+**1:30** and to all* beast* the land and to all* עוֹף the heavens and to all* רוֹמֵשׂ upon* the land which* in him* soul living* all* יֶרֶק עֵשֶׂב to אָכְלָה and be so*
 
 **1:31** and see elohim all* which* make* and הִנֵּה good מְאֹד and be evening and be morning day the שִּׁשִּׁי
 
 ## Coverage
 
-701 morphemes: 574 in English, 101 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 577 in English, 98 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -83,7 +83,6 @@
 | `7235 a` | 3 |
 | `929` | 3 |
 | `7431` | 3 |
-| `2416 c` | 3 |
 | `6754` | 3 |
 | `3004` | 2 |
 | `1877` | 2 |
@@ -144,6 +143,7 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - attem: 2
 - barak: 2
 - chay: 5
+- chayyah: 3
 - el-prep: 1
 - hem: 6
 - hi: 5

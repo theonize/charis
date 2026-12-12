@@ -1004,6 +1004,36 @@ Research notes:
 - Open questions: whether ζάω belongs with verb H2421 חָיָה; whether Aramaic H2417 shares this entry.
 - Research: docs/research/lemma/chay.md
 
+## chayyah
+
+- Rendering: **beast** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Noun H2416c \(106 tokens in 98 verses, main text; 1 note reading not counted; 3 tokens in Genesis 1:24, 25, 30\). 'beast' \(beasts\) is unowned and keeps homograph H2416c distinct from H2416a chay \('living'\) and בְּהֵמָה \(H929\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — LXX Gen.1.24 \(inspected\) renders חַיְתוֹ־אֶרֶץ with θηρία τῆς γῆς \(θηρίον, 46 NT tokens; 165 LXX words\), while ζῷον \(23 NT tokens; 38 LXX words\) also answers חַיָּה in Ezekiel/Revelation. Aramaic twin H2423 חֵיוָא occurs 20 times in Daniel. All three are recorded as suggestions.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **θηρίον** (grk; attested MARK.1.13) — 46 tokens in 38 NT verses; 165 LXX words; stands in LXX Gen.1.24 \(inspected\).
+- Suggested counterpart, not claimed: **ζῷον** (grk; attested HEB.13.11) — 23 tokens in 20 NT verses; 38 LXX words; major counterpart alongside θηρίον \(e.g. living creatures/beasts\).
+- Suggested counterpart, not claimed: **חיוה** (arc, H2423; attested Dan.2.38) — Aramaic twin noun: 20 tokens in 19 verses \(main text; all in Daniel\).
+
+### heb: חיה
+
+Transliteration: chayyah; Strong’s: H2416c.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2416c (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.24 — lemma token: c/2416 c
+- oshb: Gen.1.25 — lemma token: 2416 c
+
+Grammatical forms:
+
+- plural: beasts
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 2\); no approval implied.
+- Open questions: θηρίον vs ζῷον; whether Aramaic H2423 joins this entry.
+- Research: docs/research/lemma/chayyah.md
+
 ## chesed
 
 - Rendering: **steadfast love** (translation; decided)
