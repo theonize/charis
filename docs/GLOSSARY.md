@@ -4576,8 +4576,8 @@ Research notes:
 
 ## shuv
 
-- Rendering: **return** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **return** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "return" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: The basic verb of turning back or going back, physically or toward God. Return covers the movement back to a starting point \(Gen.3.19, until you return to the ground\) and the covenantal turning back, and leaves repent free for μετανοέω, which is a separate lemma that needs its own entry. Source distribution by the repository parsers \(OSHB and MorphGNT; H7725: 1073 tokens including prefixed forms; ἐπιστρέφω: 36 tokens\). Counts establish distribution, not semantic fit.
 - Correspondence: **candidate** — Proposed shuv–ἐπιστρέφω pairing as a research candidate. The independent Hebrew and NT Greek attestations do not establish equivalence. No LXX corpus is vendored, so LXX support for the pairing is unverified.
 - Correspondence decision: None (human review required)

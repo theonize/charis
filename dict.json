@@ -3634,7 +3634,7 @@
       "id": "shuv",
       "rendering": "return",
       "mode": "translation",
-      "status": "candidate",
+      "status": "decided",
       "forms": {
         "past": "returned",
         "pastParticiple": "returned",
@@ -3684,7 +3684,11 @@
         "OSHB records the Gen.3.19 token as lemma 7725; elsewhere it appears with prefixes (c/7725, l/7725, b/7725, and so on), and the numeric identity aggregates them.",
         "Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords."
       ],
-      "decision": null
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"return\" and its listed forms approved by explicit human instruction (\"#2 is approved\", in reply to Group 2 of the candidate promotion triage, renderings only). Correspondence remains separately gated; open questions in notes remain open."
+      }
     },
     {
       "id": "ahav",
