@@ -100,6 +100,36 @@ Research notes:
 - OSHB records prefixed forms such as c/157 and l/157; the attestation token is the unprefixed lemma attribute at Gen.22.2.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords. MorphGNT supplies no Strong's numbers.
 
+## al
+
+- Rendering: **upon** (translation; candidate)
+- Rendering decision: None (human review required)
+- Rationale: Preposition H5921a \(5,764 tokens in 4,484 verses, main text; 6 note readings not counted; 12 tokens in Genesis 1\). 'upon' is unowned, covers spatial contact/position above and metaphorical charge/authority, and leaves 'on' and 'over' unowned. Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Checked LXX witnesses split between ἐπάνω \(LXX Gen.1.2, 1.7, 1.29, inspected\) and ἐπί \(LXX Gen.1.11, 1.20, 1.26, inspected; 7,313 LXX words\). Aramaic H5922 על is the same preposition in Ezra and Daniel. Both Greek prepositions and the Aramaic twin are recorded as suggestions pending author adjudication.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **ἐπί** (grk; attested MATT.1.11) — 885 tokens in 779 NT verses; 7,313 LXX words; stands in LXX Gen.1.11, 1.20, 1.26 \(inspected\).
+- Suggested counterpart, not claimed: **ἐπάνω** (grk; attested MATT.2.9) — 19 tokens in 18 NT verses; 130 LXX words; stands in LXX Gen.1.2, 1.7, 1.29 \(inspected\).
+- Suggested counterpart, not claimed: **על** (arc, H5922; attested Ezra.4.8, Dan.2.10) — Aramaic twin preposition: 103 tokens in 86 verses \(main text; Ezra and Daniel\).
+
+### heb: על
+
+Transliteration: al; Strong’s: H5921a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5921a (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.2 — lemma token: 5921 a
+- oshb: Gen.1.7 — lemma token: m/5921 a
+
+Grammatical forms:
+
+- None recorded.
+
+Research notes:
+
+- Proposed 2026-12-11 \(Genesis 1 Batch 1\); no approval implied.
+- Open questions: 'upon' vs 'on'/'over'; ἐπί vs ἐπάνω; whether Aramaic H5922 shares this entry.
+- Research: docs/research/lemma/al.md
+
 ## amar
 
 - Rendering: **say** (translation; decided)

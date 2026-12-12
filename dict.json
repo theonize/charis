@@ -5020,6 +5020,92 @@
         "Research: docs/research/HEBREW-PRONOUNS.md"
       ],
       "decision": null
+    },
+    {
+      "id": "al",
+      "rendering": "upon",
+      "mode": "translation",
+      "status": "candidate",
+      "forms": {},
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "על",
+          "strongs": "H5921a",
+          "translit": "al",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.2",
+              "token": "5921 a"
+            },
+            {
+              "source": "oshb",
+              "ref": "Gen.1.7",
+              "token": "m/5921 a"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Checked LXX witnesses split between ἐπάνω (LXX Gen.1.2, 1.7, 1.29, inspected) and ἐπί (LXX Gen.1.11, 1.20, 1.26, inspected; 7,313 LXX words). Aramaic H5922 על is the same preposition in Ezra and Daniel. Both Greek prepositions and the Aramaic twin are recorded as suggestions pending author adjudication.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "ἐπί",
+            "strongs": null,
+            "rationale": "885 tokens in 779 NT verses; 7,313 LXX words; stands in LXX Gen.1.11, 1.20, 1.26 (inspected).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.1.11",
+                "token": "ἐπί"
+              }
+            ]
+          },
+          {
+            "lang": "grk",
+            "lemma": "ἐπάνω",
+            "strongs": null,
+            "rationale": "19 tokens in 18 NT verses; 130 LXX words; stands in LXX Gen.1.2, 1.7, 1.29 (inspected).",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.2.9",
+                "token": "ἐπάνω"
+              }
+            ]
+          },
+          {
+            "lang": "arc",
+            "lemma": "על",
+            "strongs": "H5922",
+            "rationale": "Aramaic twin preposition: 103 tokens in 86 verses (main text; Ezra and Daniel).",
+            "attestations": [
+              {
+                "source": "oshb",
+                "ref": "Ezra.4.8",
+                "token": "5922"
+              },
+              {
+                "source": "oshb",
+                "ref": "Dan.2.10",
+                "token": "5922"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Preposition H5921a (5,764 tokens in 4,484 verses, main text; 6 note readings not counted; 12 tokens in Genesis 1). 'upon' is unowned, covers spatial contact/position above and metaphorical charge/authority, and leaves 'on' and 'over' unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-11 (Genesis 1 Batch 1); no approval implied.",
+        "Open questions: 'upon' vs 'on'/'over'; ἐπί vs ἐπάνω; whether Aramaic H5922 shares this entry.",
+        "Research: docs/research/lemma/al.md"
+      ],
+      "decision": null
     }
   ]
 }
