@@ -1877,8 +1877,8 @@ Research notes:
 
 ## hem
 
-- Rendering: **they** (translation; candidate)
-- Rendering decision: None (human review required)
+- Rendering: **they** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "they" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Third person masculine plural: הֵם / הֵמָּה \(H1992, 563 tokens\) and the 3mp suffix \(7,159\). Counts are main-text tokens \(npm run survey loader\); they show distribution, not semantic fit.
 - Correspondence: **unresolved** — No Greek counterpart selected; the Greek personal pronouns are the evident leads and are not yet researched. Gap to close under P2.
 - Correspondence decision: None (human review required)
