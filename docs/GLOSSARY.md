@@ -3438,6 +3438,36 @@ Research notes:
 - Three tokens: rare, but not a hapax legomenon, so the P2 exception does not apply.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## radah
+
+- Rendering: **dominate** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "dominate" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H7287a \(24 tokens in 23 verses, main text\). Verb H7287a 'dominate' \(dominated, dominating, dominates\), unowned; kept distinct from mashal \(H4910, 'rule'\) and kavash \(H3533, 'subdue'\). Counts show distribution, not semantic fit.
+- Correspondence: **unresolved** — No NT Greek counterpart selected yet; gap to close under P2. LXX Gen.1.26 and 1.28 \(inspected\) use ἄρχω \(proposed for mashal H4910\).
+- Correspondence decision: None (human review required)
+
+### heb: רדה
+
+Transliteration: radah; Strong’s: H7287a.
+
+Manual Hebrew headword label; not source-verified. Source identity: H7287a (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Judg.5.13 — lemma token: 7287 a
+- oshb: Lev.25.43 — lemma token: 7287 a
+
+Grammatical forms:
+
+- past: dominated
+- pastParticiple: dominated
+- presentParticiple: dominating
+- thirdPerson: dominates
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'dominate' \(vs 'have dominion over'/'subjugate'\) and Greek counterpart.
+- Research: docs/research/lemma/radah.md
+
 ## raqia
 
 - Rendering: **expanse** (translation; candidate)

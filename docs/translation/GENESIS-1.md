@@ -54,11 +54,11 @@
 
 **1:25** and make* elohim beast* the land to kind* her* and the בְּהֵמָה to kind* her* and all* רֶמֶשׂ the ground to kind* his* and see elohim for* good
 
-**1:26** and say elohim make* man in image* our* as likeness* our* and יִרְדּוּ in דְגַת the sea* and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
+**1:26** and say elohim make* man in image* our* as likeness* our* and dominate in דְגַת the sea* and in עוֹף the heavens and in the בְּהֵמָה and in all* the land and in all* the רֶמֶשׂ the רֹמֵשׂ upon* the land
 
 **1:27** and bara elohim the man in image* his* in image* elohim bara him* זָכָר and נְקֵבָה bara them*
 
-**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and רְדוּ in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
+**1:28** and bless* them* elohim and say to them* elohim פְּרוּ and רְבוּ and מִלְאוּ the land and כִבְשֻׁ her* and dominate in דְגַת the sea* and in עוֹף the heavens and in all* living* the רֹמֶשֶׂת upon* the land
 
 **1:29** and say elohim behold give* to you* all* עֵשֶׂב זֹרֵעַ זֶרַע which* upon* face all* the land and all* the עֵץ which* in him* פְרִי עֵץ זֹרֵעַ זָרַע to you* be to אָכְלָה
 
@@ -68,7 +68,7 @@
 
 ## Coverage
 
-701 morphemes: 609 in English, 66 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 611 in English, 64 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
@@ -87,7 +87,6 @@
 | `8317` | 2 |
 | `6509` | 2 |
 | `4390` | 2 |
-| `7287 a` | 2 |
 | `1710` | 2 |
 | `402` | 2 |
 | `1876` | 1 |
