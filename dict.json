@@ -9194,6 +9194,71 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"multiply\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "zakar",
+      "rendering": "male",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "males"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "זכר",
+          "strongs": "H2145",
+          "translit": "zakar",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.27",
+              "token": "2145"
+            },
+            {
+              "source": "oshb",
+              "ref": "Exod.12.5",
+              "token": "2145"
+            }
+          ]
+        },
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἄρσην",
+          "strongs": null,
+          "translit": "arsen",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.19.4",
+              "token": "ἄρσην"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.10.6",
+              "token": "ἄρσην"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "candidate",
+        "rationale": "ἄρσην (9 tokens in 7 NT verses). LXX Gen.1.27 (inspected) reads ἄρσεν καὶ θῆλυ.",
+        "decision": null
+      },
+      "rationale": "H2145 (82 tokens in 80 verses, main text). Adjective/noun 'male' (males), unowned. Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 6); no approval implied.",
+        "Open questions: Confirm 'male' and H2145–ἄρσην correspondence.",
+        "Research: docs/research/lemma/zakar.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"male\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

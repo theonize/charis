@@ -5289,6 +5289,42 @@ Research notes:
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 - The earlier dictionary recorded Strong's G2250; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
+## zakar
+
+- Rendering: **male** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "male" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H2145 \(82 tokens in 80 verses, main text\). Adjective/noun 'male' \(males\), unowned. Counts show distribution, not semantic fit.
+- Correspondence: **candidate** — ἄρσην \(9 tokens in 7 NT verses\). LXX Gen.1.27 \(inspected\) reads ἄρσεν καὶ θῆλυ.
+- Correspondence decision: None (human review required)
+
+### grk: ἄρσην
+
+Transliteration: arsen; Strong’s: not supplied by source.
+
+Source lemma spelling: ἄρσην (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: MARK.10.6 — lemma token: ἄρσην
+- morphgnt: MATT.19.4 — lemma token: ἄρσην
+
+### heb: זכר
+
+Transliteration: zakar; Strong’s: H2145.
+
+Manual Hebrew headword label; not source-verified. Source identity: H2145 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Exod.12.5 — lemma token: 2145
+- oshb: Gen.1.27 — lemma token: 2145
+
+Grammatical forms:
+
+- plural: males
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 6\); no approval implied.
+- Open questions: Confirm 'male' and H2145–ἄρσην correspondence.
+- Research: docs/research/lemma/zakar.md
+
 ## zara
 
 - Rendering: **sow** (translation; decided)

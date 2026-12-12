@@ -56,7 +56,7 @@
 
 **1:26** and say elohim make* man in image* our* as likeness* our* and dominate in fish the sea* and in fowl the heavens and in the livestock and in all* the land and in all* the creeper the creep upon* the land
 
-**1:27** and bara elohim the man in image* his* in image* elohim bara him* זָכָר and נְקֵבָה bara them*
+**1:27** and bara elohim the man in image* his* in image* elohim bara him* male and נְקֵבָה bara them*
 
 **1:28** and bless* them* elohim and say to them* elohim bear fruit and multiply and fill the land and subdue her* and dominate in fish the sea* and in fowl the heavens and in all* living* the creep upon* the land
 
@@ -68,11 +68,10 @@
 
 ## Coverage
 
-701 morphemes: 673 in English, 2 in Hebrew, 26 markers with no English counterpart.
+701 morphemes: 674 in English, 1 in Hebrew, 26 markers with no English counterpart.
 
 | Shown in Hebrew | Morphemes |
 |---|---:|
-| `2145` | 1 |
 | `5347` | 1 |
 
 ## Primary rendering used where an entry has alternates
