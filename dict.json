@@ -7459,6 +7459,70 @@
         "date": "2026-12-12",
         "rationale": "Primary rendering \"dry land\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "qavah-gather",
+      "rendering": "collect",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "past": "collected",
+        "pastParticiple": "collected",
+        "presentParticiple": "collecting",
+        "thirdPerson": "collects"
+      },
+      "lemmas": [
+        {
+          "lang": "heb",
+          "lemmaKind": "manual-headword",
+          "lemma": "קוה",
+          "strongs": "H6960b",
+          "translit": "qavah",
+          "attestations": [
+            {
+              "source": "oshb",
+              "ref": "Gen.1.9",
+              "token": "6960 b"
+            },
+            {
+              "source": "oshb",
+              "ref": "Isa.60.9",
+              "token": "6960 b"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "Possible Greek counterpart(s) recorded as suggestions without forcing equivalence. LXX Gen.1.9 (inspected) reads συναχθήτω; συνάγω also answers אָסַף and קָבַץ, so left suggested.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "grk",
+            "lemma": "συνάγω",
+            "strongs": null,
+            "rationale": "59 tokens in 59 NT verses. LXX Gen.1.9 (inspected) reads συναχθήτω; συνάγω also answers אָסַף and קָבַץ, so left suggested.",
+            "attestations": [
+              {
+                "source": "morphgnt",
+                "ref": "MATT.2.4",
+                "token": "συνάγω"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "H6960b (3 tokens in 3 verses, main text). Verb H6960b 'collect' (collected, collecting, collects), unowned; entered with homograph letter H6960b to keep distinct from H6960a ('wait/hope'). Counts show distribution, not semantic fit.",
+      "notes": [
+        "Proposed 2026-12-12 (Genesis 1 Batch 4); no approval implied.",
+        "Open questions: Confirm 'collect' (leaving 'gather' for אָסַף/קָבַץ) and whether συνάγω belongs here or with אָסַף/קָבַץ.",
+        "Research: docs/research/lemma/qavah-gather.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-12",
+        "rationale": "Primary rendering \"collect\" and its listed forms approved by explicit human instruction (\"all the candidates are approved\", renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."
+      }
     }
   ]
 }

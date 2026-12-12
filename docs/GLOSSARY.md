@@ -3287,6 +3287,37 @@ Research notes:
 - Open questions: Confirm 'small' \(vs 'little'\) and whether H6996a/H6996b should stay split.
 - Research: docs/research/lemma/qaton.md
 
+## qavah-gather
+
+- Rendering: **collect** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-12: Primary rendering "collect" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
+- Rationale: H6960b \(3 tokens in 3 verses, main text\). Verb H6960b 'collect' \(collected, collecting, collects\), unowned; entered with homograph letter H6960b to keep distinct from H6960a \('wait/hope'\). Counts show distribution, not semantic fit.
+- Correspondence: **suggested** — Possible Greek counterpart\(s\) recorded as suggestions without forcing equivalence. LXX Gen.1.9 \(inspected\) reads συναχθήτω; συνάγω also answers אָסַף and קָבַץ, so left suggested.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **συνάγω** (grk; attested MATT.2.4) — 59 tokens in 59 NT verses. LXX Gen.1.9 \(inspected\) reads συναχθήτω; συνάγω also answers אָסַף and קָבַץ, so left suggested.
+
+### heb: קוה
+
+Transliteration: qavah; Strong’s: H6960b.
+
+Manual Hebrew headword label; not source-verified. Source identity: H6960b (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Gen.1.9 — lemma token: 6960 b
+- oshb: Isa.60.9 — lemma token: 6960 b
+
+Grammatical forms:
+
+- past: collected
+- pastParticiple: collected
+- presentParticiple: collecting
+- thirdPerson: collects
+
+Research notes:
+
+- Proposed 2026-12-12 \(Genesis 1 Batch 4\); no approval implied.
+- Open questions: Confirm 'collect' \(leaving 'gather' for אָסַף/קָבַץ\) and whether συνάγω belongs here or with אָסַף/קָבַץ.
+- Research: docs/research/lemma/qavah-gather.md
+
 ## qodesh
 
 - Rendering: **qodesh** (transliteration; decided)
