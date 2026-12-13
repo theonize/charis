@@ -9533,6 +9533,42 @@
         "The rule licenses and does not require: kol is a construct word, and the draft writes all the land, not all [of] the land."
       ],
       "decision": null
+    },
+    {
+      "id": "indefinite",
+      "label": "Indefinite article",
+      "status": "candidate",
+      "trigger": "A singular noun in the absolute state with no article, where English requires one. Hebrew has no indefinite article. English supplies 'a' or 'an' before the noun phrase.",
+      "words": [
+        {
+          "word": "a"
+        },
+        {
+          "word": "an"
+        }
+      ],
+      "check": [
+        {
+          "pos": [
+            "noun"
+          ],
+          "state": [
+            "absolute"
+          ],
+          "number": [
+            "singular"
+          ],
+          "article": false
+        }
+      ],
+      "rationale": "Genesis 1 supplies an article 6 times: [an] expanse (1.6); [a] second, third, fourth and fifth day (1.8, 1.13, 1.19, 1.23); fruit [of] [a] tree (1.29). The numbered days show that the Hebrew distinction survives: day one has no article and needs none in English (1.5), the sixth day has a written article (1.31), and days two to five have none. 'a' and 'an' are owned by no entry. Counts are of this draft and show use, not fitness.",
+      "notes": [
+        "Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.",
+        "The rule licenses and does not require: most nouns without an article stand bare in the draft (darkness, light, grass, seed).",
+        "The choice between 'a' and 'an' follows the next English word and is not checked.",
+        "The anchor is the noun, also where an adjective stands between: in [a] second day the anchor is yom."
+      ],
+      "decision": null
     }
   ]
 }
