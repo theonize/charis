@@ -5503,7 +5503,7 @@ Research notes:
 
 - Label: **Construct chain** (candidate)
 - Decision: None (human review required)
-- Trigger: A noun, adjective or participle in the construct state, bound to the word that follows it. Hebrew marks the bond in the form of the first word and writes no word for it. English supplies 'of' after the construct word, and 'the' before it where the chain is definite, because a construct word never takes the article itself.
+- Trigger: A noun, adjective or participle in the construct state, bound to the word that follows it. Hebrew marks the bond in the form of the first word and writes no word for it. English supplies 'of' after the construct word, and 'the' before it where the chain is definite, because a construct word does not as a rule take the article itself.
 - Word: **of** (reserved)
 - Word: **the** (borrowed from ha)
 - Check on the anchor: construct state
