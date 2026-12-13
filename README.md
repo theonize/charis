@@ -12,6 +12,7 @@ The earlier translated text and viewer have been retired into git history. This 
 - [docs/GLOSSARY.md](docs/GLOSSARY.md) — generated readable review.
 - [docs/README.md](docs/README.md) — governing principles and workflows.
 - [docs/translation/](docs/translation/) — generated Genesis 1 test drafts (mechanical and hybrid), for review of the glossary; not Charis text.
+- <https://theonize.github.io/charis/> — the verified draft as a web page, with CSV and JSON downloads; rebuilt from `master` on every push.
 - [docs/TOOLING.md](docs/TOOLING.md) — research and validation commands.
 - [docs/RESET.md](docs/RESET.md) — reset scope and historical recovery.
 
@@ -25,4 +26,4 @@ Install dependencies with `npm ci`, rebuild research data with `npm run rebuild`
 
 ## License
 
-Project-authored material is licensed under [CC BY-SA 4.0](LICENSE). Retained source texts and analyses retain their upstream terms; see [source provenance](data/sources/SOURCES.md). No current viewer is built or deployed by this repository.
+Project-authored material is licensed under [CC BY-SA 4.0](LICENSE). Retained source texts and analyses retain their upstream terms; see [source provenance](data/sources/SOURCES.md). The draft viewer is built by `npm run site` and deployed to GitHub Pages from `master`.

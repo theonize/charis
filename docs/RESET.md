@@ -36,6 +36,8 @@ The LXX is a desired research witness, not an already verified alignment dataset
 
 Removing the local viewer and deployment workflow stops this repository's active viewer build path. It does not unpublish a previously deployed website or delete remote hosting resources. No remote publication or unpublication is part of this reset.
 
+Later, on 2026-12-13, the author approved replacing that deployed site with a new draft viewer built from the current glossary and verified drafts (`docs/TOOLING.md`, Published viewer). The old viewer remains retired.
+
 ## Next lexical work
 
 Review the starter group, test proposed renderings against difficult occurrences, and examine neighboring terms before expanding. Keep proposed forms and correspondences explicit. Approval of this reset authorizes infrastructure and cleanup, not candidate vocabulary.

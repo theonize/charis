@@ -1,6 +1,6 @@
 # Tooling
 
-Charis is in its glossary/research phase. There is no published translated corpus, viewer, imputation command, or deployment pipeline. The source texts and reference English are research inputs, not a new translation. The two Genesis 1 outputs under `docs/translation/` are test drafts of the glossary, not Charis text.
+Charis is in its glossary/research phase. There is no approved translated corpus and no imputation command. The source texts and reference English are research inputs, not a new translation. The two Genesis 1 outputs under `docs/translation/` are test drafts of the glossary, not Charis text. The verified hybrid drafts are published as a draft viewer at <https://theonize.github.io/charis/> (see Published viewer).
 
 ## Commands
 
@@ -35,6 +35,7 @@ Charis is in its glossary/research phase. There is no published translated corpu
 | Check the hybrid drafts verify and their readable form is current | `npm run translate:hybrid:check` |
 | Source morphemes and allowed terms of a chapter, for drafting | `python3 scripts/hybrid_translate.py --packet Gen 1` |
 | Verify one hybrid draft without writing anything | `python3 scripts/hybrid_translate.py --verify data/translation/gen-1.json` |
+| Build the viewer and its CSV/JSON downloads into `site/` | `npm run site` |
 | Run source research regression tests (Python 3, standard library) | `npm run research:test` |
 | Refresh pinned source copies (explicit source-update task only) | `npm run fetch-sources [-- morphgnt\|oshb\|lxx]` |
 
@@ -95,6 +96,18 @@ What the verifier does not establish:
 - **Supplied words are not checked.** A bracketed word may be any text, including a term another entry owns. The Genesis 1 draft supplies `the`, `to`, `he`, `them`, `one`, `us`, `I`, `be` and `given`, each owned by an entry. Whether a supplied word may reuse an owned term is an open question for the author under P1; until it is ruled on, read brackets as outside the P1 guarantee.
 - **Form choice is not checked against morphology.** Any listed form of the owning entry passes, whether or not it suits the token's tense, number or person.
 - **Word order, sense and punctuation are the drafter's.** A passing draft is P1-consistent in its unbracketed words, and nothing more. It is a draft for the author's review, not approved text.
+
+## Published viewer
+
+`npm run site` (`scripts/build_site.py`) builds the static viewer into `site/`, which is not tracked. It reads every passage registered in `HYBRID_PASSAGES`, stops with an error if one fails the P1 verifier, and writes:
+
+- `index.html`: the text by verse. Supplied words are shown in grey italics; each sourced word carries its Hebrew surface form, Strong's number and owning entry as a tooltip. The page states that it is a draft for review, not approved Charis text.
+- `charis.json`: every passage with its verses and tokens (text, supplied flag, entry, source morpheme, surface, morphology, chosen alternate).
+- `charis.csv`: one row per verse (`ref`, `book`, `chapter`, `verse`, `status`, `text` with supplied words in brackets, `text_plain` without).
+
+`.github/workflows/pages.yml` runs the build on every push to `master` and deploys it to GitHub Pages; it can also be started by hand from the Actions tab. Nothing else publishes. A draft that no longer verifies fails the workflow and leaves the previous deployment in place, so the site updates only when `master` holds a verifying draft. A passage appears on the site once it is registered in `HYBRID_PASSAGES`.
+
+This viewer was built new for the glossary-first project at the author's request (2026-12-13) and replaced the pre-reset site. It shares no code or text with the retired viewer; do not restore that one from history.
 
 ## Validation limits
 
