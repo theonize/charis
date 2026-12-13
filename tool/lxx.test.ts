@@ -45,7 +45,8 @@ describe('vendored LXX', () => {
     expect(lxxChecksumMismatches()).toEqual([])
   })
 
-  test('loads every word and verse in native coordinates', () => {
+  // Reading 623,693 words takes seconds; the default five-second limit fails when the machine is busy.
+  test('loads every word and verse in native coordinates', { timeout: 60_000 }, () => {
     const verses = loadLxx()
     expect(verses).toHaveLength(30637)
     expect(verses.reduce((n, v) => n + v.words.length, 0)).toBe(623693)

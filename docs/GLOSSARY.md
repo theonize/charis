@@ -1874,6 +1874,7 @@ Research notes:
 - Grammatical forms of be and become \(is, was, were, been; became\) are not listed yet; irregular forms must be enumerated before any decision.
 - Hebrew verbless clauses have no verb; an English copula supplied there is a supplied word \(P1\) and is not a rendering of hayah.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- Research: docs/research/lemma/hayah.md
 
 ## hem
 
@@ -5471,3 +5472,152 @@ Research notes:
 - Open question: θυσία sometimes translates minchah in the LXX \(unverified here\); the boundary with an offering/minchah entry needs human review.
 - OSHB tags the Gen.31.54 occurrence as 2077; the numeric identity aggregates the prefixed tokens.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords.
+
+# Supply rules
+
+A draft adds an English word that has no source lexeme only under one of these rules, and marks it (P1, I9). A rule is a proposal until a human decides it. A reserved word may be owned by no entry; a borrowed word is the term of the entry named. The check is what a machine can confirm of the trigger from the OSHB tags of the source word the supplied word is anchored to; it is not the rule.
+
+## Supply rule: auxiliary
+
+- Label: **Verb stem and tense** (candidate)
+- Decision: None (human review required)
+- Trigger: A verb whose stem or conjugation English expresses with a helping word, where the entry's rendering and listed forms cannot: 'be' with a verb in a stem English renders by the passive \(niphal, pual, hophal\); 'cause to' or 'caused to' with a hiphil whose entry renders the simple stem; 'have' with a perfect; 'will' with an imperfect. The helping word expresses grammar of the anchoring verb and adds no lexeme.
+- Word: **be** (borrowed from hayah; only where the anchor is verb, stem niphal, pual or hophal)
+- Word: **cause to** (reserved; only where the anchor is verb, stem hiphil)
+- Word: **caused to** (reserved; only where the anchor is verb, stem hiphil)
+- Word: **have** (reserved; only where the anchor is verb, conjugation perfect)
+- Word: **will** (reserved; only where the anchor is verb, conjugation imperfect)
+- Check on the anchor: verb
+- Rationale: Helping words supplied in Genesis 1 \(6\): \[be\] collected and \[be\] seen \(1.9, niphal\); \[caused to\] go out and \[cause to\] go out \(1.12, 1.24: the hiphil of yatsa, whose rendering go out is the qal\); \[I have\] given \(1.29, perfect\); \[it will\] be \(1.29, imperfect\). In each the source has one verb and the English verb is that verb's own rendering; the helping word carries what Hebrew writes in the verb's stem or conjugation. 'cause to', 'caused to', 'have' and 'will' are owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- Borrowed term: 'be' belongs to hayah. Passive 'be' is English grammar and not the verb hayah; a reader tells the two apart only by the mark.
+- 'cause to' and 'caused to' are two-word terms. They contain 'to', the term of le, as dry land contains land. The yatsa entry leaves open how hiphil causatives are handled; an approved rendering for the hiphil there would remove the need.
+- Not licensed: 'came to' before hayah and 'did' before a participle, both of which the Genesis 1 draft used. Came to be is the become reading of hayah, an alternate that is still a candidate, and belongs to that entry's decision. The participle of rachaph needs a listed form. Until those are decided the draft shows the bare decided rendering \(be, flutter\).
+- The conditions cover only what Genesis 1 uses. Likely extensions, not proposed here: 'will' with a sequential perfect; the other forms of be with passive stems \(is, was, been\).
+- 'will' is also an English noun; an entry that later wants it would collide here and the lint would show it.
+
+## Supply rule: construct
+
+- Label: **Construct chain** (candidate)
+- Decision: None (human review required)
+- Trigger: A noun, adjective or participle in the construct state, bound to the word that follows it. Hebrew marks the bond in the form of the first word and writes no word for it. English supplies 'of' after the construct word, and 'the' before it where the chain is definite, because a construct word does not as a rule take the article itself.
+- Word: **of** (reserved)
+- Word: **the** (borrowed from ha)
+- Check on the anchor: construct state
+- Rationale: Genesis 1 supplies 'of' 26 times and 'the' 16 times, each 'the' before a word that also takes 'of': upon \[the\] face \[of\] the waters \(1.2\), in \[the\] image \[of\] elohim \(1.27\). The bond is grammar of the first word, so 'of' has no source lexeme; P1 names case prepositions among the supplied words. The article of a definite chain is written once, on its last word \(pney ha-mayim\), and English needs it on the first as well. 'of' is owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- Borrowed term: 'the' belongs to ha, the written article. Approving the rule approves a supplied \[the\] that differs from the sourced one only by its mark. The alternative is to leave definite chains without it: upon face \[of\] the waters.
+- The check confirms that the anchor is tagged construct and nothing more. Whether the chain is definite is the drafter's reading: Gen.1.2 supplies 'the' before pney tehom, though tehom has no article.
+- Gen.1.21 kol-oph kanaph: OSHB tags oph absolute, so fowl \[of\] wing stands in the draft as a recorded exception.
+- The rule licenses and does not require: kol is a construct word, and the draft writes all the land, not all \[of\] the land.
+
+## Supply rule: copula
+
+- Label: **Verbless clause** (candidate)
+- Decision: None (human review required)
+- Trigger: A clause with no verb: Hebrew sets subject and predicate side by side. English supplies a form of the copula between them, and 'it' where the clause also leaves its subject unsaid \(ki-tov: for \[it was\] good\). The supplied word is anchored to the predicate: its head word, or its preposition.
+- Word: **is** (reserved)
+- Word: **was** (reserved)
+- Word: **were** (reserved)
+- Word: **it** (reserved)
+- Check on the anchor: none (the trigger is not visible in one word’s tags)
+- Rationale: Genesis 1 has 15 verbless clauses with a supplied copula \('was' 8, 'is' 5, 'were' 2\): darkness \[was\] upon \[the\] face \[of\] abyss \(1.2\), which his seed \[is\] in him \(1.11\). In 7 of them 'it' is supplied as well: ki-tov, for \[it was\] good \(1.4, 1.10, 1.12, 1.18, 1.21, 1.25\), and hinneh-tov me'od \(1.31\). The hayah entry already records that a copula supplied in a verbless clause is a supplied word and not a rendering of hayah. 'is', 'was', 'were' and 'it' are owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- 'is', 'was' and 'were' are also forms hayah would list if its forms are enumerated; the hayah entry notes that they are not listed yet. The lint would then refuse them here as reserved words: the rule would have to borrow them from hayah, as the auxiliary rule borrows 'be'. Decide the two together.
+- No check: that a clause has no verb is a fact about the clause, not about one word's tags.
+- The tense of the supplied copula is the drafter's reading of the context: 'was' in narration \(Gen.1.2\), 'is' in speech \(Gen.1.11\).
+- 'it' stands for a subject Hebrew would mark masculine or feminine \(the light, Gen.1.4\). Sourced pronouns keep Hebrew gender under P1 \(his kind, in him\); whether a supplied subject must do the same is open.
+
+## Supply rule: indefinite
+
+- Label: **Indefinite article** (candidate)
+- Decision: None (human review required)
+- Trigger: A singular noun in the absolute state with no article, where English requires one. Hebrew has no indefinite article. English supplies 'a' or 'an' before the noun phrase.
+- Word: **a** (reserved)
+- Word: **an** (reserved)
+- Check on the anchor: noun, absolute state, singular, without the article
+- Rationale: Genesis 1 supplies an article 6 times: \[an\] expanse \(1.6\); \[a\] second, third, fourth and fifth day \(1.8, 1.13, 1.19, 1.23\); fruit \[of\] \[a\] tree \(1.29\). The numbered days show that the Hebrew distinction survives: day one has no article and needs none in English \(1.5\), the sixth day has a written article \(1.31\), and days two to five have none. 'a' and 'an' are owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- The rule licenses and does not require: most nouns without an article stand bare in the draft \(darkness, light, grass, seed\).
+- The choice between 'a' and 'an' follows the next English word and is not checked.
+- The anchor is the noun, also where an adjective stands between: in \[a\] second day the anchor is yom.
+
+## Supply rule: subject
+
+- Label: **Subject carried by the verb** (candidate)
+- Decision: None (human review required)
+- Trigger: A finite verb whose subject is not written as a separate word: the verb's person, gender and number carry it. English supplies the personal pronoun that agrees with the verb, in its subject form or, after a supplied 'let', its object form; or 'it' where a third-person singular verb has no personal subject.
+- Word: **it** (reserved; only where the anchor is verb, person 3, singular)
+- Word by agreement: the subject or object term of the pronoun entry that agrees with the anchoring verb in person, gender and number
+- Check on the anchor: verb, person 1, 2 or 3
+- Rationale: Supplied subjects in Genesis 1 \(18\): he 5 \(called 1.5, 1.10; bara twice in 1.27; made 1.31\); I 1 \(given 1.29\); us 1 \(make 1.26\); them 3 \(be 1.14, 1.15; dominate 1.26\); it 8 \(be so 1.7, 1.9, 1.11, 1.15, 1.24, 1.30; be separating 1.6; will be 1.29\). The pronoun is not a second word for the subject: Hebrew writes person, gender and number inside the verb. The supplied word is therefore the term of the pronoun entry of that person, gender and number, which keeps the distinctions P1 requires of pronouns \(thou against you, they against they \(f\)\); a neutral reserved word would lose them. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- Borrowed terms: every pronoun entry lends its subject and object term to the verbs that agree with it \(he, him; I, me; we, us; they, them\). A supplied object form \(\[them\], \[us\]\) differs from the sourced word of a pronoun suffix only by its mark. In Genesis 1 the subject forms \(he, I\) stand only as supplied words: every sourced pronoun there is a suffix, which reads as an object or possessive form \(him, his, them, their, her, our, you\).
+- 'it' is reserved: Hebrew has no neuter and no entry owns the word. The check allows it at any third-person singular verb. In Gen.1.6 and 1.29 the draft uses it for a masculine subject already named \(the expanse; the herb and the tree\), where the agreeing pronoun is 'he'. Whether a supplied subject must keep Hebrew gender, as sourced pronouns do, is open.
+- A verb of common gender agrees with the masculine and the feminine pronoun of its person and number; the choice is the drafter's \(Gen.1.14 \[them\], not \[them \(f\)\]\).
+
+## Supply rule: substantive
+
+- Label: **Adjective or participle standing as a noun** (candidate)
+- Decision: None (human review required)
+- Trigger: An adjective or participle that stands where English needs a noun: after a noun, with an article of its own \(ha-ma'or ha-gadol: the luminary, the great \[one\]\), or with no noun at all. English supplies 'one', 'ones' or 'thing' as its head.
+- Word: **one** (borrowed from echad; only where the anchor is singular)
+- Word: **ones** (reserved; only where the anchor is plural or dual)
+- Word: **thing** (reserved; only where the anchor is singular)
+- Check on the anchor: adjective; or verb, conjugation participle active or participle passive
+- Rationale: Heads supplied in Genesis 1 \(8\): the great \[ones\] \(1.16, 1.21\); the great \[one\] and the small \[one\] \(1.16\); the creeping \[one\] \(1.21\); the \[one\] creeping \(1.26, 1.28\); living \[thing\] \(1.28\). In 7 of the 8 the adjective or participle carries an article of its own after its noun \(ha-ma'or ha-gadol\), and the draft renders that article. 'ones' and 'thing' are owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- Author, 2026-12-13: repeated articles are accepted for now and may be tuned later. If that second article were left unrendered, or the adjective set in English order \(the great luminary\), every use but living \[thing\] would disappear.
+- Borrowed term: 'one' belongs to echad \(day one, Gen.1.5\). A supplied \[one\] differs from the numeral only by its mark.
+- The supplied head agrees in number with its anchor. The draft read the creeping \[ones\] at Gen.1.21 for a singular participle \(ha-romeset\); it now reads \[one\].
+- Gen.1.28 kol-chayyah: OSHB gives the adjective chay with a noun tag, so living \[thing\] stands in the draft as a recorded exception.
+
+## Supply rule: valency
+
+- Label: **Preposition the English verb needs** (candidate)
+- Decision: None (human review required)
+- Trigger: A verb that takes its complement directly in Hebrew where its English rendering needs a preposition \(sharats with what swarms: the waters swarm \[with\] swarmer\). English supplies the preposition after the verb.
+- Word: **with** (reserved)
+- Check on the anchor: verb
+- Rationale: Genesis 1 supplies 'with' 2 times, both after sharats: \[Let\] the waters swarm \[with\] swarmer \(1.20\); which the waters swarmed \[with\] \(1.21\). The Hebrew verb takes what swarms as its object; the English verb swarm does not. 'with' is owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- The loosest of the rules: its trigger could license any preposition after any verb, and the check confirms only that the anchor is a verb. It is proposed for 'with' alone; a further preposition is a separate proposal.
+- 'with' is the natural term for im \(H5973\) and et \(H854\), which have no entries yet. Reserving it here collides with either when it is proposed; the lint will show it, and the rule would then borrow the word or give it up.
+
+## Supply rule: volitive
+
+- Label: **Wish or command in the third or first person** (candidate)
+- Decision: None (human review required)
+- Trigger: A verb that states a wish or command in the third or first person: a jussive or cohortative, or an imperfect or sequential perfect that is volitive in its context, whether it opens the command or continues one. English has no verb form for it and supplies 'let' before the subject.
+- Word: **let** (reserved)
+- Check on the anchor: verb, conjugation jussive, cohortative, imperfect or sequential perfect, person 1 or 3
+- Rationale: Genesis 1 supplies 'let' 15 times. OSHB tags 8 of the verbs jussive \(yehi, 1.3\). The other 7 are tagged imperfect or sequential perfect and are volitive by context: they open or continue a command in divine speech \(1.6, 1.9, 1.14, 1.15, 1.20\) or state a first-person resolve \(na'aseh, 1.26\). 'let' is owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- The check cannot tell a volitive imperfect from a plain future, so it accepts every imperfect and sequential perfect of the third or first person. The reading is the drafter's and stays open to review at each occurrence.
+- The check names the person: a second-person wish is a command or prohibition to the one addressed, which English writes without 'let'.
+- The subject after 'let' takes the object form \(let them, let us\) and is supplied under the subject rule.
+- No cohortative occurs in Genesis 1; the conjugation is named because it is the first-person form of the trigger.

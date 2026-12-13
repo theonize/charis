@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import * as glossary from './glossary.js'
-import type { Alternate, Glossary, Suggestion } from './glossary.js'
+import type { Alternate, Glossary, Suggestion, SupplyRule } from './glossary.js'
 
 export const sample = () => ({ version: 2, entries: [{
   id: 'holy', rendering: 'holy', mode: 'translation', status: 'candidate', forms: {},
@@ -212,4 +212,54 @@ test('does not allow unresolved renderings with forms or synonym alternatives', 
   const d = sample() as unknown as Glossary
   d.entries[0]!.rendering = null; d.entries[0]!.forms = { plural: 'holy ones' }
   expect(glossary.validateGlossary(d).errors.length).toBeGreaterThan(0)
+})
+
+test('supply rules license supplied words: reserved or borrowed, and separately gated', () => {
+  const decision = { by: 'Human reviewer', date: '2026-12-13', rationale: 'Human-approved rule' }
+  const rule = (): SupplyRule => ({ id: 'construct', label: 'Construct chain', status: 'candidate', trigger: 'A noun in the construct state.', words: [{ word: 'of' }, { word: 'holy', entry: 'holy' }], check: [{ pos: ['noun'], state: ['construct'] }], rationale: 'Evidence.', notes: [], decision: null })
+  const withRule = (mutate: (r: SupplyRule, g: Glossary) => void = () => {}) => { const g = sample() as unknown as Glossary; g.supply = [rule()]; mutate(g.supply[0]!, g); return glossary.validateGlossary(g).errors }
+  expect(withRule()).toEqual([])
+  // A glossary with no rules is still a glossary.
+  expect(glossary.validateGlossary({ ...sample(), supply: [] }).errors).toEqual([])
+  // A reserved word cannot be a term any entry owns, as a rendering or as a form.
+  expect(withRule(r => { r.words = [{ word: 'Holy' }] }).join(' ')).toMatch(/reserved word Holy is owned by entry holy/)
+  expect(withRule((_, g) => { g.entries[0]!.forms = { plural: 'of' } }).join(' ')).toMatch(/reserved word of is owned by entry holy/)
+  // A borrowed word must be a term of the entry named.
+  expect(withRule(r => { r.words = [{ word: 'sacred', entry: 'holy' }] }).join(' ')).toMatch(/not a term of entry holy/)
+  expect(withRule(r => { r.words = [{ word: 'holy', entry: 'missing' }] }).join(' ')).toMatch(/does not exist/)
+  // Gated like an alternate, and never ahead of an entry it borrows from.
+  expect(withRule(r => { r.decision = decision }).join(' ')).toMatch(/candidate cannot carry approval/)
+  expect(withRule(r => { r.status = 'decided' }).join(' ')).toMatch(/decided requires a human decision/)
+  expect(withRule(r => { Object.assign(r, { status: 'decided', decision }) }).join(' ')).toMatch(/cannot be decided before the entry it borrows from/)
+  expect(withRule((r, g) => { Object.assign(r, { status: 'decided', decision }); Object.assign(g.entries[0]!, { status: 'decided', decision }) })).toEqual([])
+  // A term of an alternate is gated by that alternate: a rule may propose to borrow it, and cannot be decided first.
+  const sacred = (status: 'candidate' | 'decided'): Alternate => ({ rendering: 'sacred', status, forms: {}, rationale: 'Collapse to holy loses meaning.', decision: status === 'decided' ? decision : null })
+  const borrowsSacred = (ruleDecided: boolean, alternate: 'candidate' | 'decided') => withRule((r, g) => {
+    r.words = [{ word: 'sacred', entry: 'holy' }]
+    if (ruleDecided) Object.assign(r, { status: 'decided', decision })
+    Object.assign(g.entries[0]!, { status: 'decided', decision, alternates: [sacred(alternate)] })
+  })
+  expect(borrowsSacred(false, 'candidate')).toEqual([])
+  expect(borrowsSacred(true, 'candidate').join(' ')).toMatch(/cannot be decided before the alternate it borrows from: holy sacred/)
+  expect(borrowsSacred(true, 'decided')).toEqual([])
+  // A rule that supplies pronouns by agreement borrows from every pronoun entry, and waits for each of them.
+  const agreeing = (ruleDecided: boolean, pronoun: 'candidate' | 'decided') => withRule((r, g) => {
+    r.words = []; r.agreement = 'pronoun'
+    if (ruleDecided) Object.assign(r, { status: 'decided', decision })
+    Object.assign(g.entries[0]!, { id: 'hu', rendering: 'he', forms: { object: 'him', possessive: 'his' }, status: pronoun, decision: pronoun === 'decided' ? decision : null })
+    Object.assign(g.entries[0]!.lemmas[0]!, { strongs: null, suffix: '3ms', lemma: 'הוא' })
+  })
+  expect(agreeing(false, 'candidate')).toEqual([])
+  expect(agreeing(true, 'candidate').join(' ')).toMatch(/cannot be decided before the pronoun entry it borrows from: hu/)
+  expect(agreeing(true, 'decided')).toEqual([])
+  // An entry that is no pronoun does not hold such a rule back.
+  expect(withRule(r => { r.words = []; r.agreement = 'pronoun'; Object.assign(r, { status: 'decided', decision }) })).toEqual([])
+  // Structure.
+  expect(withRule((_, g) => { g.supply!.push(rule()) }).join(' ')).toMatch(/duplicate id/)
+  expect(withRule(r => { r.id = 'holy' }).join(' ')).toMatch(/also an entry id/)
+  expect(withRule(r => { r.words = [] }).join(' ')).toMatch(/licenses no word/)
+  expect(withRule(r => { r.words = []; r.agreement = 'pronoun' })).toEqual([])
+  expect(withRule(r => { r.words = [{ word: 'of' }, { word: ' OF ' }] }).join(' ')).toMatch(/listed twice/)
+  for (const invalid of [{ words: [{ word: 'of/from' }] }, { words: [{ word: '[of]' }] }, { check: [] }, { check: [{}] }, { check: [{ stem: ['pilpel'] }] }, { words: [{ word: 'of', when: [] }] }, { agreement: 'noun' }, { status: 'approved' }, { senses: [] }, { label: ' ' }])
+    expect(withRule(r => { Object.assign(r, invalid) }).length, JSON.stringify(invalid)).toBeGreaterThan(0)
 })
