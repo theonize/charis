@@ -9650,7 +9650,7 @@
       "id": "volitive",
       "label": "Wish or command in the third or first person",
       "status": "candidate",
-      "trigger": "A jussive or cohortative verb, or an imperfect or sequential perfect that continues one: a wish or command in the third or first person. English has no verb form for it and supplies 'let' before the subject.",
+      "trigger": "A verb that states a wish or command in the third or first person: a jussive or cohortative, or an imperfect or sequential perfect that is volitive in its context, whether it opens the command or continues one. English has no verb form for it and supplies 'let' before the subject.",
       "words": [
         {
           "word": "let"
@@ -9666,13 +9666,18 @@
             "cohortative",
             "imperfect",
             "sequential perfect"
+          ],
+          "person": [
+            "1",
+            "3"
           ]
         }
       ],
       "rationale": "Genesis 1 supplies 'let' 15 times. OSHB tags 8 of the verbs jussive (yehi, 1.3). The other 7 are tagged imperfect or sequential perfect and are volitive by context: they open or continue a command in divine speech (1.6, 1.9, 1.14, 1.15, 1.20) or state a first-person resolve (na'aseh, 1.26). 'let' is owned by no entry. Counts are of this draft and show use, not fitness.",
       "notes": [
         "Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.",
-        "The check cannot tell a volitive imperfect from a plain future, so it accepts every imperfect and sequential perfect. The reading is the drafter's and stays open to review at each occurrence.",
+        "The check cannot tell a volitive imperfect from a plain future, so it accepts every imperfect and sequential perfect of the third or first person. The reading is the drafter's and stays open to review at each occurrence.",
+        "The check names the person: a second-person wish is a command or prohibition to the one addressed, which English writes without 'let'.",
         "The subject after 'let' takes the object form (let them, let us) and is supplied under the subject rule.",
         "No cohortative occurs in Genesis 1; the conjugation is named because it is the first-person form of the trigger."
       ],
