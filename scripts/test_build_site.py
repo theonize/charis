@@ -67,9 +67,16 @@ class BuildSiteTests(unittest.TestCase):
         self.assertIn('title="supplied · Construct chain', page)
         self.assertEqual('have not been approved' in page,
                          any(rule['status'] != 'decided' for p in self.passages for rule in p['supplyRules']))
-        # The sourced-only view is rendered beside the full one and holds no supplied word.
-        first_layer = page.split('<span class="first">')[1].split('</span></p>')[0]
-        self.assertNotIn('class="s"', first_layer)
+        # The sourced-only view is rendered beside the full one, for every verse, and holds no supplied word.
+        verses = sum(len(p['verses']) for p in self.passages)
+        full_layers = [part.split('<span class="first">')[0] for part in page.split('<span class="full">')[1:]]
+        first_layers = [part.split('</span></p>')[0] for part in page.split('<span class="first">')[1:]]
+        self.assertEqual((len(full_layers), len(first_layers)), (verses, verses))
+        self.assertTrue(all('class="s"' not in layer and 'class="w"' in layer for layer in first_layers))
+        # The full view of the same verses does hold them, so the check above is not empty.
+        supplied = sum(tok['supplied'] for p in self.passages for v in p['verses'] for tok in v['tokens'])
+        self.assertEqual(sum(layer.count('class="s"') for layer in full_layers), supplied)
+        self.assertGreater(supplied, 0)
 
 
 if __name__ == '__main__':

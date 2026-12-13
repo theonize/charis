@@ -71,7 +71,7 @@ def load_passages(root=ROOT):
             tokens = []
             for tok in v['tokens']:
                 item = {'text': tok['text'], 'supplied': bool(tok.get('supplied'))}
-                for key in ('lead', 'punct', 'alternate'):
+                for key in ('lead', 'punct'):
                     if tok.get(key):
                         item[key] = tok[key]
                 if item['supplied']:
@@ -97,6 +97,9 @@ def load_passages(root=ROOT):
                         'morphology': m['morphology'],
                         'strongs': f'H{component}' if component[:1].isdigit() else None,
                     })
+                    # An alternate is a term of the entry: only a sourced word selects one.
+                    if tok.get('alternate'):
+                        item['alternate'] = tok['alternate']
                 tokens.append(item)
             verses.append({
                 'ref': v['ref'],
