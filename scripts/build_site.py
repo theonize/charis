@@ -1,11 +1,12 @@
 """Build the static Charis viewer for GitHub Pages.
 
 Reads every hybrid translation registered in hybrid_translate.HYBRID_PASSAGES,
-refuses to build unless each passes the P1 verifier, and writes:
+refuses to build unless each passes the verifier (P1 for the sourced words, the
+supply rules for the supplied ones), and writes:
 
   site/index.html   the translation by verse, supplied words marked
-  site/charis.json  the same text with its tokens and source links
-  site/charis.csv   one row per verse
+  site/charis.json  the same text with its tokens, source links and supply rules
+  site/charis.csv   one row per verse: with marks, without marks, and sourced words only
 
 The output is a build product; site/ is not tracked. Python standard library only.
 """
@@ -39,30 +40,30 @@ h2 { font-size:1.5rem; margin:2.5rem 0 .5rem; padding-top:1rem; border-top:1px s
 .verse { margin:.55rem 0; }
 .verse .n { font:600 0.7rem system-ui, sans-serif; color:var(--muted); vertical-align:.45em; margin-right:.3em; text-decoration:none; }
 .s { color:var(--muted); font-style:italic; }
-.w[title] { cursor:help; }
-.w[title]:hover { text-decoration:underline dotted var(--accent); }
+.w[title], .s[title] { cursor:help; }
+.w[title]:hover, .s[title]:hover { text-decoration:underline dotted var(--accent); }
 body.plain .s { color:inherit; font-style:inherit; }
-label { font:0.9rem system-ui, sans-serif; color:var(--muted); }
+.first { display:none; }
+body.sourced .first { display:inline; }
+body.sourced .full { display:none; }
+label { font:0.9rem system-ui, sans-serif; color:var(--muted); margin-right:.9rem; white-space:nowrap; }
 footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); color:var(--muted); }
 """
 
 
-def verse_text(tokens, brackets=True):
-    out = []
-    for tok in tokens:
-        word = f"[{tok['text']}]" if tok.get('supplied') and brackets else tok['text']
-        out.append(f"{tok.get('lead', '')}{word}{tok.get('punct', '')}")
-    return ' '.join(out)
-
-
 def load_passages(root=ROOT):
-    """Verify and return every registered passage, with source detail per token."""
+    """Verify and return every registered passage, with source detail per token.
+
+    A supplied word carries the supply rule that licenses it and the source word it is anchored to; the
+    rules used are listed on the passage with their status, so a candidate rule is never shown as approved.
+    """
     passages = []
+    rules = {r['id']: r for r in json.loads((root / 'dict.json').read_text(encoding='utf-8')).get('supply', [])}
     for json_rel in ht.HYBRID_PASSAGES:
         data = json.loads((root / json_rel).read_text(encoding='utf-8'))
-        errors, _ = ht.verify_translation(data, root)
+        errors, stats = ht.verify_translation(data, root)
         if errors:
-            raise SystemExit(f'{json_rel} fails P1 verification:\n' + '\n'.join(errors))
+            raise SystemExit(f'{json_rel} fails verification:\n' + '\n'.join(errors))
         expected, _ = ht.extract_chapter_morphemes(data['book'], data['chapter'], root)
         source = {v['ref']: {m['id']: m for m in v['morphemes']} for v in expected}
         verses = []
@@ -73,7 +74,18 @@ def load_passages(root=ROOT):
                 for key in ('lead', 'punct', 'alternate'):
                     if tok.get(key):
                         item[key] = tok[key]
-                if not item['supplied']:
+                if item['supplied']:
+                    anchor = source[v['ref']][tok['anchor']]
+                    item.update({
+                        'rule': tok['rule'],
+                        'ruleStatus': rules[tok['rule']]['status'],
+                        'anchor': tok['anchor'],
+                        'anchorSurface': anchor['surface'],
+                        'anchorWord': anchor['default'],
+                    })
+                    if tok.get('exception'):
+                        item['exception'] = tok['exception']
+                else:
                     m = source[v['ref']][tok['source']]
                     # The number OSHB gives this very word, not the entry's first lemma:
                     # an entry may hold both a Hebrew and an Aramaic lemma.
@@ -89,7 +101,9 @@ def load_passages(root=ROOT):
             verses.append({
                 'ref': v['ref'],
                 'verse': int(v['ref'].split('.')[2]),
-                'text': verse_text(v['tokens']),
+                'text': ht.format_verse_tokens(v['tokens']),
+                'text_plain': ht.format_verse_tokens(v['tokens'], brackets=False),
+                'text_sourced': ht.format_verse_tokens(ht.sourced_tokens(v['tokens'])),
                 'tokens': tokens,
             })
         passages.append({
@@ -98,6 +112,9 @@ def load_passages(root=ROOT):
             'chapter': data['chapter'],
             'status': data.get('status', 'draft'),
             'source': data.get('source'),
+            'supplyRules': [{'id': rule, 'label': rules[rule]['label'], 'status': used['status'],
+                             'trigger': rules[rule]['trigger'], 'supplied': sum(used['words'].values())}
+                            for rule, used in sorted(stats['supplyRules'].items())],
             'verses': verses,
         })
     return passages
@@ -108,7 +125,9 @@ def build_json(passages, commit):
         'name': 'Charis',
         'status': 'draft',
         'notice': 'Draft for review, not approved Charis text. Words with supplied=true have no source '
-                  'morpheme and are outside the P1 guarantee.',
+                  'morpheme and are outside the P1 guarantee: each is added under the supply rule it names, '
+                  'for the source word it is anchored to. A rule whose status is candidate is a proposal, '
+                  'not an approved rule. text_sourced is the verse without any supplied word.',
         'license': 'CC BY-SA 4.0',
         'repository': REPO_URL,
         'commit': commit,
@@ -119,18 +138,19 @@ def build_json(passages, commit):
 def build_csv(passages):
     buf = io.StringIO()
     writer = csv.writer(buf, lineterminator='\n')
-    writer.writerow(['ref', 'book', 'chapter', 'verse', 'status', 'text', 'text_plain'])
+    writer.writerow(['ref', 'book', 'chapter', 'verse', 'status', 'text', 'text_plain', 'text_sourced'])
     for p in passages:
         for v in p['verses']:
-            plain = verse_text(v['tokens'], brackets=False)
-            writer.writerow([v['ref'], p['book'], p['chapter'], v['verse'], p['status'], v['text'], plain])
+            writer.writerow([v['ref'], p['book'], p['chapter'], v['verse'], p['status'], v['text'], v['text_plain'], v['text_sourced']])
     return buf.getvalue()
 
 
-def token_html(tok):
+def token_html(tok, labels):
     text = html.escape(tok['text'])
     if tok['supplied']:
-        word = f'<span class="s" title="supplied for English; no source word">{text}</span>'
+        status = '' if tok['ruleStatus'] == 'decided' else f" ({tok['ruleStatus']} rule)"
+        tip = f"supplied · {labels[tok['rule']]}{status} · for {tok['anchorSurface']} {tok['anchorWord']}"
+        word = f'<span class="s" title="{html.escape(tip, quote=True)}">{text}</span>'
     else:
         tip = ' · '.join(x for x in (tok['surface'], tok.get('strongs'), tok['entry']) if x)
         word = f'<span class="w" title="{html.escape(tip, quote=True)}">{text}</span>'
@@ -141,12 +161,18 @@ def build_html(passages, commit):
     anchor = lambda p: f"{p['book'].lower()}-{p['chapter']}"
     nav = ''.join(f'<a href="#{anchor(p)}">{html.escape(p["title"])}</a>' for p in passages)
     body = []
+    used = {r['id']: r for p in passages for r in p['supplyRules']}
+    labels = {rule: r['label'] for rule, r in used.items()}
+    candidates = sum(r['status'] != 'decided' for r in used.values())
+    gate = (f' {candidates} of the {len(used)} rules in use are proposals that have not been approved.' if candidates else '')
     for p in passages:
         body.append(f'<section id="{anchor(p)}"><h2>{html.escape(p["title"])}</h2>')
         for v in p['verses']:
             vid = f"{anchor(p)}-{v['verse']}"
-            words = ' '.join(token_html(t) for t in v['tokens'])
-            body.append(f'<p class="verse" id="{vid}"><a class="n" href="#{vid}">{v["verse"]}</a>{words}</p>')
+            words = ' '.join(token_html(t, labels) for t in v['tokens'])
+            first = ' '.join(token_html(t, labels) for t in ht.sourced_tokens(v['tokens']))
+            body.append(f'<p class="verse" id="{vid}"><a class="n" href="#{vid}">{v["verse"]}</a>'
+                        f'<span class="full">{words}</span><span class="first">{first}</span></p>')
         body.append('</section>')
     version = f'<a href="{REPO_URL}/commit/{commit}">{commit[:7]}</a>' if commit else 'a local build'
     return f"""<!DOCTYPE html>
@@ -165,18 +191,23 @@ def build_html(passages, commit):
 </header>
 <div class="note"><strong>Draft for review, not approved Charis text.</strong> Each plain word is checked
 against one source word and the glossary. Words in <span class="s">grey italics</span> are supplied for
-English and have no source word. Hover or tap a word to see its source.</div>
+English and have no source word; each is added under a supply rule of the glossary.{gate} Hover or tap a
+word to see its source, or the rule that supplied it.</div>
 <p class="downloads">Download: <a href="charis.json" download>charis.json</a>
 <a href="charis.csv" download>charis.csv</a>
-<label><input type="checkbox" id="plain"> plain text</label></p>
+<label><input type="checkbox" id="plain"> plain text</label>
+<label><input type="checkbox" id="sourced"> sourced words only</label></p>
 <nav>{nav}</nav>
 {''.join(body)}
 <footer>Built from {version}. <a href="{REPO_URL}">Source and glossary</a>. Charis text is licensed CC BY-SA 4.0;
 the Hebrew source is the Open Scriptures Hebrew Bible.</footer>
 </main>
 <script>
-document.getElementById('plain').addEventListener('change', function (e) {{
-  document.body.classList.toggle('plain', e.target.checked);
+['plain', 'sourced'].forEach(function (name) {{
+  var box = document.getElementById(name);
+  var apply = function () {{ document.body.classList.toggle(name, box.checked); }};
+  box.addEventListener('change', apply);
+  apply();
 }});
 </script>
 </body>
