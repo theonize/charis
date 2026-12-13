@@ -5589,6 +5589,21 @@ Research notes:
 - The supplied head agrees in number with its anchor. The draft read the creeping \[ones\] at Gen.1.21 for a singular participle \(ha-romeset\); it now reads \[one\].
 - Gen.1.28 kol-chayyah: OSHB gives the adjective chay with a noun tag, so living \[thing\] stands in the draft as a recorded exception.
 
+## Supply rule: valency
+
+- Label: **Preposition the English verb needs** (candidate)
+- Decision: None (human review required)
+- Trigger: A verb that takes its complement directly in Hebrew where its English rendering needs a preposition \(sharats with what swarms: the waters swarm \[with\] swarmer\). English supplies the preposition after the verb.
+- Word: **with** (reserved)
+- Check on the anchor: verb
+- Rationale: Genesis 1 supplies 'with' 2 times, both after sharats: \[Let\] the waters swarm \[with\] swarmer \(1.20\); which the waters swarmed \[with\] \(1.21\). The Hebrew verb takes what swarms as its object; the English verb swarm does not. 'with' is owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- The loosest of the rules: its trigger could license any preposition after any verb, and the check confirms only that the anchor is a verb. It is proposed for 'with' alone; a further preposition is a separate proposal.
+- 'with' is the natural term for im \(H5973\) and et \(H854\), which have no entries yet. Reserving it here collides with either when it is proposed; the lint will show it, and the rule would then borrow the word or give it up.
+
 ## Supply rule: volitive
 
 - Label: **Wish or command in the third or first person** (candidate)
