@@ -5476,6 +5476,28 @@ Research notes:
 
 A draft adds an English word that has no source lexeme only under one of these rules, and marks it (P1, I9). A rule is a proposal until a human decides it. A reserved word may be owned by no entry; a borrowed word is the term of the entry named. The check is what a machine can confirm of the trigger from the OSHB tags of the source word the supplied word is anchored to; it is not the rule.
 
+## Supply rule: auxiliary
+
+- Label: **Verb stem and tense** (candidate)
+- Decision: None (human review required)
+- Trigger: A verb whose stem or conjugation English expresses with a helping word, where the entry's rendering and listed forms cannot: 'be' with a verb in a stem English renders by the passive \(niphal, pual, hophal\); 'cause to' or 'caused to' with a hiphil whose entry renders the simple stem; 'have' with a perfect; 'will' with an imperfect. The helping word expresses grammar of the anchoring verb and adds no lexeme.
+- Word: **be** (borrowed from hayah; only where the anchor is verb, stem niphal, pual or hophal)
+- Word: **cause to** (reserved; only where the anchor is verb, stem hiphil)
+- Word: **caused to** (reserved; only where the anchor is verb, stem hiphil)
+- Word: **have** (reserved; only where the anchor is verb, conjugation perfect)
+- Word: **will** (reserved; only where the anchor is verb, conjugation imperfect)
+- Check on the anchor: verb
+- Rationale: Helping words supplied in Genesis 1 \(6\): \[be\] collected and \[be\] seen \(1.9, niphal\); \[caused to\] go out and \[cause to\] go out \(1.12, 1.24: the hiphil of yatsa, whose rendering go out is the qal\); \[I have\] given \(1.29, perfect\); \[it will\] be \(1.29, imperfect\). In each the source has one verb and the English verb is that verb's own rendering; the helping word carries what Hebrew writes in the verb's stem or conjugation. 'cause to', 'caused to', 'have' and 'will' are owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- Borrowed term: 'be' belongs to hayah. Passive 'be' is English grammar and not the verb hayah; a reader tells the two apart only by the mark.
+- 'cause to' and 'caused to' are two-word terms. They contain 'to', the term of le, as dry land contains land. The yatsa entry leaves open how hiphil causatives are handled; an approved rendering for the hiphil there would remove the need.
+- Not licensed: 'came to' before hayah and 'did' before a participle, both of which the Genesis 1 draft used. Came to be is the become reading of hayah, an alternate that is still a candidate, and belongs to that entry's decision. The participle of rachaph needs a listed form. Until those are decided the draft shows the bare decided rendering \(be, flutter\).
+- The conditions cover only what Genesis 1 uses. Likely extensions, not proposed here: 'will' with a sequential perfect; the other forms of be with passive stems \(is, was, been\).
+- 'will' is also an English noun; an entry that later wants it would collide here and the lint would show it.
+
 ## Supply rule: construct
 
 - Label: **Construct chain** (candidate)
