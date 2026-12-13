@@ -9769,6 +9769,71 @@
         "'will' is also an English noun; an entry that later wants it would collide here and the lint would show it."
       ],
       "decision": null
+    },
+    {
+      "id": "substantive",
+      "label": "Adjective or participle standing as a noun",
+      "status": "candidate",
+      "trigger": "An adjective or participle that stands where English needs a noun: after a noun, with an article of its own (ha-ma'or ha-gadol: the luminary, the great [one]), or with no noun at all. English supplies 'one', 'ones' or 'thing' as its head.",
+      "words": [
+        {
+          "word": "one",
+          "entry": "echad",
+          "when": [
+            {
+              "number": [
+                "singular"
+              ]
+            }
+          ]
+        },
+        {
+          "word": "ones",
+          "when": [
+            {
+              "number": [
+                "plural",
+                "dual"
+              ]
+            }
+          ]
+        },
+        {
+          "word": "thing",
+          "when": [
+            {
+              "number": [
+                "singular"
+              ]
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "pos": [
+            "adjective"
+          ]
+        },
+        {
+          "pos": [
+            "verb"
+          ],
+          "conjugation": [
+            "participle active",
+            "participle passive"
+          ]
+        }
+      ],
+      "rationale": "Heads supplied in Genesis 1 (8): the great [ones] (1.16, 1.21); the great [one] and the small [one] (1.16); the creeping [one] (1.21); the [one] creeping (1.26, 1.28); living [thing] (1.28). In 7 of the 8 the adjective or participle carries an article of its own after its noun (ha-ma'or ha-gadol), and the draft renders that article. 'ones' and 'thing' are owned by no entry. Counts are of this draft and show use, not fitness.",
+      "notes": [
+        "Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.",
+        "Author, 2026-12-13: repeated articles are accepted for now and may be tuned later. If that second article were left unrendered, or the adjective set in English order (the great luminary), every use but living [thing] would disappear.",
+        "Borrowed term: 'one' belongs to echad (day one, Gen.1.5). A supplied [one] differs from the numeral only by its mark.",
+        "The supplied head agrees in number with its anchor. The draft read the creeping [ones] at Gen.1.21 for a singular participle (ha-romeset); it now reads [one].",
+        "Gen.1.28 kol-chayyah: OSHB gives the adjective chay with a noun tag, so living [thing] stands in the draft as a recorded exception."
+      ],
+      "decision": null
     }
   ]
 }

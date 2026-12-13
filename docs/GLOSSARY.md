@@ -5570,6 +5570,25 @@ Research notes:
 - 'it' is reserved: Hebrew has no neuter and no entry owns the word. The check allows it at any third-person singular verb. In Gen.1.6 and 1.29 the draft uses it for a masculine subject already named \(the expanse; the herb and the tree\), where the agreeing pronoun is 'he'. Whether a supplied subject must keep Hebrew gender, as sourced pronouns do, is open.
 - A verb of common gender agrees with the masculine and the feminine pronoun of its person and number; the choice is the drafter's \(Gen.1.14 \[them\], not \[them \(f\)\]\).
 
+## Supply rule: substantive
+
+- Label: **Adjective or participle standing as a noun** (candidate)
+- Decision: None (human review required)
+- Trigger: An adjective or participle that stands where English needs a noun: after a noun, with an article of its own \(ha-ma'or ha-gadol: the luminary, the great \[one\]\), or with no noun at all. English supplies 'one', 'ones' or 'thing' as its head.
+- Word: **one** (borrowed from echad; only where the anchor is singular)
+- Word: **ones** (reserved; only where the anchor is plural or dual)
+- Word: **thing** (reserved; only where the anchor is singular)
+- Check on the anchor: adjective; or verb, conjugation participle active or participle passive
+- Rationale: Heads supplied in Genesis 1 \(8\): the great \[ones\] \(1.16, 1.21\); the great \[one\] and the small \[one\] \(1.16\); the creeping \[one\] \(1.21\); the \[one\] creeping \(1.26, 1.28\); living \[thing\] \(1.28\). In 7 of the 8 the adjective or participle carries an article of its own after its noun \(ha-ma'or ha-gadol\), and the draft renders that article. 'ones' and 'thing' are owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- Author, 2026-12-13: repeated articles are accepted for now and may be tuned later. If that second article were left unrendered, or the adjective set in English order \(the great luminary\), every use but living \[thing\] would disappear.
+- Borrowed term: 'one' belongs to echad \(day one, Gen.1.5\). A supplied \[one\] differs from the numeral only by its mark.
+- The supplied head agrees in number with its anchor. The draft read the creeping \[ones\] at Gen.1.21 for a singular participle \(ha-romeset\); it now reads \[one\].
+- Gen.1.28 kol-chayyah: OSHB gives the adjective chay with a noun tag, so living \[thing\] stands in the draft as a recorded exception.
+
 ## Supply rule: volitive
 
 - Label: **Wish or command in the third or first person** (candidate)
