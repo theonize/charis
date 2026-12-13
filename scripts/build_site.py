@@ -57,8 +57,6 @@ def verse_text(tokens, brackets=True):
 
 def load_passages(root=ROOT):
     """Verify and return every registered passage, with source detail per token."""
-    dictionary = json.loads((root / 'dict.json').read_text(encoding='utf-8'))
-    by_id = {e['id']: e for e in dictionary['entries']}
     passages = []
     for json_rel in ht.HYBRID_PASSAGES:
         data = json.loads((root / json_rel).read_text(encoding='utf-8'))
@@ -77,13 +75,15 @@ def load_passages(root=ROOT):
                         item[key] = tok[key]
                 if not item['supplied']:
                     m = source[v['ref']][tok['source']]
-                    lemmas = [l for l in by_id[tok['entry']]['lemmas'] if l['lang'] in ('heb', 'arc')]
+                    # The number OSHB gives this very word, not the entry's first lemma:
+                    # an entry may hold both a Hebrew and an Aramaic lemma.
+                    component = str(m.get('component') or '').replace(' ', '')
                     item.update({
                         'entry': tok['entry'],
                         'source': tok['source'],
                         'surface': m['surface'],
                         'morphology': m['morphology'],
-                        'strongs': lemmas[0].get('strongs') if lemmas else None,
+                        'strongs': f'H{component}' if component[:1].isdigit() else None,
                     })
                 tokens.append(item)
             verses.append({

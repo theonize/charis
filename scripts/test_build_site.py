@@ -21,6 +21,11 @@ class BuildSiteTests(unittest.TestCase):
         self.assertEqual(first['text'], 'In reshith, elohim bara the heavens and the land.')
         sourced = [t for t in first['tokens'] if not t['supplied']]
         self.assertTrue(all(t['entry'] and t['surface'] for t in sourced))
+        strongs = {t['entry']: t['strongs'] for t in sourced}
+        self.assertEqual(strongs['elohim'], 'H430')  # the Hebrew word's number, not Aramaic H426
+        self.assertIsNone(strongs['be'])  # a prefix has no number
+        second = {t['entry']: t['strongs'] for t in gen1['verses'][1]['tokens'] if not t['supplied']}
+        self.assertEqual(second['al'], 'H5921a')  # homograph letter kept, no space
 
     def test_csv_has_one_row_per_verse_and_marks_supplied_words(self):
         rows = list(csv.DictReader(io.StringIO(bs.build_csv(self.passages))))
