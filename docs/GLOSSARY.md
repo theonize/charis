@@ -5471,3 +5471,25 @@ Research notes:
 - Open question: θυσία sometimes translates minchah in the LXX \(unverified here\); the boundary with an offering/minchah entry needs human review.
 - OSHB tags the Gen.31.54 occurrence as 2077; the numeric identity aggregates the prefixed tokens.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords.
+
+# Supply rules
+
+A draft adds an English word that has no source lexeme only under one of these rules, and marks it (P1, I9). A rule is a proposal until a human decides it. A reserved word may be owned by no entry; a borrowed word is the term of the entry named. The check is what a machine can confirm of the trigger from the OSHB tags of the source word the supplied word is anchored to; it is not the rule.
+
+## Supply rule: construct
+
+- Label: **Construct chain** (candidate)
+- Decision: None (human review required)
+- Trigger: A noun, adjective or participle in the construct state, bound to the word that follows it. Hebrew marks the bond in the form of the first word and writes no word for it. English supplies 'of' after the construct word, and 'the' before it where the chain is definite, because a construct word never takes the article itself.
+- Word: **of** (reserved)
+- Word: **the** (borrowed from ha)
+- Check on the anchor: construct state
+- Rationale: Genesis 1 supplies 'of' 26 times and 'the' 16 times, each 'the' before a word that also takes 'of': upon \[the\] face \[of\] the waters \(1.2\), in \[the\] image \[of\] elohim \(1.27\). The bond is grammar of the first word, so 'of' has no source lexeme; P1 names case prepositions among the supplied words. The article of a definite chain is written once, on its last word \(pney ha-mayim\), and English needs it on the first as well. 'of' is owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- Borrowed term: 'the' belongs to ha, the written article. Approving the rule approves a supplied \[the\] that differs from the sourced one only by its mark. The alternative is to leave definite chains without it: upon face \[of\] the waters.
+- The check confirms that the anchor is tagged construct and nothing more. Whether the chain is definite is the drafter's reading: Gen.1.2 supplies 'the' before pney tehom, though tehom has no article.
+- Gen.1.21 kol-oph kanaph: OSHB tags oph absolute, so fowl \[of\] wing stands in the draft as a recorded exception.
+- The rule licenses and does not require: kol is a construct word, and the draft writes all the land, not all \[of\] the land.
