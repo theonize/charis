@@ -1874,6 +1874,7 @@ Research notes:
 - Grammatical forms of be and become \(is, was, were, been; became\) are not listed yet; irregular forms must be enumerated before any decision.
 - Hebrew verbless clauses have no verb; an English copula supplied there is a supplied word \(P1\) and is not a rendering of hayah.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- Research: docs/research/lemma/hayah.md
 
 ## hem
 
