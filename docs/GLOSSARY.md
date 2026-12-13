@@ -5530,3 +5530,20 @@ Research notes:
 - The rule licenses and does not require: most nouns without an article stand bare in the draft \(darkness, light, grass, seed\).
 - The choice between 'a' and 'an' follows the next English word and is not checked.
 - The anchor is the noun, also where an adjective stands between: in \[a\] second day the anchor is yom.
+
+## Supply rule: subject
+
+- Label: **Subject carried by the verb** (candidate)
+- Decision: None (human review required)
+- Trigger: A finite verb whose subject is not written as a separate word: the verb's person, gender and number carry it. English supplies the personal pronoun that agrees with the verb, in its subject form or, after a supplied 'let', its object form; or 'it' where a third-person singular verb has no personal subject.
+- Word: **it** (reserved; only where the anchor is verb, person 3, singular)
+- Word by agreement: the subject or object term of the pronoun entry that agrees with the anchoring verb in person, gender and number
+- Check on the anchor: verb, person 1, 2 or 3
+- Rationale: Supplied subjects in Genesis 1 \(18\): he 5 \(called 1.5, 1.10; bara twice in 1.27; made 1.31\); I 1 \(given 1.29\); us 1 \(make 1.26\); them 3 \(be 1.14, 1.15; dominate 1.26\); it 8 \(be so 1.7, 1.9, 1.11, 1.15, 1.24, 1.30; be separating 1.6; will be 1.29\). The pronoun is not a second word for the subject: Hebrew writes person, gender and number inside the verb. The supplied word is therefore the term of the pronoun entry of that person, gender and number, which keeps the distinctions P1 requires of pronouns \(thou against you, they against they \(f\)\); a neutral reserved word would lose them. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- Borrowed terms: every pronoun entry lends its subject and object term to the verbs that agree with it \(he, him; I, me; we, us; they, them\). A supplied \[he\] differs from the 'he' of a pronoun suffix only by its mark.
+- 'it' is reserved: Hebrew has no neuter and no entry owns the word. The check allows it at any third-person singular verb. In Gen.1.6 and 1.29 the draft uses it for a masculine subject already named \(the expanse; the herb and the tree\), where the agreeing pronoun is 'he'. Whether a supplied subject must keep Hebrew gender, as sourced pronouns do, is open.
+- A verb of common gender agrees with the masculine and the feminine pronoun of its person and number; the choice is the drafter's \(Gen.1.14 \[them\], not \[them \(f\)\]\).
