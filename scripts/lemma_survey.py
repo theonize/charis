@@ -197,6 +197,21 @@ def load_glossary(root=ROOT):
     return identities, terms, suggested_by
 
 
+def load_supply_words(root=ROOT):
+    """Term key -> the supply rules listing that word (I9): reserved, or borrowed from the entry named."""
+    dictionary = json.loads((root / 'dict.json').read_text(encoding='utf-8'))
+    words = {}
+    for rule in dictionary.get('supply', []):
+        for item in rule['words']:
+            words.setdefault(term_key(item['word']), []).append(dict(rule=rule['id'], status=rule['status'], entry=item.get('entry')))
+    return words
+
+
+def reserved_and_owned(result):
+    """A word a supply rule reserves may be owned by no entry (I9)."""
+    return bool(result['owners']) and any(not use['entry'] for use in result.get('supply', []))
+
+
 def base_reference(ref):
     """A reference without the part suffix VerseMap gives a divided verse: '1Kgs.22.43!b' -> '1Kgs.22.43'."""
     return ref.split('!')[0]
@@ -552,7 +567,17 @@ def render(result):
                   f"primary rendering {json.dumps(owned[0]['rendering'], ensure_ascii=False)})" for name, owned in by_entry.items()]
         if len(owners) > 1:
             return [f"{result['term']!r}: COLLISION, claimed by {'; and by '.join(owners)}"]
-        return [f"{result['term']!r}: " + (f'owned by {owners[0]}' if owners else 'unowned in dict.json')]
+        line = f"{result['term']!r}: " + (f'owned by {owners[0]}' if owners else 'unowned in dict.json')
+        # A supply rule's words are kept apart from the vocabulary: reserved, or borrowed from their owner.
+        named = lambda uses: ', '.join(f"{use['rule']} ({use['status']})" for use in uses)
+        reserved = [use for use in result.get('supply', []) if not use['entry']]
+        borrowed = [use for use in result.get('supply', []) if use['entry']]
+        if reserved:
+            line += (f'; COLLISION: reserved by supply rule {named(reserved)}' if owners
+                     else f'; reserved by supply rule {named(reserved)}: no entry may claim it')
+        if borrowed:
+            line += f'; borrowed by supply rule {named(borrowed)}'
+        return [line]
     if kind == 'refs':
         scope = f" in {result['book']} (of {result['tokens']} in all)" if result['book'] else ''
         lines = [f"{result['identity']} ({result['source']}): {plural(len(result['occurrences']), 'occurrence')}{scope}"]
@@ -596,7 +621,7 @@ def main(argv=None, root=ROOT):
     parser.add_argument('--verse', action='append', default=[], metavar='REF', help='show the source tokens of a native verse')
     parser.add_argument('--xref', action='append', default=[], metavar='REF', help='list other-testament verses cross-referenced to a native verse')
     parser.add_argument('--has', action='append', default=[], metavar='IDENTITY', help='with --xref, keep only verses containing this identity')
-    parser.add_argument('--term', action='append', default=[], metavar='WORD', help='show which entry owns an English term')
+    parser.add_argument('--term', action='append', default=[], metavar='WORD', help='show which entry owns an English term, and which supply rules reserve or borrow it')
     parser.add_argument('--json', action='store_true', help='complete machine-readable output')
     args = parser.parse_args(argv)
     if not (args.identities or args.verse or args.xref or args.term):
@@ -641,7 +666,8 @@ def main(argv=None, root=ROOT):
             for row in hebrew_rows:
                 lemmas_at.setdefault(row['ref'], set()).update('H' + n for n in lexical_identities(row['lemmaRaw']))
         results += [cross_references(ref, root, wanted, lemmas_at) for ref in args.xref]
-    results += [dict(kind='term', term=word, found=True, owners=terms.get(term_key(word), [])) for word in args.term]
+    supply = load_supply_words(root) if args.term else {}
+    results += [dict(kind='term', term=word, found=True, owners=terms.get(term_key(word), []), supply=supply.get(term_key(word), [])) for word in args.term]
 
     if args.json:
         print(json.dumps(dict(policy=POLICY, results=results), ensure_ascii=False, indent=2))
@@ -654,9 +680,10 @@ def main(argv=None, root=ROOT):
             print('\n' + XREF_CAVEAT)
         if args.identities:
             print('\n' + POLICY)
-    # An identity that does not occur is a result. A reference that cannot be found, or a term with two owners, is not.
+    # An identity that does not occur is a result. A reference that cannot be found, a term with two owners,
+    # or an owned term that a supply rule reserves, is not.
     failed = any((r['kind'] in ('verse', 'xref') and not r['found'])
-                 or (r['kind'] == 'term' and len({owner['entry'] for owner in r['owners']}) > 1) for r in results)
+                 or (r['kind'] == 'term' and (len({owner['entry'] for owner in r['owners']}) > 1 or reserved_and_owned(r))) for r in results)
     return 1 if failed else 0
 
 

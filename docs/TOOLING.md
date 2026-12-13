@@ -24,7 +24,7 @@ Charis is in its glossary/research phase. There is no approved translated corpus
 | Every occurrence of an identity, optionally in one book | `npm run survey -- --refs H1697 [--book Deut]` |
 | Source tokens of one native verse (OSHB or MorphGNT), with its YLT verse | `npm run survey -- --verse Gen.2.4` |
 | Other-testament verses cross-referenced to a native verse | `npm run survey -- --xref Ps.16.10 [--has <identity>]` |
-| Which glossary entry owns an English term | `npm run survey -- --term <word>` |
+| Which glossary entry owns an English term, and which supply rules reserve or borrow it | `npm run survey -- --term <word>` |
 | Mechanical transliteration | `npm run translit -- <heb\|grk> <word>` |
 | Glossary progress, with the count of supply rules at each state | `npm run stats` |
 | Generate Genesis 1:1–5 inventory, occurrence index, evidence, and dossier | `npm run research:genesis` |
@@ -70,7 +70,7 @@ Edit `docs/research/GENESIS-1-1-5-NOTES.md` for authored research discussion and
 
 `npm run survey` reads the vendored texts directly and changes nothing. For each identity it reports word tokens and distinct native verses, OSHB homograph components, morphology (how many tokens are tagged as proper nouns, and where a rarely used tag stands), the Hebrew or Aramaic split, the consonantal forms the lemma takes, MorphGNT part of speech, whether the lemma is a hapax, the glossary entry that owns it, and sample occurrences already in the form glossary attestations require. For a Greek lemma it adds the count of the identical lexeme in the vendored LXX, which is occurrence evidence only. `--refs` lists every occurrence instead, each one usable as an attestation. The text view shortens long lists and says so; `--json` is complete.
 
-An identity that does not occur is a result, not a failure, and exits 0: absence from the other testament is itself evidence. Exit 1 means that a `--verse` or `--xref` reference could not be found, or that `--term` found two owners for one term.
+An identity that does not occur is a result, not a failure, and exits 0: absence from the other testament is itself evidence. Exit 1 means that a `--verse` or `--xref` reference could not be found, or that `--term` found two owners for one term or an owner for a word a supply rule reserves. `--term` also names the supply rules that list the word: a reserved word is unowned and no entry may claim it; a borrowed word keeps its owner.
 
 Counting convention: word tokens in the main text, at native references. Readings inside notes (qere and other alternatives) are listed separately and never added in, the same policy as the Genesis pilot. `data/lemmas.json` is built differently: it also counts note readings and uses remapped reference coordinates, so totals taken from it can be higher (H2617: 251 there; 247 main-text tokens plus 4 note readings). Say which convention a cited count follows, and whether it counts tokens or verses. In a multi-word name OSHB tags each word and marks the first with `+`, so tokens outnumber occurrences.
 

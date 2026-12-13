@@ -297,6 +297,33 @@ class SurveyTests(unittest.TestCase):
         self.assertIn('malkut as form (plural)', clash_out)
         self.assertIn('mamlakah as form (plural)', clash_out)
 
+    def test_term_ownership_reports_the_supply_rules_that_reserve_or_borrow_a_word(self):
+        ha = entry('ha', 'the', [{'lang': 'heb', 'prefix': 'd'}])
+        rules = [{'id': 'construct', 'status': 'candidate', 'words': [{'word': 'of'}, {'word': 'The', 'entry': 'ha'}]},
+                 {'id': 'copula', 'status': 'decided', 'words': [{'word': 'was'}, {'word': 'of'}]}]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'dict.json').write_text(json.dumps({'entries': [ha], 'supply': rules}), encoding='utf-8')
+            status, out = self.run_main(['--term', 'OF', '--term', 'the', '--term', 'was', '--term', 'nothing'], root)
+            json_status, json_out = self.run_main(['--json', '--term', 'the'], root)
+            # A word a rule reserves may be owned by no entry (I9): the run names both and fails.
+            (root / 'dict.json').write_text(json.dumps({'entries': [entry('hayah', 'be', [{'lang': 'heb', 'strongs': 'H1961'}], forms={'past': 'was'})], 'supply': rules}), encoding='utf-8')
+            clash_status, clash_out = self.run_main(['--term', 'was'], root)
+            # A glossary with no supply rules reads as before.
+            (root / 'dict.json').write_text(json.dumps({'entries': [ha]}), encoding='utf-8')
+            plain_status, plain_out = self.run_main(['--term', 'of'], root)
+        lines = out.splitlines()
+        self.assertEqual(status, 0)
+        self.assertEqual(lines[0], "'OF': unowned in dict.json; reserved by supply rule construct (candidate), copula (decided): no entry may claim it")
+        self.assertTrue(lines[1].startswith("'the': owned by ha as rendering") and lines[1].endswith('; borrowed by supply rule construct (candidate)'), lines[1])
+        self.assertEqual(lines[2], "'was': unowned in dict.json; reserved by supply rule copula (decided): no entry may claim it")
+        self.assertEqual(lines[3], "'nothing': unowned in dict.json")
+        self.assertEqual((json_status, json.loads(json_out)['results'][0]['supply']), (0, [{'rule': 'construct', 'status': 'candidate', 'entry': 'ha'}]))
+        self.assertEqual(clash_status, 1)
+        self.assertIn("owned by hayah as form (past)", clash_out)
+        self.assertIn('COLLISION: reserved by supply rule copula (decided)', clash_out)
+        self.assertEqual((plain_status, plain_out.strip()), (0, "'of': unowned in dict.json"))
+
     def test_the_verse_view_finds_an_entry_held_by_homograph_letter(self):
         m = self.m
         lettered = entry('chesed', 'steadfast love', [{'lang': 'heb', 'strongs': 'H2617a'}])
