@@ -5494,6 +5494,26 @@ Research notes:
 - Gen.1.21 kol-oph kanaph: OSHB tags oph absolute, so fowl \[of\] wing stands in the draft as a recorded exception.
 - The rule licenses and does not require: kol is a construct word, and the draft writes all the land, not all \[of\] the land.
 
+## Supply rule: copula
+
+- Label: **Verbless clause** (candidate)
+- Decision: None (human review required)
+- Trigger: A clause with no verb: Hebrew sets subject and predicate side by side. English supplies a form of the copula between them, and 'it' where the clause also leaves its subject unsaid \(ki-tov: for \[it was\] good\). The supplied word is anchored to the predicate: its head word, or its preposition.
+- Word: **is** (reserved)
+- Word: **was** (reserved)
+- Word: **were** (reserved)
+- Word: **it** (reserved)
+- Check on the anchor: none (the trigger is not visible in one word’s tags)
+- Rationale: Genesis 1 has 15 verbless clauses with a supplied copula \('was' 8, 'is' 5, 'were' 2\): darkness \[was\] upon \[the\] face \[of\] abyss \(1.2\), which his seed \[is\] in him \(1.11\). In 7 of them 'it' is supplied as well: ki-tov, for \[it was\] good \(1.4, 1.10, 1.12, 1.18, 1.21, 1.25\), and hinneh-tov me'od \(1.31\). The hayah entry already records that a copula supplied in a verbless clause is a supplied word and not a rendering of hayah. 'is', 'was', 'were' and 'it' are owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- 'is', 'was' and 'were' are also forms hayah would list if its forms are enumerated; the hayah entry notes that they are not listed yet. The lint would then refuse them here as reserved words: the rule would have to borrow them from hayah, as the auxiliary rule borrows 'be'. Decide the two together.
+- No check: that a clause has no verb is a fact about the clause, not about one word's tags.
+- The tense of the supplied copula is the drafter's reading of the context: 'was' in narration \(Gen.1.2\), 'is' in speech \(Gen.1.11\).
+- 'it' stands for a subject Hebrew would mark masculine or feminine \(the light, Gen.1.4\). Sourced pronouns keep Hebrew gender under P1 \(his kind, in him\); whether a supplied subject must do the same is open.
+
 ## Supply rule: indefinite
 
 - Label: **Indefinite article** (candidate)
