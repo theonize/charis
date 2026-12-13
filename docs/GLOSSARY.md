@@ -5547,3 +5547,19 @@ Research notes:
 - Borrowed terms: every pronoun entry lends its subject and object term to the verbs that agree with it \(he, him; I, me; we, us; they, them\). A supplied \[he\] differs from the 'he' of a pronoun suffix only by its mark.
 - 'it' is reserved: Hebrew has no neuter and no entry owns the word. The check allows it at any third-person singular verb. In Gen.1.6 and 1.29 the draft uses it for a masculine subject already named \(the expanse; the herb and the tree\), where the agreeing pronoun is 'he'. Whether a supplied subject must keep Hebrew gender, as sourced pronouns do, is open.
 - A verb of common gender agrees with the masculine and the feminine pronoun of its person and number; the choice is the drafter's \(Gen.1.14 \[them\], not \[them \(f\)\]\).
+
+## Supply rule: volitive
+
+- Label: **Wish or command in the third or first person** (candidate)
+- Decision: None (human review required)
+- Trigger: A jussive or cohortative verb, or an imperfect or sequential perfect that continues one: a wish or command in the third or first person. English has no verb form for it and supplies 'let' before the subject.
+- Word: **let** (reserved)
+- Check on the anchor: verb, conjugation jussive, cohortative, imperfect or sequential perfect
+- Rationale: Genesis 1 supplies 'let' 15 times. OSHB tags 8 of the verbs jussive \(yehi, 1.3\). The other 7 are tagged imperfect or sequential perfect and are volitive by context: they open or continue a command in divine speech \(1.6, 1.9, 1.14, 1.15, 1.20\) or state a first-person resolve \(na'aseh, 1.26\). 'let' is owned by no entry. Counts are of this draft and show use, not fitness.
+
+Research notes:
+
+- Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
+- The check cannot tell a volitive imperfect from a plain future, so it accepts every imperfect and sequential perfect. The reading is the drafter's and stays open to review at each occurrence.
+- The subject after 'let' takes the object form \(let them, let us\) and is supplied under the subject rule.
+- No cohortative occurs in Genesis 1; the conjugation is named because it is the first-person form of the trigger.
