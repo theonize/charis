@@ -24,7 +24,16 @@ export interface Entry {
   rationale: string; notes: string[]; decision: Decision | null
   alternates?: Alternate[]
 }
-export interface Glossary { version: 2; entries: Entry[] }
+/** What the OSHB morphology of an anchoring source word must show; every key given must hold. */
+export interface MorphCondition { pos?: string[]; state?: string[]; stem?: string[]; conjugation?: string[]; person?: string[]; number?: string[]; article?: boolean }
+/** A word a supply rule may add. With no entry it is reserved: no entry may own that spelling. */
+export interface SupplyWord { word: string; entry?: string; when?: MorphCondition[] }
+/** The only licence for an English word with no source lexeme (P1, I9): human-gated like an alternate. */
+export interface SupplyRule {
+  id: string; label: string; status: 'candidate' | 'decided'; trigger: string; words: SupplyWord[]
+  agreement?: 'pronoun'; check: MorphCondition[] | null; rationale: string; notes: string[]; decision: Decision | null
+}
+export interface Glossary { version: 2; entries: Entry[]; supply?: SupplyRule[] }
 
 const addFormats = addFormatsModule as unknown as typeof addFormatsModule.default
 const ajv = new Ajv({ allErrors: true })
@@ -102,6 +111,35 @@ export function validateGlossary(input: unknown): { errors: string[] } {
       const owner = renderings.get(key)
       if (owner && owner !== e.id) errors.push(`${e.id}: rendering/form collision with ${owner}: ${word}`)
       renderings.set(key, e.id)
+    }
+  }
+  // Supplied words are outside P1, so they come only from rules, and a rule's words are kept apart from
+  // the source vocabulary: reserved (no entry may own the spelling) or borrowed from the entry named.
+  const entries = new Map(dict.entries.map(e => [e.id, e]))
+  const rules = new Set<string>()
+  for (const r of dict.supply ?? []) {
+    const name = `supply rule ${r.id}`
+    if (rules.has(r.id)) errors.push(`${name}: duplicate id`)
+    rules.add(r.id)
+    if (ids.has(r.id)) errors.push(`${name}: id is also an entry id`)
+    if (r.status === 'candidate' && r.decision !== null) errors.push(`${name}: candidate cannot carry approval`)
+    if (r.status === 'decided' && !r.decision) errors.push(`${name}: decided requires a human decision`)
+    if (!r.words.length && !r.agreement) errors.push(`${name}: licenses no word`)
+    const listed = new Set<string>()
+    for (const w of r.words) {
+      if (/[\/|;\r\n\[\]]/.test(w.word)) errors.push(`${name}: one plain word per item: ${w.word}`)
+      const key = termKey(w.word)
+      if (listed.has(key)) errors.push(`${name}: word listed twice: ${w.word}`)
+      listed.add(key)
+      const owner = renderings.get(key)
+      if (w.entry === undefined) {
+        if (owner) errors.push(`${name}: reserved word ${w.word} is owned by entry ${owner}; borrow it by naming that entry, or free it`)
+        continue
+      }
+      const lender = entries.get(w.entry)
+      if (!lender) errors.push(`${name}: ${w.word} borrows from an entry that does not exist: ${w.entry}`)
+      else if (owner !== w.entry) errors.push(`${name}: ${w.word} is not a term of entry ${w.entry}`)
+      else if (r.status === 'decided' && lender.status !== 'decided') errors.push(`${name}: cannot be decided before the entry it borrows from: ${w.entry}`)
     }
   }
   return { errors }

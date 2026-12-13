@@ -29,7 +29,7 @@ try {
   const evidence = validateAttestations(dict).errors
   if (evidence.length) throw new Error(evidence.join('\n'))
   if (stats) console.log(JSON.stringify(glossaryStats(dict), null, 2))
-  else if (lint) console.log(`dict-lint: ${dict.entries.length} entries; schema, identity, collisions, gates and source attestations PASS`)
+  else if (lint) console.log(`dict-lint: ${dict.entries.length} entries, ${dict.supply?.length ?? 0} supply rules; schema, identity, collisions, gates and source attestations PASS`)
   else {
     // Only Markdown outputs are allowed; canonical data and vendored sources are read-only.
     if (path.extname(out) !== '.md' || path.resolve(out) === path.resolve(dictPath) || path.resolve(out).startsWith(path.join(ROOT, 'data') + path.sep) || fs.existsSync(out) && fs.lstatSync(out).isSymbolicLink()) throw new Error('Unsafe glossary output path')

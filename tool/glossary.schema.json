@@ -6,7 +6,8 @@
   "properties": {
     "$schema": {"type": "string"},
     "version": {"const": 2},
-    "entries": {"type": "array", "items": {"$ref": "#/definitions/entry"}}
+    "entries": {"type": "array", "items": {"$ref": "#/definitions/entry"}},
+    "supply": {"type": "array", "description": "Supply rules (P1, I9): the only licence for an English word that has no source lexeme. Each is separately human-gated.", "items": {"$ref": "#/definitions/supplyRule"}}
   },
   "definitions": {
     "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
@@ -70,6 +71,44 @@
         "status": {"enum": ["candidate", "decided"]},
         "forms": {"$ref": "#/definitions/forms"},
         "rationale": {"$ref": "#/definitions/text"},
+        "decision": {"anyOf": [{"type": "null"}, {"$ref": "#/definitions/decision"}]}
+      }
+    },
+    "morphCondition": {
+      "type": "object", "additionalProperties": false, "minProperties": 1,
+      "description": "What the OSHB morphology of the anchoring source word must show. Every key given must hold; a key holds when the word has any of its listed values.",
+      "properties": {
+        "pos": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["noun", "verb", "adjective", "pronoun", "suffix", "preposition", "conjunction", "adverb", "particle"]}},
+        "state": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["absolute", "construct", "determined"]}},
+        "stem": {"type": "array", "minItems": 1, "uniqueItems": true, "description": "Hebrew verb stems only; an Aramaic verb matches none of them.", "items": {"enum": ["qal", "niphal", "piel", "pual", "hiphil", "hophal", "hithpael"]}},
+        "conjugation": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["perfect", "sequential perfect", "imperfect", "sequential imperfect", "cohortative", "jussive", "imperative", "participle active", "participle passive", "infinitive absolute", "infinitive construct"]}},
+        "person": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["1", "2", "3"]}},
+        "number": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["singular", "plural", "dual"]}},
+        "article": {"type": "boolean", "description": "Whether the anchoring word carries the article, written or heard in a preposition's vowel."}
+      }
+    },
+    "supplyWord": {
+      "type": "object", "additionalProperties": false,
+      "required": ["word"],
+      "properties": {
+        "word": {"$ref": "#/definitions/text"},
+        "entry": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "The entry whose term this word borrows. Absent: the word is reserved, and no entry may own it."},
+        "when": {"type": "array", "minItems": 1, "description": "Further conditions for this word alone; one of them must hold.", "items": {"$ref": "#/definitions/morphCondition"}}
+      }
+    },
+    "supplyRule": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "label", "status", "trigger", "words", "check", "rationale", "notes", "decision"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "label": {"$ref": "#/definitions/text"},
+        "status": {"enum": ["candidate", "decided"]},
+        "trigger": {"$ref": "#/definitions/text", "description": "What in the source licenses the words, in prose. The rule itself; the check is only what a machine can confirm of it."},
+        "words": {"type": "array", "items": {"$ref": "#/definitions/supplyWord"}},
+        "agreement": {"enum": ["pronoun"], "description": "The rule also licenses the subject or object term of the pronoun entry that agrees with the anchoring verb in person, gender and number (P1)."},
+        "check": {"anyOf": [{"type": "null"}, {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/morphCondition"}}], "description": "Conditions on the anchoring source word; one of them must hold. Null when the trigger is not visible in one word's tags."},
+        "rationale": {"$ref": "#/definitions/text"},
+        "notes": {"type": "array", "items": {"$ref": "#/definitions/text"}},
         "decision": {"anyOf": [{"type": "null"}, {"$ref": "#/definitions/decision"}]}
       }
     },

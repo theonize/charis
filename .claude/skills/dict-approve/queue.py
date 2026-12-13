@@ -1,7 +1,7 @@
 """What in dict.json is waiting for the author's decision, by gate. Read-only.
 
   python3 queue.py               the queue
-  python3 queue.py malkut qahal  full cards for the named entries
+  python3 queue.py malkut qahal  full cards for the named entries or supply rules
 
 Reads dict.json from the current directory or the nearest parent that has one, so it reports
 on the checkout you are working in, not on wherever this script happens to live.
@@ -31,7 +31,12 @@ def open_questions(entry):
     return sum('open question' in note.lower() for note in entry['notes'])
 
 
-def queue(entries):
+def rule_words(rule):
+    words = [w['word'] + (f" (from {w['entry']})" if w.get('entry') else '') for w in rule['words']]
+    return ', '.join(words + (['the agreeing pronoun'] if rule.get('agreement') else []))
+
+
+def queue(entries, rules=()):
     lines = []
     decided = sum(e['status'] == 'decided' for e in entries)
     lines.append(f'dict.json: {len(entries)} entries; {decided} renderings decided, {len(entries) - decided} not')
@@ -65,6 +70,11 @@ def queue(entries):
         lines.append(f"  {e['id']:<14} {a['rendering']}{forms(a['forms'])}  —  entry {e['status']}"
                      + ('' if e['status'] == 'decided' else ' (an alternate cannot be decided before its entry)'))
 
+    waiting = [r for r in rules if r['status'] == 'candidate']
+    lines += ['', f'SUPPLY RULES awaiting a decision ({len(waiting)} of {len(rules)})']
+    for r in waiting:
+        lines.append(f"  {r['id']:<14} {r['label']}  —  {rule_words(r)}")
+
     single = sum(len(e['lemmas']) == 1 for e in entries)
     lines += ['', f'SINGLE-LEMMA entries: {single}. Their correspondence is unresolved or suggested: an open gap, unless '
                   'the rationale records a P2 exception (hapax, or a proper name with no counterpart name).']
@@ -93,18 +103,39 @@ def card(entry):
     return lines
 
 
+def rule_card(rule):
+    decision = lambda d: f"{d['by']}, {d['date']}: {d['rationale']}" if d else 'none'
+    lines = [f"## supply rule: {rule['id']}",
+             f"label: {rule['label']}  ({rule['status']})",
+             f"decision: {decision(rule['decision'])}",
+             f"trigger: {rule['trigger']}"]
+    for word in rule['words']:
+        owner = f"borrowed from {word['entry']}" if word.get('entry') else 'reserved'
+        lines.append(f"word: {word['word']!r}  ({owner})" + (f"  only where: {json.dumps(word['when'])}" if word.get('when') else ''))
+    if rule.get('agreement'):
+        lines.append('word by agreement: the pronoun entry agreeing with the anchoring verb')
+    lines += [f"check on the anchor: {json.dumps(rule['check']) if rule['check'] else 'none'}",
+              f"rationale: {rule['rationale']}"]
+    lines += [f'note: {note}' for note in rule['notes']]
+    return lines
+
+
 def main(argv):
-    entries = json.loads(find_dictionary().read_text(encoding='utf-8'))['entries']
+    dictionary = json.loads(find_dictionary().read_text(encoding='utf-8'))
+    entries, rules = dictionary['entries'], dictionary.get('supply', [])
     if not argv:
-        print('\n'.join(queue(entries)))
+        print('\n'.join(queue(entries, rules)))
         return 0
     by_id = {e['id']: e for e in entries}
-    missing = [name for name in argv if name not in by_id]
+    rule_by_id = {r['id']: r for r in rules}
+    missing = [name for name in argv if name not in by_id and name not in rule_by_id]
     for name in argv:
         if name in by_id:
             print('\n'.join(card(by_id[name])), end='\n\n')
+        elif name in rule_by_id:
+            print('\n'.join(rule_card(rule_by_id[name])), end='\n\n')
     if missing:
-        print('no such entry: ' + ', '.join(missing), file=sys.stderr)
+        print('no such entry or supply rule: ' + ', '.join(missing), file=sys.stderr)
     return 1 if missing else 0
 
 
