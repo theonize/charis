@@ -5567,7 +5567,7 @@ Research notes:
 Research notes:
 
 - Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
-- Borrowed terms: every pronoun entry lends its subject and object term to the verbs that agree with it \(he, him; I, me; we, us; they, them\). A supplied \[he\] differs from the 'he' of a pronoun suffix only by its mark.
+- Borrowed terms: every pronoun entry lends its subject and object term to the verbs that agree with it \(he, him; I, me; we, us; they, them\). A supplied object form \(\[them\], \[us\]\) differs from the sourced word of a pronoun suffix only by its mark. In Genesis 1 the subject forms \(he, I\) stand only as supplied words: every sourced pronoun there is a suffix, which reads as an object or possessive form \(him, his, them, their, her, our, you\).
 - 'it' is reserved: Hebrew has no neuter and no entry owns the word. The check allows it at any third-person singular verb. In Gen.1.6 and 1.29 the draft uses it for a masculine subject already named \(the expanse; the herb and the tree\), where the agreeing pronoun is 'he'. Whether a supplied subject must keep Hebrew gender, as sourced pronouns do, is open.
 - A verb of common gender agrees with the masculine and the feminine pronoun of its person and number; the choice is the drafter's \(Gen.1.14 \[them\], not \[them \(f\)\]\).
 
