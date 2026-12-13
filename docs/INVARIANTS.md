@@ -35,3 +35,13 @@ The readable glossary is generated from `dict.json`; stale output fails verifica
 ## I8 — Honest validation boundary
 
 Schema validation, uniqueness checks, tests, and type checking are mechanical gates. Semantic fit, actual equivalence, grammatical adequacy, and approval are human judgments. Do not represent checks as proving those judgments.
+
+## I9 — Supplied words come from rules
+
+A supplied word (P1) is licensed by a supply rule in `dict.json`, never by the drafter's sense of what English needs. A rule states what in the source triggers it, lists the words it may supply, and carries its own candidate/decided gate. A rule supplies grammar that the source expresses without a word of its own. It does not supply a lexeme: a word that repeats or replaces a source term is not supplied, even where the source leaves it unsaid.
+
+A rule's words are kept apart from the source vocabulary. Each is either reserved, and then no entry may own that spelling, or borrowed from one named entry that owns it. Borrowing is the exception and is argued in the rule. Where a rule supplies a pronoun by agreement, the word is the term of the pronoun entry that agrees with the verb in person, number and gender, so that the supplied pronoun keeps the distinctions P1 requires of pronouns.
+
+Each supplied word in a draft names its rule and the source word that triggers it. Supplying is a second pass over a draft: taking every supplied word away leaves the sourced text that P1 verifies.
+
+**Check:** `dict-lint` rejects a reserved word that an entry owns, a borrowed word that its named entry does not own, and a rule decided ahead of an entry it borrows from. The hybrid verifier rejects a supplied word that names no rule, a word its rule does not license, an anchor that is not a rendered source word of the verse, and a word whose rule's check fails on the anchor's OSHB tags, unless the token records why the trigger holds; a recorded exception that is not needed is an error too. A draft may apply candidate rules so that they can be judged in context; the generated draft and the viewer then say which rules are candidates. The check reads one word's tags. It does not show that the trigger was read rightly, that a chain is definite or a clause verbless, or that a rule is sound: those are human judgments (I8).

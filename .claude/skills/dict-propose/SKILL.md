@@ -1,6 +1,6 @@
 ---
 name: dict-propose
-description: Add or revise a candidate entry in the Charis glossary (dict.json) - a new lemma or Hebrew-Greek pair, a rendering, grammatical forms, an alternate, a correspondence, a rationale or a note - then regenerate and verify everything derived from it. Use this whenever the task is to propose, add, draft, enter, revise, correct or update a glossary entry or anything inside one, including small note fixes. It writes candidates only and never records an approval.
+description: Add or revise a candidate entry in the Charis glossary (dict.json) - a new lemma or Hebrew-Greek pair, a rendering, grammatical forms, an alternate, a correspondence, a rationale or a note - or a supply rule for words a draft may add, then regenerate and verify everything derived from it. Use this whenever the task is to propose, add, draft, enter, revise, correct or update a glossary entry, a supply rule or anything inside one, including small note fixes. It writes candidates only and never records an approval.
 argument-hint: "[entry id or lemma, and what to propose or change]"
 ---
 
@@ -8,7 +8,7 @@ argument-hint: "[entry id or lemma, and what to propose or change]"
 
 Write one candidate into `dict.json`, regenerate what is derived from it, and hand it to the author for adjudication. A proposal is never an approval: everything this skill writes stays `candidate` or `unresolved` with a null decision. Recording a decision is the job of `dict-approve` and needs the author's explicit word.
 
-The rules live in `docs/PREMISES.md`, `docs/INVARIANTS.md`, `docs/PROCESSES.md` and `docs/TOOLING.md`, in that order of precedence. Read them if they are not already in context. This file is only a procedure for PR1 steps 4, 7 and 8, PR2 and PR6. Where it disagrees with those documents, follow them and tell the author the skill is stale.
+The rules live in `docs/PREMISES.md`, `docs/INVARIANTS.md`, `docs/PROCESSES.md` and `docs/TOOLING.md`, in that order of precedence. Read them if they are not already in context. This file is only a procedure for PR1 steps 4, 7 and 8, PR2, PR6 and PR7 step 4. Where it disagrees with those documents, follow them and tell the author the skill is stale.
 
 Task: $ARGUMENTS
 
@@ -47,6 +47,20 @@ What the checks cannot tell you, field by field:
 
 Some things have no rule yet. Report them as open questions in the notes instead of working around them: a name the source spells in more than one way; a second lemma of the same language that belongs with the pair.
 
+## Propose or revise a supply rule
+
+A supply rule is the only licence for a word a draft adds without a source lexeme (P1, I9, PR7). It lives in the `supply` list of `dict.json`; `supplyRule` in `tool/glossary.schema.json` gives the shape. Read the existing rules first: a new word usually belongs in one of them.
+
+- **A rule supplies grammar, never a lexeme.** If the word would repeat or replace a source term, or would reach a rendering the glossary has not decided, there is no rule to write. What is missing is a grammatical form or an alternate of an entry, and that is the author's decision.
+- `trigger`: what in the source licenses the words, in prose. This is the rule. Say where the supplied word stands and which source word it is anchored to.
+- `words`: one word, or one fixed phrase, per item. Check each with `npm run -s survey -- --term <word>`. A word no entry owns is reserved by listing it, and the lint then refuses any entry that claims it, so say in the notes which lemma would naturally want it. A word an entry owns is borrowed by naming that `entry`, and the notes argue why the same spelling may stand marked and unmarked. Borrowing is the exception (I9). Give a word its own `when` where it fits only some anchors (`be` only with passive stems).
+- `agreement: "pronoun"`: only for a rule that supplies the pronoun a verb's person, gender and number carry. The verifier then takes the subject or object term of the agreeing pronoun entry.
+- `check`: what a machine can confirm of the trigger from the OSHB tags of the anchoring word: part of speech, state, stem, conjugation, person, number, article. `null` when nothing can be confirmed from one word. The check is not the rule: say in a note what it cannot see.
+- Keep words and conditions to what a stored draft uses, and list likely extensions in a note instead of adding them untested.
+- `rationale`: where the stored drafts use the rule, with counts, and why the source needs no word there. `notes`: the borrowings, the collisions you can foresee, and the open questions. `status` is `candidate` and `decision` is `null`.
+
+After the change run `npm run -s glossary`, `npm run -s research:genesis`, `npm run -s translate`, `npm run -s translate:hybrid` and `npm run -s verify`. A changed rule is checked against every stored draft. If a draft fails, fix the draft or bring the question to the author; do not widen the check to make it pass. One rule per commit: `dict: propose supply rule <id> — <words> (candidate)`, or `dict: supply rule <id> — <what changed>`.
+
 ## Regenerate and verify
 
 ```
@@ -79,3 +93,4 @@ Finish by showing the author the entry as proposed: the rendering and forms, the
 - Claim LXX support for a reference that was not opened.
 - Close a pairing gap with a convenient pair. An honest `unresolved` is the right state until evidence and the author say otherwise (P2).
 - Put a second rendering in a note, a form or the rationale.
+- Change the trigger, words or check of a decided supply rule, or widen any rule's check to make a draft pass.
