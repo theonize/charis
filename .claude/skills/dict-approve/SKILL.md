@@ -41,7 +41,7 @@ Four things can be decided, and approving one never approves another.
 | Rendering, with its listed forms | the entry's `status` and `decision` | a rendering that is not null, or mode `unrendered` |
 | Correspondence | `correspondence.status` and `correspondence.decision` | lemmas sharing the entry |
 | Alternate | that alternate's `status` and `decision` | its entry already decided |
-| Supply rule | that rule's `status` and `decision`, under `supply` | every entry it borrows a word from already decided |
+| Supply rule | that rule's `status` and `decision`, under `supply` | every entry it borrows a word from already decided, and the alternate where the word is an alternate's term; a rule that supplies pronouns by agreement borrows from every pronoun entry |
 
 "Approve malkut" with nothing more is the rendering gate only, which is how every decision recorded so far has read. If the author may have meant the pairing as well, ask.
 

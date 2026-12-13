@@ -146,6 +146,11 @@ export function validateGlossary(input: unknown): { errors: string[] } {
         if (alternate && alternate.status !== 'decided') errors.push(`${name}: cannot be decided before the alternate it borrows from: ${w.entry} ${alternate.rendering}`)
       }
     }
+    // A rule that supplies pronouns by agreement borrows the subject and object term of every pronoun entry,
+    // so it waits for each of them as it would for an entry it names.
+    if (r.agreement === 'pronoun' && r.status === 'decided')
+      for (const e of dict.entries)
+        if (e.status !== 'decided' && e.lemmas.some(l => 'suffix' in l && l.suffix)) errors.push(`${name}: cannot be decided before the pronoun entry it borrows from: ${e.id}`)
   }
   return { errors }
 }

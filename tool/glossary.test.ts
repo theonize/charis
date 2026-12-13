@@ -242,6 +242,18 @@ test('supply rules license supplied words: reserved or borrowed, and separately 
   expect(borrowsSacred(false, 'candidate')).toEqual([])
   expect(borrowsSacred(true, 'candidate').join(' ')).toMatch(/cannot be decided before the alternate it borrows from: holy sacred/)
   expect(borrowsSacred(true, 'decided')).toEqual([])
+  // A rule that supplies pronouns by agreement borrows from every pronoun entry, and waits for each of them.
+  const agreeing = (ruleDecided: boolean, pronoun: 'candidate' | 'decided') => withRule((r, g) => {
+    r.words = []; r.agreement = 'pronoun'
+    if (ruleDecided) Object.assign(r, { status: 'decided', decision })
+    Object.assign(g.entries[0]!, { id: 'hu', rendering: 'he', forms: { object: 'him', possessive: 'his' }, status: pronoun, decision: pronoun === 'decided' ? decision : null })
+    Object.assign(g.entries[0]!.lemmas[0]!, { strongs: null, suffix: '3ms', lemma: 'הוא' })
+  })
+  expect(agreeing(false, 'candidate')).toEqual([])
+  expect(agreeing(true, 'candidate').join(' ')).toMatch(/cannot be decided before the pronoun entry it borrows from: hu/)
+  expect(agreeing(true, 'decided')).toEqual([])
+  // An entry that is no pronoun does not hold such a rule back.
+  expect(withRule(r => { r.words = []; r.agreement = 'pronoun'; Object.assign(r, { status: 'decided', decision }) })).toEqual([])
   // Structure.
   expect(withRule((_, g) => { g.supply!.push(rule()) }).join(' ')).toMatch(/duplicate id/)
   expect(withRule(r => { r.id = 'holy' }).join(' ')).toMatch(/also an entry id/)
