@@ -76,10 +76,6 @@
           "text": "land"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "2:0",
           "entry": "hayah",
           "text": "be"
@@ -112,7 +108,9 @@
         },
         {
           "supplied": true,
-          "text": "was"
+          "text": "was",
+          "rule": "copula",
+          "anchor": "6:0"
         },
         {
           "source": "6:0",
@@ -121,7 +119,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "7:0"
         },
         {
           "source": "7:0",
@@ -130,7 +130,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "7:0"
         },
         {
           "source": "8:0",
@@ -150,16 +152,14 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "9:1"
         },
         {
           "source": "10:0",
           "entry": "elohim",
           "text": "elohim"
-        },
-        {
-          "supplied": true,
-          "text": "did"
         },
         {
           "source": "11:0",
@@ -173,7 +173,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "13:0"
         },
         {
           "source": "13:0",
@@ -182,7 +184,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "13:0"
         },
         {
           "source": "14:0",
@@ -219,6 +223,8 @@
         {
           "supplied": true,
           "text": "Let",
+          "rule": "volitive",
+          "anchor": "3:0",
           "lead": "\""
         },
         {
@@ -241,10 +247,6 @@
           "source": "6:0",
           "entry": "or",
           "text": "light"
-        },
-        {
-          "supplied": true,
-          "text": "came to"
         },
         {
           "source": "5:1",
@@ -290,7 +292,15 @@
         },
         {
           "supplied": true,
-          "text": "it was"
+          "text": "it",
+          "rule": "copula",
+          "anchor": "6:0"
+        },
+        {
+          "supplied": true,
+          "text": "was",
+          "rule": "copula",
+          "anchor": "6:0"
         },
         {
           "source": "6:0",
@@ -413,7 +423,9 @@
         },
         {
           "supplied": true,
-          "text": "he"
+          "text": "he",
+          "rule": "subject",
+          "anchor": "6:0"
         },
         {
           "source": "6:0",
@@ -438,10 +450,6 @@
           "text": "evening"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "8:1",
           "entry": "hayah",
           "text": "be"
@@ -455,10 +463,6 @@
           "source": "11:0",
           "entry": "boqer",
           "text": "morning"
-        },
-        {
-          "supplied": true,
-          "text": "came to"
         },
         {
           "source": "10:1",
@@ -501,11 +505,15 @@
         {
           "supplied": true,
           "text": "Let",
+          "rule": "volitive",
+          "anchor": "3:0",
           "lead": "\""
         },
         {
           "supplied": true,
-          "text": "an"
+          "text": "an",
+          "rule": "indefinite",
+          "anchor": "4:0"
         },
         {
           "source": "4:0",
@@ -524,7 +532,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "5:1"
         },
         {
           "source": "5:1",
@@ -533,7 +543,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "5:1"
         },
         {
           "source": "6:0",
@@ -553,11 +565,15 @@
         },
         {
           "supplied": true,
-          "text": "let"
+          "text": "let",
+          "rule": "volitive",
+          "anchor": "7:1"
         },
         {
           "supplied": true,
-          "text": "it"
+          "text": "it",
+          "rule": "subject",
+          "anchor": "7:1"
         },
         {
           "source": "7:1",
@@ -653,7 +669,9 @@
         },
         {
           "supplied": true,
-          "text": "were"
+          "text": "were",
+          "rule": "copula",
+          "anchor": "9:0"
         },
         {
           "source": "9:0",
@@ -707,7 +725,9 @@
         },
         {
           "supplied": true,
-          "text": "were"
+          "text": "were",
+          "rule": "copula",
+          "anchor": "14:0"
         },
         {
           "source": "14:0",
@@ -742,11 +762,9 @@
         },
         {
           "supplied": true,
-          "text": "it"
-        },
-        {
-          "supplied": true,
-          "text": "came to"
+          "text": "it",
+          "rule": "subject",
+          "anchor": "16:1"
         },
         {
           "source": "16:1",
@@ -812,10 +830,6 @@
           "text": "evening"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "5:1",
           "entry": "hayah",
           "text": "be"
@@ -831,10 +845,6 @@
           "text": "morning"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "7:1",
           "entry": "hayah",
           "text": "be",
@@ -842,7 +852,9 @@
         },
         {
           "supplied": true,
-          "text": "a"
+          "text": "a",
+          "rule": "indefinite",
+          "anchor": "9:0"
         },
         {
           "source": "10:0",
@@ -879,6 +891,8 @@
         {
           "supplied": true,
           "text": "Let",
+          "rule": "volitive",
+          "anchor": "3:0",
           "lead": "\""
         },
         {
@@ -913,7 +927,9 @@
         },
         {
           "supplied": true,
-          "text": "be"
+          "text": "be",
+          "rule": "auxiliary",
+          "anchor": "3:0"
         },
         {
           "source": "3:0",
@@ -943,7 +959,9 @@
         },
         {
           "supplied": true,
-          "text": "let"
+          "text": "let",
+          "rule": "volitive",
+          "anchor": "10:1"
         },
         {
           "source": "11:0",
@@ -957,7 +975,9 @@
         },
         {
           "supplied": true,
-          "text": "be"
+          "text": "be",
+          "rule": "auxiliary",
+          "anchor": "10:1"
         },
         {
           "source": "10:1",
@@ -972,11 +992,9 @@
         },
         {
           "supplied": true,
-          "text": "it"
-        },
-        {
-          "supplied": true,
-          "text": "came to"
+          "text": "it",
+          "rule": "subject",
+          "anchor": "12:1"
         },
         {
           "source": "12:1",
@@ -1043,7 +1061,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "5:2"
         },
         {
           "source": "5:2",
@@ -1052,7 +1072,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "5:2"
         },
         {
           "source": "6:0",
@@ -1066,7 +1088,9 @@
         },
         {
           "supplied": true,
-          "text": "he"
+          "text": "he",
+          "rule": "subject",
+          "anchor": "7:0"
         },
         {
           "source": "7:0",
@@ -1102,7 +1126,15 @@
         },
         {
           "supplied": true,
-          "text": "it was"
+          "text": "it",
+          "rule": "copula",
+          "anchor": "12:0"
+        },
+        {
+          "supplied": true,
+          "text": "was",
+          "rule": "copula",
+          "anchor": "12:0"
         },
         {
           "source": "12:0",
@@ -1134,6 +1166,8 @@
         {
           "supplied": true,
           "text": "Let",
+          "rule": "volitive",
+          "anchor": "3:0",
           "lead": "\""
         },
         {
@@ -1226,7 +1260,9 @@
         },
         {
           "supplied": true,
-          "text": "is"
+          "text": "is",
+          "rule": "copula",
+          "anchor": "16:0"
         },
         {
           "source": "16:0",
@@ -1262,11 +1298,9 @@
         },
         {
           "supplied": true,
-          "text": "it"
-        },
-        {
-          "supplied": true,
-          "text": "came to"
+          "text": "it",
+          "rule": "subject",
+          "anchor": "19:1"
         },
         {
           "source": "19:1",
@@ -1301,7 +1335,9 @@
         },
         {
           "supplied": true,
-          "text": "caused to"
+          "text": "caused to",
+          "rule": "auxiliary",
+          "anchor": "1:1"
         },
         {
           "source": "1:1",
@@ -1382,7 +1418,9 @@
         },
         {
           "supplied": true,
-          "text": "is"
+          "text": "is",
+          "rule": "copula",
+          "anchor": "13:0"
         },
         {
           "source": "13:0",
@@ -1433,7 +1471,15 @@
         },
         {
           "supplied": true,
-          "text": "it was"
+          "text": "it",
+          "rule": "copula",
+          "anchor": "18:0"
+        },
+        {
+          "supplied": true,
+          "text": "was",
+          "rule": "copula",
+          "anchor": "18:0"
         },
         {
           "source": "18:0",
@@ -1457,10 +1503,6 @@
           "text": "evening"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "1:1",
           "entry": "hayah",
           "text": "be"
@@ -1476,10 +1518,6 @@
           "text": "morning"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "3:1",
           "entry": "hayah",
           "text": "be",
@@ -1487,7 +1525,9 @@
         },
         {
           "supplied": true,
-          "text": "a"
+          "text": "a",
+          "rule": "indefinite",
+          "anchor": "5:0"
         },
         {
           "source": "6:0",
@@ -1524,6 +1564,8 @@
         {
           "supplied": true,
           "text": "Let",
+          "rule": "volitive",
+          "anchor": "3:0",
           "lead": "\""
         },
         {
@@ -1543,7 +1585,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "5:1"
         },
         {
           "source": "5:1",
@@ -1552,7 +1596,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "5:1"
         },
         {
           "source": "6:0",
@@ -1617,11 +1663,15 @@
         },
         {
           "supplied": true,
-          "text": "let"
+          "text": "let",
+          "rule": "volitive",
+          "anchor": "12:1"
         },
         {
           "supplied": true,
-          "text": "them"
+          "text": "them",
+          "rule": "subject",
+          "anchor": "12:1"
         },
         {
           "source": "12:1",
@@ -1691,11 +1741,15 @@
         },
         {
           "supplied": true,
-          "text": "let"
+          "text": "let",
+          "rule": "volitive",
+          "anchor": "1:1"
         },
         {
           "supplied": true,
-          "text": "them"
+          "text": "them",
+          "rule": "subject",
+          "anchor": "1:1"
         },
         {
           "source": "1:1",
@@ -1719,7 +1773,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "3:1"
         },
         {
           "source": "3:1",
@@ -1728,7 +1784,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "3:1"
         },
         {
           "source": "4:0",
@@ -1773,11 +1831,9 @@
         },
         {
           "supplied": true,
-          "text": "it"
-        },
-        {
-          "supplied": true,
-          "text": "came to"
+          "text": "it",
+          "rule": "subject",
+          "anchor": "8:1"
         },
         {
           "source": "8:1",
@@ -1839,6 +1895,8 @@
         {
           "supplied": true,
           "text": "ones",
+          "rule": "substantive",
+          "anchor": "6:1",
           "punct": ":"
         },
         {
@@ -1865,6 +1923,8 @@
         {
           "supplied": true,
           "text": "one",
+          "rule": "substantive",
+          "anchor": "9:1",
           "punct": ","
         },
         {
@@ -1879,7 +1939,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "10:1"
         },
         {
           "source": "11:0",
@@ -1921,6 +1983,8 @@
         {
           "supplied": true,
           "text": "one",
+          "rule": "substantive",
+          "anchor": "14:1",
           "punct": ","
         },
         {
@@ -1935,7 +1999,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "15:1"
         },
         {
           "source": "16:0",
@@ -1996,7 +2062,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "4:1"
         },
         {
           "source": "4:1",
@@ -2005,7 +2073,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "4:1"
         },
         {
           "source": "5:0",
@@ -2172,7 +2242,15 @@
         },
         {
           "supplied": true,
-          "text": "it was"
+          "text": "it",
+          "rule": "copula",
+          "anchor": "12:0"
+        },
+        {
+          "supplied": true,
+          "text": "was",
+          "rule": "copula",
+          "anchor": "12:0"
         },
         {
           "source": "12:0",
@@ -2196,10 +2274,6 @@
           "text": "evening"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "1:1",
           "entry": "hayah",
           "text": "be"
@@ -2215,10 +2289,6 @@
           "text": "morning"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "3:1",
           "entry": "hayah",
           "text": "be",
@@ -2226,7 +2296,9 @@
         },
         {
           "supplied": true,
-          "text": "a"
+          "text": "a",
+          "rule": "indefinite",
+          "anchor": "5:0"
         },
         {
           "source": "6:0",
@@ -2263,6 +2335,8 @@
         {
           "supplied": true,
           "text": "Let",
+          "rule": "volitive",
+          "anchor": "3:0",
           "lead": "\""
         },
         {
@@ -2282,7 +2356,9 @@
         },
         {
           "supplied": true,
-          "text": "with"
+          "text": "with",
+          "rule": "valency",
+          "anchor": "3:0"
         },
         {
           "source": "5:0",
@@ -2291,7 +2367,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "5:0"
         },
         {
           "source": "7:0",
@@ -2311,7 +2389,9 @@
         },
         {
           "supplied": true,
-          "text": "let"
+          "text": "let",
+          "rule": "volitive",
+          "anchor": "9:0"
         },
         {
           "source": "8:1",
@@ -2345,7 +2425,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "13:0"
         },
         {
           "source": "13:0",
@@ -2354,11 +2436,15 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "13:0"
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "14:0"
         },
         {
           "source": "14:0",
@@ -2367,7 +2453,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "14:0"
         },
         {
           "source": "15:0",
@@ -2424,6 +2512,8 @@
         {
           "supplied": true,
           "text": "ones",
+          "rule": "substantive",
+          "anchor": "5:1",
           "punct": ","
         },
         {
@@ -2464,7 +2554,9 @@
         },
         {
           "supplied": true,
-          "text": "ones",
+          "text": "one",
+          "rule": "substantive",
+          "anchor": "10:1",
           "punct": ","
         },
         {
@@ -2490,6 +2582,8 @@
         {
           "supplied": true,
           "text": "with",
+          "rule": "valency",
+          "anchor": "12:0",
           "punct": ","
         },
         {
@@ -2525,7 +2619,10 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "17:0",
+          "exception": "OSHB tags oph absolute; kol-oph kanaph is a bound phrase (all fowl of wing), and oph has the same form in both states"
         },
         {
           "source": "18:0",
@@ -2570,7 +2667,15 @@
         },
         {
           "supplied": true,
-          "text": "it was"
+          "text": "it",
+          "rule": "copula",
+          "anchor": "23:0"
+        },
+        {
+          "supplied": true,
+          "text": "was",
+          "rule": "copula",
+          "anchor": "23:0"
         },
         {
           "source": "23:0",
@@ -2674,7 +2779,9 @@
         },
         {
           "supplied": true,
-          "text": "let"
+          "text": "let",
+          "rule": "volitive",
+          "anchor": "12:0"
         },
         {
           "source": "11:1",
@@ -2723,10 +2830,6 @@
           "text": "evening"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "1:1",
           "entry": "hayah",
           "text": "be"
@@ -2742,10 +2845,6 @@
           "text": "morning"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "3:1",
           "entry": "hayah",
           "text": "be",
@@ -2753,7 +2852,9 @@
         },
         {
           "supplied": true,
-          "text": "a"
+          "text": "a",
+          "rule": "indefinite",
+          "anchor": "5:0"
         },
         {
           "source": "6:0",
@@ -2790,6 +2891,8 @@
         {
           "supplied": true,
           "text": "Let",
+          "rule": "volitive",
+          "anchor": "3:0",
           "lead": "\""
         },
         {
@@ -2804,7 +2907,9 @@
         },
         {
           "supplied": true,
-          "text": "cause to"
+          "text": "cause to",
+          "rule": "auxiliary",
+          "anchor": "3:0"
         },
         {
           "source": "3:0",
@@ -2864,7 +2969,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "10:1"
         },
         {
           "source": "11:0",
@@ -2894,11 +3001,9 @@
         },
         {
           "supplied": true,
-          "text": "it"
-        },
-        {
-          "supplied": true,
-          "text": "came to"
+          "text": "it",
+          "rule": "subject",
+          "anchor": "13:1"
         },
         {
           "source": "13:1",
@@ -2933,7 +3038,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "4:0"
         },
         {
           "source": "4:0",
@@ -2942,7 +3049,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "4:0"
         },
         {
           "source": "5:0",
@@ -3018,7 +3127,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "12:0"
         },
         {
           "source": "13:0",
@@ -3068,7 +3179,15 @@
         },
         {
           "supplied": true,
-          "text": "it was"
+          "text": "it",
+          "rule": "copula",
+          "anchor": "18:0"
+        },
+        {
+          "supplied": true,
+          "text": "was",
+          "rule": "copula",
+          "anchor": "18:0"
         },
         {
           "source": "18:0",
@@ -3099,8 +3218,16 @@
         },
         {
           "supplied": true,
-          "text": "Let us",
+          "text": "Let",
+          "rule": "volitive",
+          "anchor": "3:0",
           "lead": "\""
+        },
+        {
+          "supplied": true,
+          "text": "us",
+          "rule": "subject",
+          "anchor": "3:0"
         },
         {
           "source": "3:0",
@@ -3151,7 +3278,15 @@
         },
         {
           "supplied": true,
-          "text": "let them"
+          "text": "let",
+          "rule": "volitive",
+          "anchor": "7:1"
+        },
+        {
+          "supplied": true,
+          "text": "them",
+          "rule": "subject",
+          "anchor": "7:1"
         },
         {
           "source": "7:1",
@@ -3165,7 +3300,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "8:1"
         },
         {
           "source": "8:1",
@@ -3174,7 +3311,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "8:1"
         },
         {
           "source": "9:0",
@@ -3199,7 +3338,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "10:2"
         },
         {
           "source": "10:2",
@@ -3208,7 +3349,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "10:2"
         },
         {
           "source": "11:0",
@@ -3300,7 +3443,9 @@
         },
         {
           "supplied": true,
-          "text": "one"
+          "text": "one",
+          "rule": "substantive",
+          "anchor": "17:1"
         },
         {
           "source": "17:1",
@@ -3376,7 +3521,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "6:1"
         },
         {
           "source": "6:1",
@@ -3385,7 +3532,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "6:1"
         },
         {
           "source": "7:0",
@@ -3394,7 +3543,9 @@
         },
         {
           "supplied": true,
-          "text": "he"
+          "text": "he",
+          "rule": "subject",
+          "anchor": "8:0"
         },
         {
           "source": "8:0",
@@ -3424,7 +3575,9 @@
         },
         {
           "supplied": true,
-          "text": "he"
+          "text": "he",
+          "rule": "subject",
+          "anchor": "12:0"
         },
         {
           "source": "12:0",
@@ -3558,7 +3711,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "14:1"
         },
         {
           "source": "14:1",
@@ -3567,7 +3722,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "14:1"
         },
         {
           "source": "15:0",
@@ -3591,7 +3748,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "16:2"
         },
         {
           "source": "16:2",
@@ -3600,7 +3759,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "16:2"
         },
         {
           "source": "17:0",
@@ -3635,7 +3796,10 @@
         {
           "supplied": true,
           "text": "thing",
-          "punct": ","
+          "rule": "substantive",
+          "anchor": "19:0",
+          "punct": ",",
+          "exception": "OSHB gives the adjective chay (H2416a) with a noun tag: the adjective stands as a noun, which is the trigger, but the tag no longer shows an adjective"
         },
         {
           "source": "20:0",
@@ -3644,7 +3808,9 @@
         },
         {
           "supplied": true,
-          "text": "one"
+          "text": "one",
+          "rule": "substantive",
+          "anchor": "20:1"
         },
         {
           "source": "20:1",
@@ -3697,7 +3863,15 @@
         },
         {
           "supplied": true,
-          "text": "I have"
+          "text": "I",
+          "rule": "subject",
+          "anchor": "4:0"
+        },
+        {
+          "supplied": true,
+          "text": "have",
+          "rule": "auxiliary",
+          "anchor": "4:0"
         },
         {
           "source": "4:0",
@@ -3741,7 +3915,9 @@
         },
         {
           "supplied": true,
-          "text": "is"
+          "text": "is",
+          "rule": "copula",
+          "anchor": "12:0"
         },
         {
           "source": "12:0",
@@ -3750,7 +3926,9 @@
         },
         {
           "supplied": true,
-          "text": "the"
+          "text": "the",
+          "rule": "construct",
+          "anchor": "13:0"
         },
         {
           "source": "13:0",
@@ -3759,7 +3937,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "13:0"
         },
         {
           "source": "14:0",
@@ -3814,7 +3994,9 @@
         },
         {
           "supplied": true,
-          "text": "is"
+          "text": "is",
+          "rule": "copula",
+          "anchor": "20:0"
         },
         {
           "source": "21:0",
@@ -3823,11 +4005,15 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "21:0"
         },
         {
           "supplied": true,
-          "text": "a"
+          "text": "a",
+          "rule": "indefinite",
+          "anchor": "22:0"
         },
         {
           "source": "22:0",
@@ -3857,7 +4043,15 @@
         },
         {
           "supplied": true,
-          "text": "it will"
+          "text": "it",
+          "rule": "subject",
+          "anchor": "26:0"
+        },
+        {
+          "supplied": true,
+          "text": "will",
+          "rule": "auxiliary",
+          "anchor": "26:0"
         },
         {
           "source": "26:0",
@@ -3902,7 +4096,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "2:0"
         },
         {
           "source": "3:0",
@@ -3937,7 +4133,9 @@
         },
         {
           "supplied": true,
-          "text": "of"
+          "text": "of",
+          "rule": "construct",
+          "anchor": "5:0"
         },
         {
           "source": "6:0",
@@ -4002,7 +4200,9 @@
         },
         {
           "supplied": true,
-          "text": "is"
+          "text": "is",
+          "rule": "copula",
+          "anchor": "12:0"
         },
         {
           "source": "14:0",
@@ -4031,10 +4231,6 @@
           "text": "herb"
         },
         {
-          "supplied": true,
-          "text": "I have given"
-        },
-        {
           "source": "19:0",
           "entry": "le",
           "text": "to"
@@ -4052,11 +4248,9 @@
         },
         {
           "supplied": true,
-          "text": "it"
-        },
-        {
-          "supplied": true,
-          "text": "came to"
+          "text": "it",
+          "rule": "subject",
+          "anchor": "20:1"
         },
         {
           "source": "20:1",
@@ -4101,7 +4295,9 @@
         },
         {
           "supplied": true,
-          "text": "he"
+          "text": "he",
+          "rule": "subject",
+          "anchor": "6:0"
         },
         {
           "source": "6:0",
@@ -4122,7 +4318,15 @@
         },
         {
           "supplied": true,
-          "text": "it was"
+          "text": "it",
+          "rule": "copula",
+          "anchor": "8:0"
+        },
+        {
+          "supplied": true,
+          "text": "was",
+          "rule": "copula",
+          "anchor": "8:0"
         },
         {
           "source": "9:0",
@@ -4146,10 +4350,6 @@
           "text": "evening"
         },
         {
-          "supplied": true,
-          "text": "came to"
-        },
-        {
           "source": "10:1",
           "entry": "hayah",
           "text": "be"
@@ -4163,10 +4363,6 @@
           "source": "13:0",
           "entry": "boqer",
           "text": "morning"
-        },
-        {
-          "supplied": true,
-          "text": "came to"
         },
         {
           "source": "12:1",
