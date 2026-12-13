@@ -30,6 +30,7 @@ import argparse
 import importlib.util
 import json
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -48,6 +49,32 @@ def _load_module(name, filename):
 
 def _norm(word):
     return ' '.join(word.strip().lower().split())
+
+
+# Every key a token of a draft may carry. A key outside this list is refused, not ignored: a misspelt
+# `punct` or `exception` would otherwise change what is printed, or what is checked, without a word.
+TOKEN_KEYS = frozenset({'text', 'lead', 'punct', 'supplied', 'source', 'entry', 'alternate', 'rule', 'anchor', 'exception'})
+
+
+def token_shape_error(tok):
+    """What is wrong with a token's shape, apart from its text, or None.
+
+    `lead` and `punct` are printed as they stand and are checked against nothing else, so they may hold
+    punctuation marks only: a letter or a digit there would be an English word with no source and no
+    mark (P1). The square bracket is kept for the mark of a supplied word.
+    """
+    unknown = sorted(set(tok) - TOKEN_KEYS)
+    if unknown:
+        return f"unknown token key(s): {', '.join(unknown)}"
+    if 'supplied' in tok and not isinstance(tok['supplied'], bool):
+        return f"supplied must be true or false, not {tok['supplied']!r}"
+    for key in ('lead', 'punct'):
+        if key not in tok:
+            continue
+        marks = tok[key]
+        if not isinstance(marks, str) or any(mark in '[]' or not unicodedata.category(mark).startswith('P') for mark in marks):
+            return f'{key} must be punctuation marks only (and no square bracket), not {marks!r}'
+    return None
 
 
 # OSHB morphology codes a supply rule may name (tool/glossary.schema.json, morphCondition). Only the seven
@@ -193,8 +220,8 @@ def check_supplied(tok, rules, morphemes, by_id):
     conditions = [c for c in (rule['check'], (listed or {}).get('when')) if c]
     failed = [c for c in conditions if not any(condition_holds(option, features) for option in c)]
     reason = tok.get('exception')
-    if reason is not None and (not isinstance(reason, str) or not reason.strip()):
-        return f"rule {rule['id']}: exception must say why the trigger holds", None, None
+    if reason is not None and (not isinstance(reason, str) or not reason.strip() or '\n' in reason or '\r' in reason):
+        return f"rule {rule['id']}: exception must say why the trigger holds, in one line", None, None
     if failed and not reason:
         return (f"rule {rule['id']}: the check does not hold for {tok['text']!r} at {tok['anchor']} "
                 f"({anchor['default']}: {describe_features(features)}); fix the word or anchor, or record an `exception`"), None, None
@@ -317,12 +344,18 @@ def verify_translation(data, root=ROOT):
             if not isinstance(text, str) or not text.strip():
                 errors.append(f'{ref}[{t_idx}]: token text must be non-empty')
                 continue
+            shape = token_shape_error(tok)
+            if shape:
+                # Reported, and the token is still checked as what it claims to be, so that one fault is one error.
+                errors.append(f'{ref}[{t_idx}] {text!r}: {shape}')
 
             if tok.get('supplied'):
                 if 'source' in tok and tok['source'] is not None:
                     errors.append(f'{ref}[{t_idx}]: supplied token cannot reference a source morpheme')
                 if 'entry' in tok and tok['entry'] is not None:
                     errors.append(f'{ref}[{t_idx}]: supplied token cannot reference a glossary entry')
+                if tok.get('alternate') is not None:
+                    errors.append(f'{ref}[{t_idx}]: supplied token cannot select an alternate')
                 stats['suppliedTokens'] += 1
                 error, word, exception = check_supplied(tok, rules, exp_map, by_id)
                 if error:
@@ -504,7 +537,9 @@ def render_markdown(data, stats, json_rel):
             '|---|---|---|---|---|',
         ]
         for ref, text, rule, anchor, word, reason in stats['supplyExceptions']:
-            lines.append(f'| `{ref}` | [{text}] | `{rule}` | `{anchor}` {word} | {reason} |')
+            # The reason is free text: a bar in it would end the table cell.
+            cell = reason.replace('|', '\\|')
+            lines.append(f'| `{ref}` | [{text}] | `{rule}` | `{anchor}` {word} | {cell} |')
         lines.append('')
     if stats['alternateSelections']:
         lines += [

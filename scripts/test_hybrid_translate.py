@@ -123,6 +123,52 @@ class HybridTranslateTests(unittest.TestCase):
         self.assertFalse(ht.condition_holds({'pos': ['noun'], 'article': False}, ht.morph_features('HRd/Ncmsa', 'Ncmsa')))
         self.assertFalse(ht.condition_holds({'stem': ['qal']}, ht.morph_features('AVqp3ms', 'Vqp3ms')))
 
+    def test_the_marks_around_a_word_are_punctuation_and_nothing_else(self):
+        # `lead` and `punct` are printed as they stand. A word there would have no source and no mark (P1).
+        def errors_after(index, **fields):
+            bad = copy.deepcopy(self.gen1)
+            bad['verses'][1]['tokens'][index].update(fields)  # Gen.1.2
+            return ht.verify_translation(bad, ROOT)[0]
+        sourced = next(i for i, tok in enumerate(self.gen1['verses'][1]['tokens']) if not tok.get('supplied'))
+        added = next(i for i, tok in enumerate(self.gen1['verses'][1]['tokens']) if tok.get('supplied'))
+        for index in (sourced, added):
+            for fields in [{'punct': ' and destroyed'}, {'lead': 'Surely '}, {'punct': ' '}, {'lead': None}, {'punct': 7},
+                           {'lead': '['}, {'punct': ']'}, {'punct': '.\n'}, {'lead': '1'}, {'punct': '+'}]:
+                errors = errors_after(index, **fields)
+                self.assertEqual(len(errors), 1, (index, fields, errors))
+                self.assertIn('must be punctuation marks only', errors[0], (index, fields))
+            for fields in [{'punct': ''}, {'lead': '“', 'punct': '”'}, {'punct': '—'}, {'lead': '('}, {'punct': ',"'}]:
+                self.assertEqual(errors_after(index, **fields), [], (index, fields))
+
+    def test_rejects_a_token_shape_the_renderers_would_misread(self):
+        def errors_after(index, **fields):
+            bad = copy.deepcopy(self.gen1)
+            bad['verses'][1]['tokens'][index].update(fields)  # Gen.1.2
+            return ht.verify_translation(bad, ROOT)[0]
+        sourced = next(i for i, tok in enumerate(self.gen1['verses'][1]['tokens']) if not tok.get('supplied'))
+        added = next(i for i, tok in enumerate(self.gen1['verses'][1]['tokens']) if tok.get('supplied'))
+        # A misspelt key is refused, not ignored.
+        self.assertTrue(any('unknown token key(s): execption, punc' in e for e in errors_after(added, punc=',', execption='why')))
+        self.assertTrue(any('unknown token key(s): note' in e for e in errors_after(sourced, note='x')))
+        # `supplied` chooses which pass checks the token, so it is true or false and nothing else.
+        self.assertTrue(any('supplied must be true or false' in e for e in errors_after(added, supplied='yes')))
+        self.assertTrue(any('supplied must be true or false' in e for e in errors_after(sourced, supplied=None)))
+        self.assertEqual(errors_after(sourced, supplied=False), [])
+        # An alternate is an entry's term: a supplied word has none to select.
+        self.assertTrue(any('supplied token cannot select an alternate' in e for e in errors_after(added, alternate='bogus')))
+
+    def test_an_exception_reason_is_one_line_and_cannot_break_the_generated_table(self):
+        bad = copy.deepcopy(self.gen1)
+        excepted = next(tok for verse in bad['verses'] for tok in verse['tokens'] if tok.get('exception'))
+        excepted['exception'] = 'OSHB tags it absolute | the form serves both states'
+        errors, stats = ht.verify_translation(bad, ROOT)
+        self.assertEqual(errors, [])
+        row = next(line for line in ht.render_markdown(bad, stats, 'x.json').splitlines() if 'the form serves both states' in line)
+        self.assertIn('absolute \\| the form', row)
+        self.assertEqual(row.replace('\\|', '').count('|'), 6)
+        excepted['exception'] = 'first line\nsecond line'
+        self.assertTrue(any('in one line' in e for e in ht.verify_translation(bad, ROOT)[0]))
+
     def test_a_supplied_word_needs_a_rule_that_licenses_it_at_its_anchor(self):
         self.assertEqual(check('of', 'construct', '1:0'), (None, 'of', None))
         self.assertEqual(check('The', 'construct', '1:0'), (None, 'the', None))
@@ -146,6 +192,7 @@ class HybridTranslateTests(unittest.TestCase):
         self.assertIn('noun, absolute', check('of', 'construct', '2:0')[0])
         self.assertEqual(check('of', 'construct', '2:0', exception='one form for both states'), (None, 'of', 'one form for both states'))
         self.assertIn('exception must say why', check('of', 'construct', '2:0', exception=' ')[0])
+        self.assertIn('in one line', check('of', 'construct', '2:0', exception='one form\nfor both states')[0])
         self.assertIn('stale exception', check('of', 'construct', '1:0', exception='no longer needed')[0])
         self.assertIn('no check to except', check('is', 'copula', '6:0', exception='nothing to except')[0])
         # A word's own condition is checked as well as the rule's.
