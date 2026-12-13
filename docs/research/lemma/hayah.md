@@ -98,7 +98,7 @@ Two candidate supply rules in `dict.json` touch this entry (read 2026-12-13; nei
 - `copula` reserves `is`, `was`, `were` and `it` for verbless clauses. A reserved word may be owned by no entry, so these cannot be forms of hayah while the rule stands as written: listing `was` or `is` here was tried and `dict-lint` refused it ("reserved word was is owned by entry hayah; borrow it by naming that entry, or free it"). The rule's own notes say the two must be decided together.
 - `auxiliary` borrows `be` from hayah for passive stems ("[be] seen") and reserves `have` and `will`. Its notes say that `came to` before hayah is not licensed, because came to be is the become reading and belongs to this entry's decision.
 
-This note was written with no change to `dict.json`. The entry does not yet carry a `Research:` pointer to it.
+This note was written with no change to `dict.json`. The entry's `Research:` pointer to it was added when the note was committed; nothing else on the entry changed.
 
 ## Terms weighed
 
@@ -601,7 +601,7 @@ Still unverified: everything marked *computed*; any LXX verse not listed in the 
 10. **Exod.3.14**: present ("am") or future ("will be"), and all three tokens alike? The LXX has the present; Exod.3.12, two verses earlier, has the future for the same form.
 11. **With `become`, what happens to the predicate's לְ** (decided as `to`): "became to a living soul", or is it handled by a rule?
 12. **The correspondence**: stay unresolved, record γίνομαι and εἰμί as two suggestions, or rule that this entry may pair with both? Under P1 the Greek verb left outside this entry needs an English term this entry does not hold, so the answer bears on whether `become` can stay here as an alternate.
-13. **The entry's sentence "No LXX corpus is vendored"** is out of date. Should a proposal correct it and add the `Research:` pointer to this note?
+13. **The entry's sentence "No LXX corpus is vendored"** is out of date. Should a proposal correct it? It stands in the correspondence rationale, so it was left as it is.
 14. **Does Aramaic `H1934` share this entry** as its `arc` lemma?
 15. **Are `come` and `pass` to be kept free** for `H935` and `H5674` before any "come to be" or "come to pass" term is adopted?
 
