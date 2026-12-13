@@ -52,3 +52,6 @@ embeddings.db
 # Python bytecode — written by the research tests that npm run verify runs
 __pycache__/
 *.pyc
+
+# built viewer — npm run site (deployed by .github/workflows/pages.yml)
+/site/
