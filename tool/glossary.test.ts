@@ -232,6 +232,16 @@ test('supply rules license supplied words: reserved or borrowed, and separately 
   expect(withRule(r => { r.status = 'decided' }).join(' ')).toMatch(/decided requires a human decision/)
   expect(withRule(r => { Object.assign(r, { status: 'decided', decision }) }).join(' ')).toMatch(/cannot be decided before the entry it borrows from/)
   expect(withRule((r, g) => { Object.assign(r, { status: 'decided', decision }); Object.assign(g.entries[0]!, { status: 'decided', decision }) })).toEqual([])
+  // A term of an alternate is gated by that alternate: a rule may propose to borrow it, and cannot be decided first.
+  const sacred = (status: 'candidate' | 'decided'): Alternate => ({ rendering: 'sacred', status, forms: {}, rationale: 'Collapse to holy loses meaning.', decision: status === 'decided' ? decision : null })
+  const borrowsSacred = (ruleDecided: boolean, alternate: 'candidate' | 'decided') => withRule((r, g) => {
+    r.words = [{ word: 'sacred', entry: 'holy' }]
+    if (ruleDecided) Object.assign(r, { status: 'decided', decision })
+    Object.assign(g.entries[0]!, { status: 'decided', decision, alternates: [sacred(alternate)] })
+  })
+  expect(borrowsSacred(false, 'candidate')).toEqual([])
+  expect(borrowsSacred(true, 'candidate').join(' ')).toMatch(/cannot be decided before the alternate it borrows from: holy sacred/)
+  expect(borrowsSacred(true, 'decided')).toEqual([])
   // Structure.
   expect(withRule((_, g) => { g.supply!.push(rule()) }).join(' ')).toMatch(/duplicate id/)
   expect(withRule(r => { r.id = 'holy' }).join(' ')).toMatch(/also an entry id/)

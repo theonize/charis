@@ -182,8 +182,14 @@ def check_supplied(tok, rules, morphemes, by_id):
         if rule.get('agreement') == 'pronoun':
             allowed += sorted(agreeing.values()) or ['(no pronoun agrees with this anchor)']
         return f"rule {rule['id']} does not license {tok['text']!r} at {tok['anchor']} (licensed: {', '.join(allowed)})", None, None
-    if listed is not None and listed.get('entry') and by_id.get(listed['entry'], {}).get('status') != 'decided':
-        return f"rule {rule['id']}: {tok['text']!r} is borrowed from entry {listed['entry']!r}, which is not decided", None, None
+    if listed is not None and listed.get('entry'):
+        # A borrowed word is an entry's term in English text: only a decided term may stand there.
+        lender = by_id.get(listed['entry']) or {}
+        if lender.get('status') != 'decided':
+            return f"rule {rule['id']}: {tok['text']!r} is borrowed from entry {listed['entry']!r}, which is not decided", None, None
+        primary, alternates = entry_allowed_terms(lender)
+        if text not in {_norm(term) for terms in (primary, *alternates.values()) for term in terms}:
+            return f"rule {rule['id']}: {tok['text']!r} is not a decided term of entry {listed['entry']!r}, which it is borrowed from", None, None
     conditions = [c for c in (rule['check'], (listed or {}).get('when')) if c]
     failed = [c for c in conditions if not any(condition_holds(option, features) for option in c)]
     reason = tok.get('exception')

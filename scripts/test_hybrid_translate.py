@@ -17,8 +17,9 @@ def pronoun(id, rendering, obj, pgn, status='decided'):
 
 # Synthetic rules and entries, so that these tests do not move when the author changes dict.json.
 RULES = {rule['id']: rule for rule in [
-    {'id': 'construct', 'status': 'candidate', 'words': [{'word': 'of'}, {'word': 'the', 'entry': 'ha'}, {'word': 'yon', 'entry': 'sham'}],
-     'check': [{'state': ['construct']}]},
+    {'id': 'construct', 'status': 'candidate', 'check': [{'state': ['construct']}],
+     'words': [{'word': 'of'}, {'word': 'the', 'entry': 'ha'}, {'word': 'yon', 'entry': 'sham'},
+               {'word': 'become', 'entry': 'hayah'}, {'word': 'happened', 'entry': 'hayah'}]},
     {'id': 'subject', 'status': 'candidate', 'agreement': 'pronoun', 'check': [{'pos': ['verb'], 'person': ['1', '2', '3']}],
      'words': [{'word': 'it', 'when': [{'pos': ['verb'], 'person': ['3'], 'number': ['singular']}]}]},
     {'id': 'copula', 'status': 'candidate', 'words': [{'word': 'is'}], 'check': None},
@@ -26,6 +27,8 @@ RULES = {rule['id']: rule for rule in [
 ENTRIES = {entry['id']: entry for entry in [
     {'id': 'ha', 'status': 'decided', 'rendering': 'the', 'forms': {}, 'lemmas': [{'lang': 'heb', 'prefix': 'd'}]},
     {'id': 'sham', 'status': 'candidate', 'rendering': 'yon', 'forms': {}, 'lemmas': [{'lang': 'heb', 'strongs': 'H8033'}]},
+    {'id': 'hayah', 'status': 'decided', 'rendering': 'be', 'forms': {}, 'lemmas': [{'lang': 'heb', 'strongs': 'H1961'}],
+     'alternates': [{'rendering': 'become', 'status': 'candidate', 'forms': {}}, {'rendering': 'happen', 'status': 'decided', 'forms': {'past': 'happened'}}]},
     pronoun('ani', 'I', 'me', '1cs'), pronoun('hu', 'he', 'him', '3ms'), pronoun('hi', 'she', 'her', '3fs'),
     pronoun('hem', 'they', 'them', '3mp'), pronoun('hen', 'they (f)', 'them (f)', '3fp'), pronoun('attah', 'thou', 'thee', '2ms', 'candidate'),
 ]}
@@ -132,6 +135,9 @@ class HybridTranslateTests(unittest.TestCase):
         self.assertIn("does not license 'from'", check('from', 'construct', '1:0')[0])
         # A borrowed word is an entry's term in English text, so the entry must be decided.
         self.assertIn("borrowed from entry 'sham', which is not decided", check('yon', 'construct', '1:0')[0])
+        # A term of an alternate is decided with that alternate, not with its entry.
+        self.assertIn("'become' is not a decided term of entry 'hayah'", check('become', 'construct', '1:0')[0])
+        self.assertEqual(check('happened', 'construct', '1:0'), (None, 'happened', None))
         # A rule with no check licenses its words at any anchor.
         self.assertEqual(check('is', 'copula', '6:0'), (None, 'is', None))
 

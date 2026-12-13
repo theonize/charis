@@ -140,6 +140,11 @@ export function validateGlossary(input: unknown): { errors: string[] } {
       if (!lender) errors.push(`${name}: ${w.word} borrows from an entry that does not exist: ${w.entry}`)
       else if (owner !== w.entry) errors.push(`${name}: ${w.word} is not a term of entry ${w.entry}`)
       else if (r.status === 'decided' && lender.status !== 'decided') errors.push(`${name}: cannot be decided before the entry it borrows from: ${w.entry}`)
+      else if (r.status === 'decided') {
+        // A term of an alternate is gated by that alternate, not by its entry's rendering.
+        const alternate = (lender.alternates ?? []).find(a => [a.rendering, ...Object.values(a.forms)].some(term => termKey(term) === key))
+        if (alternate && alternate.status !== 'decided') errors.push(`${name}: cannot be decided before the alternate it borrows from: ${w.entry} ${alternate.rendering}`)
+      }
     }
   }
   return { errors }
