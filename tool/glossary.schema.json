@@ -62,7 +62,7 @@
         "attestations": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/definitions/attestation"}}
       }
     },
-    "forms": {"type": "object", "propertyNames": {"enum": ["plural", "object", "possessive", "past", "pastParticiple", "presentParticiple", "thirdPerson", "comparative", "superlative"]}, "additionalProperties": {"$ref": "#/definitions/text"}},
+    "forms": {"type": "object", "propertyNames": {"enum": ["plural", "object", "possessive", "past", "pastParticiple", "presentParticiple", "thirdPerson", "firstPerson", "presentPlural", "pastPlural", "comparative", "superlative"]}, "additionalProperties": {"$ref": "#/definitions/text"}},
     "alternate": {
       "type": "object", "additionalProperties": false,
       "required": ["rendering", "status", "forms", "rationale", "decision"],

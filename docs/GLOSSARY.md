@@ -1846,8 +1846,16 @@ Research notes:
 - Rendering: **be** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "be" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The commonest verb in Genesis 1:1–5. The earlier research proposed be as the primary term with become as an enumerated alternate. Source distribution by the repository parsers \(OSHB; H1961: 3575 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research bound two Greek lemmas to this entry by term: εἰμί carrying be and γίνομαι carrying become. The glossary allows one lemma per language per entry, so neither is recorded as a lemma here; whether one Hebrew lemma may pair with two Greek lemmas is an open human decision. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
+- Correspondence: **candidate** — Hebrew H1961 and Aramaic H1934 are the same verb and share this entry \(Aramaic stands where Hebrew stands, P2\). The Greek side is still open: the LXX renders hayah with both γίνομαι and εἰμί \(research note: past frame, word formula and past change with γίνομαι; future and plain state with εἰμί\), the glossary allows one lemma per language per entry, and whether this entry pairs with one or both is an open human decision. No Greek lemma is recorded here. The author said yes to the Aramaic twin on 2026-12-13; it stands as a candidate here because the repository test tool/reset.test.ts still requires that no correspondence be recorded as decided.
 - Correspondence decision: None (human review required)
+
+### arc: הוה
+
+Transliteration: havah; Strong’s: H1934.
+
+Manual Aramaic headword label; not source-verified. Source identity: H1934 (checked against OSHB numeric lemma attributes, at a word OSHB tags as Aramaic). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: Dan.2.20 — lemma token: 1934
 
 ### heb: היה
 
@@ -1859,21 +1867,33 @@ Manual Hebrew headword label; not source-verified. Source identity: H1961 (check
 
 Grammatical forms:
 
-- None recorded.
+- firstPerson: am
+- past: was
+- pastParticiple: been
+- pastPlural: were
+- presentParticiple: being
+- presentPlural: are
+- thirdPerson: is
 
-Alternate rendering: **become** (candidate)
+Alternate rendering: **become** (decided)
 
-- Decision: None (human review required)
+- Decision: Matt Currier — 2026-12-13: Approved by explicit human instruction after the research note docs/research/lemma/hayah.md: "be \+ become is fine, lets make a note to check it later after we translate more passages". Provisional: to be reviewed once more passages are translated.
 - Rationale: Change of state or event: come to be, come to pass. The earlier dictionary records a user decision of 2026-11-06 that hayah owns both be and become, selected by context; it is carried here as a candidate, not as an approval. Collapse test recorded then: be alone loses Gen.2.7 \(man became a living soul\); become alone forces stative clauses such as Exod.3.14.
+- past: became
+- pastParticiple: become
+- presentParticiple: becoming
+- thirdPerson: becomes
 
 Research notes:
 
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`hayah\`\) as a candidate.
-- Gen.1.2 is the crux: be gives "the land was tohu and bohu"; become gives the ruin–restoration reading. Neither is decided; review it explicitly.
-- The narrative formula vayehi \(and it came to pass\) needs a policy between be and become.
-- Grammatical forms of be and become \(is, was, were, been; became\) are not listed yet; irregular forms must be enumerated before any decision.
+- Gen.1.2: the author ruled 2026-12-13 that it reads "was" \("the land was tohu and bohu"\). Of the 20 clauses built like it, the LXX has eimi in 16, Gen.1.2 among them \(research note\).
+- The narrative formula vayehi is still open: it reads with be \("and it was"\) in the draft until the author chooses a wording.
 - Hebrew verbless clauses have no verb; an English copula supplied there is a supplied word \(P1\) and is not a rendering of hayah.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- Author rulings 2026-12-13: be with become; several past forms are acceptable \(was, were\), so the forms schema gained firstPerson, presentPlural and pastPlural; the copula supply rule borrows is, was and were from this entry; Aramaic H1934 shares the entry.
+- Selection between be and become is proposed, not decided: become where hayah takes a new predicate in the past \(Gen.2.7\), be elsewhere. REVISIT be \+ become after more passages are translated \(author, 2026-12-13\).
+- The Aramaic lemma H1934 \(71 tokens, Ezra and Daniel\) was added on the author's yes to the twin; its headword and transliteration labels are manual.
 - Research: docs/research/lemma/hayah.md
 
 ## hem
@@ -5522,17 +5542,17 @@ Research notes:
 - Label: **Verbless clause** (candidate)
 - Decision: None (human review required)
 - Trigger: A clause with no verb: Hebrew sets subject and predicate side by side. English supplies a form of the copula between them, and 'it' where the clause also leaves its subject unsaid \(ki-tov: for \[it was\] good\). The supplied word is anchored to the predicate: its head word, or its preposition.
-- Word: **is** (reserved)
-- Word: **was** (reserved)
-- Word: **were** (reserved)
+- Word: **is** (borrowed from hayah)
+- Word: **was** (borrowed from hayah)
+- Word: **were** (borrowed from hayah)
 - Word: **it** (reserved)
 - Check on the anchor: none (the trigger is not visible in one word’s tags)
-- Rationale: Genesis 1 has 15 verbless clauses with a supplied copula \('was' 8, 'is' 5, 'were' 2\): darkness \[was\] upon \[the\] face \[of\] abyss \(1.2\), which his seed \[is\] in him \(1.11\). In 7 of them 'it' is supplied as well: ki-tov, for \[it was\] good \(1.4, 1.10, 1.12, 1.18, 1.21, 1.25\), and hinneh-tov me'od \(1.31\). The hayah entry already records that a copula supplied in a verbless clause is a supplied word and not a rendering of hayah. 'is', 'was', 'were' and 'it' are owned by no entry. Counts are of this draft and show use, not fitness.
+- Rationale: Genesis 1 has 15 verbless clauses with a supplied copula \('was' 8, 'is' 5, 'were' 2\): darkness \[was\] upon \[the\] face \[of\] abyss \(1.2\), which his seed \[is\] in him \(1.11\). In 7 of them 'it' is supplied as well: ki-tov, for \[it was\] good \(1.4, 1.10, 1.12, 1.18, 1.21, 1.25\), and hinneh-tov me'od \(1.31\). The hayah entry already records that a copula supplied in a verbless clause is a supplied word and not a rendering of hayah. 'is', 'was' and 'were' are borrowed from hayah, whose forms they are; 'it' is owned by no entry. Counts are of this draft and show use, not fitness.
 
 Research notes:
 
 - Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
-- 'is', 'was' and 'were' are also forms hayah would list if its forms are enumerated; the hayah entry notes that they are not listed yet. The lint would then refuse them here as reserved words: the rule would have to borrow them from hayah, as the auxiliary rule borrows 'be'. Decide the two together.
+- Borrowed terms \(author, 2026-12-13: the rule borrows them from hayah\): 'is', 'was' and 'were' are forms of hayah. A supplied \[was\] differs from a sourced 'was' only by its mark.
 - No check: that a clause has no verb is a fact about the clause, not about one word's tags.
 - The tense of the supplied copula is the drafter's reading of the context: 'was' in narration \(Gen.1.2\), 'is' in speech \(Gen.1.11\).
 - 'it' stands for a subject Hebrew would mark masculine or feminine \(the light, Gen.1.4\). Sourced pronouns keep Hebrew gender under P1 \(his kind, in him\); whether a supplied subject must do the same is open.
