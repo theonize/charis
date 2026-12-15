@@ -1729,9 +1729,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "Proposed echad–εἷς pairing carried from the earlier research as a candidate. Both are the cardinal one. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 (inspected) reads ἡμέρα μία for יום אחד. In the verses compared, εἷς stands in 526 of the 641 with H259, and H259 in 526 of the 595 with εἷς. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H259 ↔ εἷς accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "Cardinal one: Gen.1.5 day one is cardinal, not ordinal; Deut.6.4. First is the claim of rishon (H7223) and πρῶτος, so echad never takes first; the NT first day of the week (John 20.1) then reads one of the sabbaths, preserving the Gen.1.5 echo. Source distribution by the repository parsers (OSHB and MorphGNT; H259: 976 tokens; εἷς: 342 tokens). Counts establish distribution, not semantic fit.",
       "notes": [
