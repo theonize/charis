@@ -278,8 +278,8 @@ Research notes:
 - Rendering: **make** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "make" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Verb H6213a \(2,626 tokens in 2,282 verses, main text; 10 note readings not counted; 7 tokens in Genesis 1\) paired with ποιέω \(568 tokens in 514 verses\). 'make' \(made, making, makes\) is unowned, preserves the crucial distinction from bara \(H1254a\), and leaves 'do' unowned for a neighbor. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — ποιέω is the standard Greek counterpart of עָשָׂה across LXX Gen.1.7, 1.11, 1.21, 1.26, and 1.27 \(inspected; 3,386 LXX words in 58 books\) and the NT \(568 tokens in 514 verses\).
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — ποιέω is the standard Greek counterpart of עָשָׂה across LXX Gen.1.7, 1.11, 1.21, 1.26, and 1.27 \(inspected; 3,386 LXX words in 58 books\) and the NT \(568 tokens in 514 verses\).
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H6213a ↔ ποιέω accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: ποιέω
 
