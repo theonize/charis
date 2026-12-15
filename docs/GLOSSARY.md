@@ -5370,8 +5370,8 @@ Research notes:
 - Rendering: **sow** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "sow" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H2232 \(56 tokens in 54 verses, main text\). Verb 'sow' \(sowed, sown, sowing, sows\), unowned; cognate of noun zera \(H2233, 'seed'\). Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — σπείρω \(52 tokens in 41 NT verses\). LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read σπεῖρον σπέρμα.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — σπείρω \(52 tokens in 41 NT verses\). LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read σπεῖρον σπέρμα.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H2232 ↔ σπείρω accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: σπείρω
 
