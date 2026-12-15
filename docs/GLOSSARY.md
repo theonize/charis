@@ -39,7 +39,7 @@ Research notes:
 - Rendering: **ground** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "ground" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Tillable soil, and the namesake of adam \(H120\): in Gen.2.7 adam is formed from the adamah. Ground keeps land for erets \(H776\). Source distribution by the repository parsers \(OSHB; H127: 225 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research noted that the LXX also renders adamah with γῆ, which is proposed as the counterpart of erets; a term cannot be shared, so the NT cannot echo adamah separately. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research noted that the LXX also renders adamah with γῆ, which is proposed as the counterpart of erets; a term cannot be shared, so the NT cannot echo adamah separately. LXX rechecked 2026-12-15: Gen.2.7 \(inspected\) reads ἀπὸ τῆς γῆς for מן האדמה, which confirms that γῆ serves adamah as well as erets. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### heb: אדמה
@@ -65,7 +65,7 @@ Research notes:
 - Rendering: **love** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "love" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Ahav is the general Hebrew verb of love \(Gen.22.2, whom you love\); ἀγαπάω is the principal NT verb of love \(Matt.5.43, you shall love your neighbor\). Plain love is the natural English verb and is not owned by any entry; chesed deliberately owns only the compound steadfast love and its notes reserve love for ahav/agape research. Source distribution by the repository parsers: OSHB numeric identity 157 occurs in 211 tokens \(143 unprefixed, 68 with prefixes such as c/157, l/157, s/157, d/157\); MorphGNT ἀγαπάω occurs in 143 tokens. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed ahav \(H157\)–ἀγαπάω research pairing only. The independent OSHB and MorphGNT attestations do not establish translation equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
+- Correspondence: **candidate** — Proposed ahav \(H157\)–ἀγαπάω research pairing only. The independent OSHB and MorphGNT attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Deut.6.5 \(inspected\) reads ἀγαπήσεις for ואהבת. In the verses compared, ἀγαπάω stands in 91 of the 114 with H157, and H157 in 91 of the 117 with ἀγαπάω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἀγαπάω
@@ -135,7 +135,7 @@ Research notes:
 - Rendering: **say** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "say" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The commonest speech verb. MorphGNT lemmatizes εἶπον under λέγω. Source distribution by the repository parsers \(OSHB and MorphGNT; H559: 5318 tokens; λέγω: 2345 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed amar–λέγω pairing carried from the earlier research as a candidate. Both are the default verb of saying. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed amar–λέγω pairing carried from the earlier research as a candidate. Both are the default verb of saying. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.22 \(inspected\) reads λέγων for לאמר, and Gen.1.3 \(inspected\) reads εἶπεν for ויאמר. The LXX data files εἶπον under a headword of its own \(ἔπω, 2,385 shared verses\), where MorphGNT files it under λέγω, so the λέγω count understates the pairing. In the verses compared, λέγω stands in 1237 of the 3567 with H559, and H559 in 1237 of the 1434 with λέγω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: λέγω
@@ -488,7 +488,7 @@ Research notes:
 - Rendering: **choose** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "choose" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: Both lemmas denote selecting or choosing \(OSHB H977: 170 tokens, 138 bare 977 plus 31 c/977 and 1 d/977; MorphGNT ἐκλέγομαι: 22 tokens\). The plain English verb "choose" covers human and divine choice without the theological narrowing of "elect"; no existing entry owns choose, chose, chosen, elect, or select. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed research pairing of H977 with ἐκλέγομαι. The independent OSHB and MorphGNT attestations do not establish equivalence, and no LXX corpus is vendored, so LXX support for the pairing is unverified.
+- Correspondence: **candidate** — Proposed research pairing of H977 with ἐκλέγομαι. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Deut.12.5 and Deut.14.2 \(inspected\) read ἐκλέξηται and ἐξελέξατο for בחר; the LXX headword is ἐκλέγω. Deut.7.6 \(inspected\) reads προείλατο instead. In the verses compared, ἐκλέγω stands in 93 of the 129 with H977, and H977 in 93 of the 102 with ἐκλέγω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἐκλέγομαι
@@ -527,7 +527,7 @@ Research notes:
 - Rendering: **separate** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "separate" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Hiphil make a division \(Gen.1.4, 6, 14, 18; Lev.20.24, 26 of Israel separated from the peoples\). Keeps divide free for chalaq \(H2505\). Source distribution by the repository parsers \(OSHB and MorphGNT; H914: 42 tokens; ἀφορίζω: 10 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed badal–ἀφορίζω pairing carried from the earlier research as a candidate. Pairing is by shared definition \(Matt.25.32, Acts 13.2, Rom.1.1\), not by LXX equivalence: the earlier research names διαχωρίζω as the LXX rendering at Gen.1.4 and called it absent from the NT. That is not so: MorphGNT has it once, at Luke 9.33, lemmatized διαχωρίζομαι. It is therefore a rival candidate counterpart that the earlier research did not weigh. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed badal–ἀφορίζω pairing carried from the earlier research as a candidate. Pairing is by shared definition \(Matt.25.32, Acts 13.2, Rom.1.1\), not by LXX equivalence: the earlier research names διαχωρίζω as the LXX rendering at Gen.1.4 and called it absent from the NT. That is not so: MorphGNT has it once, at Luke 9.33, lemmatized διαχωρίζομαι. It is therefore a rival candidate counterpart that the earlier research did not weigh. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.4 \(inspected\) reads διεχώρισεν for ויבדל, which confirms the earlier report. Lev.20.25 \(inspected\) reads ἀφοριεῖτε and ἀφώρισα, so ἀφορίζω is attested too, but in only 4 shared verses. The most frequent is διαστέλλω \(13 shared verses; Lev.10.10, inspected\). In the verses compared, ἀφορίζω stands in 4 of the 31 with H914, and H914 in 4 of the 61 with ἀφορίζω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἀφορίζω
@@ -565,7 +565,7 @@ Research notes:
 - Rendering: **bara** (transliteration; decided)
 - Rendering decision: Matt Currier — 2026-10-29: Explicit instruction to take bara as a loanword for now. Approves the current base rendering only; grammatical forms, Greek correspondence, and homonymous identity boundaries remain open.
 - Rationale: Matt chose bara as the loanword for now, after considering hew and prepare. Hew competes with H2672/H6458/H1438 and imports cutting imagery into creation contexts; prepare risks H3559 and strains sword-cutting. This is a current, revisable human rendering decision, not an inherited create approval or a resolution of grammatical forms and homonymous identity scope.
-- Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+- Correspondence: **unresolved** — No Greek counterpart selected. Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence. LXX rechecked 2026-12-15: Gen.1.1 \(inspected\) reads ἐποίησεν for ברא, and Deut.4.32 \(inspected\) reads ἔκτισεν. ποιέω also answers asah, so κτίζω remains the lead to research. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### heb: ברא
@@ -608,7 +608,7 @@ Research notes:
 - Rendering: **bless** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "bless" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The verb of conferring or pronouncing blessing \(God blessing creatures, people blessing God or one another\). Bless is the established, unambiguous English verb and is not owned by any existing entry. Source distribution by direct inspection \(OSHB H1288: 330 tokens — 205 bare 1288, 107 c/1288, 10 l/1288, 6 c/l/1288, 1 d/1288, 1 b/1288; MorphGNT εὐλογέω: 41 tokens\). It contrasts with shalom \(peace\), whose rationale mentions the Aaronic blessing only descriptively. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed barak–εὐλογέω pairing as a research candidate. The independent Hebrew \(OSHB\) and NT Greek \(MorphGNT\) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
+- Correspondence: **candidate** — Proposed barak–εὐλογέω pairing as a research candidate. The independent Hebrew \(OSHB\) and NT Greek \(MorphGNT\) attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.22 \(inspected\) reads ηὐλόγησεν for ויברך. In the verses compared, εὐλογέω stands in 160 of the 196 with H1288, and H1288 in 160 of the 176 with εὐλογέω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: εὐλογέω
@@ -735,7 +735,7 @@ Research notes:
 - Rendering: **between** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "between" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Preposition, usually doubled: Gen.1.4 between the light and between the darkness. The doubling is kept. Source distribution by the repository parsers \(OSHB and MorphGNT; H996: 410 tokens; μεταξύ: 9 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed bein–μεταξύ pairing carried from the earlier research as a candidate. Pairing is by shared definition; the earlier research names ἀνὰ μέσον as the LXX rendering, a phrase rather than a lemma. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed bein–μεταξύ pairing carried from the earlier research as a candidate. Pairing is by shared definition; the earlier research names ἀνὰ μέσον as the LXX rendering, a phrase rather than a lemma. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.4 \(inspected\) reads ἀνὰ μέσον for בין, which confirms the earlier report. μεταξύ stands in one compared verse only, so the LXX does not support it as the usual counterpart. In the verses compared, μεταξύ stands in 1 of the 214 with H996, and H996 in 1 of the 1 with μεταξύ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: μεταξύ
@@ -770,7 +770,7 @@ Research notes:
 - Rendering: **covenant** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "covenant" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The binding arrangement God makes with Noah, Abraham, Israel and David, which the NT takes up as the old and new covenant. Covenant is the established English term and fits both lemmas. No current entry owns covenant: chesed is described as covenant loyalty but has not been researched and owns no rendering. Using testament for διαθήκη would split the Hebrew–Greek pair, so it is left out. Source distribution by the repository parsers \(OSHB; H1285: 284 tokens including prefixed forms; διαθήκη: 33 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed berit–διαθήκη pairing as a research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for the pairing is unverified.
+- Correspondence: **candidate** — Proposed berit–διαθήκη pairing as a research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.15.18 \(inspected\) reads διέθετο διαθήκην for כרת ברית. In the verses compared, διαθήκη stands in 192 of the 204 with H1285, and H1285 in 192 of the 224 with διαθήκη. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: διαθήκη
@@ -807,7 +807,7 @@ Research notes:
 - Rendering: **bohu** (transliteration; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "bohu" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose bohu, distinct from tohu. All three indexed occurrences are inspected: Gen.1.2 and Jer.4.23 give the adjacent pair; Isa.34.11 has line of tohu and stones of bohu. Void/emptiness suggests absence or desolation, but this tiny always-associated distribution does not establish a sharp independent semantic boundary. The loanword retains a distinction without asserting formless/empty as two technical stages.
-- Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+- Correspondence: **unresolved** — No Greek counterpart selected. Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads ἀόρατος καὶ ἀκατασκεύαστος for תהו ובהו, which confirms the reading the earlier research named. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### heb: בהו
@@ -832,13 +832,14 @@ Research notes:
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`bohu\`\), which proposed the same loanword beside tohu; Jer.4.23 echoes Gen.1.2 and the loanword keeps the echo.
 - The earlier research found no NT lemma to pair: the LXX rendering it names \(ἀκατασκεύαστος, unverified\) is absent from the NT.
+- The LXX reading named above was checked 2026-12-15: ἀκατασκεύαστος stands at Gen.1.2 \(inspected\).
 
 ## boqer
 
 - Rendering: **morning** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "morning" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Morning, as in the Gen.1.5 refrain. Source distribution by the repository parsers \(OSHB and MorphGNT; H1242: 214 tokens; πρωΐα: 2 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed boqer–πρωΐα pairing carried from the earlier research as a candidate. Paired noun to noun \(Matt.27.1, John 21.4\); πρωΐα has two NT tokens. The earlier research names the adverb πρωΐ as the LXX rendering at Gen.1.5. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed boqer–πρωΐα pairing carried from the earlier research as a candidate. Paired noun to noun \(Matt.27.1, John 21.4\); πρωΐα has two NT tokens. The earlier research names the adverb πρωΐ as the LXX rendering at Gen.1.5. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads the adverb πρωί for בקר, which confirms the earlier report. The LXX data has no headword πρωΐα, so the pairing has no LXX support; πρωΐ stands in 126 of the 154 verses. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: πρωΐα
@@ -1014,7 +1015,7 @@ Research notes:
 - Rendering: **sin** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "sin" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional sin / sins proposal for human review. OSHB records H2403 in 299 tokens \(variants 2403 a: 2, 2403 b: 297, with prefixes\), first at Gen.4.7 as 2403 b; MorphGNT records the noun lemma ἁμαρτία in 172 tokens, first at MATT.1.21. No existing entry owns sin or sins. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed chattat–hamartia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence: **candidate** — Proposed chattat–hamartia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Gen.18.20 \(inspected\) reads αἱ ἁμαρτίαι for חטאתם. Lev.4.3 \(inspected\) has περὶ τῆς ἁμαρτίας for the offering as well. In the verses compared, ἁμαρτία stands in 203 of the 224 with H2403, and H2403 in 203 of the 287 with ἁμαρτία. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἁμαρτία
@@ -1110,7 +1111,7 @@ Research notes:
 - Rendering: **steadfast love** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "steadfast love" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Chesed is the covenant word for loyal, committed love, the kindness owed and given within a bond, and it is the most frequent Hebrew term in its semantic field. Steadfast love keeps both parts of that meaning, the loyalty and the love, where mercy would cut it down to pity toward the undeserving and would collide with rachamim \(H7356\) or eleeo-family research. No existing entry owns steadfast love, love, mercy, kindness or loyalty. Source distribution by the repository parsers: OSHB numeric identity 2617 occurs in 251 tokens. Of these, 249 are tagged 2617 a \(chesed, kindness\) and 2 are tagged 2617 b, the homonym meaning shame \(e.g. Lev.20.17\), which falls outside this entry. MorphGNT ἔλεος occurs in 27 tokens. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed research pairing of chesed \(H2617\) with ἔλεος. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
+- Correspondence: **candidate** — Proposed research pairing of chesed \(H2617\) with ἔλεος. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.24.12 \(inspected\) reads ποίησον ἔλεος for עשה חסד. In the verses compared, ἔλεος stands in 65 of the 81 with H2617, and H2617 in 65 of the 80 with ἔλεος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἔλεος
@@ -1147,7 +1148,7 @@ Research notes:
 - Rendering: **darkness** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "darkness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Absence of light; the antonym of or \(H216\) in Gen.1.2–5. Source distribution by the repository parsers \(OSHB and MorphGNT; H2822: 80 tokens; σκότος: 30 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed choshek–σκότος pairing carried from the earlier research as a candidate. 2Cor.4.6 \(light shining out of darkness\) echoes Gen.1.3. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed choshek–σκότος pairing carried from the earlier research as a candidate. 2Cor.4.6 \(light shining out of darkness\) echoes Gen.1.3. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads σκότος for חשך. In the verses compared, σκότος stands in 36 of the 41 with H2822, and H2822 in 36 of the 47 with σκότος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: σκότος
@@ -1364,7 +1365,7 @@ Research notes:
 - Rendering: **one** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "one" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Cardinal one: Gen.1.5 day one is cardinal, not ordinal; Deut.6.4. First is the claim of rishon \(H7223\) and πρῶτος, so echad never takes first; the NT first day of the week \(John 20.1\) then reads one of the sabbaths, preserving the Gen.1.5 echo. Source distribution by the repository parsers \(OSHB and MorphGNT; H259: 976 tokens; εἷς: 342 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed echad–εἷς pairing carried from the earlier research as a candidate. Both are the cardinal one. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed echad–εἷς pairing carried from the earlier research as a candidate. Both are the cardinal one. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads ἡμέρα μία for יום אחד. In the verses compared, εἷς stands in 526 of the 641 with H259, and H259 in 526 of the 595 with εἷς. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: εἷς
@@ -1480,7 +1481,7 @@ Research notes:
 - Rendering: **elohim** (transliteration; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "elohim" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose elohim across Gen.1.1, other elohim in Exod.20.3, and plural predication in Ps.82.6. Gen.1.1 has plural noun morphology with a singular verb. God/gods could express grammatical number but requires a policy distinguishing syntax from morphological number and must not collapse H410 or H433. Exod.21.6 is institutionally difficult: YLT chooses God, which does not prove the referent.
-- Correspondence: **candidate** — Proposed elohim–θεός pairing carried from the earlier research as a candidate. The earlier dictionary keyed its elohim work on H430 and θεός together. θεός has 1307 MorphGNT tokens. The NT uses θεός for El and Eloah as well, so the pairing flattens a Hebrew distinction that must be recorded, not hidden. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed elohim–θεός pairing carried from the earlier research as a candidate. The earlier dictionary keyed its elohim work on H430 and θεός together. θεός has 1307 MorphGNT tokens. The NT uses θεός for El and Eloah as well, so the pairing flattens a Hebrew distinction that must be recorded, not hidden. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 \(inspected\) reads ὁ θεός for אלהים. In the verses compared, θεός stands in 1493 of the 1637 with H430, and H430 in 1493 of the 1887 with θεός. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: θεός
@@ -1522,7 +1523,7 @@ Research notes:
 - Rendering: **faithfulness** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "faithfulness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Emunah denotes steadiness, firmness and reliability \(Exod.17.12, Moses' hands were steady\), most often of God's covenant reliability; faithfulness carries that sense and can also stand in the NT for pistis as trusting fidelity, keeping one English term across both languages as P1/I2 require. Faith is the conventional NT rendering but loses the Hebrew sense of steadfastness; the faith/faithfulness choice is the main open question for human review. Neither term is owned by any existing entry. Source distribution by the repository parsers \(OSHB H530: 49 tokens, including prefixed forms b/, c/, l/, d/, c/d/; MorphGNT πίστις: 242 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed emunah–πίστις research pairing. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing \(e.g. at Hab.2.4\) is unverified and not claimed as checked.
+- Correspondence: **candidate** — Proposed emunah–πίστις research pairing. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Hab.2.4 \(inspected\) reads ἐκ πίστεώς μου for באמונתו, with a first-person pronoun where the Hebrew has the third. In the verses compared, πίστις stands in 12 of the 19 with H530, and H530 in 12 of the 15 with πίστις. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: πίστις
@@ -1558,7 +1559,7 @@ Research notes:
 - Rendering: **land** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "land" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose land, plural lands. Gen.1.10 names the dry region erets; Gen.12.1 applies it to departure and destination territories. Land can name the terrestrial domain in the heavens/land pair without requiring the modern planetary sense of Earth. Cosmological breadth is the principal review cost, not a claim that all occurrences mean local parcels.
-- Correspondence: **candidate** — Proposed erets–γῆ pairing carried from the earlier research as a candidate. Both name the terrestrial world and a bounded territory. γῆ has 248 MorphGNT tokens. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed erets–γῆ pairing carried from the earlier research as a candidate. Both name the terrestrial world and a bounded territory. γῆ has 248 MorphGNT tokens. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 \(inspected\) reads τὴν γῆν for הארץ. γῆ also serves adamah \(168 shared verses\), far less often than erets. In the verses compared, γῆ stands in 1494 of the 1636 with H776, and H776 in 1494 of the 1752 with γῆ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: γῆ
@@ -1602,7 +1603,7 @@ Research notes:
 - Rendering: **evening** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "evening" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Evening, as in the Gen.1.5 refrain. Between the evenings \(Exod.12.6\) renders compositionally. Source distribution by the repository parsers \(OSHB and MorphGNT; H6153: 134 tokens; ἑσπέρα: 3 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed erev–ἑσπέρα pairing carried from the earlier research as a candidate. ἑσπέρα has three NT tokens \(first at Luke 24.29\). No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed erev–ἑσπέρα pairing carried from the earlier research as a candidate. ἑσπέρα has three NT tokens \(first at Luke 24.29\). Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads ἑσπέρα for ערב. In the verses compared, ἑσπέρα stands in 85 of the 106 with H6153, and H6153 in 85 of the 92 with ἑσπέρα. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἑσπέρα
@@ -1720,7 +1721,7 @@ Research notes:
 - Rendering: **redeem** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "redeem" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Proposed "redeem" as the verb for buying back or reclaiming a person or property. The repository's OSHB data has 105 H1350 tokens: 104 tagged 1350 a \(bare, or with c/, d/, l/ and m/ prefixes\) and 1 tagged 1350 b. MorphGNT lists the Greek lemma as λυτρόομαι \(not λυτρόω\) with 3 tokens: Luke 24:21, Titus 2:14 and 1 Pet 1:18. No existing entry owns redeem or its inflections. The word ransom appears only in an open note on the atone/kopher entry, so it stays free for a possible separate kopher or λύτρον entry. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed research pairing of H1350 with λυτρόομαι; both are attested independently in the vendored corpora, but those independent attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
+- Correspondence: **candidate** — Proposed research pairing of H1350 with λυτρόομαι; both are attested independently in the vendored corpora, but those independent attestations do not establish equivalence. LXX rechecked 2026-12-15: Exod.6.6 and Lev.25.25 \(inspected\) read λυτρώσομαι and λυτρώσεται for גאל; the LXX headword is λυτρόω. The same verb serves padah \(H6299\), as at Deut.7.8 \(inspected\), and ἀγχιστεύω and ῥύομαι also stand for gaal. In the verses compared, λυτρόω stands in 29 of the 68 with H1350, and H1350 in 29 of the 52 with λυτρόω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: λυτρόομαι
@@ -1846,7 +1847,7 @@ Research notes:
 - Rendering: **be** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "be" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The commonest verb in Genesis 1:1–5. The earlier research proposed be as the primary term with become as an enumerated alternate. Source distribution by the repository parsers \(OSHB; H1961: 3575 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research bound two Greek lemmas to this entry by term: εἰμί carrying be and γίνομαι carrying become. The glossary allows one lemma per language per entry, so neither is recorded as a lemma here; whether one Hebrew lemma may pair with two Greek lemmas is an open human decision. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research bound two Greek lemmas to this entry by term: εἰμί carrying be and γίνομαι carrying become. The glossary allows one lemma per language per entry, so neither is recorded as a lemma here; whether one Hebrew lemma may pair with two Greek lemmas is an open human decision. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads ἦν, and Gen.1.3 \(inspected\) reads γενηθήτω and ἐγένετο, so both Greek verbs are attested. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### heb: היה
@@ -1996,7 +1997,7 @@ Research notes:
 - Rendering: **holy** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "holy" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional holy / holy ones proposal for human review. OSHB records H6918 as an adjective in Exod.19.6; MorphGNT records the adjective lemma ἅγιος at MATT.1.18. Neither occurrence approves this rendering.
-- Correspondence: **candidate** — Proposed qadosh–hagios research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence: **candidate** — Proposed qadosh–hagios research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Exod.19.6 \(inspected\) reads ἔθνος ἅγιον for גוי קדוש. But ἅγιος also serves qodesh: Exod.3.5 \(inspected\) reads γῆ ἁγία for אדמת קדש, and ἅγιος shares more verses with H6944 \(273\) than with H6918 \(74\). In the verses compared, ἅγιος stands in 74 of the 81 with H6918, and H6918 in 74 of the 404 with ἅγιος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἅγιος
@@ -2196,7 +2197,7 @@ Research notes:
 - Rendering: **atone** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "atone" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The cultic act of making atonement \(Lev.16.30, the Day of Atonement\) and, in the NT, God being propitious toward sinners \(Luke.18.13; Heb.2.17\). Atone is a single English verb that covers both without importing the contested propitiate/expiate choice; no existing entry owns atone or its inflections. Source distribution by the repository parsers \(OSHB; H3722: 103 tokens, of which 102 tagged 3722 a and 1 tagged 3722 b; ἱλάσκομαι: 2 tokens, LUKE.18.13 and HEB.2.17\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed kaphar–ἱλάσκομαι pairing as a fresh research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing \(including the ἐξιλάσκομαι compound commonly cited for kaphar\) is unverified.
+- Correspondence: **candidate** — Proposed kaphar–ἱλάσκομαι pairing as a fresh research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Lev.4.20 and Lev.16.6 \(inspected\) read ἐξιλάσεται, so the compound ἐξιλάσκομαι is the usual LXX verb \(75 shared verses\). The simple ἱλάσκομαι stands at 2Kgs.5.18 \(inspected\) for סלח, H5545, not for kaphar. In the verses compared, ἱλάσκομαι stands in 1 of the 86 with H3722, and H3722 in 1 of the 6 with ἱλάσκομαι. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἱλάσκομαι
@@ -2275,7 +2276,7 @@ Research notes:
 - Rendering: **glory** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "glory" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional glory proposal for human review. OSHB records numeric identity 3519 on 200 tokens \(136 bare, the rest with prefixes such as c/, b/, d/, l/, m/, k/\); Exod.33.18 \(Moses: show me your glory\) is a bare 3519 token. MorphGNT records the lemma δόξα on 165 tokens, including JOHN.1.14. glory is the one English term proposed and is not owned by any existing entry; it is kept distinct from holy \(qadosh/hagios\) and from any future honor or weight renderings. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed kavod–doxa research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence: **candidate** — Proposed kavod–doxa research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Exod.24.16 \(inspected\) reads ἡ δόξα τοῦ θεοῦ for כבוד יהוה. In the verses compared, δόξα stands in 101 of the 115 with H3519, and H3519 in 101 of the 159 with δόξα. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: δόξα
@@ -2400,7 +2401,7 @@ Research notes:
 - Rendering: **priest** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "priest" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional priest / priests proposal for human review. OSHB records the noun H3548 in 750 tokens \(96 bare 3548, the rest with prefixes such as d/3548, l/3548, c/d/3548\), first at Gen.14.18 \(Melchizedek\). MorphGNT records the noun lemma ἱερεύς in 31 tokens, e.g. MATT.8.4. Priest is the conventional single-word English noun for the cultic office in both lemmas and is not owned by any existing entry; it is kept distinct from holy \(H6918/ἅγιος\), which names a quality rather than an office. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed kohen–hiereus research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence: **candidate** — Proposed kohen–hiereus research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Gen.14.18 \(inspected\) reads ἱερεύς for כהן. In the verses compared, ἱερεύς stands in 517 of the 537 with H3548, and H3548 in 517 of the 541 with ἱερεύς. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἱερεύς
@@ -2508,7 +2509,7 @@ Research notes:
 - Rendering: **lady** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "lady" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Feminine of κύριος, used in 2 John 1, 5 \('the elect lady'\), whether of a woman or a congregation. 'lady' is the conventional feminine of 'lord' and keeps the pairing visible. Distribution: MorphGNT 2 tokens. Counts establish distribution, not semantic fit.
-- Correspondence: **unresolved** — No Hebrew counterpart selected. Research lead: גְּבִירָה \(H1404, 'mistress, queen-mother'\) is a plausible feminine counterpart, but no LXX corpus is vendored to check usage; not paired.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. Research lead: גְּבִירָה \(H1404, 'mistress, queen-mother'\) is a plausible feminine counterpart; not paired. LXX rechecked 2026-12-15: Gen.16.4 \(inspected\) reads ἡ κυρία for גברתה, which supports gevirah as a lead. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: κυρία
@@ -2560,7 +2561,7 @@ Research notes:
 - Rendering: **lord over** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "lord over" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Denominative verb of κύριος: to exercise lordship over \(Rom 6:9 death no longer lords over him; Luke 22:25 kings of the gentiles\). 'lord over' keeps the visible link to 'lord' \(kyrios\) that 'rule' or 'dominate' would sever, and leaves 'rule' free for other lemmas. Distribution: MorphGNT 7 tokens. Counts establish distribution, not semantic fit.
-- Correspondence: **unresolved** — No Hebrew counterpart selected. Research lead: מָשַׁל \(H4910, 'rule'\) is a plausible semantic neighbor, but no LXX corpus is vendored to check usage; not paired. Gap to close under P2.
+- Correspondence: **unresolved** — No Hebrew counterpart selected. Research lead: מָשַׁל \(H4910, 'rule'\) is a plausible semantic neighbor; not paired. Gap to close under P2. LXX rechecked 2026-12-15: Gen.3.16 \(inspected\) reads κυριεύσει for ימשל, which supports mashal as a lead. H4910 is already a lemma of the mashal entry, proposed there with ἄρχω. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: κυριεύω
@@ -2590,7 +2591,7 @@ Research notes:
 - Rendering: **lord** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "lord" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Both lemmas cover the range master/owner/sovereign and polite address \('sir'\), and κύριος carries the NT confession of Jesus as Lord. 'lord' is the one English word that covers the human and divine uses without changing the term, so the reader can see Christological uses connect to ordinary ones. 'master' was considered; it narrows toward slave-ownership and loses the sovereign sense. Transliteration \(kyrios\) was considered and rejected for now because the ordinary human uses read naturally in English. Source distribution from data/lemmas.json \(OSHB H113: 329 tokens in 281 verses; MorphGNT κύριος: 713 tokens in 656 verses\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed research pairing of adon \(H113\) with κύριος: both denote one holding authority over persons or property \(master, owner, sovereign\) and both are used as respectful address. 1 Pet 3:6 cites Sarah calling Abraham 'lord' \(Gen.18.12, OSHB c/113\) with κύριος, which is internal NT evidence only. No LXX corpus is vendored, so LXX support is unverified.
+- Correspondence: **candidate** — Proposed research pairing of adon \(H113\) with κύριος: both denote one holding authority over persons or property \(master, owner, sovereign\) and both are used as respectful address. 1 Pet 3:6 cites Sarah calling Abraham 'lord' \(Gen.18.12, OSHB c/113\) with κύριος, which is internal NT evidence only. LXX rechecked 2026-12-15: Gen.18.12 \(inspected\) reads ὁ κύριός μου for אדני. But most LXX verses with κύριος are verses where the Hebrew has the divine name \(H3068\). In the verses compared, κύριος stands in 248 of the 253 with H113, and H113 in 248 of the 4527 with κύριος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: κύριος
@@ -2653,7 +2654,7 @@ Research notes:
 - Rendering: **night** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "night" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The ordinary noun for night, named in Gen.1.5. Source distribution by the repository parsers \(OSHB and MorphGNT; H3915: 235 tokens; νύξ: 61 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed layil–νύξ pairing carried from the earlier research as a candidate. Both are the ordinary noun for night. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed layil–νύξ pairing carried from the earlier research as a candidate. Both are the ordinary noun for night. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads νύκτα for לילה. In the verses compared, νύξ stands in 140 of the 153 with H3915, and H3915 in 140 of the 144 with νύξ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: νύξ
@@ -2752,7 +2753,7 @@ Research notes:
 - Rendering: **kingdom** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "kingdom" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Royal dominion: both the reign \(exercise of kingship\) and the realm ruled. Kingdom covers both senses in English and is the established rendering of the NT phrase kingdom of heaven/God \(Matt.3.2\). Source distribution by the repository parsers \(OSHB and MorphGNT; H4438: 91 tokens, concentrated in late books such as Esther, Daniel, Chronicles; βασιλεία: 162 tokens\). Kingdom is not owned by any existing entry; realm already appears only in prose, not as an owned term. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed malkut–βασιλεία pairing as a fresh research candidate: both denote royal rule and the domain ruled. Independent Hebrew and NT Greek attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support is unverified.
+- Correspondence: **candidate** — Proposed malkut–βασιλεία pairing as a fresh research candidate: both denote royal rule and the domain ruled. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Num.24.7 \(inspected\) reads ἡ βασιλεία αὐτοῦ for מלכתו. βασιλεία also serves mamlakah \(H4467\), as at Gen.10.10 and Num.32.33 \(inspected\), and stands beside H4467 about twice as often as beside malkut. In the verses compared, βασιλεία stands in 31 of the 32 with H4438, and H4438 in 31 of the 137 with βασιλεία. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: βασιλεία
@@ -2889,7 +2890,7 @@ Research notes:
 - Rendering: **anointed** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "anointed" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Both lemmas denote one who has been anointed \(king, priest, or the expected deliverer\). The translation 'anointed' exposes the shared meaning in both testaments and avoids splitting one concept between a Hebraism \(Messiah\) and a Hellenism \(Christ\); it also avoids the NT reader taking Christ as a surname. Transliteration \(mashiach/messiah or christos/christ\) was weighed: it preserves the titular use but hides the metaphor and would force a choice of which source language to privilege. Source distribution by direct count of the vendored files \(OSHB H4899: 39 tokens, incl. prefixed b/, d/, l/ forms; MorphGNT Χριστός: 528 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed research pairing of mashiach \(H4899\) with Χριστός: both are verbal-adjective/substantive forms meaning 'anointed'. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
+- Correspondence: **candidate** — Proposed research pairing of mashiach \(H4899\) with Χριστός: both are verbal-adjective/substantive forms meaning 'anointed'. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: 1Sam.24.7 \(inspected\) reads χριστὸς κυρίου for משיח יהוה. In the verses compared, χριστός stands in 24 of the 26 with H4899, and H4899 in 24 of the 29 with χριστός. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: Χριστός
@@ -2927,7 +2928,7 @@ Research notes:
 - Rendering: **water** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "water" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Plural-only Hebrew noun; the plural form waters is proposed grammar for the Hebrew number, not a second term. Source distribution by the repository parsers \(OSHB and MorphGNT; H4325: 582 tokens; ὕδωρ: 76 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed mayim–ὕδωρ pairing carried from the earlier research as a candidate. Both are the ordinary noun for water. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed mayim–ὕδωρ pairing carried from the earlier research as a candidate. Both are the ordinary noun for water. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads τοῦ ὕδατος for המים. In the verses compared, ὕδωρ stands in 366 of the 392 with H4325, and H4325 in 366 of the 391 with ὕδωρ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ὕδωρ
@@ -3200,7 +3201,7 @@ Research notes:
 - Rendering: **prophet** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "prophet" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional prophet / prophets proposal for human review. OSHB records H5030 in 317 tokens \(bare 5030 at Deut.18.18 among prefixed variants such as d/5030\); MorphGNT records the noun lemma προφήτης in 144 tokens, first at MATT.1.22. The English loan 'prophet' derives from προφήτης and is the established term for the office; it is distinct from the cognate verb and abstract noun \(H5012, προφητεύω, προφητεία\) and from the separately lemmatized ψευδοπροφήτης, which need their own entries. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed navi–prophētēs research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence: **candidate** — Proposed navi–prophētēs research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Deut.18.15 \(inspected\) reads προφήτην for נביא. In the verses compared, προφήτης stands in 174 of the 185 with H5030, and H5030 in 174 of the 193 with προφήτης. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: προφήτης
@@ -3235,7 +3236,7 @@ Research notes:
 - Rendering: **soul** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "soul" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional soul / souls proposal for human review. Soul is proposed as one English word that can stand concordantly for the living self across both lemmas \(Gen.2.7 'a living soul'; MATT.2.20 'those seeking the child's soul'\). Life would likely collide with vocabulary a future chay \(H2416\) / ζωή entry may need \(no such entry exists yet\), and self with reflexive pronouns. Source distribution by OSHB and MorphGNT: H5315 757 tokens \(prefixed forms included, e.g. l/5315\); ψυχή 102 tokens. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed nephesh–ψυχή research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence: **candidate** — Proposed nephesh–ψυχή research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Gen.2.7 \(inspected\) reads εἰς ψυχὴν ζῶσαν for לנפש חיה. In the verses compared, ψυχή stands in 352 of the 382 with H5315, and H5315 in 352 of the 384 with ψυχή. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ψυχή
@@ -3431,7 +3432,7 @@ Research notes:
 - Rendering: **light** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "light" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Light, the noun, as in Gen.1.3. Source distribution by the repository parsers \(OSHB and MorphGNT; H216: 121 tokens; φῶς: 72 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed or–φῶς pairing carried from the earlier research as a candidate. 2Cor.4.6 echoes Gen.1.3. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed or–φῶς pairing carried from the earlier research as a candidate. 2Cor.4.6 echoes Gen.1.3. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.3 \(inspected\) reads φῶς for אור. In the verses compared, φῶς stands in 46 of the 51 with H216, and H216 in 46 of the 64 with φῶς. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: φῶς
@@ -3560,7 +3561,7 @@ Research notes:
 - Rendering: **face** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "face" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Plural-form noun: Gen.1.2 upon the face of the abyss. Most occurrences sit inside compound prepositions \(lifnei, mipnei, al-pnei\); rendering those compositionally keeps the noun visible. Source distribution by the repository parsers \(OSHB and MorphGNT; H6440: 2127 tokens; πρόσωπον: 76 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed panim–πρόσωπον pairing carried from the earlier research as a candidate. Both name the face and are used for presence. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed panim–πρόσωπον pairing carried from the earlier research as a candidate. Both name the face and are used for presence. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.4.5 \(inspected\) reads τῷ προσώπῳ for פניו. Where פנים stands in a prepositional phrase the LXX often has a preposition instead: Gen.19.13 \(inspected\) reads ἐναντίον. In the verses compared, πρόσωπον stands in 639 of the 1427 with H6440, and H6440 in 639 of the 692 with πρόσωπον. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: πρόσωπον
@@ -3687,7 +3688,7 @@ Research notes:
 - Rendering: **assembly** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "assembly" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: "Assembly" names a gathered body of people without importing the institutional and architectural senses of "church" or the transliterated loanword, and it fits both civic and covenantal gatherings. Source distribution by direct OSHB/MorphGNT counts: H6951 123 tokens \(lemma attributes 6951, b/6951, d/6951, l/6951, m/6951, c/6951, c/b/6951, c/d/6951\); ἐκκλησία 114 tokens. No existing entry owns assembly/assemblies. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed qahal–ekklesia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence: **candidate** — Proposed qahal–ekklesia research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Deut.9.10 and Deut.23.2 \(inspected\) read ἐκκλησία for קהל, but Num.20.4 \(inspected\) reads τὴν συναγωγὴν κυρίου for קהל יהוה. συναγωγή shares 30 of the verses. In the verses compared, ἐκκλησία stands in 45 of the 88 with H6951, and H6951 in 45 of the 49 with ἐκκλησία. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἐκκλησία
@@ -3717,13 +3718,14 @@ Research notes:
 - Open question: whether 'church' or a loanword \(ekklesia\) is preferable in NT contexts is a human decision; this candidate proposes 'assembly' uniformly.
 - Open question: συναγωγή also translates qahal/edah in Greek tradition and needs separate research; no LXX facts were checked.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
+- LXX checked 2026-12-15: συναγωγή does stand for קהל \(Num.20.4, inspected\). The boundary with edah remains open.
 
 ## qara
 
 - Rendering: **call** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "call" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Call, name, summon, cry out; Gen.1.5 is naming. Source distribution by the repository parsers \(OSHB and MorphGNT; H7121: 739 tokens; καλέω: 148 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed qara–καλέω pairing carried from the earlier research as a candidate. Both are the default verb of calling and naming. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed qara–καλέω pairing carried from the earlier research as a candidate. Both are the default verb of calling and naming. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads ἐκάλεσεν for ויקרא. In the verses compared, καλέω stands in 302 of the 522 with H7121, and H7121 in 302 of the 319 with καλέω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: καλέω
@@ -3856,7 +3858,7 @@ Research notes:
 - Rendering: **see** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "see" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The verb of perception. MorphGNT lemmatizes εἶδον and ὤφθη under ὁράω. The Niphal \(appear\) is the passive and is proposed as be seen, leaving appear for φαίνω. Source distribution by the repository parsers \(OSHB and MorphGNT; H7200: 1314 tokens; ὁράω: 476 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed raah–ὁράω pairing carried from the earlier research as a candidate. Both are the default verb of seeing. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed raah–ὁράω pairing carried from the earlier research as a candidate. Both are the default verb of seeing. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.4 \(inspected\) reads εἶδεν, lexeme ὁράω, for וירא. In the verses compared, ὁράω stands in 724 of the 933 with H7200, and H7200 in 724 of the 827 with ὁράω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ὁράω
@@ -3895,7 +3897,7 @@ Research notes:
 - Rendering: **flutter** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "flutter" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Three occurrences: Gen.1.2 \(over the waters\), Deut.32.11 \(an eagle over her young, the echo that glosses Gen.1.2\) and Jer.23.9 \(all my bones flutter\). Flutter fits all three; hover fails Jer.23.9. Source distribution by the repository parsers \(OSHB; H7363: 3 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research rejected ἐπιφέρω: NT ἐπιφέρω means bring upon or inflict \(Rom.3.5, Jude 9\). No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
+- Correspondence: **unresolved** — No Greek counterpart selected. The earlier research rejected ἐπιφέρω: NT ἐπιφέρω means bring upon or inflict \(Rom.3.5, Jude 9\). LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads ἐπεφέρετο, and Deut.32.11 \(inspected\) reads ἐπεπόθησεν, in the two verses where the survey's compared books have this lemma. The LXX has no settled equivalent. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### heb: רחף
@@ -4085,7 +4087,7 @@ Research notes:
 - Rendering: **reshith** (transliteration; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "reshith" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose reshith, not a beginning/firstfruits/chief switching scheme. Gen.1.1 supplies a temporal opening, Deut.26.2 the first of harvested produce, Num.24.20 a position among nations, and Prov.1.7 the relation of fear to knowledge. Firstness is a possible conceptual gloss but an awkward concrete English noun; beginning alone obscures the selected produce. No etymology serves as semantic proof.
-- Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+- Correspondence: **unresolved** — No Greek counterpart selected. Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence. LXX rechecked 2026-12-15: Exod.23.19 \(inspected\) reads τὰς ἀπαρχάς for ראשית, while Gen.10.10 \(inspected\) reads ἀρχή. The LXX thus divides reshith between the two nouns, and no counterpart is selected. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### heb: ראשית
@@ -4117,6 +4119,7 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`beginning\`\): the term beginning, as a candidate. That entry was marked applied and decided \(2026-07-24\); no earlier approval is carried forward.
 - The earlier research named ἀρχή as the likely Greek counterpart, not ἀπαρχή \(which the LXX is said to use only in the offering passages; unverified\). ἀρχή also carries a rule or authority sense that would need its own treatment before pairing.
 - reshith itself is used of first produce in offering passages \(Lev.2.12, Deut.18.4\), beside the separate lemma bikkurim \(H1061\); Exod.23.19 has both. The earlier decision dropped firstfruit as a rendering of this lemma rather than splitting it, leaving that English word to bikkurim.
+- The unverified LXX claim above was checked 2026-12-15: ἀπαρχή stands at Exod.23.19 \(inspected\), an offering passage; whether it is confined to such passages was not checked.
 
 ## revii
 
@@ -4159,7 +4162,7 @@ Research notes:
 - Rendering: **ruach** (transliteration; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "ruach" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose ruach, plural ruachot, without wind/breath/spirit switching. Gen.8.1 and Exod.14.21 concern moving air; native Ps.51.12 an inward renewed ruach. Ezek.37.9 repeats H7307 four times, including four ruachot and an addressed singular; YLT switches winds/Spirit within the verse. Spirit overpersonalizes the east wind; wind underdescribes the inward and life-giving settings.
-- Correspondence: **candidate** — Proposed ruach–πνεῦμα pairing carried from the earlier research as a candidate. Both cover moving air as breath or wind and as animating or divine spirit. The earlier dictionary records this pairing as a user decision of 2026-11-06; it is carried as a candidate, not as an approval. πνεῦμα has 379 MorphGNT tokens. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed ruach–πνεῦμα pairing carried from the earlier research as a candidate. Both cover moving air as breath or wind and as animating or divine spirit. The earlier dictionary records this pairing as a user decision of 2026-11-06; it is carried as a candidate, not as an approval. πνεῦμα has 379 MorphGNT tokens. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads πνεῦμα θεοῦ for רוח אלהים. ἄνεμος is the minor rival \(20 shared verses\), as at Exod.14.21 \(inspected\). In the verses compared, πνεῦμα stands in 178 of the 232 with H7307, and H7307 in 178 of the 188 with πνεῦμα. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: πνεῦμα
@@ -4237,7 +4240,7 @@ Research notes:
 - Rendering: **peace** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "peace" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Provisional peace proposal for human review. OSHB H7965 occurs in 237 tokens \(137 bare 7965 plus prefixed forms such as b/7965, l/7965, i/7965\), e.g. the Aaronic blessing at Num.6.26; MorphGNT lemma εἰρήνη occurs in 91 tokens, e.g. MATT.10.13. No existing entry owns peace or any related English term. Neither occurrence approves this rendering.
-- Correspondence: **candidate** — Proposed shalom–eirene research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. No LXX corpus is vendored; LXX correspondence remains unverified.
+- Correspondence: **candidate** — Proposed shalom–eirene research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Num.6.26 \(inspected\) reads εἰρήνην for שלום. In the verses compared, εἰρήνη stands in 114 of the 143 with H7965, and H7965 in 114 of the 128 with εἰρήνη. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: εἰρήνη
@@ -4273,7 +4276,7 @@ Research notes:
 - Rendering: **heavens** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "heavens" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose heavens across the named expanse in Gen.1.8, bird-flight setting in Gen.1.20, and heavens of heavens in Deut.10.14. Sky/heaven switching hides the repeated lemma. Heavens can describe visible sky and elevated divine-domain discourse without assuming a single modern physical model.
-- Correspondence: **candidate** — Proposed shamayim–οὐρανός pairing carried from the earlier research as a candidate. The realm above and the divine dwelling in both languages; NT heaven and earth \(Matt.5.18\) echoes Gen.1.1. οὐρανός has 273 MorphGNT tokens. Hebrew is plural-only while Greek number varies, which bears on the heavens/heaven question. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed shamayim–οὐρανός pairing carried from the earlier research as a candidate. The realm above and the divine dwelling in both languages; NT heaven and earth \(Matt.5.18\) echoes Gen.1.1. οὐρανός has 273 MorphGNT tokens. Hebrew is plural-only while Greek number varies, which bears on the heavens/heaven question. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 \(inspected\) reads τὸν οὐρανόν, singular, for the plural השמים. In the verses compared, οὐρανός stands in 241 of the 244 with H8064, and H8064 in 241 of the 257 with οὐρανός. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: οὐρανός
@@ -4579,7 +4582,7 @@ Research notes:
 - Rendering: **return** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "return" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: The basic verb of turning back or going back, physically or toward God. Return covers the movement back to a starting point \(Gen.3.19, until you return to the ground\) and the covenantal turning back, and leaves repent free for μετανοέω, which is a separate lemma that needs its own entry. Source distribution by the repository parsers \(OSHB and MorphGNT; H7725: 1073 tokens including prefixed forms; ἐπιστρέφω: 36 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed shuv–ἐπιστρέφω pairing as a research candidate. The independent Hebrew and NT Greek attestations do not establish equivalence. No LXX corpus is vendored, so LXX support for the pairing is unverified.
+- Correspondence: **candidate** — Proposed shuv–ἐπιστρέφω pairing as a research candidate. The independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Deut.4.30 \(inspected\) reads ἐπιστραφήσῃ for ושבת, but Gen.3.19 \(inspected\) reads ἀποστρέψαι. ἀποστρέφω is nearly as frequent in the shared verses. In the verses compared, ἐπιστρέφω stands in 225 of the 678 with H7725, and H7725 in 225 of the 294 with ἐπιστρέφω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἐπιστρέφω
@@ -4740,7 +4743,7 @@ Research notes:
 - Rendering: **abyss** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "abyss" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The primeval or subterranean deep. Abyss is precise and already naturalized in English from the proposed Greek counterpart; it leaves deep for amoq \(H6013\). Source distribution by the repository parsers \(OSHB and MorphGNT; H8415: 36 tokens; ἄβυσσος: 9 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed tehom–ἄβυσσος pairing carried from the earlier research as a candidate. English abyss derives from the Greek lemma. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed tehom–ἄβυσσος pairing carried from the earlier research as a candidate. English abyss derives from the Greek lemma. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads τῆς ἀβύσσου for תהום. In the verses compared, ἄβυσσος stands in 13 of the 16 with H8415, and H8415 in 13 of the 14 with ἄβυσσος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἄβυσσος
@@ -4801,7 +4804,7 @@ Research notes:
 - Rendering: **tohu** (transliteration; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "tohu" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Propose tohu to preserve the Genesis/Jeremiah echo without restricting it to shapeless matter. Gen.1.2 and Jer.4.23 pair it with bohu; Isa.34.11 distributes the pair across line and stones. Isa.40.17 values nations, 1Sam.12.21 describes what neither profits nor delivers, and Isa.49.4 concerns expended strength. Formlessness is too geometrical; wasteness offers desolation/futility overlap but is awkward and may imply prior destruction in Genesis.
-- Correspondence: **unresolved** — No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+- Correspondence: **unresolved** — No Greek counterpart selected. Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads ἀόρατος καὶ ἀκατασκεύαστος for תהו ובהו, and Deut.32.10 \(inspected\) reads ἐν δίψει καύματος near בתהו. The LXX has no settled equivalent. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### heb: תהו
@@ -4829,13 +4832,14 @@ Research notes:
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`tohu\`\), which proposed the same loanword: no single English word covers formlessness, emptiness, vanity and waste without collision \(vanity is the claim of hevel, H1892\).
 - The earlier research rejected ἀόρατος as a counterpart: in the NT it means invisible \(Col.1.15\). An LXX rendering is not lexical equivalence, and the LXX reading itself is unverified.
+- The LXX reading named above was checked 2026-12-15: ἀόρατος stands at Gen.1.2 \(inspected\).
 
 ## torah
 
 - Rendering: **law** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "law" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The divine instruction given to Israel, the Torah as corpus, and in Paul the principle of law contrasted with grace. Law is the established English term for νόμος throughout the NT argument \(Rom, Gal\) and keeps the Paul-and-Moses vocabulary on one word; instruction captures Hebrew nuance but would split NT usage, and a torah loanword would be opaque in Pauline contexts about law in general \(Rom.7.23\). No existing entry owns law, laws, torah, or instruction. Source distribution by direct scan of the vendored sources \(OSHB H8451: 222 tokens including prefixed forms such as d/8451, b/8451, c/8451; MorphGNT νόμος: 193 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed torah–νόμος pairing as a research candidate. The independent Hebrew \(OSHB\) and NT Greek \(MorphGNT\) attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this pairing is unverified.
+- Correspondence: **candidate** — Proposed torah–νόμος pairing as a research candidate. The independent Hebrew \(OSHB\) and NT Greek \(MorphGNT\) attestations do not establish equivalence. LXX rechecked 2026-12-15: Deut.4.44 \(inspected\) reads οὗτος ὁ νόμος for וזאת התורה. In the verses compared, νόμος stands in 106 of the 123 with H8451, and H8451 in 106 of the 127 with νόμος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: νόμος
@@ -4872,7 +4876,7 @@ Research notes:
 - Rendering: **good** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "good" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The Gen.1.4 refrain: that it is good. Source distribution by the repository parsers \(OSHB; H2896: 565 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **unresolved** — No Greek counterpart selected. Open human decision recorded in the earlier research: καλός and ἀγαθός are both major equivalents and the NT uses both; only one can share good, and the other needs a distinct term. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified.
+- Correspondence: **unresolved** — No Greek counterpart selected. Open human decision recorded in the earlier research: καλός and ἀγαθός are both major equivalents and the NT uses both; only one can share good, and the other needs a distinct term. LXX rechecked 2026-12-15: Gen.1.4 \(inspected\) reads καλόν, and Deut.1.25 \(inspected\) reads ἀγαθή, so both adjectives are attested. Method and limits: docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### heb: טוב
@@ -4898,7 +4902,7 @@ Research notes:
 - Rendering: **righteousness** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "righteousness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The abstract noun of right standing and right conduct. Righteousness is the established English noun and keeps the Gen.15.6 / Rom.4.3 line \(reckoned as righteousness\) visible in one term. Source distribution by the repository parsers \(OSHB; H6666: 159 tokens, including prefixed forms such as c/6666 and b/6666; MorphGNT; δικαιοσύνη: 91 tokens\). Counts establish distribution, not semantic fit. The neighbor entry dikaios \(δίκαιος\) has rendering null and leaves righteous versus just undecided; this entry takes only the noun righteousness, which no entry currently owns, and does not settle the adjective.
-- Correspondence: **candidate** — Proposed research pairing of tsedaqah \(H6666\) with δικαιοσύνη. The independent OSHB and MorphGNT attestations do not establish equivalence. No LXX corpus is vendored, so any LXX support for this correspondence is unverified.
+- Correspondence: **candidate** — Proposed research pairing of tsedaqah \(H6666\) with δικαιοσύνη. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.15.6 \(inspected\) reads εἰς δικαιοσύνην for צדקה. δικαιοσύνη also serves tsedeq \(H6664\), as at Lev.19.15 \(inspected\). In the verses compared, δικαιοσύνη stands in 75 of the 84 with H6666, and H6666 in 75 of the 117 with δικαιοσύνη. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: δικαιοσύνη
@@ -5190,7 +5194,7 @@ Research notes:
 - Rendering: **save** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "save" and its listed forms approved by explicit human instruction \("\#2 is approved", in reply to Group 2 of the candidate promotion triage, renderings only\). Correspondence remains separately gated; open questions in notes remain open.
 - Rationale: "save" is the plain English verb covering both rescue from danger and deliverance in the Hebrew \(OSHB H3467: 206 tokens, including prefixed variants c/, l/, d/, m/, c/l/; stem distribution not verified here\) and the Greek \(MorphGNT σῴζω: 106 tokens\). No existing entry owns "deliver"; if one is later proposed for a neighboring family, the two should stay separable. Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed research pairing of H3467 with σῴζω. The independent OSHB and MorphGNT attestations do not establish equivalence; no LXX corpus is vendored, so LXX support for this correspondence is unverified.
+- Correspondence: **candidate** — Proposed research pairing of H3467 with σῴζω. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Deut.33.29 \(inspected\) reads σῳζόμενος for נושע, and Judg.2.16 \(B text, inspected\) reads ἔσωσεν for ויושיעום; the LXX headword is σώζω. In the verses compared, σώζω stands in 87 of the 117 with H3467, and H3467 in 87 of the 147 with σώζω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: σῴζω
@@ -5296,7 +5300,7 @@ Research notes:
 - Rendering: **day** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "day" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The ordinary noun for day, named in Gen.1.5. Source distribution by the repository parsers \(OSHB and MorphGNT; H3117: 2304 tokens; ἡμέρα: 389 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed yom–ἡμέρα pairing carried from the earlier research as a candidate. Both are the ordinary noun for day. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+- Correspondence: **candidate** — Proposed yom–ἡμέρα pairing carried from the earlier research as a candidate. Both are the ordinary noun for day. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads ἡμέραν and ἡμέρα for יום. In the verses compared, ἡμέρα stands in 1241 of the 1483 with H3117, and H3117 in 1241 of the 1326 with ἡμέρα. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: ἡμέρα
@@ -5441,7 +5445,7 @@ Research notes:
 - Rendering: **sacrifice** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "sacrifice" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: "sacrifice" is the plain English noun for the slaughtered offering denoted by zevach and the cultic offering denoted by θυσία. Source distribution by the repository parsers: OSHB H2077 occurs in 162 tokens \(103 bare 2077, the rest with prefixes such as c/, l/, m/, d/, b/\); MorphGNT θυσία occurs in 28 tokens. The term is not used by any existing entry. It must stay distinct from future entries for the general offering vocabulary \(e.g. qorban, minchah, olah, δῶρον, προσφορά\), so "offering" is deliberately not claimed here. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed research pairing of H2077 זֶבַח with θυσία. The independent OSHB and MorphGNT attestations do not establish equivalence; no LXX corpus is vendored, so LXX support for this correspondence is unverified.
+- Correspondence: **candidate** — Proposed research pairing of H2077 זֶבַח with θυσία. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.31.54 and Exod.24.5 \(inspected\) read θυσίαν for זבח. θυσία also serves minchah \(H4503\), as at Gen.4.3 \(inspected\), and stands beside H4503 in 131 verses against 111 for zevach. In the verses compared, θυσία stands in 111 of the 129 with H2077, and H2077 in 111 of the 253 with θυσία. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: θυσία
@@ -5471,3 +5475,4 @@ Research notes:
 - Open question: θυσία sometimes translates minchah in the LXX \(unverified here\); the boundary with an offering/minchah entry needs human review.
 - OSHB tags the Gen.31.54 occurrence as 2077; the numeric identity aggregates the prefixed tokens.
 - Hebrew headword and transliteration labels are manual research aids, not authenticated OSHB headwords.
+- LXX checked 2026-12-15: θυσία does stand for מנחה \(Gen.4.3, inspected\). The boundary remains open.

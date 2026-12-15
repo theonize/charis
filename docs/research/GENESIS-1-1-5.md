@@ -70,10 +70,11 @@ Propose reshith, not a beginning/firstfruits/chief switching scheme. Gen.1.1 sup
 - Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `beginning`): the term beginning, as a candidate. That entry was marked applied and decided (2026-07-24); no earlier approval is carried forward.
 - The earlier research named ἀρχή as the likely Greek counterpart, not ἀπαρχή (which the LXX is said to use only in the offering passages; unverified). ἀρχή also carries a rule or authority sense that would need its own treatment before pairing.
 - reshith itself is used of first produce in offering passages (Lev.2.12, Deut.18.4), beside the separate lemma bikkurim (H1061); Exod.23.19 has both. The earlier decision dropped firstfruit as a rendering of this lemma rather than splitting it, leaving that English word to bikkurim.
+- The unverified LXX claim above was checked 2026-12-15: ἀπαρχή stands at Exod.23.19 (inspected), an offering passage; whether it is confined to such passages was not checked.
 
 Alternate (candidate): **beginning**; forms: `{}`. Decision: `null`. The earlier dictionary rendered this lemma beginning: a noun from rosh (head), first in rank or time. It replaced firstfruit, which encoded the cultic use rather than the sense, and it rejected first as the natural claim of rishon (H7223) and πρῶτος. Carried as a candidate alternate to the current loanword proposal for adjudication between the two.
 
-Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+Greek correspondence: unresolved. No Greek counterpart selected. Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence. LXX rechecked 2026-12-15: Exod.23.19 (inspected) reads τὰς ἀπαρχάς for ראשית, while Gen.10.10 (inspected) reads ἀρχή. The LXX thus divides reshith between the two nouns, and no counterpart is selected. Method and limits: docs/research/LXX-RECHECK.md.
 
 ### bara — H1254
 
@@ -91,7 +92,7 @@ Matt chose bara as the loanword for now, after considering hew and prepare. Hew 
 
 Alternate (candidate): **create**; forms: `{"past": "created", "pastParticiple": "created", "presentParticiple": "creating", "thirdPerson": "creates"}`. Decision: `null`. The earlier dictionary rendered this lemma create: the divine-making verb, whose Qal subject is always Elohim. Make was rejected as the claim of asah (H6213) and fashion as the claim of yatsar (H3335). Carried as a candidate alternate beside the decided loanword bara; it does not alter that decision.
 
-Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+Greek correspondence: unresolved. No Greek counterpart selected. Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence. LXX rechecked 2026-12-15: Gen.1.1 (inspected) reads ἐποίησεν for ברא, and Deut.4.32 (inspected) reads ἔκτισεν. ποιέω also answers asah, so κτίζω remains the lead to research. Method and limits: docs/research/LXX-RECHECK.md.
 
 ### elohim — H430
 
@@ -108,7 +109,7 @@ Propose elohim across Gen.1.1, other elohim in Exod.20.3, and plural predication
 - The earlier dictionary also held a competing proposal, God for θεός (a scratch line in the original DICT.txt), which it treated as superseded by this entry or needing re-adjudication. It is a research comparator, not a rendering.
 - The earlier dictionary recorded that its corpus-wide application of this rendering was incomplete where El (H410) or Eloah (H433) share a verse with elohim. That translated corpus is retired; the point stands that the three lemmas co-occur and must be told apart by source identity, not by English string.
 
-Greek correspondence: candidate. Proposed elohim–θεός pairing carried from the earlier research as a candidate. The earlier dictionary keyed its elohim work on H430 and θεός together. θεός has 1307 MorphGNT tokens. The NT uses θεός for El and Eloah as well, so the pairing flattens a Hebrew distinction that must be recorded, not hidden. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+Greek correspondence: candidate. Proposed elohim–θεός pairing carried from the earlier research as a candidate. The earlier dictionary keyed its elohim work on H430 and θεός together. θεός has 1307 MorphGNT tokens. The NT uses θεός for El and Eloah as well, so the pairing flattens a Hebrew distinction that must be recorded, not hidden. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 (inspected) reads ὁ θεός for אלהים. In the verses compared, θεός stands in 1493 of the 1637 with H430, and H430 in 1493 of the 1887 with θεός. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 
 ### erets — H776
 
@@ -125,7 +126,7 @@ Propose land, plural lands. Gen.1.10 names the dry region erets; Gen.12.1 applie
 
 Alternate (candidate): **earth**; forms: `{}`. Decision: `null`. The world as a whole (Gen.1.1), where the earlier dictionary made earth the primary term and land the alternate; the current proposal reverses that. Collapse test pending: land alone reads the heavens and the land in Gen.1.1; earth alone reads the earth of Egypt. The choice is interpretive in the flood narrative (Gen.6–8) and at Gen.41.57, where an alternate imports a reading that a single term would not.
 
-Greek correspondence: candidate. Proposed erets–γῆ pairing carried from the earlier research as a candidate. Both name the terrestrial world and a bounded territory. γῆ has 248 MorphGNT tokens. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+Greek correspondence: candidate. Proposed erets–γῆ pairing carried from the earlier research as a candidate. Both name the terrestrial world and a bounded territory. γῆ has 248 MorphGNT tokens. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 (inspected) reads τὴν γῆν for הארץ. γῆ also serves adamah (168 shared verses), far less often than erets. In the verses compared, γῆ stands in 1494 of the 1636 with H776, and H776 in 1494 of the 1752 with γῆ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 
 ### shamayim — H8064
 
@@ -141,7 +142,7 @@ Propose heavens across the named expanse in Gen.1.8, bird-flight setting in Gen.
 - Firmament or expanse belongs to raqia (H7549), not here; sky is left unowned.
 - The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
-Greek correspondence: candidate. Proposed shamayim–οὐρανός pairing carried from the earlier research as a candidate. The realm above and the divine dwelling in both languages; NT heaven and earth (Matt.5.18) echoes Gen.1.1. οὐρανός has 273 MorphGNT tokens. Hebrew is plural-only while Greek number varies, which bears on the heavens/heaven question. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+Greek correspondence: candidate. Proposed shamayim–οὐρανός pairing carried from the earlier research as a candidate. The realm above and the divine dwelling in both languages; NT heaven and earth (Matt.5.18) echoes Gen.1.1. οὐρανός has 273 MorphGNT tokens. Hebrew is plural-only while Greek number varies, which bears on the heavens/heaven question. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 (inspected) reads τὸν οὐρανόν, singular, for the plural השמים. In the verses compared, οὐρανός stands in 241 of the 244 with H8064, and H8064 in 241 of the 257 with οὐρανός. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 
 ### ruach — H7307
 
@@ -160,7 +161,7 @@ Alternate (candidate): **spirit**; forms: `{}`. Decision: `null`. The animating 
 
 Alternate (candidate): **wind**; forms: `{}`. Decision: `null`. Moving air as a physical agent (Gen.8.1, Exod.14.21, John 3.8). Collapse test pending: spirit alone gives Exod.14.21 a strong east spirit. Gen.1.2 itself is contested between spirit of Elohim and wind from Elohim, so selection there is interpretive; John 3.8 plays on both senses: the earlier research proposed wind for the first occurrence of πνεῦμα there and spirit for the second, a per-occurrence selection that forces a choice the Greek leaves open.
 
-Greek correspondence: candidate. Proposed ruach–πνεῦμα pairing carried from the earlier research as a candidate. Both cover moving air as breath or wind and as animating or divine spirit. The earlier dictionary records this pairing as a user decision of 2026-11-06; it is carried as a candidate, not as an approval. πνεῦμα has 379 MorphGNT tokens. No LXX corpus is vendored; any LXX reading named in the earlier research was cited from memory and is unverified. Independent Hebrew and NT Greek attestations do not establish equivalence.
+Greek correspondence: candidate. Proposed ruach–πνεῦμα pairing carried from the earlier research as a candidate. Both cover moving air as breath or wind and as animating or divine spirit. The earlier dictionary records this pairing as a user decision of 2026-11-06; it is carried as a candidate, not as an approval. πνεῦμα has 379 MorphGNT tokens. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 (inspected) reads πνεῦμα θεοῦ for רוח אלהים. ἄνεμος is the minor rival (20 shared verses), as at Exod.14.21 (inspected). In the verses compared, πνεῦμα stands in 178 of the 232 with H7307, and H7307 in 178 of the 188 with πνεῦμα. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 
 ### tohu — H8414
 
@@ -174,8 +175,9 @@ Propose tohu to preserve the Genesis/Jeremiah echo without restricting it to sha
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
 - Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `tohu`), which proposed the same loanword: no single English word covers formlessness, emptiness, vanity and waste without collision (vanity is the claim of hevel, H1892).
 - The earlier research rejected ἀόρατος as a counterpart: in the NT it means invisible (Col.1.15). An LXX rendering is not lexical equivalence, and the LXX reading itself is unverified.
+- The LXX reading named above was checked 2026-12-15: ἀόρατος stands at Gen.1.2 (inspected).
 
-Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+Greek correspondence: unresolved. No Greek counterpart selected. Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence. LXX rechecked 2026-12-15: Gen.1.2 (inspected) reads ἀόρατος καὶ ἀκατασκεύαστος for תהו ובהו, and Deut.32.10 (inspected) reads ἐν δίψει καύματος near בתהו. The LXX has no settled equivalent. Method and limits: docs/research/LXX-RECHECK.md.
 
 ### bohu — H922
 
@@ -189,8 +191,9 @@ Propose bohu, distinct from tohu. All three indexed occurrences are inspected: G
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
 - Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `bohu`), which proposed the same loanword beside tohu; Jer.4.23 echoes Gen.1.2 and the loanword keeps the echo.
 - The earlier research found no NT lemma to pair: the LXX rendering it names (ἀκατασκεύαστος, unverified) is absent from the NT.
+- The LXX reading named above was checked 2026-12-15: ἀκατασκεύαστος stands at Gen.1.2 (inspected).
 
-Greek correspondence: unresolved. No Greek counterpart selected. No LXX corpus or checked LXX alignment is available for this pilot; Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence.
+Greek correspondence: unresolved. No Greek counterpart selected. Hebrew occurrences and YLT English do not establish a singular Hebrew–Greek correspondence. LXX rechecked 2026-12-15: Gen.1.2 (inspected) reads ἀόρατος καὶ ἀκατασκεύαστος for תהו ובהו, which confirms the reading the earlier research named. Method and limits: docs/research/LXX-RECHECK.md.
 
 ## Generated source apparatus
 
