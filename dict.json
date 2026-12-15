@@ -6156,9 +6156,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "θάλασσα is the standard Greek counterpart of יָם in LXX Gen.1.10 and 1.26 (inspected; 449 LXX words in 46 books) and occurs 90 times in 82 NT verses. Aramaic twin H3221 יָם is listed as a suggestion.",
-        "decision": null,
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H3220 ↔ θάλασσα accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        },
         "suggestions": [
           {
             "lang": "arc",
