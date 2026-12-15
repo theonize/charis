@@ -3161,8 +3161,8 @@ Research notes:
 - Rendering: **give** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "give" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Verb H5414 \(2,011 tokens in 1,816 verses, main text; 4 note readings not counted; 2 tokens in Genesis 1:17, 29\) paired with δίδωμι \(415 tokens in 378 verses\). 'give' \(gave, given, giving, gives\) is unowned and avoids colliding with 'set'/'put'/'place' \(left free for שִׂים/שִׁית/τίθημι\). Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — δίδωμι is the standard Greek counterpart of נָתַן: LXX Gen.1.29 \(inspected: δέδωκα\); 2,130 LXX words in 57 books; 415 tokens in 378 NT verses. Aramaic twin H5415 נְתַן is listed as a suggestion.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — δίδωμι is the standard Greek counterpart of נָתַן: LXX Gen.1.29 \(inspected: δέδωκα\); 2,130 LXX words in 57 books; 415 tokens in 378 NT verses. Aramaic twin H5415 נְתַן is listed as a suggestion.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H5414 ↔ δίδωμι accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 - Suggested counterpart, not claimed: **נתן** (arc, H5415; attested Ezra.4.13, Dan.2.16) — Aramaic twin verb: 7 tokens in 6 verses \(main text; Ezra and Daniel\).
 
 ### grk: δίδωμι

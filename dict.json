@@ -5943,9 +5943,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "δίδωμι is the standard Greek counterpart of נָתַן: LXX Gen.1.29 (inspected: δέδωκα); 2,130 LXX words in 57 books; 415 tokens in 378 NT verses. Aramaic twin H5415 נְתַן is listed as a suggestion.",
-        "decision": null,
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H5414 ↔ δίδωμι accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        },
         "suggestions": [
           {
             "lang": "arc",
