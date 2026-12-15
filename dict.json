@@ -6875,9 +6875,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "δύο (135 tokens in 122 NT verses). LXX Gen.1.16 (inspected) reads τοὺς δύο φωστῆρας.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H8147 ↔ δύο accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "H8147 (768 tokens in 646 verses, main text; 1 note reading(s) not counted). Cardinal numeral 'two', unowned. Counts show distribution, not semantic fit.",
       "notes": [

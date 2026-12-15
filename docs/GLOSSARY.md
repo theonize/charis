@@ -4419,8 +4419,8 @@ Research notes:
 - Rendering: **two** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "two" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H8147 \(768 tokens in 646 verses, main text; 1 note reading\(s\) not counted\). Cardinal numeral 'two', unowned. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — δύο \(135 tokens in 122 NT verses\). LXX Gen.1.16 \(inspected\) reads τοὺς δύο φωστῆρας.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — δύο \(135 tokens in 122 NT verses\). LXX Gen.1.16 \(inspected\) reads τοὺς δύο φωστῆρας.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H8147 ↔ δύο accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: δύο
 
