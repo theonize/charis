@@ -2472,8 +2472,8 @@ Research notes:
 - Rendering: **all** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "all" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Quantifier H3605 \(5,413 tokens in 4,241 verses, main text; 4 note readings not counted; 14 tokens in Genesis 1\) paired with πᾶς \(1,244 tokens in 1,083 verses\). 'all' is unowned and handles both collective and distributive constructions while leaving 'whole' free for ὅλος. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — πᾶς is the standard Greek counterpart of כֹּל across LXX Gen.1.21, 1.26, and 1.29 \(inspected; 6,827 LXX words in 59 books\) and the NT \(1,244 tokens in 1,083 verses\). Aramaic twin H3606 כֹּל is listed as a suggestion.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — πᾶς is the standard Greek counterpart of כֹּל across LXX Gen.1.21, 1.26, and 1.29 \(inspected; 6,827 LXX words in 59 books\) and the NT \(1,244 tokens in 1,083 verses\). Aramaic twin H3606 כֹּל is listed as a suggestion.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H3605 ↔ πᾶς accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 - Suggested counterpart, not claimed: **כל** (arc, H3606; attested Ezra.5.7, Dan.2.10) — Aramaic twin: 103 tokens in 74 verses \(main text; Ezra and Daniel\).
 
 ### grk: πᾶς
