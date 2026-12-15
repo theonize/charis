@@ -3704,9 +3704,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "Proposed research pairing of H977 with ἐκλέγομαι. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Deut.12.5 and Deut.14.2 (inspected) read ἐκλέξηται and ἐξελέξατο for בחר; the LXX headword is ἐκλέγω. Deut.7.6 (inspected) reads προείλατο instead. In the verses compared, ἐκλέγω stands in 93 of the 129 with H977, and H977 in 93 of the 102 with ἐκλέγω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H977 ↔ ἐκλέγομαι accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "Both lemmas denote selecting or choosing (OSHB H977: 170 tokens, 138 bare 977 plus 31 c/977 and 1 d/977; MorphGNT ἐκλέγομαι: 22 tokens). The plain English verb \"choose\" covers human and divine choice without the theological narrowing of \"elect\"; no existing entry owns choose, chose, chosen, elect, or select. Counts establish distribution, not semantic fit.",
       "notes": [
