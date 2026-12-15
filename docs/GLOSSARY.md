@@ -874,8 +874,8 @@ Research notes:
 - Rendering: **fifth** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fifth" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H2549 \(45 tokens in 44 verses, main text\). Ordinal adjective 'fifth', unowned \(also used fractionally as 'a fifth'\). Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — πέμπτος \(4 tokens in 4 NT verses\). LXX Gen.1.23 \(inspected\) reads ἡμέρα πέμπτη.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — πέμπτος \(4 tokens in 4 NT verses\). LXX Gen.1.23 \(inspected\) reads ἡμέρα πέμπτη.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H2549 ↔ πέμπτος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: πέμπτος
 
