@@ -3725,8 +3725,8 @@ Research notes:
 - Rendering: **call** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "call" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Call, name, summon, cry out; Gen.1.5 is naming. Source distribution by the repository parsers \(OSHB and MorphGNT; H7121: 739 tokens; καλέω: 148 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed qara–καλέω pairing carried from the earlier research as a candidate. Both are the default verb of calling and naming. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads ἐκάλεσεν for ויקרא. In the verses compared, καλέω stands in 302 of the 522 with H7121, and H7121 in 302 of the 319 with καλέω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — Proposed qara–καλέω pairing carried from the earlier research as a candidate. Both are the default verb of calling and naming. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads ἐκάλεσεν for ויקרא. In the verses compared, καλέω stands in 302 of the 522 with H7121, and H7121 in 302 of the 319 with καλέω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H7121 ↔ καλέω accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: καλέω
 
