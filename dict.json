@@ -3336,9 +3336,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "Proposed shalom–eirene research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Num.6.26 (inspected) reads εἰρήνην for שלום. In the verses compared, εἰρήνη stands in 114 of the 143 with H7965, and H7965 in 114 of the 128 with εἰρήνη. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H7965 ↔ εἰρήνη accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "Provisional peace proposal for human review. OSHB H7965 occurs in 237 tokens (137 bare 7965 plus prefixed forms such as b/7965, l/7965, i/7965), e.g. the Aaronic blessing at Num.6.26; MorphGNT lemma εἰρήνη occurs in 91 tokens, e.g. MATT.10.13. No existing entry owns peace or any related English term. Neither occurrence approves this rendering.",
       "notes": [
