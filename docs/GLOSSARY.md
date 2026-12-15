@@ -5409,8 +5409,8 @@ Research notes:
 - Rendering: **seed** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "seed" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H2233 \(229 tokens in 205 verses, main text\). Noun 'seed' \(seeds\), unowned; carries both botanical seed and canonical offspring/lineage echoes. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — σπέρμα \(43 tokens in 40 NT verses\). LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read σπέρμα.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — σπέρμα \(43 tokens in 40 NT verses\). LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read σπέρμα.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H2233 ↔ σπέρμα accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: σπέρμα
 
