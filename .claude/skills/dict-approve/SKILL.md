@@ -81,9 +81,9 @@ The author often settles something without approving an entry. Record it where i
 - **A rejection.** There is no rejected state. Add a dated note with the reason. If the term is withdrawn, set `rendering` to null and empty `forms`, which frees the term, and name it in a note as a comparator, not a rendering. Keep the entry: its research is still good.
 - **Reopening a decided entry.** Only on the author's explicit instruction. Set the status back to `candidate` and the decision to null, with a dated note saying what was reopened and why.
 
-### The first decided correspondence
+### Decided correspondences
 
-`tool/reset.test.ts` asserts that no correspondence is decided yet, so the first approval of one will fail `npm run verify`. Stop and tell the author. The assertion changes in its own commit and only with their go-ahead, because it is the repository's record of where the gates stand.
+The author allowed the first decided correspondences on 2026-12-15. `tool/reset.test.ts` now requires that each one joins at least two lemmas and records who decided it, when and why. A correspondence accepted under a delegated instruction says so in its decision rationale.
 
 ## 5. Regenerate, verify, commit
 
