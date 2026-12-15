@@ -2161,8 +2161,8 @@ Research notes:
 - Rendering: **wing** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "wing" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H3671 \(109 tokens in 85 verses, main text; 2 note reading\(s\) not counted\). Noun 'wing' \(wings\), unowned \(also used for garment edge/extremity of the land\). Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — πτέρυξ \(5 tokens in 5 NT verses\). LXX Gen.1.21 \(inspected\) uses adjective πτερωτόν; πτέρυξ \(5 NT tokens\) is the standard Greek noun for 'wing'.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — πτέρυξ \(5 tokens in 5 NT verses\). LXX Gen.1.21 \(inspected\) uses adjective πτερωτόν; πτέρυξ \(5 NT tokens\) is the standard Greek noun for 'wing'.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H3671 ↔ πτέρυξ accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: πτέρυξ
 
