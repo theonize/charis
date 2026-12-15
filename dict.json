@@ -1496,9 +1496,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "Proposed yom–ἡμέρα pairing carried from the earlier research as a candidate. Both are the ordinary noun for day. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 (inspected) reads ἡμέραν and ἡμέρα for יום. In the verses compared, ἡμέρα stands in 1241 of the 1483 with H3117, and H3117 in 1241 of the 1326 with ἡμέρα. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H3117 ↔ ἡμέρα accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "The ordinary noun for day, named in Gen.1.5. Source distribution by the repository parsers (OSHB and MorphGNT; H3117: 2304 tokens; ἡμέρα: 389 tokens). Counts establish distribution, not semantic fit.",
       "notes": [
