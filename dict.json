@@ -2929,9 +2929,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "Proposed berit–διαθήκη pairing as a research candidate. The independent OSHB and MorphGNT attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.15.18 (inspected) reads διέθετο διαθήκην for כרת ברית. In the verses compared, διαθήκη stands in 192 of the 204 with H1285, and H1285 in 192 of the 224 with διαθήκη. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H1285 ↔ διαθήκη accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "The binding arrangement God makes with Noah, Abraham, Israel and David, which the NT takes up as the old and new covenant. Covenant is the established English term and fits both lemmas. No current entry owns covenant: chesed is described as covenant loyalty but has not been researched and owns no rendering. Using testament for διαθήκη would split the Hebrew–Greek pair, so it is left out. Source distribution by the repository parsers (OSHB; H1285: 284 tokens including prefixed forms; διαθήκη: 33 tokens). Counts establish distribution, not semantic fit.",
       "notes": [
