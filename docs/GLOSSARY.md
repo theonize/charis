@@ -699,8 +699,8 @@ Research notes:
 - Rendering: **livestock** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "livestock" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H929 \(190 tokens in 172 verses, main text\). Noun 'livestock', unowned; distinguishes domesticated/large animals \(בְּהֵמָה\) from wild chayyah \(H2416c, 'beast'\). Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — κτῆνος \(4 tokens in 4 NT verses\). LXX Gen.1.25, 1.26, and 1.28 \(inspected\) read κτῆνος \(4 NT tokens; LXX Gen.1.24 reads τετράποδα\).
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — κτῆνος \(4 tokens in 4 NT verses\). LXX Gen.1.25, 1.26, and 1.28 \(inspected\) read κτῆνος \(4 NT tokens; LXX Gen.1.24 reads τετράποδα\).
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H929 ↔ κτῆνος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: κτῆνος
 
