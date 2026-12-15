@@ -4383,8 +4383,8 @@ Research notes:
 - Rendering: **third** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "third" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H7992 \(108 tokens in 94 verses, main text\). Ordinal adjective 'third', unowned \(also used fractionally as 'a third'\). Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — τρίτος \(55 tokens in 46 NT verses\). LXX Gen.1.13 \(inspected\) reads ἡμέρα τρίτη.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — τρίτος \(55 tokens in 46 NT verses\). LXX Gen.1.13 \(inspected\) reads ἡμέρα τρίτη.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H7992 ↔ τρίτος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: τρίτος
 
