@@ -4707,8 +4707,8 @@ Research notes:
 - Rendering: **midst** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "midst" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H8432 \(418 tokens in 390 verses, main text; 2 note reading\(s\) not counted\). Noun 'midst', unowned; keeps distinct from קֶרֶב \(H7130, 'inward/interior'\). Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — μέσος \(56 tokens in 54 NT verses\). LXX Gen.1.6 \(inspected\) reads ἐν μέσῳ τοῦ ὕδατος.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — μέσος \(56 tokens in 54 NT verses\). LXX Gen.1.6 \(inspected\) reads ἐν μέσῳ τοῦ ὕδατος.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H8432 ↔ μέσος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: μέσος
 
