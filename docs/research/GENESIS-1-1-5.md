@@ -142,7 +142,7 @@ Propose heavens across the named expanse in Gen.1.8, bird-flight setting in Gen.
 - Firmament or expanse belongs to raqia (H7549), not here; sky is left unowned.
 - The earlier dictionary recorded Strong's G3772; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 
-Greek correspondence: candidate. Proposed shamayim–οὐρανός pairing carried from the earlier research as a candidate. The realm above and the divine dwelling in both languages; NT heaven and earth (Matt.5.18) echoes Gen.1.1. οὐρανός has 273 MorphGNT tokens. Hebrew is plural-only while Greek number varies, which bears on the heavens/heaven question. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 (inspected) reads τὸν οὐρανόν, singular, for the plural השמים. In the verses compared, οὐρανός stands in 241 of the 244 with H8064, and H8064 in 241 of the 257 with οὐρανός. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
+Greek correspondence: decided. Proposed shamayim–οὐρανός pairing carried from the earlier research as a candidate. The realm above and the divine dwelling in both languages; NT heaven and earth (Matt.5.18) echoes Gen.1.1. οὐρανός has 273 MorphGNT tokens. Hebrew is plural-only while Greek number varies, which bears on the heavens/heaven question. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 (inspected) reads τὸν οὐρανόν, singular, for the plural השמים. In the verses compared, οὐρανός stands in 241 of the 244 with H8064, and H8064 in 241 of the 257 with οὐρανός. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 
 ### ruach — H7307
 
