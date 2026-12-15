@@ -2928,8 +2928,8 @@ Research notes:
 - Rendering: **water** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "water" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Plural-only Hebrew noun; the plural form waters is proposed grammar for the Hebrew number, not a second term. Source distribution by the repository parsers \(OSHB and MorphGNT; H4325: 582 tokens; ὕδωρ: 76 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed mayim–ὕδωρ pairing carried from the earlier research as a candidate. Both are the ordinary noun for water. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads τοῦ ὕδατος for המים. In the verses compared, ὕδωρ stands in 366 of the 392 with H4325, and H4325 in 366 of the 391 with ὕδωρ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — Proposed mayim–ὕδωρ pairing carried from the earlier research as a candidate. Both are the ordinary noun for water. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads τοῦ ὕδατος for המים. In the verses compared, ὕδωρ stands in 366 of the 392 with H4325, and H4325 in 366 of the 391 with ὕδωρ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H4325 ↔ ὕδωρ accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: ὕδωρ
 
