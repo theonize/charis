@@ -3828,9 +3828,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "Proposed ahav (H157)–ἀγαπάω research pairing only. The independent OSHB and MorphGNT attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Deut.6.5 (inspected) reads ἀγαπήσεις for ואהבת. In the verses compared, ἀγαπάω stands in 91 of the 114 with H157, and H157 in 91 of the 117 with ἀγαπάω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H157 ↔ ἀγαπάω accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "Ahav is the general Hebrew verb of love (Gen.22.2, whom you love); ἀγαπάω is the principal NT verb of love (Matt.5.43, you shall love your neighbor). Plain love is the natural English verb and is not owned by any entry; chesed deliberately owns only the compound steadfast love and its notes reserve love for ahav/agape research. Source distribution by the repository parsers: OSHB numeric identity 157 occurs in 211 tokens (143 unprefixed, 68 with prefixes such as c/157, l/157, s/157, d/157); MorphGNT ἀγαπάω occurs in 143 tokens. Counts establish distribution, not semantic fit.",
       "notes": [
