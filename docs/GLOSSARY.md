@@ -4743,8 +4743,8 @@ Research notes:
 - Rendering: **abyss** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "abyss" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The primeval or subterranean deep. Abyss is precise and already naturalized in English from the proposed Greek counterpart; it leaves deep for amoq \(H6013\). Source distribution by the repository parsers \(OSHB and MorphGNT; H8415: 36 tokens; ἄβυσσος: 9 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed tehom–ἄβυσσος pairing carried from the earlier research as a candidate. English abyss derives from the Greek lemma. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads τῆς ἀβύσσου for תהום. In the verses compared, ἄβυσσος stands in 13 of the 16 with H8415, and H8415 in 13 of the 14 with ἄβυσσος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — Proposed tehom–ἄβυσσος pairing carried from the earlier research as a candidate. English abyss derives from the Greek lemma. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads τῆς ἀβύσσου for תהום. In the verses compared, ἄβυσσος stands in 13 of the 16 with H8415, and H8415 in 13 of the 14 with ἄβυσσος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H8415 ↔ ἄβυσσος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: ἄβυσσος
 
