@@ -4455,8 +4455,8 @@ Research notes:
 - Rendering: **second** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "second" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H8145 \(157 tokens in 152 verses, main text\). Ordinal adjective 'second', unowned. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — δεύτερος \(44 tokens in 43 NT verses\). LXX Gen.1.8 \(inspected\) reads ἡμέρα δευτέρα.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — δεύτερος \(44 tokens in 43 NT verses\). LXX Gen.1.8 \(inspected\) reads ἡμέρα δευτέρα.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H8145 ↔ δεύτερος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: δεύτερος
 

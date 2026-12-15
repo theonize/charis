@@ -6545,9 +6545,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "δεύτερος (44 tokens in 43 NT verses). LXX Gen.1.8 (inspected) reads ἡμέρα δευτέρα.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H8145 ↔ δεύτερος accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "H8145 (157 tokens in 152 verses, main text). Ordinal adjective 'second', unowned. Counts show distribution, not semantic fit.",
       "notes": [
