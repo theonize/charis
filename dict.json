@@ -5676,9 +5676,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "οὕτω(ς) (207 tokens in 202 NT verses; LXX headword οὕτως, 859 words in 51 books) is the standard Greek counterpart in LXX Gen.1.9, 1.11, 1.20, and 1.24 (inspected). Aramaic twin H3652 כֵּן is listed as a suggestion.",
-        "decision": null,
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H3651c ↔ οὕτω(ς) accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        },
         "suggestions": [
           {
             "lang": "arc",
