@@ -2815,8 +2815,8 @@ Research notes:
 - Rendering: **place** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "place" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H4725 \(401 tokens in 379 verses, main text\). Noun 'place' \(places\), unowned. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — τόπος \(94 tokens in 89 NT verses\). LXX Gen.1.9 \(inspected\) reads εἰς συναγωγὴν μίαν \(translating the gathering\), while τόπος is the standard LXX/NT counterpart of מָקוֹם.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — τόπος \(94 tokens in 89 NT verses\). LXX Gen.1.9 \(inspected\) reads εἰς συναγωγὴν μίαν \(translating the gathering\), while τόπος is the standard LXX/NT counterpart of מָקוֹם.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H4725 ↔ τόπος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: τόπος
 
