@@ -6404,9 +6404,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "εἰκών is the standard Greek counterpart of צֶלֶם in LXX Gen.1.26 and 1.27 (inspected; 55 LXX words in 12 books) and occurs 23 times in 20 NT verses. Aramaic twin H6755 צְלֵם (17 tokens in Daniel) is listed as a suggestion.",
-        "decision": null,
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H6754 ↔ εἰκών accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        },
         "suggestions": [
           {
             "lang": "arc",
