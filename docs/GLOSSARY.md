@@ -1148,8 +1148,8 @@ Research notes:
 - Rendering: **darkness** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "darkness" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Absence of light; the antonym of or \(H216\) in Gen.1.2–5. Source distribution by the repository parsers \(OSHB and MorphGNT; H2822: 80 tokens; σκότος: 30 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed choshek–σκότος pairing carried from the earlier research as a candidate. 2Cor.4.6 \(light shining out of darkness\) echoes Gen.1.3. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads σκότος for חשך. In the verses compared, σκότος stands in 36 of the 41 with H2822, and H2822 in 36 of the 47 with σκότος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — Proposed choshek–σκότος pairing carried from the earlier research as a candidate. 2Cor.4.6 \(light shining out of darkness\) echoes Gen.1.3. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads σκότος for חשך. In the verses compared, σκότος stands in 36 of the 41 with H2822, and H2822 in 36 of the 47 with σκότος. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H2822 ↔ σκότος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: σκότος
 
