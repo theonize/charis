@@ -8,7 +8,7 @@ Charis is an open-source Bible translation project for readers willing to learn 
 
 The earlier translated text and viewer have been retired into git history. This repository now develops the lexical foundation before producing a new translated corpus. Existing reference translations are research aids, not Charis text.
 
-- `dict.json` — canonical, machine-readable glossary; new choices are candidates.
+- `dict.json` — canonical, machine-readable glossary, with the rules for words English needs and the source lacks; new choices are candidates.
 - [docs/GLOSSARY.md](docs/GLOSSARY.md) — generated readable review.
 - [docs/README.md](docs/README.md) — governing principles and workflows.
 - [docs/translation/](docs/translation/) — generated Genesis 1 test drafts (mechanical and hybrid), for review of the glossary; not Charis text.
@@ -18,7 +18,7 @@ The earlier translated text and viewer have been retired into git history. This 
 
 Source lemmas receive a stable rendering or loanword, and no English term is shared between two of them. An approved Hebrew–Greek correspondence is singular and shares its renderings. LXX usage may support a proposal, but an observed translation pairing is not automatically an approved equivalence. Distinct words must retain their distinctions.
 
-Rendering, correspondence, and loanword decisions require human approval. A green test suite validates the data and tools, not the correctness of a lexical judgment.
+Rendering, correspondence, loanword, and supply-rule decisions require human approval. A green test suite validates the data and tools, not the correctness of a lexical judgment.
 
 ## Development
 

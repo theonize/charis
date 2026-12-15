@@ -17,7 +17,7 @@ test('renders deterministic complete review material without mutating canonical 
   expect(JSON.stringify(d)).toBe(before)
   const other = structuredClone(d.entries[0]!); other.id = 'aaa'
   expect(renderGlossary({ ...d, entries: [d.entries[0]!, other] })).toBe(renderGlossary({ ...d, entries: [other, d.entries[0]!] }))
-  expect(glossaryStats(d)).toEqual({ entries: 1, candidate: 1, decided: 0, lemmas: 1, languages: { heb: 1, arc: 0, grk: 0 }, testamentGaps: { withoutGreek: 1, withoutHebrewOrAramaic: 0 }, alternates: 0, correspondences: { unresolved: 1, suggested: 0, candidate: 0, decided: 0 } })
+  expect(glossaryStats(d)).toEqual({ entries: 1, candidate: 1, decided: 0, lemmas: 1, languages: { heb: 1, arc: 0, grk: 0 }, testamentGaps: { withoutGreek: 1, withoutHebrewOrAramaic: 0 }, alternates: 0, correspondences: { unresolved: 1, suggested: 0, candidate: 0, decided: 0 }, supplyRules: { candidate: 0, decided: 0 } })
 })
 
 test('renders an Aramaic lemma as its own language and counts the gap toward Greek', () => {
@@ -60,4 +60,19 @@ test('renders enumerated alternates with their own gate, and only when present',
   Object.assign(withAlternate.entries[0]!.alternates![0]!, { status: 'decided', decision: { by: 'Alternate Approver', date: '2026-11-28', rationale: 'Distinct alternate approval' } })
   expect(block(renderGlossary(withAlternate))).toContain('- Decision: Alternate Approver — 2026-11-28: Distinct alternate approval')
   expect(glossaryStats(withAlternate).alternates).toBe(1)
+})
+
+test('renders supply rules after the entries, with their words, owners, check and gate', () => {
+  expect(renderGlossary(d)).not.toContain('Supply rule')
+  const withRules = structuredClone(d)
+  withRules.supply = [{ id: 'construct', label: 'Construct <chain>', status: 'candidate', trigger: 'A noun in the construct state.', words: [{ word: 'of' }, { word: 'holy', entry: 'holy', when: [{ stem: ['niphal', 'pual'] }, { conjugation: ['participle passive'] }] }], agreement: 'pronoun', check: [{ pos: ['noun', 'adjective'], state: ['construct'], article: false }], rationale: 'Evidence.', notes: ['Open question.'], decision: null }]
+  const output = renderGlossary(withRules)
+  for (const text of ['# Supply rules', '## Supply rule: construct', '- Label: **Construct &lt;chain&gt;** (candidate)', '- Decision: None (human review required)', '- Word: **of** (reserved)', '- Word: **holy** (borrowed from holy; only where the anchor is stem niphal or pual; or conjugation participle passive)', '- Word by agreement: the subject or object term of the pronoun entry', '- Check on the anchor: noun or adjective, construct state, without the article', '- Open question.']) expect(output).toContain(text)
+  expect(output.indexOf('# Supply rules')).toBeGreaterThan(output.indexOf('## holy'))
+  expect(glossaryStats(withRules).supplyRules).toEqual({ candidate: 1, decided: 0 })
+  Object.assign(withRules.supply[0]!, { check: null, status: 'decided', decision: { by: 'Rule Approver', date: '2026-12-13', rationale: 'Approved rule' } })
+  const decided = renderGlossary(withRules)
+  expect(decided).toContain('- Check on the anchor: none')
+  expect(decided).toContain('- Decision: Rule Approver — 2026-12-13: Approved rule')
+  expect(renderGlossary(withRules)).toBe(decided)
 })
