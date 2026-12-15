@@ -126,7 +126,7 @@ Propose land, plural lands. Gen.1.10 names the dry region erets; Gen.12.1 applie
 
 Alternate (candidate): **earth**; forms: `{}`. Decision: `null`. The world as a whole (Gen.1.1), where the earlier dictionary made earth the primary term and land the alternate; the current proposal reverses that. Collapse test pending: land alone reads the heavens and the land in Gen.1.1; earth alone reads the earth of Egypt. The choice is interpretive in the flood narrative (Gen.6–8) and at Gen.41.57, where an alternate imports a reading that a single term would not.
 
-Greek correspondence: candidate. Proposed erets–γῆ pairing carried from the earlier research as a candidate. Both name the terrestrial world and a bounded territory. γῆ has 248 MorphGNT tokens. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 (inspected) reads τὴν γῆν for הארץ. γῆ also serves adamah (168 shared verses), far less often than erets. In the verses compared, γῆ stands in 1494 of the 1636 with H776, and H776 in 1494 of the 1752 with γῆ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
+Greek correspondence: decided. Proposed erets–γῆ pairing carried from the earlier research as a candidate. Both name the terrestrial world and a bounded territory. γῆ has 248 MorphGNT tokens. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 (inspected) reads τὴν γῆν for הארץ. γῆ also serves adamah (168 shared verses), far less often than erets. In the verses compared, γῆ stands in 1494 of the 1636 with H776, and H776 in 1494 of the 1752 with γῆ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 
 ### shamayim — H8064
 

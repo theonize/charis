@@ -373,9 +373,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "Proposed erets–γῆ pairing carried from the earlier research as a candidate. Both name the terrestrial world and a bounded territory. γῆ has 248 MorphGNT tokens. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.1 (inspected) reads τὴν γῆν for הארץ. γῆ also serves adamah (168 shared verses), far less often than erets. In the verses compared, γῆ stands in 1494 of the 1636 with H776, and H776 in 1494 of the 1752 with γῆ. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H776 ↔ γῆ accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "Propose land, plural lands. Gen.1.10 names the dry region erets; Gen.12.1 applies it to departure and destination territories. Land can name the terrestrial domain in the heavens/land pair without requiring the modern planetary sense of Earth. Cosmological breadth is the principal review cost, not a claim that all occurrences mean local parcels.",
       "notes": [
