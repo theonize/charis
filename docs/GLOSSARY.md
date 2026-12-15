@@ -3858,8 +3858,8 @@ Research notes:
 - Rendering: **see** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "see" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: The verb of perception. MorphGNT lemmatizes εἶδον and ὤφθη under ὁράω. The Niphal \(appear\) is the passive and is proposed as be seen, leaving appear for φαίνω. Source distribution by the repository parsers \(OSHB and MorphGNT; H7200: 1314 tokens; ὁράω: 476 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed raah–ὁράω pairing carried from the earlier research as a candidate. Both are the default verb of seeing. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.4 \(inspected\) reads εἶδεν, lexeme ὁράω, for וירא. In the verses compared, ὁράω stands in 724 of the 933 with H7200, and H7200 in 724 of the 827 with ὁράω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — Proposed raah–ὁράω pairing carried from the earlier research as a candidate. Both are the default verb of seeing. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.4 \(inspected\) reads εἶδεν, lexeme ὁράω, for וירא. In the verses compared, ὁράω stands in 724 of the 933 with H7200, and H7200 in 724 of the 827 with ὁράω. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H7200 ↔ ὁράω accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: ὁράω
 
