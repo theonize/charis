@@ -6679,9 +6679,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "τέταρτος (10 tokens in 9 NT verses). LXX Gen.1.19 (inspected) reads ἡμέρα τετάρτη.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H7243 ↔ τέταρτος accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "H7243 (55 tokens in 53 verses, main text). Ordinal adjective 'fourth', unowned. Counts show distribution, not semantic fit.",
       "notes": [

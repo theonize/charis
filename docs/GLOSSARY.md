@@ -4126,8 +4126,8 @@ Research notes:
 - Rendering: **fourth** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fourth" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H7243 \(55 tokens in 53 verses, main text\). Ordinal adjective 'fourth', unowned. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — τέταρτος \(10 tokens in 9 NT verses\). LXX Gen.1.19 \(inspected\) reads ἡμέρα τετάρτη.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — τέταρτος \(10 tokens in 9 NT verses\). LXX Gen.1.19 \(inspected\) reads ἡμέρα τετάρτη.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H7243 ↔ τέταρτος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: τέταρτος
 
