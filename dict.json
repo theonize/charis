@@ -8615,9 +8615,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "καρπός (66 tokens in 56 NT verses). LXX Gen.1.11, 1.12, and 1.29 (inspected) read καρπόν.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H6529 ↔ καρπός accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "H6529 (119 tokens in 107 verses, main text). Noun 'fruit' (fruits), unowned. Counts show distribution, not semantic fit.",
       "notes": [

@@ -3627,8 +3627,8 @@ Research notes:
 - Rendering: **fruit** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fruit" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H6529 \(119 tokens in 107 verses, main text\). Noun 'fruit' \(fruits\), unowned. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — καρπός \(66 tokens in 56 NT verses\). LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read καρπόν.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — καρπός \(66 tokens in 56 NT verses\). LXX Gen.1.11, 1.12, and 1.29 \(inspected\) read καρπόν.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H6529 ↔ καρπός accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: καρπός
 
