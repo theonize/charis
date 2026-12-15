@@ -4546,8 +4546,8 @@ Research notes:
 - Rendering: **sixth** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "sixth" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H8345 \(28 tokens in 26 verses, main text\). Ordinal adjective 'sixth', unowned. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — ἕκτος \(14 tokens in 14 NT verses\). LXX Gen.1.31 \(inspected\) reads ἡμέρα ἕκτη.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — ἕκτος \(14 tokens in 14 NT verses\). LXX Gen.1.31 \(inspected\) reads ἡμέρα ἕκτη.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H8345 ↔ ἕκτος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: ἕκτος
 
