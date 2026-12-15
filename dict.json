@@ -9710,9 +9710,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "θῆλυς (5 tokens in 5 NT verses). LXX Gen.1.27 (inspected) reads ἄρσεν καὶ θῆλυ.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H5347 ↔ θῆλυς accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "H5347 (22 tokens in 22 verses, main text). Noun 'female' (females), unowned. Counts show distribution, not semantic fit.",
       "notes": [

@@ -3272,8 +3272,8 @@ Research notes:
 - Rendering: **female** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "female" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H5347 \(22 tokens in 22 verses, main text\). Noun 'female' \(females\), unowned. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — θῆλυς \(5 tokens in 5 NT verses\). LXX Gen.1.27 \(inspected\) reads ἄρσεν καὶ θῆλυ.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — θῆλυς \(5 tokens in 5 NT verses\). LXX Gen.1.27 \(inspected\) reads ἄρσεν καὶ θῆλυ.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H5347 ↔ θῆλυς accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: θῆλυς
 
