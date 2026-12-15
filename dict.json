@@ -3397,9 +3397,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "Proposed nephesh–ψυχή research pairing only. The independent Hebrew and NT Greek attestations do not establish translation equivalence. LXX rechecked 2026-12-15: Gen.2.7 (inspected) reads εἰς ψυχὴν ζῶσαν for לנפש חיה. In the verses compared, ψυχή stands in 352 of the 382 with H5315, and H5315 in 352 of the 384 with ψυχή. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H5315 ↔ ψυχή accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "Provisional soul / souls proposal for human review. Soul is proposed as one English word that can stand concordantly for the living self across both lemmas (Gen.2.7 'a living soul'; MATT.2.20 'those seeking the child's soul'). Life would likely collide with vocabulary a future chay (H2416) / ζωή entry may need (no such entry exists yet), and self with reflexive pronouns. Source distribution by OSHB and MorphGNT: H5315 757 tokens (prefixed forms included, e.g. l/5315); ψυχή 102 tokens. Counts establish distribution, not semantic fit.",
       "notes": [
