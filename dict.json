@@ -1676,7 +1676,7 @@
       ],
       "correspondence": {
         "status": "candidate",
-        "rationale": "Proposed boqer–πρωΐα pairing carried from the earlier research as a candidate. Paired noun to noun (Matt.27.1, John 21.4); πρωΐα has two NT tokens. The earlier research names the adverb πρωΐ as the LXX rendering at Gen.1.5. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 (inspected) reads the adverb πρωί for בקר, which confirms the earlier report. The LXX data has no headword πρωΐα, so the pairing has no LXX support; πρωΐ stands in 126 of the 154 verses. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
+        "rationale": "Proposed boqer–πρωΐα pairing carried from the earlier research as a candidate. Paired noun to noun (Matt.27.1, John 21.4); πρωΐα has two NT tokens. The earlier research names the adverb πρωΐ as the LXX rendering at Gen.1.5. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 (inspected) reads the adverb πρωί for בקר, which confirms the earlier report. πρωΐ stands in 126 of the 154 compared verses with H1242. The noun is rare but attested: 2Sam.23.4 (inspected) reads πρωίας, which the LXX data files under the headword πρώιος, found in 3 compared verses, all with H1242. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.",
         "decision": null
       },
       "rationale": "Morning, as in the Gen.1.5 refrain. Source distribution by the repository parsers (OSHB and MorphGNT; H1242: 214 tokens; πρωΐα: 2 tokens). Counts establish distribution, not semantic fit.",
@@ -5677,7 +5677,7 @@
       ],
       "correspondence": {
         "status": "decided",
-        "rationale": "οὕτω(ς) (207 tokens in 202 NT verses; LXX headword οὕτως, 859 words in 51 books) is the standard Greek counterpart in LXX Gen.1.9, 1.11, 1.20, and 1.24 (inspected). Aramaic twin H3652 כֵּן is listed as a suggestion.",
+        "rationale": "οὕτω(ς) (207 tokens in 202 NT verses; LXX headword οὕτως, 859 words in 51 books) is the standard Greek counterpart in LXX Gen.1.9, 1.11, and 1.24 (inspected). Gen.1.20 was cited in error: the LXX has οὕτως there, but the Hebrew has no כן. οὕτως also serves כה (H3541), as at Gen.32.5 (inspected), in 85 compared verses against 233 for ken. Aramaic twin H3652 כֵּן is listed as a suggestion.",
         "decision": {
           "by": "Matt Currier",
           "date": "2026-12-15",
@@ -5872,7 +5872,7 @@
       ],
       "correspondence": {
         "status": "decided",
-        "rationale": "ποιέω is the standard Greek counterpart of עָשָׂה across LXX Gen.1.7, 1.11, 1.21, 1.26, and 1.27 (inspected; 3,386 LXX words in 58 books) and the NT (568 tokens in 514 verses).",
+        "rationale": "ποιέω is the standard Greek counterpart of עָשָׂה across LXX Gen.1.7, 1.11, and 1.26 (inspected; Gen.1.21 and 1.27 were cited in error, since ποιέω stands there for ברא; 3,386 LXX words in 58 books) and the NT (568 tokens in 514 verses).",
         "decision": {
           "by": "Matt Currier",
           "date": "2026-12-15",
@@ -9440,7 +9440,7 @@
       ],
       "correspondence": {
         "status": "decided",
-        "rationale": "κτῆνος (4 tokens in 4 NT verses). LXX Gen.1.25, 1.26, and 1.28 (inspected) read κτῆνος (4 NT tokens; LXX Gen.1.24 reads τετράποδα).",
+        "rationale": "κτῆνος (4 tokens in 4 NT verses). LXX Gen.1.25 and 1.26 (inspected) read κτῆνος (4 NT tokens; LXX Gen.1.24 reads τετράποδα; Gen.1.28 was cited in error, since the Hebrew has no בהמה there).",
         "decision": {
           "by": "Matt Currier",
           "date": "2026-12-15",

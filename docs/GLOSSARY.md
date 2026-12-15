@@ -278,7 +278,7 @@ Research notes:
 - Rendering: **make** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "make" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Verb H6213a \(2,626 tokens in 2,282 verses, main text; 10 note readings not counted; 7 tokens in Genesis 1\) paired with ποιέω \(568 tokens in 514 verses\). 'make' \(made, making, makes\) is unowned, preserves the crucial distinction from bara \(H1254a\), and leaves 'do' unowned for a neighbor. Counts show distribution, not semantic fit.
-- Correspondence: **decided** — ποιέω is the standard Greek counterpart of עָשָׂה across LXX Gen.1.7, 1.11, 1.21, 1.26, and 1.27 \(inspected; 3,386 LXX words in 58 books\) and the NT \(568 tokens in 514 verses\).
+- Correspondence: **decided** — ποιέω is the standard Greek counterpart of עָשָׂה across LXX Gen.1.7, 1.11, and 1.26 \(inspected; Gen.1.21 and 1.27 were cited in error, since ποιέω stands there for ברא; 3,386 LXX words in 58 books\) and the NT \(568 tokens in 514 verses\).
 - Correspondence decision: Matt Currier — 2026-12-15: Correspondence H6213a ↔ ποιέω accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: ποιέω
@@ -699,7 +699,7 @@ Research notes:
 - Rendering: **livestock** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "livestock" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H929 \(190 tokens in 172 verses, main text\). Noun 'livestock', unowned; distinguishes domesticated/large animals \(בְּהֵמָה\) from wild chayyah \(H2416c, 'beast'\). Counts show distribution, not semantic fit.
-- Correspondence: **decided** — κτῆνος \(4 tokens in 4 NT verses\). LXX Gen.1.25, 1.26, and 1.28 \(inspected\) read κτῆνος \(4 NT tokens; LXX Gen.1.24 reads τετράποδα\).
+- Correspondence: **decided** — κτῆνος \(4 tokens in 4 NT verses\). LXX Gen.1.25 and 1.26 \(inspected\) read κτῆνος \(4 NT tokens; LXX Gen.1.24 reads τετράποδα; Gen.1.28 was cited in error, since the Hebrew has no בהמה there\).
 - Correspondence decision: Matt Currier — 2026-12-15: Correspondence H929 ↔ κτῆνος accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: κτῆνος
@@ -839,7 +839,7 @@ Research notes:
 - Rendering: **morning** (translation; decided)
 - Rendering decision: Matt Currier — 2026-11-28: Primary rendering "morning" and its listed forms approved by explicit human instruction \(approve all candidate entries, renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Morning, as in the Gen.1.5 refrain. Source distribution by the repository parsers \(OSHB and MorphGNT; H1242: 214 tokens; πρωΐα: 2 tokens\). Counts establish distribution, not semantic fit.
-- Correspondence: **candidate** — Proposed boqer–πρωΐα pairing carried from the earlier research as a candidate. Paired noun to noun \(Matt.27.1, John 21.4\); πρωΐα has two NT tokens. The earlier research names the adverb πρωΐ as the LXX rendering at Gen.1.5. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads the adverb πρωί for בקר, which confirms the earlier report. The LXX data has no headword πρωΐα, so the pairing has no LXX support; πρωΐ stands in 126 of the 154 verses. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
+- Correspondence: **candidate** — Proposed boqer–πρωΐα pairing carried from the earlier research as a candidate. Paired noun to noun \(Matt.27.1, John 21.4\); πρωΐα has two NT tokens. The earlier research names the adverb πρωΐ as the LXX rendering at Gen.1.5. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.5 \(inspected\) reads the adverb πρωί for בקר, which confirms the earlier report. πρωΐ stands in 126 of the 154 compared verses with H1242. The noun is rare but attested: 2Sam.23.4 \(inspected\) reads πρωίας, which the LXX data files under the headword πρώιος, found in 3 compared verses, all with H1242. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: None (human review required)
 
 ### grk: πρωΐα
@@ -2336,7 +2336,7 @@ Research notes:
 - Rendering: **so** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "so" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: Adverb/particle H3651c \(738 tokens in 707 verses, main text; 6 tokens in Genesis 1\) paired with οὕτω\(ς\) \(207 tokens in 202 verses\). 'so' is unowned and leaves 'thus' free for כֹּה \(H3541\). Entered with homograph letter H3651c to keep distinct from H3651a/b. Counts show distribution, not semantic fit.
-- Correspondence: **decided** — οὕτω\(ς\) \(207 tokens in 202 NT verses; LXX headword οὕτως, 859 words in 51 books\) is the standard Greek counterpart in LXX Gen.1.9, 1.11, 1.20, and 1.24 \(inspected\). Aramaic twin H3652 כֵּן is listed as a suggestion.
+- Correspondence: **decided** — οὕτω\(ς\) \(207 tokens in 202 NT verses; LXX headword οὕτως, 859 words in 51 books\) is the standard Greek counterpart in LXX Gen.1.9, 1.11, and 1.24 \(inspected\). Gen.1.20 was cited in error: the LXX has οὕτως there, but the Hebrew has no כן. οὕτως also serves כה \(H3541\), as at Gen.32.5 \(inspected\), in 85 compared verses against 233 for ken. Aramaic twin H3652 כֵּן is listed as a suggestion.
 - Correspondence decision: Matt Currier — 2026-12-15: Correspondence H3651c ↔ οὕτω\(ς\) accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 - Suggested counterpart, not claimed: **כן** (arc, H3652; attested Ezra.5.3, Dan.7.23) — Aramaic twin adverb: 8 tokens in 8 verses \(main text; Ezra and Daniel\).
 

@@ -5,7 +5,7 @@
 
 The vendored LXX is not aligned to the Hebrew. This counts, over verses with the same
 reference in both, how often a Greek lexeme stands where a Hebrew lemma stands, and the
-reverse. It ranks rivals by log-likelihood. It never shows which word renders which, and
+reverse. A Hebrew number entered without a letter covers all its lettered words. It ranks rivals by log-likelihood. It never shows which word renders which, and
 establishes neither meaning nor equivalence. Method and limits: docs/research/LXX-RECHECK.md
 """
 import json
@@ -52,6 +52,12 @@ def hebrew_verses():
     return verses
 
 
+def without_aggregates(rows, keep):
+    """Drop a whole number (H1254) when one of its lettered words (H1254a) is listed: it is not a second rival."""
+    whole = {w[:-1] for _, w, _ in rows if w[-1].isalpha()} - {keep}
+    return [row for row in rows if row[1] not in whole]
+
+
 def ranked(key, source, target, refs):
     """Target words over-represented in the verses holding `key`, strongest first."""
     held = [r for r in refs if key in source[r]]
@@ -74,9 +80,9 @@ def main(names):
     greek, hebrew = lxx_verses(), hebrew_verses()
     refs = [r for r in hebrew if r in greek]
     entries = json.loads((ROOT / 'dict.json').read_text(encoding='utf-8'))['entries']
-    unknown = set(names) - {e['id'] for e in entries}
+    unknown = set(names) - {e['id'] for e in entries if any(l['lang'] == 'heb' for l in e['lemmas'])}
     if unknown:
-        sys.exit(f'no such entry: {", ".join(sorted(unknown))}')
+        sys.exit(f'no such entry, or no Hebrew lemma in it: {", ".join(sorted(unknown))}')
     print(f'{len(refs)} verses share a reference')
     for entry in entries:
         lemmas = {l['lang']: l for l in entry['lemmas']}
@@ -90,6 +96,7 @@ def main(names):
             word = nfc(lemmas['grk']['lemma'])
             word = nfc(HEADWORDS.get(word, word))
             m, back = ranked(word, greek, hebrew, refs)
+            back = without_aggregates(back, number)
             together = sum(1 for r in refs if number in hebrew[r] and word in greek[r])
             print(f'    {word} in {m} verses, {together} shared, with: {show(back, 5)}')
 

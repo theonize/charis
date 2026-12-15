@@ -12,7 +12,7 @@ Entries written before the LXX was vendored said that no LXX corpus was availabl
 
 - The LXX is not aligned to the Hebrew. A shared verse does not show that one word renders the other.
 - The same reference is not always the same verse. Psalms, Jeremiah, Proverbs, Job, Esther, Daniel, Ezra–Nehemiah and Exodus 36–39 were left out because their numbering or order departs from the Hebrew; smaller shifts elsewhere remain. Judges uses the A text and Joshua the B text.
-- The two Greek sources file some words differently. The script maps λυτρόομαι, ἐκλέγομαι, σῴζω, Χριστός and οὕτω(ς) to their LXX headwords. It does not map λέγω, whose εἶπον the LXX data files under ἔπω, nor the variant pairs πετεινόν/πετεινός and ἄρσην/ἀρσενικός, so those counts are low.
+- The two Greek sources file some words differently. The script maps λυτρόομαι, ἐκλέγομαι, σῴζω, Χριστός and οὕτω(ς) to their LXX headwords. It does not map λέγω, whose εἶπον the LXX data files under ἔπω, nor πετεινόν/πετεινός, so those counts are low. It also does not map πρωΐα, whose forms the LXX data files under πρώιος (3 compared verses, all with H1242). ἀρσενικός, which also stands for zakar, is a different word from ἄρσην and not a variant; it does not occur in the NT.
 - Deuterocanonical books have no Hebrew here and were not compared. NT usage was not surveyed.
 
 ## Pairings with clear evidence (56)
@@ -78,6 +78,13 @@ In the assistant's judgement the Greek lemma is the Hebrew lemma's main counterp
 | zakar | H2145 | ἄρσην | 66 | 44 | 36 |
 | neqevah | H5347 | θῆλυς | 21 | 26 | 19 |
 
+Four of these have a rival that deserves a second look, pointed out by an independent review (Codex, 2026-12-15) after the author confirmed the list. They were left as decided; reopening one is the author's call.
+
+- **shanah**: ἐνιαυτός stands in 83 compared verses against 383 for ἔτος, and is the word at Gen.1.14.
+- **ken**: οὕτως also serves כה (H3541), in 85 compared verses against 233 for ken.
+- **tavek**: μέσος also stands in ἀνὰ μέσον for bein. Of the 301 compared μέσος verses without bein, 231 have tavek.
+- **zakar**: ἀρσενικός stands in 30 compared verses against 36 for ἄρσην.
+
 ## Pairings to discuss (28)
 
 | Entry | Hebrew | Greek (LXX headword) | Hebrew verses | Greek verses | Shared |
@@ -117,7 +124,7 @@ Why each is held:
 - **elohim**: the NT uses θεός for El and Eloah too; a pairing puts "elohim" wherever the NT has θεός.
 - **badal**: ἀφορίζω is rare for badal; διαστέλλω and διαχωρίζω are commoner.
 - **bein**: the LXX has the phrase ἀνὰ μέσον; μεταξύ is hardly attested.
-- **boqer**: the LXX has the adverb πρωΐ; πρωΐα does not occur.
+- **boqer**: the LXX usually has the adverb πρωΐ; the noun πρωΐα is rare.
 - **chesed**: evidence is strong; the open question is whether "steadfast love" suits NT ἔλεος.
 - **tsedaqah**: δικαιοσύνη also serves tsedeq (H6664), which has no entry.
 - **emunah**: evidence is good; the open question is faithfulness against faith for NT πίστις.
