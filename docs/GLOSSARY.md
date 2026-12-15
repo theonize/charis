@@ -3396,8 +3396,8 @@ Research notes:
 - Rendering: **fowl** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "fowl" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H5775 \(71 tokens in 70 verses, main text\). Noun 'fowl' \(fowls\), unowned; collective flying creature \(including winged insects in Lev.11\), distinct from צִפּוֹר \('bird'\). Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — πετεινόν \(14 tokens in 14 NT verses\). LXX Gen.1.20, 1.21, 1.22, 1.26, 1.28, and 1.30 \(inspected\) read πετεινόν.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — πετεινόν \(14 tokens in 14 NT verses\). LXX Gen.1.20, 1.21, 1.22, 1.26, 1.28, and 1.30 \(inspected\) read πετεινόν.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H5775 ↔ πετεινόν accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: πετεινόν
 
