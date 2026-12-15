@@ -1,6 +1,6 @@
 # Tooling
 
-Charis is in its glossary/research phase. There is no approved translated corpus and no imputation command. The source texts and reference English are research inputs, not a new translation. The two Genesis 1 outputs under `docs/translation/` are test drafts of the glossary, not Charis text. The verified hybrid drafts are published as a draft viewer at <https://theonize.github.io/charis/> (see Published viewer).
+Charis is in its glossary/research phase. There is no approved translated corpus and no imputation command. The source texts and reference English are research inputs, not a new translation. The Genesis 1 outputs under `docs/translation/` are test drafts of the glossary, not Charis text. The hybrid draft, without its unapproved vocabulary, is published as a draft viewer at <https://theonize.github.io/charis/> (see Published viewer).
 
 ## Commands
 
@@ -31,8 +31,8 @@ Charis is in its glossary/research phase. There is no approved translated corpus
 | Check Genesis research artifacts are current | `npm run research:check` |
 | Regenerate the mechanical test translation of Genesis 1 | `npm run translate` |
 | Check the test translation is current | `npm run translate:check` |
-| Verify the stored hybrid drafts and regenerate their readable form | `npm run translate:hybrid` |
-| Check the hybrid drafts verify and their readable form is current | `npm run translate:hybrid:check` |
+| Verify the stored hybrid drafts and regenerate both tracks, pre-reading and final | `npm run translate:hybrid` |
+| Check the hybrid drafts verify and both tracks are current | `npm run translate:hybrid:check` |
 | Source morphemes, their grammar, allowed terms and the supply rules of a chapter, for drafting | `python3 scripts/hybrid_translate.py --packet Gen 1` |
 | Verify one hybrid draft without writing anything | `python3 scripts/hybrid_translate.py --verify data/translation/gen-1.json` |
 | Build the viewer and its CSV/JSON downloads into `site/` | `npm run site` |
@@ -46,7 +46,7 @@ Charis is in its glossary/research phase. There is no approved translated corpus
 - `docs/GLOSSARY.md`: generated review of the canonical glossary, with the supply rules after the entries. Regenerate after editing the dictionary; do not maintain it by hand.
 - `data/sources/`: retained vendored source evidence. Source documentation records upstream provenance and licenses; never edit source texts in place.
 - `data/translation/<passage>.json`: a hybrid draft, written by a model or a person against the source packet and kept as data. It is authored input to the verifier, not a generated file, and not glossary authority.
-- `docs/translation/`: generated readable drafts (`GENESIS-1.md` mechanical, `GENESIS-1-HYBRID.md` hybrid). Regenerate; do not edit by hand.
+- `docs/translation/`: generated readable drafts (`GENESIS-1.md` mechanical, `GENESIS-1-PREREADING.md` and `GENESIS-1-FINAL.md` from the hybrid draft). Regenerate; do not edit by hand.
 - `data/lemmas.json`: derived occurrence index, regenerated from source texts. Not a replacement for inspecting source morphology or a proof of translation equivalence.
 - `data/translit-heb.json` and `data/translit-grk.json`: retained mechanical mappings. Their output is a research spelling, not an automatic approval of a reader-facing loanword.
 
@@ -84,15 +84,29 @@ Counting convention: word tokens in the main text, at native references. Reading
 
 `npm run translate:hybrid` covers what the mechanical test cannot: English word order, verb inflection, and the words English needs that the source lacks. The drafting is done by a model or a person; the script only supplies the source and checks the result (`scripts/hybrid_translate.py`).
 
-1. `--packet <Book> <Chapter>` prints the supply rules and, for each verse, the OSHB morphemes in source order with the owning entry, its status, and the terms that entry allows: the rendering, its listed forms, and each decided alternate with its forms. Each morpheme also carries its OSHB `segment` and the `features` decoded from it (part of speech, stem, conjugation, person, gender, number, state, and whether the word has the article), which are what a supply rule's check reads. Unrendered markers (such as `et`, H853) are counted and left out.
-2. The draft is written to `data/translation/<passage>.json`: per verse, a list of tokens in English order. A source token names its morpheme (`source`, as `word:piece`), the owning `entry`, its `text`, and an `alternate` when one is chosen. A supplied token carries `supplied: true`, the `rule` that licenses it and its `anchor`, the morpheme of the same verse that triggers the rule; it has no source or entry. One supplied token holds one word of its rule (`it` and `was` are two tokens). `lead` and `punct` hold the punctuation marks before and after the word, and nothing else.
-3. `--verify` runs two passes. The first is P1: it fails unless every verse of the chapter is present in order; every rendered morpheme is used exactly once; each token names the entry that owns its morpheme; that entry's rendering is decided; and the text is one of the entry's allowed terms, compared without regard to case. A chosen alternate must be a decided alternate of that entry. `lead` and `punct` are printed as they stand, so the verifier refuses a letter, a digit, a space or a square bracket in them: a word there would have no source and no mark. It also refuses a token key it does not know, so that a misspelt key cannot be passed over.
+1. `--packet <Book> <Chapter>` prints the supply rules and, for each verse, the OSHB morphemes in source order with the owning entry, its status, and the terms that entry allows: the rendering, its listed forms, and each alternate with its forms, the decided ones (`alternates`) apart from the candidates (`candidateAlternates`). `original` is the morpheme's Hebrew. Each morpheme also carries its OSHB `segment` and the `features` decoded from it (part of speech, stem, conjugation, person, gender, number, state, and whether the word has the article), which are what a supply rule's check reads. Unrendered markers (such as `et`, H853) are counted and left out.
+2. The draft is written to `data/translation/<passage>.json`: per verse, a list of tokens in English order. A source token names its morpheme (`source`, as `word:piece`), the owning `entry`, its `text`, and an `alternate` when one is chosen. Where the alternate is still a candidate, the token also names the `approved` term it would replace and says `why` it is tried there, in one line. A source word the glossary has no English for keeps its Hebrew as `text`, with `entry` null when no entry owns it. A supplied token carries `supplied: true`, the `rule` that licenses it and its `anchor`, the morpheme of the same verse that triggers the rule; it has no source or entry. One supplied token holds one word of its rule (`it` and `was` are two tokens). `lead` and `punct` hold the punctuation marks before and after the word, and nothing else.
+3. `--verify` runs two passes. The first is P1: it fails unless every verse of the chapter is present in order; every rendered morpheme is used exactly once; each token names the entry that owns its morpheme; and the text is one of the entry's terms, compared without regard to case, or the Hebrew where there is none. A candidate term passes and is counted as not approved. `lead` and `punct` are printed as they stand, so the verifier refuses a letter, a digit, a space, a square bracket or a Markdown emphasis mark in them, and an opening parenthesis after a word: a word there would have no source and no mark. It also refuses a token key it does not know, so that a misspelt key cannot be passed over.
 4. The second pass checks the supplied words against the supply rules of `dict.json` (I9). It fails unless each names a rule and an anchor; the word is one the rule lists, or, where the rule has `agreement: "pronoun"`, the subject or object term of the decided pronoun entry that agrees with the anchoring verb in person, gender and number; a borrowed word is a decided term of the entry it names (the rendering or a form of a decided entry, or a term of a decided alternate); and the rule's `check`, and the word's own `when`, hold for the anchor's features. Where the check fails but the trigger holds, the token records why in `exception`, in one line; an exception on a word whose check holds is an error. No rule may supply the same word twice at one anchor.
-5. With no arguments the script verifies each registered passage and writes its Markdown: supplied words in `[brackets]`, neighbouring ones in one pair, then a summary of counts, alternate selections, the rules used with their status, and every exception. `--check` does the same without writing and fails if the Markdown is stale. A new passage is registered in `HYBRID_PASSAGES` in the script.
+5. With no arguments the script verifies each registered passage and writes its two tracks (below), with supplied words in `[brackets]`, neighbouring ones in one pair. `--check` does the same without writing and fails if either is stale. `--render <json> --track final` prints one track. A new passage is registered in `HYBRID_PASSAGES` in the script.
 
-Only Genesis 1 is registered. `check-all` (and so `npm run verify`) runs the check, and `rebuild` regenerates the draft. Because the verifier requires decided renderings, the exact listed forms and the supply rules as they stand, a change to `dict.json` can make a stored draft fail; fix the draft, not the check.
+### Two tracks
 
-A draft may apply candidate rules so that the author can judge them in context; the Markdown and the viewer say which rules are candidates, and `npm run stats` counts them. Where no rule licenses a word, the draft goes without it: Genesis 1 reads `be` and `flutter` bare, because the forms of hayah and rachaph are not decided and no rule supplies `came to` or `did`.
+One draft file gives both tracks, so they cannot drift apart.
+
+| | Pre-reading (`-PREREADING.md`) | Final (`-FINAL.md`) |
+|---|---|---|
+| For | judging proposals in the context of a passage | seeing what the approved glossary yields by itself |
+| Renderings and alternates | approved and candidate | approved only |
+| Supplied words | under approved and candidate rules | under approved rules only; the others are left out |
+| Not approved yet | shown in *italics*; proposed words are listed, a tried alternate with its reason, and candidate rules with what they supply | the approved term named by the draft, or the Hebrew when the entry is not decided |
+| No English in the glossary | Hebrew | Hebrew |
+
+Deciding a term or a rule in `dict.json` moves it into the final track at the next `npm run translate:hybrid`; the draft is not edited. That includes an alternate: once it is decided, it stands in the final track wherever the draft chose it, so review those choices when deciding it. "Final" names the gate, not the finish: word order and the choice of forms are still the drafter's.
+
+Only Genesis 1 is registered. `check-all` (and so `npm run verify`) runs the check, and `rebuild` regenerates the draft. Because the verifier requires the glossary's terms, the exact listed forms and the supply rules as they stand, a change to `dict.json` can make a stored draft fail; fix the draft, not the check.
+
+A draft may apply candidate rules so that the author can judge them in context; the pre-reading track and the viewer say which rules are candidates, and `npm run stats` counts them. Where no rule licenses a word, the draft goes without it: Genesis 1 reads `flutter` bare, because rachaph has no listed forms and no rule supplies `did`.
 
 What the verifier does not establish:
 
@@ -103,13 +117,13 @@ What the verifier does not establish:
 
 ## Published viewer
 
-`npm run site` (`scripts/build_site.py`) builds the static viewer into `site/`, which is not tracked. It reads every passage registered in `HYBRID_PASSAGES`, stops with an error if one fails either pass of the verifier, and writes:
+`npm run site` (`scripts/build_site.py`) builds the static viewer into `site/`, which is not tracked. It reads every passage registered in `HYBRID_PASSAGES`, stops with an error if one fails either pass of the verifier, and writes the files below. Its vocabulary is approved only: where a draft tries a candidate alternate the approved term stands instead, and a passage with a word that has no approved term is left out, with a message. Words supplied under candidate rules are shown and labelled, as they were before the tracks existed.
 
 - `index.html`: the text by verse. Supplied words are shown in grey italics; each sourced word carries its Hebrew surface form, Strong's number and owning entry as a tooltip, and each supplied word the rule that added it, that rule's status when it is not decided, and the source word it is anchored to. A checkbox shows the sourced words alone. The page states that it is a draft for review, not approved Charis text, and how many of the rules in use are unapproved proposals.
 - `charis.json`: every passage with the supply rules it uses (`id`, `label`, `status`, `trigger`, and `supplied`, the number of words it added) and its verses and tokens. A sourced token has its text, entry, source morpheme, surface, morphology and chosen alternate; a supplied token has its text, `rule`, `ruleStatus`, `anchor`, the anchor's surface and word, and any `exception`. Each verse has `text`, `text_plain` and `text_sourced`.
 - `charis.csv`: one row per verse (`ref`, `book`, `chapter`, `verse`, `status`, `text` with supplied words in brackets, `text_plain` with the same words unmarked, `text_sourced` with no supplied word at all).
 
-`.github/workflows/pages.yml` runs the build on every push to `master` and deploys it to GitHub Pages; it can also be started by hand from the Actions tab. Nothing else publishes. A draft that no longer verifies fails the workflow and leaves the previous deployment in place, so the site updates only when `master` holds a verifying draft. A passage appears on the site once it is registered in `HYBRID_PASSAGES`.
+`.github/workflows/pages.yml` runs the build on every push to `master` and deploys it to GitHub Pages; it can also be started by hand from the Actions tab. Nothing else publishes. A draft that no longer verifies fails the workflow and leaves the previous deployment in place, so the site updates only when `master` holds a verifying draft. A passage appears on the site once it is registered in `HYBRID_PASSAGES` and every word in it has an approved term.
 
 This viewer was built new for the glossary-first project at the author's request (2026-12-13) and replaced the pre-reset site. It shares no code or text with the retired viewer; do not restore that one from history.
 

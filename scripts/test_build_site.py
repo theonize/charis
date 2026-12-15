@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 import build_site as bs
+import hybrid_translate as ht
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -26,6 +27,17 @@ class BuildSiteTests(unittest.TestCase):
         self.assertIsNone(strongs['be'])  # a prefix has no number
         second = {t['entry']: t['strongs'] for t in gen1['verses'][1]['tokens'] if not t['supplied']}
         self.assertEqual(second['al'], 'H5921a')  # homograph letter kept, no space
+
+    def test_a_proposed_alternate_is_not_published(self):
+        draft = json.loads((ROOT / 'data/translation/gen-1.json').read_text(encoding='utf-8'))
+        dictionary = json.loads((ROOT / 'dict.json').read_text(encoding='utf-8'))
+        by_id = {e['id']: e for e in dictionary['entries']}
+        rules = {r['id']: r for r in dictionary['supply']}
+        for verse, published in zip(draft['verses'], self.passages[0]['verses']):
+            for tok, item in zip(verse['tokens'], published['tokens']):
+                if not tok.get('supplied') and ht.token_standing(tok, by_id, rules) == 'candidate':
+                    self.assertEqual(item['text'], tok['approved'])
+                    self.assertNotIn('alternate', item)
 
     def test_csv_has_one_row_per_verse_and_marks_supplied_words(self):
         rows = list(csv.DictReader(io.StringIO(bs.build_csv(self.passages))))

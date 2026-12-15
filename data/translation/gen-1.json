@@ -16,8 +16,11 @@
         {
           "source": "1:1",
           "entry": "reshith",
-          "text": "reshith",
-          "punct": ","
+          "text": "beginning",
+          "punct": ",",
+          "alternate": "beginning",
+          "approved": "reshith",
+          "why": "tried to hear beginning against the loanword; the Hebrew has no article, so none is supplied"
         },
         {
           "source": "3:0",
@@ -27,7 +30,10 @@
         {
           "source": "2:0",
           "entry": "bara",
-          "text": "bara"
+          "text": "created",
+          "alternate": "create",
+          "approved": "bara",
+          "why": "the subject is elohim; tried to hear create against the loanword"
         },
         {
           "source": "5:0",
@@ -52,8 +58,11 @@
         {
           "source": "7:1",
           "entry": "erets",
-          "text": "land",
-          "punct": "."
+          "text": "earth",
+          "punct": ".",
+          "alternate": "earth",
+          "approved": "land",
+          "why": "the world as a whole, paired with the heavens"
         }
       ]
     },
@@ -73,7 +82,10 @@
         {
           "source": "1:2",
           "entry": "erets",
-          "text": "land"
+          "text": "earth",
+          "alternate": "earth",
+          "approved": "land",
+          "why": "the same whole as in 1:1, before the dry land is named land in 1:10"
         },
         {
           "source": "2:0",
@@ -148,7 +160,10 @@
         {
           "source": "9:1",
           "entry": "ruach",
-          "text": "ruach"
+          "text": "spirit",
+          "alternate": "spirit",
+          "approved": "ruach",
+          "why": "contested: spirit and wind are both defended here, and either one interprets the verse"
         },
         {
           "supplied": true,
@@ -1821,8 +1836,11 @@
         {
           "source": "7:1",
           "entry": "erets",
-          "text": "land",
-          "punct": ".\""
+          "text": "earth",
+          "punct": ".\"",
+          "alternate": "earth",
+          "approved": "land",
+          "why": "the world as a whole, lit from the heavens; land is equally possible after 1:10"
         },
         {
           "source": "8:0",
@@ -2110,8 +2128,11 @@
         {
           "source": "8:1",
           "entry": "erets",
-          "text": "land",
-          "punct": ","
+          "text": "earth",
+          "punct": ",",
+          "alternate": "earth",
+          "approved": "land",
+          "why": "the world as a whole, lit from the heavens; land is equally possible after 1:10"
         }
       ]
     },
@@ -2486,7 +2507,10 @@
         {
           "source": "1:1",
           "entry": "bara",
-          "text": "bara"
+          "text": "created",
+          "alternate": "create",
+          "approved": "bara",
+          "why": "the subject is elohim; tried to hear create against the loanword"
         },
         {
           "source": "4:0",
@@ -3486,7 +3510,10 @@
         {
           "source": "1:1",
           "entry": "bara",
-          "text": "bara"
+          "text": "created",
+          "alternate": "create",
+          "approved": "bara",
+          "why": "the subject is elohim; tried to hear create against the loanword"
         },
         {
           "source": "4:0",
@@ -3550,7 +3577,10 @@
         {
           "source": "8:0",
           "entry": "bara",
-          "text": "bara"
+          "text": "created",
+          "alternate": "create",
+          "approved": "bara",
+          "why": "the subject is elohim; tried to hear create against the loanword"
         },
         {
           "source": "9:0",
@@ -3582,7 +3612,10 @@
         {
           "source": "12:0",
           "entry": "bara",
-          "text": "bara"
+          "text": "created",
+          "alternate": "create",
+          "approved": "bara",
+          "why": "the subject is elohim; tried to hear create against the loanword"
         },
         {
           "source": "13:0",

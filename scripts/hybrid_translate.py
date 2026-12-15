@@ -7,16 +7,20 @@ Splits translation into two layers:
      rules for a model to draft against.
    - `--verify <json>` runs two passes. The first mechanically enforces P1
      (reversible lexical equivalence): every unmarked English word traces to
-     its exact source morpheme and an approved rendering/alternate/form in
-     dict.json; every non-unrendered morpheme is accounted for once; every
-     alternate selection is recorded as data. The second checks the supplied
+     its exact source morpheme and a rendering/alternate/form in dict.json;
+     every non-unrendered morpheme is accounted for once; every alternate
+     selection is recorded as data. A term not yet approved may be tried, and
+     is recorded as such. The second checks the supplied
      words, which are outside P1: each is marked, names a supply rule of
      dict.json and the source morpheme that triggers it, is a word that rule
      licenses, and meets the rule's check on that morpheme's OSHB tags unless
      the token records why it is an exception.
-   - `--render <json> [--out <md>] [--check]` verifies and renders the readable
-     Markdown draft with [supplied] brackets, an alternate-selection log and
-     the supply rules used.
+   - `--render <json> [--track <track>] [--out <md>]` verifies and renders one
+     track of the draft as readable Markdown, with [supplied] brackets.
+   One draft gives two tracks. The pre-reading track uses the whole glossary,
+   with what is not approved in italics, so that it can be judged in context.
+   The final track uses approved terms and rules only. Approving something in
+   dict.json moves it into the final track without an edit to the draft.
 2. Model-assisted drafting + human review:
    - A model drafts the structured JSON (English word order, inflections from
      allowed forms, alternate selections), then adds the supplied words each
@@ -28,6 +32,7 @@ proposal: both stay human judgments.
 """
 import argparse
 import importlib.util
+import itertools
 import json
 import sys
 import unicodedata
@@ -36,8 +41,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HYBRID_PASSAGES = {
-    'data/translation/gen-1.json': 'docs/translation/GENESIS-1-HYBRID.md',
+    'data/translation/gen-1.json': 'docs/translation/GENESIS-1',
 }
+TRACKS = {'pre-reading': '-PREREADING.md', 'final': '-FINAL.md'}
 
 
 def _load_module(name, filename):
@@ -53,7 +59,8 @@ def _norm(word):
 
 # Every key a token of a draft may carry. A key outside this list is refused, not ignored: a misspelt
 # `punct` or `exception` would otherwise change what is printed, or what is checked, without a word.
-TOKEN_KEYS = frozenset({'text', 'lead', 'punct', 'supplied', 'source', 'entry', 'alternate', 'rule', 'anchor', 'exception'})
+TOKEN_KEYS = frozenset({'text', 'lead', 'punct', 'supplied', 'source', 'entry', 'alternate', 'rule', 'anchor', 'exception',
+                        'approved', 'why'})
 
 
 def token_shape_error(tok):
@@ -61,7 +68,8 @@ def token_shape_error(tok):
 
     `lead` and `punct` are printed as they stand and are checked against nothing else, so they may hold
     punctuation marks only: a letter or a digit there would be an English word with no source and no
-    mark (P1). The square bracket is kept for the mark of a supplied word.
+    mark (P1). The square bracket is kept for the mark of a supplied word, and the characters that set or
+    escape Markdown emphasis for the mark of an unapproved one.
     """
     unknown = sorted(set(tok) - TOKEN_KEYS)
     if unknown:
@@ -72,8 +80,10 @@ def token_shape_error(tok):
         if key not in tok:
             continue
         marks = tok[key]
-        if not isinstance(marks, str) or any(mark in '[]' or not unicodedata.category(mark).startswith('P') for mark in marks):
-            return f'{key} must be punctuation marks only (and no square bracket), not {marks!r}'
+        if not isinstance(marks, str) or any(mark in '[]*_\\' or not unicodedata.category(mark).startswith('P') for mark in marks):
+            return f'{key} must be punctuation marks only (and no square bracket, asterisk, underscore or backslash), not {marks!r}'
+        if key == 'punct' and '(' in marks:  # `[was](` would open a Markdown link and hide the brackets
+            return 'punct cannot hold an opening parenthesis; put it in the lead of the next word'
     return None
 
 
@@ -140,10 +150,10 @@ def describe_features(features):
     return ', '.join(named)
 
 
-def entry_allowed_terms(entry):
+def entry_allowed_terms(entry, status='decided'):
     """Return (primary_terms, {alt_rendering: alt_terms}) for a dict.json entry.
 
-    Only decided alternates are included; candidate alternates cannot be used.
+    Only alternates of the given status are included: decided ones, unless the candidates are asked for.
     """
     primary = []
     if entry.get('rendering'):
@@ -153,7 +163,7 @@ def entry_allowed_terms(entry):
                 primary.append(v)
     alternates = {}
     for alt in entry.get('alternates') or []:
-        if alt.get('status') != 'decided':
+        if alt.get('status') != status:
             continue
         terms = [alt['rendering']]
         for v in (alt.get('forms') or {}).values():
@@ -231,6 +241,41 @@ def check_supplied(tok, rules, morphemes, by_id):
     return None, listed['word'] if listed else agreeing[text], reason if failed else None
 
 
+def token_standing(tok, by_id, rules):
+    """'approved', 'candidate' or 'missing': whether the author has decided what this token shows."""
+    if tok.get('supplied'):
+        return 'approved' if rules[tok['rule']]['status'] == 'decided' else 'candidate'
+    entry = by_id.get(tok.get('entry'))
+    if not entry or not entry.get('rendering'):
+        return 'missing'
+    if entry['status'] != 'decided':
+        return 'candidate'
+    if tok.get('alternate') is None or tok['alternate'] in entry_allowed_terms(entry)[1]:
+        return 'approved'
+    return 'candidate'
+
+
+def without_candidate_alternates(tokens, by_id):
+    """The tokens with each proposed choice undone: a candidate alternate gives way to the approved term it names."""
+    out = []
+    for tok in tokens:
+        if tok.get('alternate') is not None and tok['alternate'] not in entry_allowed_terms(by_id[tok['entry']])[1]:
+            tok = {**{k: v for k, v in tok.items() if k not in ('alternate', 'approved', 'why')}, 'text': tok['approved']}
+        out.append(tok)
+    return out
+
+
+def final_tokens(tokens, by_id, rules, originals):
+    """The final track: approved terms and rules only.
+
+    A word whose entry is not decided shows as its Hebrew (`originals`, by morpheme id); a word supplied
+    under a candidate rule is left out.
+    """
+    kept = drop_tokens(without_candidate_alternates(tokens, by_id),
+                       lambda tok: tok.get('supplied') and token_standing(tok, by_id, rules) != 'approved')
+    return [tok if token_standing(tok, by_id, rules) == 'approved' else {**tok, 'text': originals[tok['source']]} for tok in kept]
+
+
 def extract_chapter_morphemes(book, chapter, root=ROOT):
     """Extract ordered non-silent OSHB morphemes for every verse of a chapter."""
     research = _load_module('passage_research', 'passage_research.py')
@@ -266,6 +311,7 @@ def extract_chapter_morphemes(book, chapter, root=ROOT):
                     'entry': entry_id,
                     'status': entry['status'] if entry else None,
                     'default': piece['text'],
+                    'original': piece['original'],
                     'component': piece.get('component'),
                     'morphology': row['morphology'],
                     'segment': piece.get('segment'),
@@ -273,6 +319,7 @@ def extract_chapter_morphemes(book, chapter, root=ROOT):
                     'surface': row['surface'],
                     'allowed': primary,
                     'alternates': alternates,
+                    'candidateAlternates': entry_allowed_terms(entry, 'candidate')[1] if entry else {},
                 })
                 m_idx += 1
         out.append({
@@ -324,6 +371,8 @@ def verify_translation(data, root=ROOT):
         'alternateCounts': Counter(),
         'supplyRules': {},
         'supplyExceptions': [],
+        'unapproved': [],
+        'missing': [],
     }
 
     for v_obj in actual_verses:
@@ -344,6 +393,9 @@ def verify_translation(data, root=ROOT):
             if not isinstance(text, str) or not text.strip():
                 errors.append(f'{ref}[{t_idx}]: token text must be non-empty')
                 continue
+            if text != ' '.join(text.split()):
+                errors.append(f'{ref}[{t_idx}] {text!r}: text must have single spaces and none at its ends')
+                continue
             shape = token_shape_error(tok)
             if shape:
                 # Reported, and the token is still checked as what it claims to be, so that one fault is one error.
@@ -354,7 +406,7 @@ def verify_translation(data, root=ROOT):
                     errors.append(f'{ref}[{t_idx}]: supplied token cannot reference a source morpheme')
                 if 'entry' in tok and tok['entry'] is not None:
                     errors.append(f'{ref}[{t_idx}]: supplied token cannot reference a glossary entry')
-                if tok.get('alternate') is not None:
+                if any(tok.get(key) is not None for key in ('alternate', 'approved', 'why')):
                     errors.append(f'{ref}[{t_idx}]: supplied token cannot select an alternate')
                 stats['suppliedTokens'] += 1
                 error, word, exception = check_supplied(tok, rules, exp_map, by_id)
@@ -386,26 +438,38 @@ def verify_translation(data, root=ROOT):
             stats['sourceMorphemes'] += 1
 
             exp_m = exp_map[src]
-            if exp_m['entry'] is None:
-                errors.append(f'{ref}[{t_idx}] ({src}): source morpheme has no dict.json entry')
-                continue
             if entry_id != exp_m['entry']:
                 errors.append(f'{ref}[{t_idx}] ({src}): entry {entry_id!r} does not match owning entry {exp_m["entry"]!r}')
                 continue
 
-            entry = by_id[entry_id]
-            if entry['status'] != 'decided':
-                errors.append(f'{ref}[{t_idx}] ({src}): entry {entry_id!r} is {entry["status"]!r}, not decided')
+            alt_choice = tok.get('alternate')
+            if not exp_m['allowed']:
+                # No English yet: no entry, or an entry without a rendering. The Hebrew stands in its place.
+                if text != exp_m['original'] or any(tok.get(key) is not None for key in ('alternate', 'approved', 'why')):
+                    errors.append(f'{ref}[{t_idx}] ({src}): the glossary has no rendering here, so the text must be the Hebrew {exp_m["original"]!r} with no alternate, not {text!r}')
+                    continue
+                stats['missing'].append((ref, src, entry_id, exp_m['original']))
                 continue
 
-            alt_choice = tok.get('alternate')
+            if alt_choice is None and any(tok.get(key) is not None for key in ('approved', 'why')):
+                errors.append(f'{ref}[{t_idx}] ({src}): only a token that selects an alternate names an approved term or a reason')
+                continue
             if alt_choice is not None:
-                if alt_choice not in exp_m['alternates']:
-                    errors.append(f'{ref}[{t_idx}] ({src}): alternate {alt_choice!r} is not a decided alternate of {entry_id!r}')
+                tried = alt_choice in exp_m['candidateAlternates']
+                terms = exp_m['candidateAlternates' if tried else 'alternates'].get(alt_choice)
+                if terms is None:
+                    errors.append(f'{ref}[{t_idx}] ({src}): alternate {alt_choice!r} is not an alternate of {entry_id!r}')
                     continue
-                allowed_norm = {_norm(w) for w in exp_m['alternates'][alt_choice]}
-                if _norm(text) not in allowed_norm:
-                    errors.append(f'{ref}[{t_idx}] ({src}): text {text!r} is not an allowed form of alternate {alt_choice!r} on {entry_id!r} (allowed: {exp_m["alternates"][alt_choice]})')
+                if _norm(text) not in {_norm(w) for w in terms}:
+                    errors.append(f'{ref}[{t_idx}] ({src}): text {text!r} is not an allowed form of alternate {alt_choice!r} on {entry_id!r} (allowed: {terms})')
+                    continue
+                # A candidate alternate needs both; once it is decided they may stay, so that approval needs no edit here.
+                approved, why = tok.get('approved'), tok.get('why')
+                if (tried or approved is not None) and (not isinstance(approved, str) or _norm(approved) not in {_norm(w) for w in exp_m['allowed']}):
+                    errors.append(f'{ref}[{t_idx}] ({src}): candidate alternate {alt_choice!r} needs `approved`, the primary term of {entry_id!r} it would replace (allowed: {exp_m["allowed"]})')
+                    continue
+                if (tried or why is not None) and (not isinstance(why, str) or not why.strip() or '\n' in why or '\r' in why):
+                    errors.append(f'{ref}[{t_idx}] ({src}): candidate alternate {alt_choice!r} needs `why`, the reason for trying it here, in one line')
                     continue
                 stats['alternateSelections'].append((ref, src, entry_id, alt_choice, text))
                 stats['alternateCounts'][f'{entry_id} → {alt_choice}'] += 1
@@ -414,6 +478,10 @@ def verify_translation(data, root=ROOT):
                 if _norm(text) not in allowed_norm:
                     errors.append(f'{ref}[{t_idx}] ({src}): text {text!r} is not an allowed primary form of {entry_id!r} (allowed: {exp_m["allowed"]})')
                     continue
+            if token_standing(tok, by_id, rules) != 'approved':
+                stats['unapproved'].append({'ref': ref, 'source': src, 'entry': entry_id, 'text': text, 'approved': tok.get('approved'),
+                                            'why': tok.get('why'), 'original': exp_m['original'], 'undecidedEntry': exp_m['status'] != 'decided',
+                                            'others': [a for a in exp_m['candidateAlternates'] if a != alt_choice]})
 
         missing_src = [mid for mid in exp_map if mid not in seen_sources]
         if missing_src:
@@ -439,11 +507,15 @@ def group_tokens(tokens):
     return groups
 
 
-def format_verse_tokens(tokens, brackets=True):
-    """Render a verse's token list to readable English, with [supplied] brackets unless told otherwise."""
+def format_verse_tokens(tokens, brackets=True, italic=lambda tok: False):
+    """Render a verse's token list to readable English, with [supplied] brackets unless told otherwise.
+
+    Words for which `italic` holds are set in Markdown italics, neighbours in one bracket pair together.
+    """
     out = []
     for group in group_tokens(tokens):
-        words = ' '.join(tok['text'] for tok in group)
+        runs = [(slanted, ' '.join(tok['text'] for tok in run)) for slanted, run in itertools.groupby(group, key=lambda tok: bool(italic(tok)))]
+        words = ' '.join(f'*{run}*' if slanted else run for slanted, run in runs)
         if brackets and group[0].get('supplied'):
             words = f'[{words}]'
         out.append(f"{group[0].get('lead', '')}{words}{group[-1].get('punct', '')}")
@@ -451,14 +523,19 @@ def format_verse_tokens(tokens, brackets=True):
 
 
 def sourced_tokens(tokens):
-    """The first layer alone: the tokens that have a source, in English order, without any supplied word.
+    """The first layer alone: the tokens that have a source, in English order, without any supplied word."""
+    return drop_tokens(tokens, lambda tok: tok.get('supplied'))
 
-    Punctuation that sat on a supplied word moves to its sourced neighbour, so the text keeps its
-    sentence marks: opening marks go to the next sourced word, closing marks to the one before.
+
+def drop_tokens(tokens, drop):
+    """The tokens for which `drop` does not hold.
+
+    Punctuation that sat on a dropped word moves to its neighbour, so the text keeps its
+    sentence marks: opening marks go to the next word kept, closing marks to the one before.
     """
     kept, lead = [], ''
     for tok in tokens:
-        if tok.get('supplied'):
+        if drop(tok):
             if tok.get('punct') and kept:
                 kept[-1]['punct'] = kept[-1].get('punct', '') + tok['punct']
             lead += tok.get('lead', '')
@@ -470,43 +547,61 @@ def sourced_tokens(tokens):
     return kept
 
 
-def render_markdown(data, stats, json_rel):
+def render_markdown(data, stats, json_rel, track='pre-reading', root=ROOT):
+    """One track of a verified draft as Markdown."""
     title = data.get('title') or f"{data['book']} {data['chapter']}"
-    status = data.get('status', 'draft')
+    dictionary = json.loads((root / 'dict.json').read_text(encoding='utf-8'))
+    by_id = {e['id']: e for e in dictionary['entries']}
+    rules = {r['id']: r for r in dictionary.get('supply', [])}
+    if track == 'final':
+        return render_final(data, stats, json_rel, title, by_id, rules, root)
     lines = [
-        f'# {title} — P1-verified hybrid translation ({status})',
+        f'# {title} — pre-reading track (draft)',
         '',
         f'> Generated from `{json_rel}` and `dict.json` by `npm run translate:hybrid`. Do not edit this file.',
         '',
-        '**Draft for human review (not published Charis text).** Every unmarked English word below is '
-        'mechanically verified against `dict.json` and OSHB under **P1** (reversible lexical equivalence): '
-        'each traces to exactly one source morpheme using only its approved rendering, approved alternate, '
-        'or listed grammatical form. Every word supplied for English syntax without a source morpheme is '
-        'marked `[like this]` and is licensed by a supply rule of `dict.json`, checked against the OSHB '
-        'tags of the source word that triggers it. Per-occurrence alternate selections, and the rule and '
-        f'source word of each supplied word, are recorded as data in `{json_rel}`.',
+        '**For the author\'s review: not approved, and not Charis text.** This track uses the whole glossary, '
+        'approved or not, so that proposals can be judged in context.',
+        '',
+        '- *Italics* mark what is **not approved yet**: a proposed rendering or alternate, or a word supplied under a proposed rule.',
+        '- `[Brackets]` mark a word the source does not have, supplied under a rule of `dict.json`.',
+        '- Hebrew stands where the glossary has no English yet.',
+        '- Every other word traces to one source morpheme through an approved term of `dict.json` (P1).',
+        '',
+        'The verifier checks words against `dict.json` and supplied words against the OSHB tags of the source word '
+        'that triggers them. It does not check that a choice is right. The approved words alone are in the final track.',
         '',
     ]
-    candidates = sorted(rule for rule, used in stats['supplyRules'].items() if used['status'] != 'decided')
-    if candidates:
-        lines += [
-            f"**{len(candidates)} of the {len(stats['supplyRules'])} supply rules used here are candidates, not "
-            f"approved:** {', '.join(f'`{rule}`' for rule in candidates)}. The words they supply are proposals.",
-            '',
-        ]
     chapter = data['chapter']
     for v_obj in data['verses']:
-        _, _, vnum = v_obj['ref'].split('.')
-        lines.append(f"**{chapter}:{vnum}** {format_verse_tokens(v_obj['tokens'])}")
+        text = format_verse_tokens(v_obj['tokens'], italic=lambda tok: token_standing(tok, by_id, rules) == 'candidate')
+        lines += [f"**{chapter}:{v_obj['ref'].split('.')[2]}** {text}", '']
+    cell = lambda text: text.replace('|', '\\|')  # free text: a bar in it would end the table cell
+    if stats['unapproved']:
+        lines += [
+            '## Proposed words to judge',
+            '',
+            'Each is a candidate in `dict.json`. The final track shows the approved term instead, or the Hebrew where there is none.',
+            '',
+            '| Verse | Source | Entry | Shown here | Approved term | Other candidates | Why it is tried here |',
+            '|---|---|---|---|---|---|---|',
+        ]
+        for word in stats['unapproved']:
+            lines.append(f"| `{word['ref']}` | {word['original']} | `{word['entry']}` | *{word['text']}* | "
+                         f"{'none' if word['undecidedEntry'] else word['approved']} | {', '.join(word['others']) or '—'} | {cell(word['why'] or '—')} |")
         lines.append('')
-
+    if stats['missing']:
+        words = Counter(original for *_, original in stats['missing'])
+        lines += ['## Words with no English yet', '', ', '.join(f'{word} {count}' for word, count in words.most_common()), '']
+    proposed = len(stats['unapproved'])
     lines += [
-        '## P1 Verification Summary',
+        '## Verification summary',
         '',
         f"- **Verses verified**: {stats['verses']}",
-        f"- **Source morphemes verified**: {stats['sourceMorphemes']} (100% covered, 0 dropped, 0 unapproved terms)",
+        f"- **Source morphemes**: {stats['sourceMorphemes']}, each used once: {stats['sourceMorphemes'] - proposed - len(stats['missing'])} "
+        f"with an approved term, {proposed} with a proposed one, {len(stats['missing'])} with no English yet",
         f"- **Unrendered source markers (P1)**: {stats['silentMarkers']} (e.g. `et` H853)",
-        f"- **Supplied English words (`[bracketed]`)**: {stats['suppliedTokens']}, each licensed by a supply rule "
+        f"- **Supplied English terms (`[bracketed]`)**: {stats['suppliedTokens']}, each licensed by a supply rule "
         f"({len(stats['supplyExceptions'])} by a recorded exception to the rule's check)",
         f"- **Recorded alternate selections**: {len(stats['alternateSelections'])}",
         '',
@@ -537,9 +632,7 @@ def render_markdown(data, stats, json_rel):
             '|---|---|---|---|---|',
         ]
         for ref, text, rule, anchor, word, reason in stats['supplyExceptions']:
-            # The reason is free text: a bar in it would end the table cell.
-            cell = reason.replace('|', '\\|')
-            lines.append(f'| `{ref}` | [{text}] | `{rule}` | `{anchor}` {word} | {cell} |')
+            lines.append(f'| `{ref}` | [{text}] | `{rule}` | `{anchor}` {word} | {cell(reason)} |')
         lines.append('')
     if stats['alternateSelections']:
         lines += [
@@ -554,11 +647,42 @@ def render_markdown(data, stats, json_rel):
     return '\n'.join(lines)
 
 
+def render_final(data, stats, json_rel, title, by_id, rules, root=ROOT):
+    expected, _ = extract_chapter_morphemes(data['book'], data['chapter'], root)
+    originals = {v['ref']: {m['id']: m['original'] for m in v['morphemes']} for v in expected}
+    held = {rule: sum(used['words'].values()) for rule, used in stats['supplyRules'].items() if used['status'] != 'decided'}
+    undecided = [word for word in stats['unapproved'] if word['undecidedEntry']]
+    lines = [
+        f'# {title} — final track (approved only)',
+        '',
+        f'> Generated from `{json_rel}` and `dict.json` by `npm run translate:hybrid`. Do not edit this file.',
+        '',
+        '**Approved vocabulary and rules only, but still a draft: the word order and the choice of forms have not been approved, '
+        'and this is not published Charis text.** Words supplied under an approved rule are in `[brackets]`. Hebrew stands where '
+        'no approved English exists. It fills in as `dict.json` is approved; the pre-reading track shows the proposals.',
+        '',
+    ]
+    for v_obj in data['verses']:
+        tokens = final_tokens(v_obj['tokens'], by_id, rules, originals[v_obj['ref']])
+        lines += [f"**{data['chapter']}:{v_obj['ref'].split('.')[2]}** {format_verse_tokens(tokens)}", '']
+    lines += [
+        '## Held back from this track',
+        '',
+        f"- **Supplied terms left out**: {sum(held.values())} of {stats['suppliedTokens']}, under {len(held)} rules not approved"
+        + (f" ({', '.join(f'`{rule}` {count}' for rule, count in sorted(held.items()))})" if held else ''),
+        f"- **Proposed alternates replaced by the approved term**: {len(stats['unapproved']) - len(undecided)}",
+        f"- **Words shown in Hebrew**: {len(undecided)} with a proposed rendering, {len(stats['missing'])} with none",
+        '',
+    ]
+    return '\n'.join(lines)
+
+
 def main(argv=None, root=ROOT):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--packet', nargs=2, metavar=('BOOK', 'CHAPTER'), help='emit source morpheme packet JSON')
     parser.add_argument('--verify', metavar='JSON', help='verify one hybrid translation JSON file')
     parser.add_argument('--render', metavar='JSON', help='verify and render one hybrid translation JSON to Markdown')
+    parser.add_argument('--track', choices=list(TRACKS), default='pre-reading', help='which track --render writes')
     parser.add_argument('--out', metavar='MD', help='output Markdown path for --render')
     parser.add_argument('--check', action='store_true', help='verify all registered hybrid passages and fail if stale')
     args = parser.parse_args(argv)
@@ -582,7 +706,8 @@ def main(argv=None, root=ROOT):
         print(
             f"P1 verify PASS: {stats['verses']} verses, {stats['sourceMorphemes']} source morphemes, "
             f"{len(stats['alternateSelections'])} alternate selections; supply pass: {stats['suppliedTokens']} supplied "
-            f"words under {len(stats['supplyRules'])} rules, {len(stats['supplyExceptions'])} exceptions"
+            f"words under {len(stats['supplyRules'])} rules, {len(stats['supplyExceptions'])} exceptions; "
+            f"not approved: {len(stats['unapproved'])} proposed words, {len(stats['missing'])} without English"
         )
         return 0
 
@@ -595,7 +720,7 @@ def main(argv=None, root=ROOT):
                 print(f'ERROR: {err}', file=sys.stderr)
             return 1
         rel = str(path.relative_to(root)) if path.is_absolute() and path.is_relative_to(root) else str(path)
-        md = render_markdown(data, stats, rel)
+        md = render_markdown(data, stats, rel, args.track, root)
         if args.out:
             out_path = Path(args.out)
             out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -607,9 +732,8 @@ def main(argv=None, root=ROOT):
 
     # Default or --check: process all registered HYBRID_PASSAGES
     stale = []
-    for json_rel, md_rel in HYBRID_PASSAGES.items():
+    for json_rel, stem in HYBRID_PASSAGES.items():
         json_path = root / json_rel
-        md_path = root / md_rel
         if not json_path.exists():
             print(f'Missing hybrid translation data: {json_rel}', file=sys.stderr)
             return 1
@@ -619,17 +743,18 @@ def main(argv=None, root=ROOT):
             for err in errors:
                 print(f'ERROR ({json_rel}): {err}', file=sys.stderr)
             return 1
-        md = render_markdown(data, stats, json_rel)
-        if args.check:
-            if not md_path.exists() or md_path.read_text(encoding='utf-8') != md:
-                stale.append(md_rel)
-        else:
-            md_path.parent.mkdir(parents=True, exist_ok=True)
-            md_path.write_text(md, encoding='utf-8')
+        for track, suffix in TRACKS.items():
+            md, md_path = render_markdown(data, stats, json_rel, track, root), root / (stem + suffix)
+            if args.check:
+                if not md_path.exists() or md_path.read_text(encoding='utf-8') != md:
+                    stale.append(stem + suffix)
+            else:
+                md_path.parent.mkdir(parents=True, exist_ok=True)
+                md_path.write_text(md, encoding='utf-8')
     if stale:
         print('Stale hybrid translation: ' + ', '.join(stale) + '; run npm run translate:hybrid', file=sys.stderr)
         return 1
-    print(f"hybrid translation: {len(HYBRID_PASSAGES)} passage(s) verified and {'checked' if args.check else 'generated'}")
+    print(f"hybrid translation: {len(HYBRID_PASSAGES)} passage(s) verified, {len(TRACKS)} tracks {'checked' if args.check else 'generated'}")
     return 0
 
 

@@ -2,6 +2,7 @@ import contextlib
 import copy
 import io
 import json
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -61,13 +62,13 @@ class HybridTranslateTests(unittest.TestCase):
 
     def test_rejects_unapproved_synonym(self):
         bad = copy.deepcopy(self.gen1)
-        # Replace "land" (erets) in Gen.1.1 with unapproved synonym "world"
+        # Replace "heavens" (shamayim) in Gen.1.1 with "sky", which dict.json does not hold
         for tok in bad['verses'][0]['tokens']:
-            if tok.get('entry') == 'erets':
-                tok['text'] = 'world'
+            if tok.get('entry') == 'shamayim':
+                tok['text'] = 'sky'
                 break
         errors, _ = ht.verify_translation(bad, ROOT)
-        self.assertTrue(any("not an allowed primary form of 'erets'" in e for e in errors), errors)
+        self.assertTrue(any("not an allowed primary form of 'shamayim'" in e for e in errors), errors)
 
     def test_rejects_dropped_source_morpheme(self):
         bad = copy.deepcopy(self.gen1)
@@ -82,15 +83,102 @@ class HybridTranslateTests(unittest.TestCase):
         errors, _ = ht.verify_translation(bad, ROOT)
         self.assertTrue(any('duplicate source morpheme' in e for e in errors), errors)
 
-    def test_rejects_undecided_alternate(self):
-        bad = copy.deepcopy(self.gen1)
-        for tok in bad['verses'][0]['tokens']:
-            if tok.get('entry') == 'erets':
-                tok['alternate'] = 'earth'
-                tok['text'] = 'earth'
-                break
-        errors, _ = ht.verify_translation(bad, ROOT)
-        self.assertTrue(any("not a decided alternate of 'erets'" in e for e in errors), errors)
+    @contextlib.contextmanager
+    def glossary(self, change):
+        """A root whose dict.json is the real one after `change`, so a test does not move with the author's decisions."""
+        dictionary = json.loads((ROOT / 'dict.json').read_text(encoding='utf-8'))
+        change({e['id']: e for e in dictionary['entries']}, dictionary)
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / 'data').symlink_to(ROOT / 'data')
+            (Path(folder) / 'dict.json').write_text(json.dumps(dictionary), encoding='utf-8')
+            yield Path(folder)
+
+    def with_earth(self, **change):
+        draft = copy.deepcopy(self.gen1)
+        next(t for t in draft['verses'][0]['tokens'] if t.get('entry') == 'erets').update(
+            {'alternate': 'earth', 'text': 'earth', 'approved': 'land', 'why': 'the world as a whole', **change})
+        return draft
+
+    def test_a_candidate_alternate_names_the_approved_term_and_a_reason(self):
+        def undecided(by_id, _):
+            next(a for a in by_id['erets']['alternates'] if a['rendering'] == 'earth').update(status='candidate', decision=None)
+        with self.glossary(undecided) as root:
+            self.assertEqual(ht.verify_translation(self.with_earth(), root)[0], [])
+            for change, message in [({'approved': None}, 'needs `approved`'), ({'approved': 'world'}, 'needs `approved`'),
+                                    ({'why': None}, 'needs `why`'), ({'why': 'two\nlines'}, 'needs `why`'),
+                                    ({'text': 'world'}, 'not an allowed form of alternate'), ({'alternate': 'world'}, "not an alternate of 'erets'"),
+                                    ({'alternate': None, 'text': 'land'}, 'only a token that selects an alternate')]:
+                errors, _ = ht.verify_translation(self.with_earth(**change), root)
+                self.assertEqual(len(errors), 1, errors)
+                self.assertIn(message, errors[0])
+
+    def test_deciding_an_alternate_moves_it_to_the_final_track_without_a_draft_edit(self):
+        def decided(by_id, _):
+            next(a for a in by_id['erets']['alternates'] if a['rendering'] == 'earth').update(status='decided')
+        draft = self.with_earth()
+        with self.glossary(decided) as root:
+            errors, stats = ht.verify_translation(draft, root)
+            self.assertEqual(errors, [])
+            self.assertIn('the earth.', ht.render_markdown(draft, stats, 'x', 'final', root).split('**1:2**')[0])
+
+    def test_the_tracks_differ_only_in_what_is_not_approved(self):
+        by_id = {'a': {'status': 'decided', 'rendering': 'land', 'alternates': [{'rendering': 'earth', 'status': 'candidate'}]},
+                 'b': {'status': 'candidate', 'rendering': 'grace'}, 'c': {'status': 'candidate', 'rendering': None}}
+        rules = {'yes': {'status': 'decided'}, 'no': {'status': 'candidate'}}
+        tokens = [{'supplied': True, 'text': 'The', 'rule': 'no', 'lead': '"'},
+                  {'source': '1:0', 'entry': 'a', 'text': 'earth', 'alternate': 'earth', 'approved': 'land', 'why': 'x'},
+                  {'supplied': True, 'text': 'is', 'rule': 'yes'}, {'source': '2:0', 'entry': 'b', 'text': 'grace'},
+                  {'source': '3:0', 'entry': 'c', 'text': 'חן'}, {'source': '4:0', 'entry': None, 'text': 'נח', 'punct': '."'}]
+        self.assertEqual([ht.token_standing(t, by_id, rules) for t in tokens],
+                         ['candidate', 'candidate', 'approved', 'candidate', 'missing', 'missing'])
+        originals = {'1:0': 'ארץ', '2:0': 'חסד', '3:0': 'חן', '4:0': 'נח'}
+        final = lambda: ht.format_verse_tokens(ht.final_tokens(tokens, by_id, rules, originals))
+        self.assertEqual(final(), '"land [is] חסד חן נח."')
+        self.assertEqual(ht.format_verse_tokens(tokens, italic=lambda t: ht.token_standing(t, by_id, rules) == 'candidate'),
+                         '"[*The*] *earth* [is] *grace* חן נח."')
+        # Approval in the glossary is enough: the draft itself does not change.
+        by_id['a']['alternates'][0]['status'] = by_id['b']['status'] = rules['no']['status'] = 'decided'
+        self.assertEqual(final(), '"[The] earth [is] grace חן נח."')
+
+    def test_a_word_without_english_stands_in_hebrew_in_a_draft(self):
+        def without_tehom(_, dictionary):
+            dictionary['entries'] = [e for e in dictionary['entries'] if e['id'] != 'tehom']
+        with self.glossary(without_tehom) as root:
+            draft = copy.deepcopy(self.gen1)
+            gap = next(t for t in draft['verses'][1]['tokens'] if t.get('entry') == 'tehom')
+            gap.update(entry=None)
+            errors, _ = ht.verify_translation(draft, root)
+            self.assertEqual(len(errors), 1, errors)
+            self.assertIn('the text must be the Hebrew', errors[0])
+            verses, _ = ht.extract_chapter_morphemes('Gen', 1, root)
+            gap['text'] = next(m['original'] for m in verses[1]['morphemes'] if m['id'] == gap['source'])
+            errors, stats = ht.verify_translation(draft, root)
+            self.assertEqual(errors, [])
+            self.assertEqual(len(stats['missing']), 1)
+            for track in ht.TRACKS:
+                self.assertIn(gap['text'], ht.render_markdown(draft, stats, 'x', track, root).split('**1:3**')[0])
+            gap['why'] = 'x'
+            self.assertEqual(len(ht.verify_translation(draft, root)[0]), 1)
+
+    def test_nothing_in_a_token_can_undo_the_marks(self):
+        for change in ({'lead': '*', 'punct': '*'}, {'punct': '()'}, {'punct': '_'}, {'lead': '\\'}):
+            self.assertIsNotNone(ht.token_shape_error({'text': 'was', **change}), change)
+        self.assertIsNone(ht.token_shape_error({'text': 'was', 'lead': '(', 'punct': '),'}))
+        draft = copy.deepcopy(self.gen1)
+        draft['verses'][0]['tokens'][0]['text'] = 'In '
+        self.assertIn('single spaces', ht.verify_translation(draft, ROOT)[0][0])
+
+    def test_the_final_track_of_gen1_shows_no_candidate(self):
+        errors, stats = ht.verify_translation(self.gen1, ROOT)
+        self.assertEqual(errors, [])
+        dictionary = json.loads((ROOT / 'dict.json').read_text(encoding='utf-8'))
+        by_id = {e['id']: e for e in dictionary['entries']}
+        rules = {r['id']: r for r in dictionary['supply']}
+        verses, _ = ht.extract_chapter_morphemes('Gen', 1, ROOT)
+        for verse, source in zip(self.gen1['verses'], verses):
+            shown = ht.final_tokens(verse['tokens'], by_id, rules, {m['id']: m['original'] for m in source['morphemes']})
+            self.assertTrue(all(ht.token_standing(t, by_id, rules) == 'approved' for t in shown), verse['ref'])
+            self.assertEqual(sum(not t.get('supplied') for t in shown), len(source['morphemes']))
 
     def test_rejects_supplied_token_claiming_source(self):
         bad = copy.deepcopy(self.gen1)

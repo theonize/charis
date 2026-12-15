@@ -8,6 +8,10 @@ supply rules for the supplied ones), and writes:
   site/charis.json  the same text with its tokens, source links and supply rules
   site/charis.csv   one row per verse: with marks, without marks, and sourced words only
 
+The site shows approved vocabulary only. Where a draft tries a candidate alternate,
+the approved term stands here instead, and a passage with a word that has no
+approved term is left out until it has one.
+
 The output is a build product; site/ is not tracked. Python standard library only.
 """
 import argparse
@@ -64,12 +68,17 @@ def load_passages(root=ROOT):
         errors, stats = ht.verify_translation(data, root)
         if errors:
             raise SystemExit(f'{json_rel} fails verification:\n' + '\n'.join(errors))
-        expected, _ = ht.extract_chapter_morphemes(data['book'], data['chapter'], root)
+        unapproved = sum(word['undecidedEntry'] for word in stats['unapproved']) + len(stats['missing'])
+        if unapproved:
+            print(f'{json_rel}: not published, {unapproved} word(s) have no approved term')
+            continue
+        expected, by_id = ht.extract_chapter_morphemes(data['book'], data['chapter'], root)
         source = {v['ref']: {m['id']: m for m in v['morphemes']} for v in expected}
         verses = []
         for v in data['verses']:
+            shown = ht.without_candidate_alternates(v['tokens'], by_id)
             tokens = []
-            for tok in v['tokens']:
+            for tok in shown:
                 item = {'text': tok['text'], 'supplied': bool(tok.get('supplied'))}
                 for key in ('lead', 'punct'):
                     if tok.get(key):
@@ -104,9 +113,9 @@ def load_passages(root=ROOT):
             verses.append({
                 'ref': v['ref'],
                 'verse': int(v['ref'].split('.')[2]),
-                'text': ht.format_verse_tokens(v['tokens']),
-                'text_plain': ht.format_verse_tokens(v['tokens'], brackets=False),
-                'text_sourced': ht.format_verse_tokens(ht.sourced_tokens(v['tokens'])),
+                'text': ht.format_verse_tokens(shown),
+                'text_plain': ht.format_verse_tokens(shown, brackets=False),
+                'text_sourced': ht.format_verse_tokens(ht.sourced_tokens(shown)),
                 'tokens': tokens,
             })
         passages.append({

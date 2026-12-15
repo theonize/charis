@@ -66,7 +66,7 @@ def render_morpheme(component, segment, surface, index):
 def render_token(row, index):
     """Output pieces for one source word, plus notes on how each was produced.
 
-    Each piece carries the OSHB morphology segment it stands for (`segment`); the article heard only
+    Each piece carries its Hebrew (`original`) and the OSHB morphology segment it stands for (`segment`); the article heard only
     in a preposition's vowel is its own piece and takes the article's tag, Td.
     """
     components = row['lemmaRaw'].split('/') if row['lemmaRaw'] else []
@@ -79,17 +79,17 @@ def render_token(row, index):
             segment = segments[position] if position < len(segments) else ''
             word, entry = render_morpheme(components[position], segment, surface, index)
             if entry and entry.get('mode') == 'unrendered':  # a marker with no English counterpart produces nothing (P1)
-                pieces.append(dict(text='', english=False, component=components[position], entry=entry['id'],
+                pieces.append(dict(text='', original=original, english=False, component=components[position], entry=entry['id'],
                                    status=None, alternates=False, silent=True, segment=segment))
                 continue
-            pieces.append(dict(text=word or original, english=bool(word), component=components[position],
+            pieces.append(dict(text=word or original, original=original, english=bool(word), component=components[position],
                                entry=entry['id'] if entry else None,
                                status=entry['status'] if entry and word else None,
                                alternates=bool(entry and word and entry.get('alternates')), segment=segment))
             # A preposition whose vowel carries the article (OSHB "Rd"): the article is in the source (P1).
             article = index.get('prefix:d')
             if segment == 'Rd' and word and article and article['rendering']:
-                pieces.append(dict(text=article['rendering'], english=True, component='d', entry=article['id'],
+                pieces.append(dict(text=article['rendering'], original=original, english=True, component='d', entry=article['id'],
                                    status=article['status'], alternates=False, segment='Td'))
         else:  # a suffix: morphology without a lemma component
             segment = segments[position] if position < len(segments) else ''
@@ -99,7 +99,7 @@ def render_token(row, index):
                 # P1: the case is read from the host: possessive on a noun, object on anything else.
                 host = segments[position - 1][:1] if position else ''
                 word = entry['forms'].get('possessive' if host == 'N' else 'object') or entry['rendering']
-            pieces.append(dict(text=word or original, english=bool(word), component=None, entry=entry['id'] if entry else None,
+            pieces.append(dict(text=word or original, original=original, english=bool(word), component=None, entry=entry['id'] if entry else None,
                                status=entry['status'] if word else None, alternates=False, segment=segment))
     return pieces
 
