@@ -1760,8 +1760,8 @@ Research notes:
 - Rendering: **great** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "great" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H1419a \(526 tokens in 496 verses, main text; 3 note reading\(s\) not counted\). Adjective 'great' \(greater, greatest\), unowned; leaves 'large'/'big' unowned. Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — μέγας \(240 tokens in 228 NT verses\). LXX Gen.1.16 and 1.21 \(inspected\) read τοὺς μεγάλους / τὸν μέγαν / τὰ μεγάλα.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — μέγας \(240 tokens in 228 NT verses\). LXX Gen.1.16 and 1.21 \(inspected\) read τοὺς μεγάλους / τὸν μέγαν / τὰ μεγάλα.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H1419a ↔ μέγας accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: μέγας
 
