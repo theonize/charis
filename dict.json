@@ -5542,9 +5542,13 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "ὅς is the primary Greek relative pronoun (1,408 tokens in 1,228 NT verses) and standard LXX counterpart of אֲשֶׁר in LXX Gen.1.7, 1.21, and 1.29 (inspected; 4,934 LXX words in 59 books).",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-15",
+          "rationale": "Correspondence H834a ↔ ὅς accepted on the author's instruction of 2026-12-15 (\"you can accept more obvious ones and we can discuss the tricky ones\"). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open."
+        }
       },
       "rationale": "Relative particle H834a (4,954 tokens in 4,043 verses, main text; 1 note reading not counted; 9 tokens in Genesis 1) paired with ὅς (1,408 tokens in 1,228 verses). 'which' is unowned and avoids colliding with 'that' (left free for demonstratives or ki). Counts show distribution, not semantic fit.",
       "notes": [
