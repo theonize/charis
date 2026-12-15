@@ -1961,8 +1961,8 @@ Research notes:
 - Rendering: **behold** (translation; decided)
 - Rendering decision: Matt Currier — 2026-12-12: Primary rendering "behold" and its listed forms approved by explicit human instruction \("all the candidates are approved", renderings only\). Correspondence and alternates remain separately gated; open questions in notes remain open.
 - Rationale: H2009 \(842 tokens in 799 verses, main text; 1 note reading\(s\) not counted\). Presentative particle 'behold', unowned; leaves 'lo' free for הֵן \(H2005\). Counts show distribution, not semantic fit.
-- Correspondence: **candidate** — ἰδού \(200 tokens in 193 NT verses\). LXX Gen.1.29 and 1.31 \(inspected\) read ἰδού.
-- Correspondence decision: None (human review required)
+- Correspondence: **decided** — ἰδού \(200 tokens in 193 NT verses\). LXX Gen.1.29 and 1.31 \(inspected\) read ἰδού.
+- Correspondence decision: Matt Currier — 2026-12-15: Correspondence H2009 ↔ ἰδού accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
 ### grk: ἰδού
 
