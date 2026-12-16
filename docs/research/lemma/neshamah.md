@@ -2,7 +2,7 @@
 
 - **Identities**: `H5397` (heb), `πνοή` (grk); considered: `H5396` (Aramaic twin), `πνεῦμα`
 - **Checked**: 2026-12-15, by Claude
-- **State**: rendering decided; correspondence candidate
+- **State**: entry decided (rendering 2026-12-15, correspondence 2026-12-16)
 
 ## Distribution
 - `H5397` (OSHB): 24 tokens in 24 verses (main text); no note readings. Consonantal forms: `נשמת` (13), `נשמה` (10), `נשמות` (1, the only plural, Isa.57.16). Most frequent in Job (7).
@@ -47,7 +47,6 @@ The LXX was opened at the verse answering each of the 24. Which Greek word answe
 - πνεῦμα is already paired with `ruach` and cannot pair again.
 
 ## Open questions for the author
-1. Approve H5397 ↔ πνοή? Acts.2.2 would then read "a violent breath".
-2. Add the Aramaic H5396 (Dan.5.23) to this entry as the same word?
+1. Add the Aramaic H5396 (Dan.5.23) to this entry as the same word?
 
 *Counts show distribution only, not meaning; reference English is not Charis vocabulary.*

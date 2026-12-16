@@ -9822,16 +9822,20 @@
         }
       ],
       "correspondence": {
-        "status": "candidate",
+        "status": "decided",
         "rationale": "Proposed H5397–πνοή. The LXX was opened at the verses answering all 24 occurrences (2026-12-15): πνοή stands at 14, among them Gen.2.7, Ps.150.6 and Isa.57.16; ἐμπνέον at 4 (Deut.20.16 and three in Joshua); πνεῦμα at 3; ἔμπνευσις at 1; Isa.30.33 has no clear answer and Isa.2.22 is absent. 2Sam.22.16, Job.27.3, Job.33.4 and Isa.42.5 have πνοή for H5397 beside πνεῦμα for H7307. Which word answers which is a reading of the verses, not an alignment. πνεῦμα is held by ruach.",
-        "decision": null
+        "decision": {
+          "by": "Matt Currier",
+          "date": "2026-12-16",
+          "rationale": "Correspondence H5397 ↔ πνοή approved by the author's explicit instruction of 2026-12-16 (yes, 'spirit' for ruach and pneuma, 'wind' as an alternate as long as nothing else demands it; 'breath' for neshamah and πνοή), in answer to the question whether to approve πνοή as the Greek pair. The Aramaic H5396 is not covered; open questions in notes remain open."
+        }
       },
       "rationale": "The breath of a living creature, given by God (Gen.2.7), and the blast of God's own (2Sam.22.16). It stands beside H7307 ruach in Gen.7.22, 2Sam.22.16, Job.27.3, Job.33.4 and Isa.42.5, so the two need different English. The strain is the sense of anything that breathes (Deut.20.16, Josh.11.11, Ps.150.6), where every breath is terse but holds. H5397: 24 tokens in 24 verses; πνοή: 2 tokens in 2 verses (main text). Counts establish distribution, not semantic fit.",
       "notes": [
-        "Open question: approve H5397–πνοή? Acts.2.2 would then have a violent breath.",
         "Open question: the Aramaic H5396 (one token, Dan.5.23) looks like the same word; should it join this entry?",
         "The verb H5301 of Gen.2.7 has no entry. Breathe is not a form of this noun and is not claimed here.",
-        "Research: docs/research/lemma/neshamah.md"
+        "Research: docs/research/lemma/neshamah.md",
+        "With the pairing decided, Acts.2.2 has a violent breath, beside the spirit of Acts.2.4."
       ],
       "decision": {
         "by": "Matt Currier",
