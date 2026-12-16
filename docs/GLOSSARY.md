@@ -3351,6 +3351,46 @@ Research notes:
 - The plural lamps is English inflection supplied at import.
 - Hebrew headword and transliteration labels are manual research labels, not authenticated OSHB headwords.
 
+## neshamah
+
+- Rendering: **breath** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-15: Primary rendering "breath" approved by the author's explicit instruction of 2026-12-15 \("we can leave ruach==spirit and neshamah==breath"\). The plural "breaths" is its regular inflection, listed by the assistant for Isa.57.16. The correspondence with πνοή was not part of the instruction and remains separately gated; open questions in notes remain open.
+- Rationale: The breath of a living creature, given by God \(Gen.2.7\), and the blast of God's own \(2Sam.22.16\). It stands beside H7307 ruach in Gen.7.22, 2Sam.22.16, Job.27.3, Job.33.4 and Isa.42.5, so the two need different English. The strain is the sense of anything that breathes \(Deut.20.16, Josh.11.11, Ps.150.6\), where every breath is terse but holds. H5397: 24 tokens in 24 verses; πνοή: 2 tokens in 2 verses \(main text\). Counts establish distribution, not semantic fit.
+- Correspondence: **candidate** — Proposed H5397–πνοή. The LXX was opened at the verses answering all 24 occurrences \(2026-12-15\): πνοή stands at 14, among them Gen.2.7, Ps.150.6 and Isa.57.16; ἐμπνέον at 4 \(Deut.20.16 and three in Joshua\); πνεῦμα at 3; ἔμπνευσις at 1; Isa.30.33 has no clear answer and Isa.2.22 is absent. 2Sam.22.16, Job.27.3, Job.33.4 and Isa.42.5 have πνοή for H5397 beside πνεῦμα for H7307. Which word answers which is a reading of the verses, not an alignment. πνεῦμα is held by ruach.
+- Correspondence decision: None (human review required)
+
+### grk: πνοή
+
+Transliteration: pnoe; Strong’s: not supplied by source.
+
+Source lemma spelling: πνοή (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: ACTS.17.25 — lemma token: πνοή
+- morphgnt: ACTS.2.2 — lemma token: πνοή
+
+### heb: נשמה
+
+Transliteration: neshamah; Strong’s: H5397.
+
+Manual Hebrew headword label; not source-verified. Source identity: H5397 (checked against OSHB numeric lemma attributes). OSHB word text is inflected, not a lexical headword. Script validation does not establish headword authenticity.
+
+- oshb: 2Sam.22.16 — lemma token: m/5397
+- oshb: Deut.20.16 — lemma token: 5397
+- oshb: Gen.2.7 — lemma token: 5397
+- oshb: Gen.7.22 — lemma token: 5397
+- oshb: Isa.57.16 — lemma token: c/5397
+
+Grammatical forms:
+
+- plural: breaths
+
+Research notes:
+
+- Open question: approve H5397–πνοή? Acts.2.2 would then have a violent breath.
+- Open question: the Aramaic H5396 \(one token, Dan.5.23\) looks like the same word; should it join this entry?
+- The verb H5301 of Gen.2.7 has no entry. Breathe is not a form of this noun and is not claimed here.
+- Research: docs/research/lemma/neshamah.md
+
 ## oklah
 
 - Rendering: **food** (translation; decided)
