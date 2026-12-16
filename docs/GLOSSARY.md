@@ -5603,23 +5603,23 @@ Research notes:
 
 ## Supply rule: copula
 
-- Label: **Verbless clause** (candidate)
-- Decision: None (human review required)
-- Trigger: A clause with no verb: Hebrew sets subject and predicate side by side. English supplies a form of the copula between them, and 'it' where the clause also leaves its subject unsaid \(ki-tov: for \[it was\] good\). The supplied word is anchored to the predicate: its head word, or its preposition.
+- Label: **Verbless clause** (decided)
+- Decision: Matt Currier — 2026-12-16: Rule approved by the author, who answered yes to the question whether to approve the copula rule with two conditions \(the copula is past in narration and present in speech; 'it' is added only where the clause states no subject\) and to change 'is' to 'was' in Gen.1.12, after being shown its 22 uses in Genesis 1 and that the verifier cannot check it. This approves 'it' and the borrowed 'is', 'was' and 'were' for the trigger as worded. The other undecided supply rules remain candidates.
+- Trigger: A clause with no verb: Hebrew sets subject and predicate side by side. English supplies a form of the copula between them: 'was' or 'were' in narration, 'is' in speech. It supplies 'it' as well only where the clause states no subject \(ki-tov: for \[it was\] good\). The supplied word is anchored to the predicate: its head word, or its preposition.
 - Word: **is** (borrowed from hayah)
 - Word: **was** (borrowed from hayah)
 - Word: **were** (borrowed from hayah)
 - Word: **it** (reserved)
 - Check on the anchor: none (the trigger is not visible in one word’s tags)
-- Rationale: Genesis 1 has 15 verbless clauses with a supplied copula \('was' 8, 'is' 5, 'were' 2\): darkness \[was\] upon \[the\] face \[of\] abyss \(1.2\), which his seed \[is\] in him \(1.11\). In 7 of them 'it' is supplied as well: ki-tov, for \[it was\] good \(1.4, 1.10, 1.12, 1.18, 1.21, 1.25\), and hinneh-tov me'od \(1.31\). The hayah entry already records that a copula supplied in a verbless clause is a supplied word and not a rendering of hayah. 'is', 'was' and 'were' are borrowed from hayah, whose forms they are; 'it' is owned by no entry. Counts are of this draft and show use, not fitness.
+- Rationale: Genesis 1 has 15 verbless clauses with a supplied copula \('was' 9, 'is' 4, 'were' 2\): darkness \[was\] upon \[the\] face \[of\] abyss \(1.2\), which his seed \[is\] in him \(1.11\). In 7 of them 'it' is supplied as well: ki-tov, for \[it was\] good \(1.4, 1.10, 1.12, 1.18, 1.21, 1.25\), and hinneh-tov me'od \(1.31\). The hayah entry already records that a copula supplied in a verbless clause is a supplied word and not a rendering of hayah. 'is', 'was' and 'were' are borrowed from hayah, whose forms they are; 'it' is owned by no entry. Counts are of this draft and show use, not fitness.
 
 Research notes:
 
 - Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
 - Borrowed terms \(author, 2026-12-13: the rule borrows them from hayah\): 'is', 'was' and 'were' are forms of hayah. A supplied \[was\] differs from a sourced 'was' only by its mark.
-- No check: that a clause has no verb is a fact about the clause, not about one word's tags.
-- The tense of the supplied copula is the drafter's reading of the context: 'was' in narration \(Gen.1.2\), 'is' in speech \(Gen.1.11\).
-- 'it' stands for a subject Hebrew would mark masculine or feminine \(the light, Gen.1.4\). Sourced pronouns keep Hebrew gender under P1 \(his kind, in him\); whether a supplied subject must do the same is open.
+- No check: that a clause has no verb, that it states no subject, and that it is narration or speech are facts about the clause, not about one word's tags. Each use rests on the drafter and the reader.
+- Tense, author 2026-12-16: the Hebrew clause gives none, so the supplied copula is past in narration \(Gen.1.2\) and present in speech \(Gen.1.11\). Gen.1.12, which is narration, changed from 'is' to 'was'. A general truth stated in narration has not come up and is open.
+- 'it', author 2026-12-16: the clause writes no pronoun, so the supplied subject does not take Hebrew gender, although Hebrew would mark what it stands for \(the light, Gen.1.4\). Sourced pronouns keep theirs under P1 \(his kind, in him\). Where the clause states a subject, 'it' is not supplied.
 
 ## Supply rule: indefinite
 
