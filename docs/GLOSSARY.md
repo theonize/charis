@@ -1614,11 +1614,6 @@ Grammatical forms:
 
 - plural: lands
 
-Alternate rendering: **earth** (candidate)
-
-- Decision: None (human review required)
-- Rationale: The world as a whole \(Gen.1.1\), where the earlier dictionary made earth the primary term and land the alternate; the current proposal reverses that. Collapse test pending: land alone reads the heavens and the land in Gen.1.1; earth alone reads the earth of Egypt. The choice is interpretive in the flood narrative \(Gen.6–8\) and at Gen.41.57, where an alternate imports a reading that a single term would not.
-
 Research notes:
 
 - Contrast H127 adamah in Gen.2.7 and Deut.26.2, H3004 yabbashah in Gen.1.10, and H8398 tebel before final allocation.
@@ -1627,6 +1622,7 @@ Research notes:
 - The reset note here said never to alternate earth, country and land by context. Under P1 no unrecorded contextual synonym is permitted, but an enumerated, separately approved alternate is; earth is recorded as such a candidate and country is not proposed.
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`erets\`\): the γῆ pairing and the earth alternate, as candidates. adamah \(H127\) is proposed as ground so that land and earth both stay with erets.
 - The earlier dictionary recorded Strong's G1093; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+- The alternate "earth", a candidate for the world as a whole \(Gen.1.1\), was dropped by the author on 2026-12-16: erets reads land throughout. It had stood only in the pre-reading track of Genesis 1 \(1:1, 1:2, 1:15, 1:17\). The reasons recorded against it: the choice between the two terms is interpretive in the flood narrative \(Gen.6–8\) and at Gen.41.57, and Gen.1.10 names the dry ground with the same word. Earth is named here as a comparator, not a rendering. The notes above that call it a candidate are history.
 
 ## erev
 

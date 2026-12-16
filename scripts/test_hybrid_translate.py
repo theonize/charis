@@ -93,6 +93,13 @@ class HybridTranslateTests(unittest.TestCase):
             (Path(folder) / 'dict.json').write_text(json.dumps(dictionary), encoding='utf-8')
             yield Path(folder)
 
+    @staticmethod
+    def earth(status):
+        """Give erets a stand-in alternate: the real glossary holds none."""
+        def change(by_id, _):
+            by_id['erets']['alternates'] = [{'rendering': 'earth', 'status': status, 'forms': {}, 'rationale': 'x', 'decision': None}]
+        return change
+
     def with_earth(self, **change):
         draft = copy.deepcopy(self.gen1)
         next(t for t in draft['verses'][0]['tokens'] if t.get('entry') == 'erets').update(
@@ -100,9 +107,7 @@ class HybridTranslateTests(unittest.TestCase):
         return draft
 
     def test_a_candidate_alternate_names_the_approved_term_and_a_reason(self):
-        def undecided(by_id, _):
-            next(a for a in by_id['erets']['alternates'] if a['rendering'] == 'earth').update(status='candidate', decision=None)
-        with self.glossary(undecided) as root:
+        with self.glossary(self.earth('candidate')) as root:
             self.assertEqual(ht.verify_translation(self.with_earth(), root)[0], [])
             for change, message in [({'approved': None}, 'needs `approved`'), ({'approved': 'world'}, 'needs `approved`'),
                                     ({'why': None}, 'needs `why`'), ({'why': 'two\nlines'}, 'needs `why`'),
@@ -113,10 +118,8 @@ class HybridTranslateTests(unittest.TestCase):
                 self.assertIn(message, errors[0])
 
     def test_deciding_an_alternate_moves_it_to_the_final_track_without_a_draft_edit(self):
-        def decided(by_id, _):
-            next(a for a in by_id['erets']['alternates'] if a['rendering'] == 'earth').update(status='decided')
         draft = self.with_earth()
-        with self.glossary(decided) as root:
+        with self.glossary(self.earth('decided')) as root:
             errors, stats = ht.verify_translation(draft, root)
             self.assertEqual(errors, [])
             self.assertIn('the earth.', ht.render_markdown(draft, stats, 'x', 'final', root).split('**1:2**')[0])

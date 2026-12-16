@@ -11,9 +11,9 @@
 
 The verifier checks words against `dict.json` and supplied words against the OSHB tags of the source word that triggers them. It does not check that a choice is right. The approved words alone are in the final track.
 
-**1:1** In *beginning*, elohim *created* the heavens and the *earth*.
+**1:1** In *beginning*, elohim *created* the heavens and the land.
 
-**1:2** And the *earth* was tohu and bohu, and darkness [*was*] upon [*the*] face [*of*] abyss, and ruach [*of*] elohim flutter upon [*the*] face [*of*] the waters.
+**1:2** And the land was tohu and bohu, and darkness [*was*] upon [*the*] face [*of*] abyss, and ruach [*of*] elohim flutter upon [*the*] face [*of*] the waters.
 
 **1:3** And elohim said, "[*Let*] light be," and light was.
 
@@ -39,11 +39,11 @@ The verifier checks words against `dict.json` and supplied words against the OSH
 
 **1:14** And elohim said, "[*Let*] luminaries be in [*the*] expanse [*of*] the heavens to separate between the day and between the night, and [*let them*] be to signs and to appointed times and to days and years;
 
-**1:15** and [*let them*] be to luminaries in [*the*] expanse [*of*] the heavens to shine upon the *earth*." And [*it*] was so.
+**1:15** and [*let them*] be to luminaries in [*the*] expanse [*of*] the heavens to shine upon the land." And [*it*] was so.
 
 **1:16** And elohim made the two luminaries, the great [*ones*]: the luminary, the great [*one*], to dominion [*of*] the day, and the luminary, the small [*one*], to dominion [*of*] the night, and the stars.
 
-**1:17** And elohim gave them in [*the*] expanse [*of*] the heavens to shine upon the *earth*,
+**1:17** And elohim gave them in [*the*] expanse [*of*] the heavens to shine upon the land,
 
 **1:18** and to rule in the day and in the night, and to separate between the light and between the darkness. And elohim saw for [*it was*] good.
 
@@ -81,10 +81,6 @@ Each is a candidate in `dict.json`. The final track shows the approved term inst
 |---|---|---|---|---|---|---|
 | `Gen.1.1` | רֵאשִׁית | `reshith` | *beginning* | reshith | — | tried to hear beginning against the loanword; the Hebrew has no article, so none is supplied |
 | `Gen.1.1` | בָּרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
-| `Gen.1.1` | אָרֶץ | `erets` | *earth* | land | — | the world as a whole, paired with the heavens |
-| `Gen.1.2` | אָרֶץ | `erets` | *earth* | land | — | the same whole as in 1:1, before the dry land is named land in 1:10 |
-| `Gen.1.15` | אָרֶץ | `erets` | *earth* | land | — | the world as a whole, lit from the heavens; land is equally possible after 1:10 |
-| `Gen.1.17` | אָרֶץ | `erets` | *earth* | land | — | the world as a whole, lit from the heavens; land is equally possible after 1:10 |
 | `Gen.1.21` | יִּבְרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
 | `Gen.1.27` | יִּבְרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
 | `Gen.1.27` | בָּרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
@@ -93,10 +89,10 @@ Each is a candidate in `dict.json`. The final track shows the approved term inst
 ## Verification summary
 
 - **Verses verified**: 31
-- **Source morphemes**: 675, each used once: 665 with an approved term, 10 with a proposed one, 0 with no English yet
+- **Source morphemes**: 675, each used once: 669 with an approved term, 6 with a proposed one, 0 with no English yet
 - **Unrendered source markers (P1)**: 26 (e.g. `et` H853)
 - **Supplied English terms (`[bracketed]`)**: 119, each licensed by a supply rule (2 by a recorded exception to the rule's check)
-- **Recorded alternate selections**: 10
+- **Recorded alternate selections**: 6
 
 ### Supply rules used
 
@@ -128,10 +124,6 @@ Each of these supplied words fails its rule's check on the OSHB tags and records
 |---|---|---|---|---|
 | `Gen.1.1` | `1:1` | `reshith` | `beginning` | beginning |
 | `Gen.1.1` | `2:0` | `bara` | `create` | created |
-| `Gen.1.1` | `7:1` | `erets` | `earth` | earth |
-| `Gen.1.2` | `1:2` | `erets` | `earth` | earth |
-| `Gen.1.15` | `7:1` | `erets` | `earth` | earth |
-| `Gen.1.17` | `8:1` | `erets` | `earth` | earth |
 | `Gen.1.21` | `1:1` | `bara` | `create` | created |
 | `Gen.1.27` | `1:1` | `bara` | `create` | created |
 | `Gen.1.27` | `8:0` | `bara` | `create` | created |

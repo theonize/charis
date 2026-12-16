@@ -78,7 +78,6 @@
 Per-occurrence selection is not recorded yet (P1), so these occurrences show the primary rendering.
 
 - bara: 5
-- erets: 20
 - hayah: 27
 - reshith: 1
 

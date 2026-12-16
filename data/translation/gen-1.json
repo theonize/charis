@@ -58,11 +58,8 @@
         {
           "source": "7:1",
           "entry": "erets",
-          "text": "earth",
-          "punct": ".",
-          "alternate": "earth",
-          "approved": "land",
-          "why": "the world as a whole, paired with the heavens"
+          "text": "land",
+          "punct": "."
         }
       ]
     },
@@ -82,10 +79,7 @@
         {
           "source": "1:2",
           "entry": "erets",
-          "text": "earth",
-          "alternate": "earth",
-          "approved": "land",
-          "why": "the same whole as in 1:1, before the dry land is named land in 1:10"
+          "text": "land"
         },
         {
           "source": "2:0",
@@ -1833,11 +1827,8 @@
         {
           "source": "7:1",
           "entry": "erets",
-          "text": "earth",
-          "punct": ".\"",
-          "alternate": "earth",
-          "approved": "land",
-          "why": "the world as a whole, lit from the heavens; land is equally possible after 1:10"
+          "text": "land",
+          "punct": ".\""
         },
         {
           "source": "8:0",
@@ -2125,11 +2116,8 @@
         {
           "source": "8:1",
           "entry": "erets",
-          "text": "earth",
-          "punct": ",",
-          "alternate": "earth",
-          "approved": "land",
-          "why": "the world as a whole, lit from the heavens; land is equally possible after 1:10"
+          "text": "land",
+          "punct": ","
         }
       ]
     },

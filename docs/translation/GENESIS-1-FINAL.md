@@ -69,5 +69,5 @@
 ## Held back from this track
 
 - **Supplied terms left out**: 119 of 119, under 8 rules not approved (`auxiliary` 6, `construct` 42, `copula` 22, `indefinite` 6, `subject` 18, `substantive` 8, `valency` 2, `volitive` 15)
-- **Proposed alternates replaced by the approved term**: 10
+- **Proposed alternates replaced by the approved term**: 6
 - **Words shown in Hebrew**: 0 with a proposed rendering, 0 with none
