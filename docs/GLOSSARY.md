@@ -196,6 +196,36 @@ Research notes:
 - Proposed 2026-12-02 under the P1 pronoun rules; no approval implied.
 - Research: docs/research/HEBREW-PRONOUNS.md
 
+## anemos
+
+- Rendering: **wind** (translation; decided)
+- Rendering decision: Matt Currier — 2026-12-16: Primary rendering "wind" approved by the author's explicit instruction of 2026-12-16 \("yes", to adding ἄνεμος as "wind" and dropping "wind" from ruach\). The plural "winds" is its regular inflection, listed by the assistant. No Hebrew counterpart is approved; open questions in notes remain open.
+- Rationale: Moving air in the New Testament: the storm on the lake \(MATT.8.26\), the four winds \(MATT.24.31\), and a figure for teaching \(EPH.4.14\). It has no other natural English noun, which is why wind goes here and not to ruach. 31 tokens in 29 verses \(main text\). Counts establish distribution, not semantic fit.
+- Correspondence: **suggested** — The LXX points to H7307, which ruach already holds with πνεῦμα \(decided\), so no pair is proposed. In the LXX verses compared, ἄνεμος stands in 20, and H7307 in all 20. Opened: LXX Exod.10.13, Exod.14.21, Ps.1.4, Zech.2.10, Zech.6.5, Ezek.5.10, Jer.25.16 \(Hebrew Jer.49.36\). Shared verses are not an alignment. No other Hebrew lemma has been singled out.
+- Correspondence decision: None (human review required)
+- Suggested counterpart, not claimed: **רוח** (heb, H7307; attested Exod.14.21, Zech.2.10) — Stands where the LXX reads ἄνεμος at Exod.14.21 and Zech.2.10 \(inspected\). Held by ruach, so it is recorded as evidence and cannot pair here while that stands.
+
+### grk: ἄνεμος
+
+Transliteration: anemos; Strong’s: not supplied by source.
+
+Source lemma spelling: ἄνεμος (checked against MorphGNT). No sourced Strong’s mapping.
+
+- morphgnt: EPH.4.14 — lemma token: ἄνεμος
+- morphgnt: MARK.4.37 — lemma token: ἄνεμος
+- morphgnt: MATT.24.31 — lemma token: ἄνεμος
+- morphgnt: MATT.8.26 — lemma token: ἄνεμος
+
+Grammatical forms:
+
+- plural: winds
+
+Research notes:
+
+- Open question: which Hebrew lemma, if any, should stand with ἄνεμος, given that H7307 is taken?
+- The four winds of MATT.24.31 and the four of H7307 \(Zech.2.10, Ezek.37.9\) now read differently, winds and spirits: a known loss of the allocation.
+- Research: docs/research/lemma/anemos.md
+
 ## angelos
 
 - Rendering: **\(unresolved\)** (translation; candidate)

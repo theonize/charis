@@ -9834,6 +9834,82 @@
         "date": "2026-12-15",
         "rationale": "Primary rendering \"breath\" approved by the author's explicit instruction of 2026-12-15 (\"we can leave ruach==spirit and neshamah==breath\"). The plural \"breaths\" is its regular inflection, listed by the assistant for Isa.57.16. The correspondence with πνοή was not part of the instruction and remains separately gated; open questions in notes remain open."
       }
+    },
+    {
+      "id": "anemos",
+      "rendering": "wind",
+      "mode": "translation",
+      "status": "decided",
+      "forms": {
+        "plural": "winds"
+      },
+      "lemmas": [
+        {
+          "lang": "grk",
+          "lemmaKind": "source-lemma",
+          "lemma": "ἄνεμος",
+          "strongs": null,
+          "translit": "anemos",
+          "attestations": [
+            {
+              "source": "morphgnt",
+              "ref": "MATT.8.26",
+              "token": "ἄνεμος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MATT.24.31",
+              "token": "ἄνεμος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "MARK.4.37",
+              "token": "ἄνεμος"
+            },
+            {
+              "source": "morphgnt",
+              "ref": "EPH.4.14",
+              "token": "ἄνεμος"
+            }
+          ]
+        }
+      ],
+      "correspondence": {
+        "status": "suggested",
+        "rationale": "The LXX points to H7307, which ruach already holds with πνεῦμα (decided), so no pair is proposed. In the LXX verses compared, ἄνεμος stands in 20, and H7307 in all 20. Opened: LXX Exod.10.13, Exod.14.21, Ps.1.4, Zech.2.10, Zech.6.5, Ezek.5.10, Jer.25.16 (Hebrew Jer.49.36). Shared verses are not an alignment. No other Hebrew lemma has been singled out.",
+        "decision": null,
+        "suggestions": [
+          {
+            "lang": "heb",
+            "lemma": "רוח",
+            "strongs": "H7307",
+            "rationale": "Stands where the LXX reads ἄνεμος at Exod.14.21 and Zech.2.10 (inspected). Held by ruach, so it is recorded as evidence and cannot pair here while that stands.",
+            "attestations": [
+              {
+                "source": "oshb",
+                "ref": "Exod.14.21",
+                "token": "b/7307"
+              },
+              {
+                "source": "oshb",
+                "ref": "Zech.2.10",
+                "token": "7307"
+              }
+            ]
+          }
+        ]
+      },
+      "rationale": "Moving air in the New Testament: the storm on the lake (MATT.8.26), the four winds (MATT.24.31), and a figure for teaching (EPH.4.14). It has no other natural English noun, which is why wind goes here and not to ruach. 31 tokens in 29 verses (main text). Counts establish distribution, not semantic fit.",
+      "notes": [
+        "Open question: which Hebrew lemma, if any, should stand with ἄνεμος, given that H7307 is taken?",
+        "The four winds of MATT.24.31 and the four of H7307 (Zech.2.10, Ezek.37.9) now read differently, winds and spirits: a known loss of the allocation.",
+        "Research: docs/research/lemma/anemos.md"
+      ],
+      "decision": {
+        "by": "Matt Currier",
+        "date": "2026-12-16",
+        "rationale": "Primary rendering \"wind\" approved by the author's explicit instruction of 2026-12-16 (\"yes\", to adding ἄνεμος as \"wind\" and dropping \"wind\" from ruach). The plural \"winds\" is its regular inflection, listed by the assistant. No Hebrew counterpart is approved; open questions in notes remain open."
+      }
     }
   ],
   "supply": [
