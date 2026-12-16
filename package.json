@@ -20,6 +20,7 @@
 
     "translit": "tsx scripts/translit.ts",
     "lxx": "tsx scripts/lxx.ts",
+    "graph": "python3 scripts/lexical_graph.py",
     "survey": "python3 scripts/lemma_survey.py",
     "research:genesis": "python3 scripts/passage_research.py",
     "research:check": "python3 scripts/passage_research.py --check",

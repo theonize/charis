@@ -7,6 +7,7 @@ Research kept here is evidence for glossary decisions. It is never the glossary:
 | Kind | Files | How it is made |
 |---|---|---|
 | Lemma notes | `lemma/<entry id>.md` | written by hand, by the author or an assistant |
+| Lexical graph | `LEXICAL-GRAPH.md` | by hand, with estimates from `npm run graph` |
 | LXX recheck | `LXX-RECHECK.md` | by hand, with counts from `python3 scripts/lxx_cooccurrence.py` |
 | Passage studies | `GENESIS-1-1-5.md` and `GENESIS-1-1-5-NOTES.md` | the first by `npm run research:genesis`, the second by hand |
 

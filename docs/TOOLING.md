@@ -25,6 +25,9 @@ Charis is in its glossary/research phase. There is no approved translated corpus
 | Source tokens of one native verse (OSHB or MorphGNT), with its YLT verse | `npm run survey -- --verse Gen.2.4` |
 | Other-testament verses cross-referenced to a native verse | `npm run survey -- --xref Ps.16.10 [--has <identity>]` |
 | Which glossary entry owns an English term, and which supply rules reserve or borrow it | `npm run survey -- --term <word>` |
+| Graph of linked Hebrew, Greek and English words (statistical evidence; builds `build/lexical-graph.sqlite`) | `npm run graph -- <entry\|H-number\|Greek lemma\|English word> ...` |
+| Lemmas that reference English divides between words | `npm run graph -- --splits [--all]` |
+| Read-only SQL over the graph | `npm run graph -- --sql "SELECT ..."` |
 | Mechanical transliteration | `npm run translit -- <heb\|grk> <word>` |
 | Glossary progress, with the count of supply rules at each state | `npm run stats` |
 | Generate Genesis 1:1–5 inventory, occurrence index, evidence, and dossier | `npm run research:genesis` |
