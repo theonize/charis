@@ -5584,21 +5584,22 @@ Research notes:
 
 ## Supply rule: construct
 
-- Label: **Construct chain** (candidate)
-- Decision: None (human review required)
-- Trigger: A noun, adjective or participle in the construct state, bound to the word that follows it. Hebrew marks the bond in the form of the first word and writes no word for it. English supplies 'of' after the construct word, and 'the' before it where the chain is definite, because a construct word does not as a rule take the article itself.
+- Label: **Construct chain** (decided)
+- Decision: Matt Currier — 2026-12-16: Rule approved by the author, who answered yes to the question whether to approve the construct rule with the limit that \[the\] may be added only where the last noun in the phrase has a written "the" in the Hebrew, after being shown its 42 uses in Genesis 1 and the four places the limit changes. This approves both words, 'of' and the borrowed 'the', for the trigger as worded. The other supply rules remain candidates.
+- Trigger: A noun, adjective or participle in the construct state, bound to the word that follows it. Hebrew marks the bond in the form of the first word and writes no word for it. English supplies 'of' after the construct word. It supplies 'the' before the construct word only where the last word of the chain has a written article, because Hebrew writes the article of a chain once, at its end.
 - Word: **of** (reserved)
-- Word: **the** (borrowed from ha)
+- Word: **the** (borrowed from ha; only where the anchor is opening a chain that ends with the article)
 - Check on the anchor: construct state
-- Rationale: Genesis 1 supplies 'of' 26 times and 'the' 16 times, each 'the' before a word that also takes 'of': upon \[the\] face \[of\] the waters \(1.2\), in \[the\] image \[of\] elohim \(1.27\). The bond is grammar of the first word, so 'of' has no source lexeme; P1 names case prepositions among the supplied words. The article of a definite chain is written once, on its last word \(pney ha-mayim\), and English needs it on the first as well. 'of' is owned by no entry. Counts are of this draft and show use, not fitness.
+- Rationale: Genesis 1 supplies 'of' 26 times and 'the' 16 times, each 'the' before a word that also takes 'of': upon \[the\] face \[of\] the waters \(1.2\), to \[the\] dominion \[of\] the day \(1.16\). The bond is grammar of the first word, so 'of' has no source lexeme; P1 names case prepositions among the supplied words. The article of a definite chain is written once, on its last word \(pney ha-mayim\), and English needs it on the first as well, so every supplied 'the' answers to an article in the source. 'of' is owned by no entry. Counts are of this draft and show use, not fitness.
 
 Research notes:
 
 - Proposed 2026-12-13 as a candidate supply rule from the Genesis 1 draft; no approval implied.
 - Borrowed term: 'the' belongs to ha, the written article. Approving the rule approves a supplied \[the\] that differs from the sourced one only by its mark. The alternative is to leave definite chains without it: upon face \[of\] the waters.
-- The check confirms that the anchor is tagged construct and nothing more. Whether the chain is definite is the drafter's reading: Gen.1.2 supplies 'the' before pney tehom, though tehom has no article.
+- The check confirms that the anchor is tagged construct and, for 'the', that the chain it opens ends in a word OSHB tags with the article. An Aramaic determined ending is not counted as an article; that case is open until an Aramaic passage is drafted.
 - Gen.1.21 kol-oph kanaph: OSHB tags oph absolute, so fowl \[of\] wing stands in the draft as a recorded exception.
 - The rule licenses and does not require: kol is a construct word, and the draft writes all the land, not all \[of\] the land.
+- Author, 2026-12-16: 'the' is limited to a chain whose last word has a written article. A chain closed by a name, by elohim or by a suffix goes without it: upon face \[of\] abyss \(1.2\), in image \[of\] elohim \(1.27\), as ruach \[of\] elohim \(1.2\) already did. Two definite chains gained it: to \[the\] dominion \[of\] the day, of the night \(1.16\). An \`exception\` in a draft is not a way round this limit.
 
 ## Supply rule: copula
 

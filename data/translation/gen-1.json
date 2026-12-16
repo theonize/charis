@@ -122,12 +122,6 @@
           "text": "upon"
         },
         {
-          "supplied": true,
-          "text": "the",
-          "rule": "construct",
-          "anchor": "7:0"
-        },
-        {
           "source": "7:0",
           "entry": "panim",
           "text": "face"
@@ -1937,6 +1931,12 @@
           "text": "to"
         },
         {
+          "supplied": true,
+          "text": "the",
+          "rule": "construct",
+          "anchor": "10:1"
+        },
+        {
           "source": "10:1",
           "entry": "memshalah",
           "text": "dominion"
@@ -1995,6 +1995,12 @@
           "source": "15:0",
           "entry": "le",
           "text": "to"
+        },
+        {
+          "supplied": true,
+          "text": "the",
+          "rule": "construct",
+          "anchor": "15:1"
         },
         {
           "source": "15:1",
@@ -3524,12 +3530,6 @@
           "source": "6:0",
           "entry": "be",
           "text": "in"
-        },
-        {
-          "supplied": true,
-          "text": "the",
-          "rule": "construct",
-          "anchor": "6:1"
         },
         {
           "source": "6:1",

@@ -13,7 +13,7 @@ The verifier checks words against `dict.json` and supplied words against the OSH
 
 **1:1** In *beginning*, elohim created the heavens and the land.
 
-**1:2** And the land was tohu and bohu, and darkness [*was*] upon [*the*] face [*of*] abyss, and ruach [*of*] elohim flutter upon [*the*] face [*of*] the waters.
+**1:2** And the land was tohu and bohu, and darkness [*was*] upon face [of] abyss, and ruach [of] elohim flutter upon [the] face [of] the waters.
 
 **1:3** And elohim said, "[*Let*] light be," and light was.
 
@@ -21,7 +21,7 @@ The verifier checks words against `dict.json` and supplied words against the OSH
 
 **1:5** And elohim called to the light "day," and to the darkness [*he*] called "night." And evening was and morning was: day one.
 
-**1:6** And elohim said, "[*Let an*] expanse be in [*the*] midst [*of*] the waters, and [*let it*] be separating between waters to waters."
+**1:6** And elohim said, "[*Let an*] expanse be in [the] midst [of] the waters, and [*let it*] be separating between waters to waters."
 
 **1:7** And elohim made the expanse, and separated between the waters which [*were*] from under to the expanse and between the waters which [*were*] from upon to the expanse; and [*it*] was so.
 
@@ -29,7 +29,7 @@ The verifier checks words against `dict.json` and supplied words against the OSH
 
 **1:9** And elohim said, "[*Let*] the waters from under the heavens [*be*] collected toward one place, and [*let*] the dry land [*be*] seen." And [*it*] was so.
 
-**1:10** And elohim called to the dry land "land," and to [*the*] collection [*of*] the waters [*he*] called "seas." And elohim saw for [*it was*] good.
+**1:10** And elohim called to the dry land "land," and to [the] collection [of] the waters [*he*] called "seas." And elohim saw for [*it was*] good.
 
 **1:11** And elohim said, "[*Let*] the land sprout grass: herb sowing seed, fruit tree making fruit to his kind, which his seed [*is*] in him, upon the land." And [*it*] was so.
 
@@ -37,39 +37,39 @@ The verifier checks words against `dict.json` and supplied words against the OSH
 
 **1:13** And evening was and morning was: [*a*] third day.
 
-**1:14** And elohim said, "[*Let*] luminaries be in [*the*] expanse [*of*] the heavens to separate between the day and between the night, and [*let them*] be to signs and to appointed times and to days and years;
+**1:14** And elohim said, "[*Let*] luminaries be in [the] expanse [of] the heavens to separate between the day and between the night, and [*let them*] be to signs and to appointed times and to days and years;
 
-**1:15** and [*let them*] be to luminaries in [*the*] expanse [*of*] the heavens to shine upon the land." And [*it*] was so.
+**1:15** and [*let them*] be to luminaries in [the] expanse [of] the heavens to shine upon the land." And [*it*] was so.
 
-**1:16** And elohim made the two luminaries, the great [*ones*]: the luminary, the great [*one*], to dominion [*of*] the day, and the luminary, the small [*one*], to dominion [*of*] the night, and the stars.
+**1:16** And elohim made the two luminaries, the great [*ones*]: the luminary, the great [*one*], to [the] dominion [of] the day, and the luminary, the small [*one*], to [the] dominion [of] the night, and the stars.
 
-**1:17** And elohim gave them in [*the*] expanse [*of*] the heavens to shine upon the land,
+**1:17** And elohim gave them in [the] expanse [of] the heavens to shine upon the land,
 
 **1:18** and to rule in the day and in the night, and to separate between the light and between the darkness. And elohim saw for [*it was*] good.
 
 **1:19** And evening was and morning was: [*a*] fourth day.
 
-**1:20** And elohim said, "[*Let*] the waters swarm [*with*] swarmer [*of*] living soul, and [*let*] fowl fly upon the land upon [*the*] face [*of the*] expanse [*of*] the heavens."
+**1:20** And elohim said, "[*Let*] the waters swarm [*with*] swarmer [of] living soul, and [*let*] fowl fly upon the land upon [the] face [of the] expanse [of] the heavens."
 
-**1:21** And elohim created the tannins, the great [*ones*], and all the living soul, the creeping [*one*], which the waters swarmed [*with*], to their kind, and all fowl [*of*] wing to his kind. And elohim saw for [*it was*] good.
+**1:21** And elohim created the tannins, the great [*ones*], and all the living soul, the creeping [*one*], which the waters swarmed [*with*], to their kind, and all fowl [of] wing to his kind. And elohim saw for [*it was*] good.
 
 **1:22** And elohim blessed them, to say, "Bear fruit and multiply and fill the waters in the seas, and [*let*] the fowl multiply in the land."
 
 **1:23** And evening was and morning was: [*a*] fifth day.
 
-**1:24** And elohim said, "[*Let*] the land [*cause to*] go out living soul to her kind: livestock and creeper and beast [*of*] land to her kind." And [*it*] was so.
+**1:24** And elohim said, "[*Let*] the land [*cause to*] go out living soul to her kind: livestock and creeper and beast [of] land to her kind." And [*it*] was so.
 
-**1:25** And elohim made [*the*] beast [*of*] the land to her kind, and the livestock to her kind, and all creeper [*of*] the ground to his kind. And elohim saw for [*it was*] good.
+**1:25** And elohim made [the] beast [of] the land to her kind, and the livestock to her kind, and all creeper [of] the ground to his kind. And elohim saw for [*it was*] good.
 
-**1:26** And elohim said, "[*Let us*] make man in our image, as our likeness; and [*let them*] dominate in [*the*] fish [*of*] the sea, and in [*the*] fowl [*of*] the heavens, and in the livestock, and in all the land, and in all the creeper the [*one*] creeping upon the land."
+**1:26** And elohim said, "[*Let us*] make man in our image, as our likeness; and [*let them*] dominate in [the] fish [of] the sea, and in [the] fowl [of] the heavens, and in the livestock, and in all the land, and in all the creeper the [*one*] creeping upon the land."
 
-**1:27** And elohim created the man in his image; in [*the*] image [*of*] elohim [*he*] created him; male and female [*he*] created them.
+**1:27** And elohim created the man in his image; in image [of] elohim [*he*] created him; male and female [*he*] created them.
 
-**1:28** And elohim blessed them, and elohim said to them, "Bear fruit and multiply and fill the land and subdue her, and dominate in [*the*] fish [*of*] the sea and in [*the*] fowl [*of*] the heavens and in all living [*thing*], the [*one*] creeping upon the land."
+**1:28** And elohim blessed them, and elohim said to them, "Bear fruit and multiply and fill the land and subdue her, and dominate in [the] fish [of] the sea and in [the] fowl [of] the heavens and in all living [*thing*], the [*one*] creeping upon the land."
 
-**1:29** And elohim said, "Behold, [*I have*] given to you all herb sowing seed which [*is*] upon [*the*] face [*of*] all the land, and all the tree which in him [*is*] fruit [*of a*] tree sowing seed: to you [*it will*] be to food;
+**1:29** And elohim said, "Behold, [*I have*] given to you all herb sowing seed which [*is*] upon [the] face [of] all the land, and all the tree which in him [*is*] fruit [of *a*] tree sowing seed: to you [*it will*] be to food;
 
-**1:30** and to all beast [*of*] the land, and to all fowl [*of*] the heavens, and to all creeping upon the land which in him [*is*] living soul, all green herb to food." And [*it*] was so.
+**1:30** and to all beast [of] the land, and to all fowl [of] the heavens, and to all creeping upon the land which in him [*is*] living soul, all green herb to food." And [*it*] was so.
 
 **1:31** And elohim saw all which [*he*] made, and behold, [*it was*] exceedingly good. And evening was and morning was: the sixth day.
 
@@ -96,7 +96,7 @@ The second pass: what each rule supplied. A rule's wording, check and open quest
 | Rule | Status | Words supplied |
 |---|---|---|
 | `auxiliary` | candidate | 6: be 2, cause to 1, caused to 1, have 1, will 1 |
-| `construct` | candidate | 42: of 26, the 16 |
+| `construct` | decided | 42: of 26, the 16 |
 | `copula` | candidate | 22: was 8, it 7, is 5, were 2 |
 | `indefinite` | candidate | 6: a 5, an 1 |
 | `subject` | candidate | 18: it 8, he 5, them 3, I 1, us 1 |
