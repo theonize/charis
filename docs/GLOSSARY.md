@@ -614,9 +614,9 @@ Grammatical forms:
 
 - None recorded.
 
-Alternate rendering: **create** (candidate)
+Alternate rendering: **create** (decided)
 
-- Decision: None (human review required)
+- Decision: Matt Currier — 2026-12-16: Alternate "create" and its listed forms approved by the author, who answered yes to the question whether to approve it for bara limited to the Qal and Niphal, after being shown the senses of the other stems. The limit is part of the approval: the Piel \(Josh.17.15, Josh.17.18, Ezek.21.24 twice, Ezek.23.47\) and the Hiphil 1254 b \(1Sam.2.29\) keep bara until they are settled. The primary rendering bara, the Greek correspondence and the homonym question are unchanged.
 - Rationale: The earlier dictionary rendered this lemma create: the divine-making verb, whose Qal subject is always Elohim. Make was rejected as the claim of asah \(H6213\) and fashion as the claim of yatsar \(H3335\). Carried as a candidate alternate beside the decided loanword bara; it does not alter that decision.
 - past: created
 - pastParticiple: created
@@ -632,6 +632,7 @@ Research notes:
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`create\`\): the term create, as a candidate alternate. That entry was marked applied and decided \(2026-07-25\); no earlier approval is carried forward. The decision recorded on this entry \(the loanword bara, 2026-10-29\) is unchanged.
 - The earlier entry also listed createth, creator, creators and creation. Createth is an archaic third-person inflection for which the glossary has no form slot beside creates; creator, creators and creation are derived nouns, not grammatical forms. None is carried.
 - The earlier research named κτίζω as the Greek counterpart to research.
+- Selection, author 2026-12-16: create stands for the Qal \(38 tokens\) and the Niphal \(10\); bara stands for the Piel \(5, cut or clear\) and the Hiphil 1254 b \(1, fatten\). Main-text word tokens in OSHB; counts establish distribution, not semantic fit. The verifier does not check the stem of an alternate, so a draft that reaches one of those six places must be checked by hand. The loanword rule of P4 was weighed: the two senses are divided by stem, and no passage was found that plays on both, though none was searched for systematically.
 
 ## barak
 

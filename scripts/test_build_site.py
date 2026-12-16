@@ -19,7 +19,7 @@ class BuildSiteTests(unittest.TestCase):
         gen1 = self.passages[0]
         self.assertEqual((gen1['book'], gen1['chapter'], len(gen1['verses'])), ('Gen', 1, 31))
         first = gen1['verses'][0]
-        self.assertEqual(first['text'], 'In reshith, elohim bara the heavens and the land.')
+        self.assertEqual(first['text'], 'In reshith, elohim created the heavens and the land.')
         sourced = [t for t in first['tokens'] if not t['supplied']]
         self.assertTrue(all(t['entry'] and t['surface'] for t in sourced))
         strongs = {t['entry']: t['strongs'] for t in sourced}

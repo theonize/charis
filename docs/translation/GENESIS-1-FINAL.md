@@ -4,7 +4,7 @@
 
 **Approved vocabulary and rules only, but still a draft: the word order and the choice of forms have not been approved, and this is not published Charis text.** Words supplied under an approved rule are in `[brackets]`. Hebrew stands where no approved English exists. It fills in as `dict.json` is approved; the pre-reading track shows the proposals.
 
-**1:1** In reshith, elohim bara the heavens and the land.
+**1:1** In reshith, elohim created the heavens and the land.
 
 **1:2** And the land was tohu and bohu, and darkness upon face abyss, and ruach elohim flutter upon face the waters.
 
@@ -44,7 +44,7 @@
 
 **1:20** And elohim said, "the waters swarm swarmer living soul, and fowl fly upon the land upon face expanse the heavens."
 
-**1:21** And elohim bara the tannins, the great, and all the living soul, the creeping, which the waters swarmed, to their kind, and all fowl wing to his kind. And elohim saw for good.
+**1:21** And elohim created the tannins, the great, and all the living soul, the creeping, which the waters swarmed, to their kind, and all fowl wing to his kind. And elohim saw for good.
 
 **1:22** And elohim blessed them, to say, "Bear fruit and multiply and fill the waters in the seas, and the fowl multiply in the land."
 
@@ -56,7 +56,7 @@
 
 **1:26** And elohim said, "make man in our image, as our likeness; and dominate in fish the sea, and in fowl the heavens, and in the livestock, and in all the land, and in all the creeper the creeping upon the land."
 
-**1:27** And elohim bara the man in his image; in image elohim bara him; male and female bara them.
+**1:27** And elohim created the man in his image; in image elohim created him; male and female created them.
 
 **1:28** And elohim blessed them, and elohim said to them, "Bear fruit and multiply and fill the land and subdue her, and dominate in fish the sea and in fowl the heavens and in all living, the creeping upon the land."
 
@@ -69,5 +69,5 @@
 ## Held back from this track
 
 - **Supplied terms left out**: 119 of 119, under 8 rules not approved (`auxiliary` 6, `construct` 42, `copula` 22, `indefinite` 6, `subject` 18, `substantive` 8, `valency` 2, `volitive` 15)
-- **Proposed alternates replaced by the approved term**: 6
+- **Proposed alternates replaced by the approved term**: 1
 - **Words shown in Hebrew**: 0 with a proposed rendering, 0 with none

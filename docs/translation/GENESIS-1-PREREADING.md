@@ -11,7 +11,7 @@
 
 The verifier checks words against `dict.json` and supplied words against the OSHB tags of the source word that triggers them. It does not check that a choice is right. The approved words alone are in the final track.
 
-**1:1** In *beginning*, elohim *created* the heavens and the land.
+**1:1** In *beginning*, elohim created the heavens and the land.
 
 **1:2** And the land was tohu and bohu, and darkness [*was*] upon [*the*] face [*of*] abyss, and ruach [*of*] elohim flutter upon [*the*] face [*of*] the waters.
 
@@ -51,7 +51,7 @@ The verifier checks words against `dict.json` and supplied words against the OSH
 
 **1:20** And elohim said, "[*Let*] the waters swarm [*with*] swarmer [*of*] living soul, and [*let*] fowl fly upon the land upon [*the*] face [*of the*] expanse [*of*] the heavens."
 
-**1:21** And elohim *created* the tannins, the great [*ones*], and all the living soul, the creeping [*one*], which the waters swarmed [*with*], to their kind, and all fowl [*of*] wing to his kind. And elohim saw for [*it was*] good.
+**1:21** And elohim created the tannins, the great [*ones*], and all the living soul, the creeping [*one*], which the waters swarmed [*with*], to their kind, and all fowl [*of*] wing to his kind. And elohim saw for [*it was*] good.
 
 **1:22** And elohim blessed them, to say, "Bear fruit and multiply and fill the waters in the seas, and [*let*] the fowl multiply in the land."
 
@@ -63,7 +63,7 @@ The verifier checks words against `dict.json` and supplied words against the OSH
 
 **1:26** And elohim said, "[*Let us*] make man in our image, as our likeness; and [*let them*] dominate in [*the*] fish [*of*] the sea, and in [*the*] fowl [*of*] the heavens, and in the livestock, and in all the land, and in all the creeper the [*one*] creeping upon the land."
 
-**1:27** And elohim *created* the man in his image; in [*the*] image [*of*] elohim [*he*] *created* him; male and female [*he*] *created* them.
+**1:27** And elohim created the man in his image; in [*the*] image [*of*] elohim [*he*] created him; male and female [*he*] created them.
 
 **1:28** And elohim blessed them, and elohim said to them, "Bear fruit and multiply and fill the land and subdue her, and dominate in [*the*] fish [*of*] the sea and in [*the*] fowl [*of*] the heavens and in all living [*thing*], the [*one*] creeping upon the land."
 
@@ -80,16 +80,11 @@ Each is a candidate in `dict.json`. The final track shows the approved term inst
 | Verse | Source | Entry | Shown here | Approved term | Other candidates | Why it is tried here |
 |---|---|---|---|---|---|---|
 | `Gen.1.1` | רֵאשִׁית | `reshith` | *beginning* | reshith | — | tried to hear beginning against the loanword; the Hebrew has no article, so none is supplied |
-| `Gen.1.1` | בָּרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
-| `Gen.1.21` | יִּבְרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
-| `Gen.1.27` | יִּבְרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
-| `Gen.1.27` | בָּרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
-| `Gen.1.27` | בָּרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
 
 ## Verification summary
 
 - **Verses verified**: 31
-- **Source morphemes**: 675, each used once: 669 with an approved term, 6 with a proposed one, 0 with no English yet
+- **Source morphemes**: 675, each used once: 674 with an approved term, 1 with a proposed one, 0 with no English yet
 - **Unrendered source markers (P1)**: 26 (e.g. `et` H853)
 - **Supplied English terms (`[bracketed]`)**: 119, each licensed by a supply rule (2 by a recorded exception to the rule's check)
 - **Recorded alternate selections**: 6
