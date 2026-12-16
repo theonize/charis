@@ -113,7 +113,7 @@ A draft may apply candidate rules so that the author can judge them in context; 
 
 What the verifier does not establish:
 
-- **A rule's trigger is not checked, only its tags.** The check reads the OSHB tags of one source word, and for `chainArticle` those of the construct chain it opens. It cannot tell a volitive imperfect from a future, a chain made definite by a name or a suffix from an indefinite one, or whether a clause is verbless; the copula rule has no check at all. A supplied word that passes is licensed, not shown to be right.
+- **A rule's trigger is not checked, only its tags.** The check reads the OSHB tags of one source word, and for `chainArticle` those of the construct chain it opens. It cannot tell a volitive imperfect from a future, a chain made definite by a suffix or an unarticled name from an indefinite one, or whether a clause is verbless; the copula rule has no check at all. A supplied word that passes is licensed, not shown to be right.
 - **Candidate rules are proposals.** That a draft verifies under a candidate rule says nothing about whether the rule will be approved.
 - **Form choice is not checked against morphology.** Any listed form of the owning entry passes, whether or not it suits the token's tense, number or person.
 - **Word order, sense and punctuation are the drafter's.** A passing draft is P1-consistent in its unbracketed words and rule-licensed in its bracketed ones, and nothing more. It is a draft for the author's review, not approved text.

@@ -140,8 +140,8 @@ def chain_ends_with_article(morphologies, start):
     """Whether the construct chain that opens at word `start` of a verse ends in a word with the article.
 
     Hebrew writes the article of a definite chain once, on its last word. The chain runs on while each word
-    is in the construct state. A suffix, a preposition or a conjunction closes it, and so does a name: what
-    is definite without a written article does not count here.
+    is in the construct state. A suffix, a preposition or a conjunction closes it. Only a written article
+    counts: a name has one in the cave of the Machpelah (Gen.23.9) and none in the land of Egypt.
     """
     for index in range(start, len(morphologies)):
         segments = morphologies[index][1:].split('/')
@@ -253,6 +253,10 @@ def check_supplied(tok, rules, morphemes, by_id):
     reason = tok.get('exception')
     if reason is not None and (not isinstance(reason, str) or not reason.strip() or '\n' in reason or '\r' in reason):
         return f"rule {rule['id']}: exception must say why the trigger holds, in one line", None, None
+    if any('chainArticle' in option for c in failed for option in c):
+        # Read off the written article, so there is no judgement for an exception to record.
+        return (f"rule {rule['id']}: {tok['text']!r} at {tok['anchor']} needs a construct chain that ends with the article "
+                f"({anchor['default']}: {describe_features(features)}); no exception is allowed"), None, None
     if failed and not reason:
         return (f"rule {rule['id']}: the check does not hold for {tok['text']!r} at {tok['anchor']} "
                 f"({anchor['default']}: {describe_features(features)}); fix the word or anchor, or record an `exception`"), None, None

@@ -221,12 +221,23 @@ class HybridTranslateTests(unittest.TestCase):
             (True, 'HR/Ncfsc', 'HTd/Ncmsa', 'HC/To'),
             (False, 'HNcbpc', 'HNcbsa', 'HTd/Ncmsa'),       # the chain closes before the article
             (False, 'HR/Ncmsc', 'HNcmpa'), (False, 'HNcmsc', 'HNp', 'HTd/Ncmsa'),
+            (True, 'HNcfsc', 'HTd/Np'),                     # cave of the Machpelah (Gen.23.9)
             (False, 'HNcmsc/Sp3ms', 'HTd/Ncmsa'),           # a suffix closes it
             (False, 'HNcmsc', 'HRd/Ncmsa'), (False, 'HNcmsa', 'HTd/Ncmsa'), (False, 'HNcbpc'),
         ]:
             self.assertEqual(ht.chain_ends_with_article(chain, 0), expected, chain)
         self.assertTrue(ht.condition_holds({'chainArticle': True}, {'chainArticle': True}))
         self.assertFalse(ht.condition_holds({'chainArticle': True}, ht.morph_features('HNcbpc', 'Ncbpc')))
+
+    def test_no_exception_admits_the_article_where_the_chain_writes_none(self):
+        rules = {'r': {'id': 'r', 'status': 'decided', 'check': [{'state': ['construct']}],
+                       'words': [{'word': 'the', 'entry': 'ha', 'when': [{'chainArticle': True}]}]}}
+        for ends, reason, message in [(True, None, None), (True, 'x', 'stale exception'), (False, None, 'no exception is allowed'),
+                                      (False, 'definite in sense', 'no exception is allowed')]:
+            features = {**ht.morph_features('HNcbpc', 'Ncbpc'), 'chainArticle': ends}
+            token = supplied('the', 'r', '1:0', **({'exception': reason} if reason else {}))
+            error = ht.check_supplied(token, rules, {'1:0': {'default': 'face', 'features': features}}, ENTRIES)[0]
+            self.assertTrue(error is None if message is None else message in error, error)
 
     def test_the_marks_around_a_word_are_punctuation_and_nothing_else(self):
         # `lead` and `punct` are printed as they stand. A word there would have no source and no mark (P1).
