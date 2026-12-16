@@ -4280,6 +4280,12 @@ Grammatical forms:
 
 - plural: spirits
 
+Alternate rendering: **gale** (candidate)
+
+- Decision: None (human review required)
+- Rationale: Moving air where the text itself marks it as strong: strong, great, east, or driving something \(Exod.14.21, 1Kgs.19.11, Jonah.1.4\). Collapse test: spirit alone gives Exod.14.21 a strong east spirit. Not for the four of Ezek.37.9, the breeze of Gen.3.8 or the air of Job.41.8, which stay spirit; Gen.8.1 stays spirit too, since it recalls Gen.1.2. Cost: the reader no longer sees that the gale at the sea and the spirit of Gen.1.2 are one word. λαῖλαψ \(MARK.4.37, no entry\) might also claim the term.
+- plural: gales
+
 Research notes:
 
 - Gen.1.2 has construct Ncbsc and a feminine singular participle. Divine spirit versus wind from God remains a syntactic/exegetical question, not permission to switch the rendering.
@@ -4289,7 +4295,8 @@ Research notes:
 - The earlier dictionary recorded Strong's G4151; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
 - Reopened and decided again 2026-12-16 on the author's instruction: the loanword ruach \(plural ruachot\), approved 2026-11-28, is withdrawn, and spirit moves from candidate alternate to primary rendering. The loanword is a comparator here, not a rendering.
 - The alternate wind is withdrawn on the author's instruction of 2026-12-16: the term goes to anemos \(ἄνεμος\). It is a comparator here, not a rendering. Spirit stands for moving air as well \(Gen.8.1, Exod.14.21\) unless another alternate is approved.
-- Open question: the author asked on 2026-12-16 whether gale would do as an alternate for moving air. It suits a strong wind \(Exod.14.21, 1Kgs.19.11\) and strains at the four winds \(Ezek.37.9\), the breeze of Gen.3.8 and the air of Job.41.8. Not proposed yet.
+- Gale was raised by the author on 2026-12-16 and entered as a candidate on the author's yes, for strong winds only; this is not an approval.
+- Open question: approve gale as an alternate for strong winds?
 
 ## shaken
 
