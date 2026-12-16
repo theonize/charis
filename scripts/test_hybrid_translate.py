@@ -214,6 +214,20 @@ class HybridTranslateTests(unittest.TestCase):
         self.assertFalse(ht.condition_holds({'pos': ['noun'], 'article': False}, ht.morph_features('HRd/Ncmsa', 'Ncmsa')))
         self.assertFalse(ht.condition_holds({'stem': ['qal']}, ht.morph_features('AVqp3ms', 'Vqp3ms')))
 
+    def test_a_chain_has_the_article_its_last_word_writes(self):
+        for expected, *chain in [
+            (True, 'HR/Ncbpc', 'HTd/Ncmpa'),                # face of the waters
+            (True, 'HNcbpc', 'HNcmsc', 'HTd/Ncmpa'),        # face of expanse of the heavens
+            (True, 'HR/Ncfsc', 'HTd/Ncmsa', 'HC/To'),
+            (False, 'HNcbpc', 'HNcbsa', 'HTd/Ncmsa'),       # the chain closes before the article
+            (False, 'HR/Ncmsc', 'HNcmpa'), (False, 'HNcmsc', 'HNp', 'HTd/Ncmsa'),
+            (False, 'HNcmsc/Sp3ms', 'HTd/Ncmsa'),           # a suffix closes it
+            (False, 'HNcmsc', 'HRd/Ncmsa'), (False, 'HNcmsa', 'HTd/Ncmsa'), (False, 'HNcbpc'),
+        ]:
+            self.assertEqual(ht.chain_ends_with_article(chain, 0), expected, chain)
+        self.assertTrue(ht.condition_holds({'chainArticle': True}, {'chainArticle': True}))
+        self.assertFalse(ht.condition_holds({'chainArticle': True}, ht.morph_features('HNcbpc', 'Ncbpc')))
+
     def test_the_marks_around_a_word_are_punctuation_and_nothing_else(self):
         # `lead` and `punct` are printed as they stand. A word there would have no source and no mark (P1).
         def errors_after(index, **fields):

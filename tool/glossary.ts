@@ -25,7 +25,7 @@ export interface Entry {
   alternates?: Alternate[]
 }
 /** What the OSHB morphology of an anchoring source word must show; every key given must hold. */
-export interface MorphCondition { pos?: string[]; state?: string[]; stem?: string[]; conjugation?: string[]; person?: string[]; number?: string[]; article?: boolean }
+export interface MorphCondition { pos?: string[]; state?: string[]; stem?: string[]; conjugation?: string[]; person?: string[]; number?: string[]; article?: boolean; chainArticle?: boolean }
 /** A word a supply rule may add. With no entry it is reserved: no entry may own that spelling. */
 export interface SupplyWord { word: string; entry?: string; when?: MorphCondition[] }
 /** The only licence for an English word with no source lexeme (P1, I9): human-gated like an alternate. */

@@ -84,7 +84,8 @@
         "conjugation": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["perfect", "sequential perfect", "imperfect", "sequential imperfect", "cohortative", "jussive", "imperative", "participle active", "participle passive", "infinitive absolute", "infinitive construct"]}},
         "person": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["1", "2", "3"]}},
         "number": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["singular", "plural", "dual"]}},
-        "article": {"type": "boolean", "description": "Whether the anchoring word carries the article, written or heard in a preposition's vowel."}
+        "article": {"type": "boolean", "description": "Whether the anchoring word carries the article, written or heard in a preposition's vowel."},
+        "chainArticle": {"type": "boolean", "description": "Whether the construct chain that opens at the anchoring word ends in a word that carries the article. A chain closed by a name or a suffix does not count as having it."}
       }
     },
     "supplyWord": {

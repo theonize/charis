@@ -22,6 +22,7 @@ const anyOf = (values: string[]) => values.length > 1 ? `${values.slice(0, -1).j
 const condition = (c: MorphCondition) => [
   c.pos && anyOf(c.pos), c.state && `${anyOf(c.state)} state`, c.stem && `stem ${anyOf(c.stem)}`, c.conjugation && `conjugation ${anyOf(c.conjugation)}`,
   c.person && `person ${anyOf(c.person)}`, c.number && `${anyOf(c.number)}`, c.article === undefined ? '' : c.article ? 'with the article' : 'without the article',
+  c.chainArticle === undefined ? '' : `opening a chain that ends ${c.chainArticle ? 'with' : 'without'} the article`,
 ].filter(Boolean).join(', ')
 const conditions = (list: MorphCondition[]) => list.map(condition).join('; or ')
 

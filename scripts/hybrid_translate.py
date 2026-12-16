@@ -136,9 +136,28 @@ def morph_features(morphology, segment):
     return features
 
 
+def chain_ends_with_article(morphologies, start):
+    """Whether the construct chain that opens at word `start` of a verse ends in a word with the article.
+
+    Hebrew writes the article of a definite chain once, on its last word. The chain runs on while each word
+    is in the construct state. A suffix, a preposition or a conjunction closes it, and so does a name: what
+    is definite without a written article does not count here.
+    """
+    for index in range(start, len(morphologies)):
+        segments = morphologies[index][1:].split('/')
+        if index > start:
+            if segments[0][:1] in ('C', 'R'):
+                return False
+            if 'Td' in segments:
+                return True
+        if morph_features(morphologies[index], segments[-1])['state'] != 'construct':
+            return False
+    return False
+
+
 def condition_holds(condition, features):
     """Every key of a morphCondition must hold; a listed key holds when the word has any of its values."""
-    return all(features['article'] == wanted if key == 'article' else features.get(key) in wanted
+    return all(features.get(key, False) == wanted if isinstance(wanted, bool) else features.get(key) in wanted
                for key, wanted in condition.items())
 
 
@@ -147,6 +166,8 @@ def describe_features(features):
     if features['person'] or features['number']:
         named.append(f"{features['person'] or ''}{features['gender'] or ''}{(features['number'] or '')[:1]}")
     named.append('with the article' if features['article'] else 'no article')
+    if features['state'] == 'construct' and 'chainArticle' in features:
+        named.append(f"chain ends {'with' if features['chainArticle'] else 'without'} the article")
     return ', '.join(named)
 
 
@@ -298,6 +319,7 @@ def extract_chapter_morphemes(book, chapter, root=ROOT):
         silent_count = 0
         for w_idx, row in enumerate(verses[verse_num], start=1):
             pieces = pt.render_token(row, index)
+            chain_article = chain_ends_with_article([r['morphology'] for r in verses[verse_num]], w_idx - 1)
             m_idx = 0
             for piece in pieces:
                 if piece.get('silent'):
@@ -315,7 +337,7 @@ def extract_chapter_morphemes(book, chapter, root=ROOT):
                     'component': piece.get('component'),
                     'morphology': row['morphology'],
                     'segment': piece.get('segment'),
-                    'features': morph_features(row['morphology'], piece.get('segment')),
+                    'features': {**morph_features(row['morphology'], piece.get('segment')), 'chainArticle': chain_article},
                     'surface': row['surface'],
                     'allowed': primary,
                     'alternates': alternates,
