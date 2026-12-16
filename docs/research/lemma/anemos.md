@@ -18,7 +18,7 @@ No prior entry. `wind` was a candidate alternate of `ruach` until the author dro
 - `gale`, `blast`: comparators only. Neither suits the four winds (MATT.24.31) or a wind of teaching (EPH.4.14).
 
 ## Neighbours
-- `πνεῦμα` is `spirit`, with H7307. `πνοή` is `breath`, with H5397.
+- `πνεῦμα` is `ruach`, with H7307. `πνοή` is `breath`, with H5397.
 - `λαῖλαψ` (3 tokens) stands beside ἄνεμος in MARK.4.37; `θύελλα` (HEB only); `πνέω` (7 tokens), to blow. None has an entry.
 - `H5591` (24 tokens) and `H5492` (16 tokens) are the Hebrew storm words. Neither has an entry.
 
@@ -32,6 +32,6 @@ No prior entry. `wind` was a candidate alternate of `ruach` until the author dro
 
 ## Open questions for the author
 1. Which Hebrew lemma, if any, should stand with ἄνεμος, given that H7307 is taken?
-2. The New Testament's four winds (MATT.24.31) and the Hebrew four of H7307 (Zech.2.10, Zech.6.5, Ezek.37.9) now read differently: winds and spirits. Is that loss acceptable?
+2. The New Testament's four winds (MATT.24.31) and the Hebrew four of H7307 (Zech.2.10, Zech.6.5, Ezek.37.9) now read differently: winds and ruachot. Is that loss acceptable?
 
 *Counts show distribution only, not meaning; reference English is not Charis vocabulary.*

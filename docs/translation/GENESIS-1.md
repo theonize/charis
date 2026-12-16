@@ -6,7 +6,7 @@
 
 **1:1** in reshith bara elohim the heavens and the land
 
-**1:2** and the land be tohu and bohu and darkness upon face abyss and spirit elohim flutter upon face the waters
+**1:2** and the land be tohu and bohu and darkness upon face abyss and ruach elohim flutter upon face the waters
 
 **1:3** and say elohim be light and be light
 
@@ -81,7 +81,6 @@ Per-occurrence selection is not recorded yet (P1), so these occurrences show the
 - erets: 20
 - hayah: 27
 - reshith: 1
-- ruach: 1
 
 ## Candidate renderings used
 

@@ -6,7 +6,7 @@
 
 **1:1** In reshith, elohim bara the heavens and the land.
 
-**1:2** And the land was tohu and bohu, and darkness upon face abyss, and spirit elohim flutter upon face the waters.
+**1:2** And the land was tohu and bohu, and darkness upon face abyss, and ruach elohim flutter upon face the waters.
 
 **1:3** And elohim said, "light be," and light was.
 

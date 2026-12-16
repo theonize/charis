@@ -13,7 +13,7 @@ The verifier checks words against `dict.json` and supplied words against the OSH
 
 **1:1** In *beginning*, elohim *created* the heavens and the *earth*.
 
-**1:2** And the *earth* was tohu and bohu, and darkness [*was*] upon [*the*] face [*of*] abyss, and spirit [*of*] elohim flutter upon [*the*] face [*of*] the waters.
+**1:2** And the *earth* was tohu and bohu, and darkness [*was*] upon [*the*] face [*of*] abyss, and ruach [*of*] elohim flutter upon [*the*] face [*of*] the waters.
 
 **1:3** And elohim said, "[*Let*] light be," and light was.
 

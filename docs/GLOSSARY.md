@@ -223,7 +223,7 @@ Grammatical forms:
 Research notes:
 
 - Open question: which Hebrew lemma, if any, should stand with ἄνεμος, given that H7307 is taken?
-- The four winds of MATT.24.31 and the four of H7307 \(Zech.2.10, Ezek.37.9\) now read differently, winds and spirits: a known loss of the allocation.
+- The four winds of MATT.24.31 and the four of H7307 \(Zech.2.10, Ezek.37.9\) now read differently, winds and ruachot: a known loss of the allocation.
 - Research: docs/research/lemma/anemos.md
 
 ## angelos
@@ -3419,7 +3419,7 @@ Research notes:
 - Open question: the Aramaic H5396 \(one token, Dan.5.23\) looks like the same word; should it join this entry?
 - The verb H5301 of Gen.2.7 has no entry. Breathe is not a form of this noun and is not claimed here.
 - Research: docs/research/lemma/neshamah.md
-- With the pairing decided, Acts.2.2 has a violent breath, beside the spirit of Acts.2.4.
+- With the pairing decided, Acts.2.2 has a violent breath, beside the ruach of Acts.2.4.
 
 ## oklah
 
@@ -4250,9 +4250,9 @@ Research notes:
 
 ## ruach
 
-- Rendering: **spirit** (translation; decided)
-- Rendering decision: Matt Currier — 2026-12-16: Primary rendering "spirit" approved by the author's explicit instruction of 2026-12-16 \(yes, 'spirit' for ruach and pneuma, 'wind' as an alternate as long as nothing else demands it; 'breath' for neshamah and πνοή\), replacing the loanword ruach. The plural "spirits" is its regular inflection, listed by the assistant. The alternate wind was not approved then, because the author's condition was not met, and was withdrawn later the same day; open questions in notes remain open.
-- Rationale: Spirit for H7307 and πνεῦμα across their range: the spirit of elohim, the inward spirit \(Ps.51.12\), and, with strain, moving air \(Gen.8.1, Exod.14.21, where it reads a strong east spirit\). Ezek.37.9 repeats H7307 four times, once in the plural; one term keeps the repetition visible. Breath belongs to neshamah \(H5397\), which stands beside this lemma in Gen.7.22 and 2Sam.22.16. H7307: 378 tokens in 348 verses \(main text\). Counts establish distribution, not semantic fit.
+- Rendering: **ruach** (transliteration; decided)
+- Rendering decision: Matt Currier — 2026-12-16: Primary rendering "ruach" with its plural "ruachot" restored for H7307 and πνεῦμα by the author's explicit instruction of 2026-12-16 \("yes", to adding the loanword rule to the premises, returning ruach and πνεῦμα to the loanword, and dropping gale\). It replaces "spirit", approved earlier the same day. The correspondence decision of 2026-12-15 is unchanged; open questions in notes remain open.
+- Rationale: Kept as a loanword under P4: H7307 has two real senses, spirit and wind, the text draws on both, and no single English word carries them. Ezek.37.9 repeats it four times, once in the plural, across both senses; John 3.8 does the same with πνεῦμα. Gen.8.1 and Exod.14.21 are moving air, Ps.51.12 the inward ruach, and Gen.1.2 is disputed between the two, which the loanword leaves open. The cost falls on the New Testament, where πνεῦμα is ruach throughout. Breath belongs to neshamah \(H5397\), which stands beside this lemma in Gen.7.22 and 2Sam.22.16, and wind to anemos \(ἄνεμος\). H7307: 378 tokens in 348 verses \(main text\). Counts establish distribution, not semantic fit.
 - Correspondence: **decided** — Proposed ruach–πνεῦμα pairing carried from the earlier research as a candidate. Both cover moving air as breath or wind and as animating or divine spirit. The earlier dictionary records this pairing as a user decision of 2026-11-06; it is carried as a candidate, not as an approval. πνεῦμα has 379 MorphGNT tokens. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 \(inspected\) reads πνεῦμα θεοῦ for רוח אלהים. ἄνεμος is the minor rival \(20 shared verses\), as at Exod.14.21 \(inspected\). In the verses compared, πνεῦμα stands in 178 of the 232 with H7307, and H7307 in 178 of the 188 with πνεῦμα. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 - Correspondence decision: Matt Currier — 2026-12-15: Correspondence H7307 ↔ πνεῦμα accepted on the author's instruction of 2026-12-15 \("you can accept more obvious ones and we can discuss the tricky ones"\). The assistant judged which pairings were obvious; the author confirmed the resulting list of 56, this one among them. Alternates and suggested counterparts remain separately gated; open questions in notes remain open.
 
@@ -4278,13 +4278,7 @@ Manual Hebrew headword label; not source-verified. Source identity: H7307 (check
 
 Grammatical forms:
 
-- plural: spirits
-
-Alternate rendering: **gale** (candidate)
-
-- Decision: None (human review required)
-- Rationale: Moving air where the text itself marks it as strong: strong, great, east, or driving something \(Exod.14.21, 1Kgs.19.11, Jonah.1.4\). Collapse test: spirit alone gives Exod.14.21 a strong east spirit. Not for the four of Ezek.37.9, the breeze of Gen.3.8 or the air of Job.41.8, which stay spirit; Gen.8.1 stays spirit too, since it recalls Gen.1.2. Cost: the reader no longer sees that the gale at the sea and the spirit of Gen.1.2 are one word. λαῖλαψ \(MARK.4.37, no entry\) might also claim the term.
-- plural: gales
+- plural: ruachot
 
 Research notes:
 
@@ -4293,10 +4287,8 @@ Research notes:
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
 - Imported 2026-11-28 from the pre-reset dictionary \(git 710dad4, entry \`ruach\`\): the πνεῦμα pairing and the spirit and wind terms, as candidates.
 - The earlier dictionary recorded Strong's G4151; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
-- Reopened and decided again 2026-12-16 on the author's instruction: the loanword ruach \(plural ruachot\), approved 2026-11-28, is withdrawn, and spirit moves from candidate alternate to primary rendering. The loanword is a comparator here, not a rendering.
-- The alternate wind is withdrawn on the author's instruction of 2026-12-16: the term goes to anemos \(ἄνεμος\). It is a comparator here, not a rendering. Spirit stands for moving air as well \(Gen.8.1, Exod.14.21\) unless another alternate is approved.
-- Gale was raised by the author on 2026-12-16 and entered as a candidate on the author's yes, for strong winds only; this is not an approval.
-- Open question: approve gale as an alternate for strong winds?
+- Decision history: the loanword was approved 2026-11-28; replaced by spirit, spirits on 2026-12-16; and restored later that day on the author's instruction, under the loanword rule added to P4. Spirit, wind and gale were each proposed as alternates and withdrawn. All three are comparators here, not renderings; wind belongs to anemos, and the others are unowned.
+- Ruachot is supported by the plural surface in Ezek.37.9. It is an approved form of this entry, not a transliteration convention.
 
 ## shaken
 
