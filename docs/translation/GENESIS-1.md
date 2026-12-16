@@ -6,7 +6,7 @@
 
 **1:1** in reshith bara elohim the heavens and the land
 
-**1:2** and the land be tohu and bohu and darkness upon face abyss and ruach elohim flutter upon face the waters
+**1:2** and the land be tohu and bohu and darkness upon face abyss and spirit elohim flutter upon face the waters
 
 **1:3** and say elohim be light and be light
 

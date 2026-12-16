@@ -13,7 +13,7 @@ The verifier checks words against `dict.json` and supplied words against the OSH
 
 **1:1** In *beginning*, elohim *created* the heavens and the *earth*.
 
-**1:2** And the *earth* was tohu and bohu, and darkness [*was*] upon [*the*] face [*of*] abyss, and *spirit* [*of*] elohim flutter upon [*the*] face [*of*] the waters.
+**1:2** And the *earth* was tohu and bohu, and darkness [*was*] upon [*the*] face [*of*] abyss, and spirit [*of*] elohim flutter upon [*the*] face [*of*] the waters.
 
 **1:3** And elohim said, "[*Let*] light be," and light was.
 
@@ -83,7 +83,6 @@ Each is a candidate in `dict.json`. The final track shows the approved term inst
 | `Gen.1.1` | בָּרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
 | `Gen.1.1` | אָרֶץ | `erets` | *earth* | land | — | the world as a whole, paired with the heavens |
 | `Gen.1.2` | אָרֶץ | `erets` | *earth* | land | — | the same whole as in 1:1, before the dry land is named land in 1:10 |
-| `Gen.1.2` | רוּחַ | `ruach` | *spirit* | ruach | wind | contested: spirit and wind are both defended here, and either one interprets the verse |
 | `Gen.1.15` | אָרֶץ | `erets` | *earth* | land | — | the world as a whole, lit from the heavens; land is equally possible after 1:10 |
 | `Gen.1.17` | אָרֶץ | `erets` | *earth* | land | — | the world as a whole, lit from the heavens; land is equally possible after 1:10 |
 | `Gen.1.21` | יִּבְרָא | `bara` | *created* | bara | — | the subject is elohim; tried to hear create against the loanword |
@@ -94,10 +93,10 @@ Each is a candidate in `dict.json`. The final track shows the approved term inst
 ## Verification summary
 
 - **Verses verified**: 31
-- **Source morphemes**: 675, each used once: 664 with an approved term, 11 with a proposed one, 0 with no English yet
+- **Source morphemes**: 675, each used once: 665 with an approved term, 10 with a proposed one, 0 with no English yet
 - **Unrendered source markers (P1)**: 26 (e.g. `et` H853)
 - **Supplied English terms (`[bracketed]`)**: 119, each licensed by a supply rule (2 by a recorded exception to the rule's check)
-- **Recorded alternate selections**: 11
+- **Recorded alternate selections**: 10
 
 ### Supply rules used
 
@@ -131,7 +130,6 @@ Each of these supplied words fails its rule's check on the OSHB tags and records
 | `Gen.1.1` | `2:0` | `bara` | `create` | created |
 | `Gen.1.1` | `7:1` | `erets` | `earth` | earth |
 | `Gen.1.2` | `1:2` | `erets` | `earth` | earth |
-| `Gen.1.2` | `9:1` | `ruach` | `spirit` | spirit |
 | `Gen.1.15` | `7:1` | `erets` | `earth` | earth |
 | `Gen.1.17` | `8:1` | `erets` | `earth` | earth |
 | `Gen.1.21` | `1:1` | `bara` | `create` | created |

@@ -48,7 +48,7 @@ The provisional output therefore prints **base token glosses only**. It neither 
 
 1. The base loanword **bara** is now chosen for the present. Adjudicate H1254 identity granularity and grammatical forms before corpus application; this approval does not merge the fattening homonym. Subsequent consultation of BDB I/II at https://biblehub.com/hebrew/1254.htm supports keeping that identity question explicit. The original pilot used only the local corpus; the BDB consultation is subsequent evidence, not part of its original source manifest.
 2. Review the eight proposals below as individual allocations, not a batch vocabulary approval. Confirm or reject the two English noun choices and the loanword spellings with their stated costs. An English alternative mentioned in rationale is a comparator, never an additional permitted rendering.
-3. Decide whether the proposed **lands** and **ruachot** forms are acceptable grammatical realizations. Empty forms objects elsewhere mean unresearched, not invariant English syntax.
+3. Decide whether the proposed **lands** and **ruachot** forms are acceptable grammatical realizations. (The loanword and its plural ruachot were withdrawn on 2026-12-16, when the author chose spirit for H7307.) Empty forms objects elsewhere mean unresearched, not invariant English syntax.
 4. Resolve elohim number/capitalization and the opening's construct/article/verb issues separately from lemma identity. No fluent passage can yet be generated faithfully.
 5. Research the remaining passage IDs before extending the gloss, especially H1961, H6440, H7363, H853 and other function words. Full inventory coverage is not full lexical approval.
 6. Keep every new Greek correspondence unresolved until actual source-backed research exists. No Hebrew–Greek pair has been manufactured from YLT vocabulary or presumed LXX usage.
@@ -146,20 +146,19 @@ Greek correspondence: decided. Proposed shamayim–οὐρανός pairing carri
 
 ### ruach — H7307
 
-Rendering (decided): **ruach** (transliteration); forms: `{"plural": "ruachot"}`. Decision: `{"by": "Matt Currier", "date": "2026-11-28", "rationale": "Primary rendering \"ruach\" and its listed forms approved by explicit human instruction (approve all candidate entries, renderings only). Correspondence and alternates remain separately gated; open questions in notes remain open."}`.
+Rendering (decided): **spirit** (translation); forms: `{"plural": "spirits"}`. Decision: `{"by": "Matt Currier", "date": "2026-12-16", "rationale": "Primary rendering \"spirit\" approved by the author's explicit instruction of 2026-12-16 (yes, 'spirit' for ruach and pneuma, 'wind' as an alternate as long as nothing else demands it; 'breath' for neshamah and πνοή), replacing the loanword ruach. The plural \"spirits\" is its regular inflection, listed by the assistant. The alternate wind is not approved, because the author's condition is not met; open questions in notes remain open."}`.
 
-Propose ruach, plural ruachot, without wind/breath/spirit switching. Gen.8.1 and Exod.14.21 concern moving air; native Ps.51.12 an inward renewed ruach. Ezek.37.9 repeats H7307 four times, including four ruachot and an addressed singular; YLT switches winds/Spirit within the verse. Spirit overpersonalizes the east wind; wind underdescribes the inward and life-giving settings.
+Spirit for H7307 and πνεῦμα across their range: the spirit of elohim, the inward spirit (Ps.51.12), and, with strain, moving air (Gen.8.1, Exod.14.21, where it reads a strong east spirit). Ezek.37.9 repeats H7307 four times, once in the plural; one term keeps the repetition visible. Breath belongs to neshamah (H5397), which stands beside this lemma in Gen.7.22 and 2Sam.22.16. H7307: 378 tokens in 348 verses (main text). Counts establish distribution, not semantic fit.
 
 - Gen.1.2 has construct Ncbsc and a feminine singular participle. Divine spirit versus wind from God remains a syntactic/exegetical question, not permission to switch the rendering.
 - Keep H5397 neshamah in Gen.2.7 and H5315 nephesh distinct. Separate Aramaic H7308 is outside this Hebrew numeric count.
-- Ruachot is a proposed loanword plural supported by the plural surface in Ezek.37.9, not an approved transliteration convention.
 - See docs/research/GENESIS-1-1-5.md and data/research/ for corpus evidence. Headword/transliteration labels are manual research proposals, not authenticated OSHB headwords or inherited approvals.
-- Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `ruach`): the πνεῦμα pairing and the spirit and wind terms, as candidates. If the loanword is kept as the only term, both alternates fall away; if English terms are preferred, the loanword does.
+- Imported 2026-11-28 from the pre-reset dictionary (git 710dad4, entry `ruach`): the πνεῦμα pairing and the spirit and wind terms, as candidates.
 - The earlier dictionary recorded Strong's G4151; MorphGNT supplies no Strong's numbers, so none is recorded as identity here.
+- Reopened and decided again 2026-12-16 on the author's instruction: the loanword ruach (plural ruachot), approved 2026-11-28, is withdrawn, and spirit moves from candidate alternate to primary rendering. The loanword is a comparator here, not a rendering.
+- Open question: who owns wind? The author's ruling of 2026-12-16 (not an approval) allows it here as an alternate as long as nothing else demands it. ἄνεμος has no entry and is naturally wind; its likeliest Hebrew partner is this lemma, which is already paired with πνεῦμα. Either ἄνεμος takes wind and this entry keeps spirit throughout, or wind is approved here and ἄνεμος needs another term.
 
-Alternate (candidate): **spirit**; forms: `{}`. Decision: `null`. The animating or divine spirit. The earlier dictionary made spirit the primary English term; the current proposal is the loanword ruach, so spirit is carried as a candidate alternate for adjudication between the two approaches. Breath is left to neshamah (H5397).
-
-Alternate (candidate): **wind**; forms: `{}`. Decision: `null`. Moving air as a physical agent (Gen.8.1, Exod.14.21, John 3.8). Collapse test pending: spirit alone gives Exod.14.21 a strong east spirit. Gen.1.2 itself is contested between spirit of Elohim and wind from Elohim, so selection there is interpretive; John 3.8 plays on both senses: the earlier research proposed wind for the first occurrence of πνεῦμα there and spirit for the second, a per-occurrence selection that forces a choice the Greek leaves open.
+Alternate (candidate): **wind**; forms: `{}`. Decision: `null`. Moving air as a physical agent (Gen.8.1, Exod.14.21, John 3.8), where spirit alone gives Exod.14.21 a strong east spirit. Gen.1.2 is contested between spirit of Elohim and wind from Elohim, so selection there is interpretive. John 3.8 plays on both senses, and choosing a term for each occurrence settles what the Greek leaves open. Not approved: the author allowed wind on 2026-12-16 only as long as nothing else demands it, and ἄνεμος does (31 MorphGNT tokens in 29 verses, e.g. MATT.8.26), since one term cannot have two owners (P1).
 
 Greek correspondence: decided. Proposed ruach–πνεῦμα pairing carried from the earlier research as a candidate. Both cover moving air as breath or wind and as animating or divine spirit. The earlier dictionary records this pairing as a user decision of 2026-11-06; it is carried as a candidate, not as an approval. πνεῦμα has 379 MorphGNT tokens. Independent Hebrew and NT Greek attestations do not establish equivalence. LXX rechecked 2026-12-15: Gen.1.2 (inspected) reads πνεῦμα θεοῦ for רוח אלהים. ἄνεμος is the minor rival (20 shared verses), as at Exod.14.21 (inspected). In the verses compared, πνεῦμα stands in 178 of the 232 with H7307, and H7307 in 178 of the 188 with πνεῦμα. Shared verses are not an alignment; method in docs/research/LXX-RECHECK.md.
 
@@ -235,7 +234,7 @@ Generated by `npm run research:genesis`. Do not edit this dossier; edit GENESIS-
 | Gen.1.2 / 6 / 01qNN | עַל | `5921 a` | `HR` | ⟦decided:upon⟧ ⟦grammar:HR?⟧ |
 | Gen.1.2 / 7 / 01EVS | פְּנֵ֣י | `6440` | `HNcbpc` | ⟦decided:face⟧ ⟦grammar:HNcbpc?⟧ |
 | Gen.1.2 / 8 / 01PB6 | תְה֑וֹם | `8415` | `HNcbsa` | ⟦decided:abyss⟧ ⟦grammar:HNcbsa?⟧ |
-| Gen.1.2 / 9 / 0137c | וְ/ר֣וּחַ | `c/7307` | `HC/Ncbsc` | ⟦marker:c?⟧ + ⟦decided:ruach⟧ ⟦grammar:HC/Ncbsc?⟧ |
+| Gen.1.2 / 9 / 0137c | וְ/ר֣וּחַ | `c/7307` | `HC/Ncbsc` | ⟦marker:c?⟧ + ⟦decided:spirit⟧ ⟦grammar:HC/Ncbsc?⟧ |
 | Gen.1.2 / 10 / 01x9c | אֱלֹהִ֔ים | `430` | `HNcmpa` | ⟦decided:elohim⟧ ⟦grammar:HNcmpa?⟧ |
 | Gen.1.2 / 11 / 01yNB | מְרַחֶ֖פֶת | `7363 b` | `HVprfsa` | ⟦decided:flutter⟧ ⟦grammar:HVprfsa?⟧ |
 | Gen.1.2 / 12 / 0129t | עַל | `5921 a` | `HR` | ⟦decided:upon⟧ ⟦grammar:HR?⟧ |
