@@ -40,6 +40,10 @@ Scholarly and academic vocabulary is welcome. Choose the precise word rather tha
 
 Names and useful technical vocabulary may be loanwords. Record the source spelling, transliteration, grammatical forms, and rationale in the glossary. Existing mechanical transliteration tables are research tools, not blanket approval of every resulting reader-facing spelling. A reader-facing convention or exception needs explicit human approval.
 
+A word stays a loanword when three things hold: it has two real senses, the text draws on both, and no single English word carries them. Dividing such a word between two English terms would keep P1, since each would still trace to one source, but the reader would no longer see that one word stands behind both, and the insight that rests on that is lost. רוח is the model case: spirit and wind, played on together in Ezekiel 37 and, through πνεῦμα, in John 3:8. Two senses are not enough where one English word copes, nor are two English words for one sense. Whether a word qualifies is judged and approved by a human, word by word; the lexical graph (`npm run graph -- --splits`) finds candidates and decides nothing.
+
+(The loanword rule was decided 2026-12-16.)
+
 ## P5 — Human lexical authority
 
 Rendering choices, loanword spellings, and cross-language correspondences are human-gated. Assistants propose candidates; they do not approve them. Approval of the reset is not approval of its starter vocabulary or of old dictionary choices.

@@ -34,7 +34,7 @@ The same count shows that the estimate is low for a lesser link: ἄνεμος s
 
 ## Words the reference English divides
 
-`npm run graph -- --splits` lists lemmas that the YLT divides between words which each come mostly from that lemma; `--all` adds lemmas with no entry. The list measures the author's suggestion of 2026-12-16 that words with two valid English senses might stay loanwords. It finds candidates and cannot apply the rule, because three different things look alike to it:
+`npm run graph -- --splits` lists lemmas that the YLT divides between words which each come mostly from that lemma; `--all` adds lemmas with no entry. The list finds candidates for the loanword rule of P4 (decided 2026-12-16). It cannot apply the rule, because three different things look alike to it:
 
 - **two senses**: ruach (spirit, wind), erets (land, earth), ets (tree, wood), kanaph (wing, skirt), H5162 (comfort, repent), H802 (woman, wife), H3701 (silver, money);
 - **two words for one sense**: bachar (choose, fix), meod (very, greatly, exceedingly), H4421 (battle, war);
